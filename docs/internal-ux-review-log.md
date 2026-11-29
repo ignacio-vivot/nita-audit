@@ -24,4 +24,44 @@ Tracks who found each UX finding and how, for the team's own reference. This fil
 | UX-NITA-018 | Fernando | Intro banner hiding "Travel Assistance Digital Library" text on `/riders/free-and-reduced-fare-programs` — spotted incidentally in the same browsing session; Claude traced it to a fixed-height `overflow:hidden` container and confirmed the same component exists (non-clipping) on `/riders` |
 | UX-NITA-019 | Claude, confirmed by Fernando | Fare comparison tables overflowing at mobile width on `/riders/paying-for-your-ride` — found during the lighter spot-check pass after Fernando noted the page looked similar to others; Fernando independently confirmed the table overflowing its box after being pointed to it |
 | UX-NITA-020 | Fernando | Gap and column misalignment in the Metra tab section on `/riders/accessible-transit` — flagged manually with a screenshot after the page was already closed; Claude measured it precisely via the DOM at two widths (default and 1024px) |
-| UX-NITA-021 | Claude, confirmed by Fernando | Projects table silently clipped at mobile width on `/communities/community-planning` (confirmed again on `/communities/access-to-transit-program`) — found during the lighter spot-check pass; Fernando independently confirmed seeing the same clipped-with-no-scroll table; a new, more severe variant of the already-known fare-table overflow (`UX-NITA-019`) |
+| UX-NITA-021 | Claude, confirmed by Fernando | Projects table silently clipped at mobile width on `/communities/community-planning` (confirmed again on `/communities/access-to-transit-program`, then on `/transit-funding/improving-the-system`) — found during the lighter spot-check pass; Fernando independently confirmed seeing the same clipped-with-no-scroll table; a new, more severe variant of the already-known fare-table overflow (`UX-NITA-019`) |
+| UX-NITA-022 | Fernando | Mega-menu sub-pages styled as plain description text — flagged manually from screenshots of the live menu; Claude extracted the full DOM link inventory (50 pages, 15 disguised) to quantify it |
+| UX-NITA-023 | Fernando, confirmed by Claude | Ride Safe App hero heading clipped at mobile/tablet — flagged via a red marker on the Figma screenshot board (Public Safety); Claude reproduced live and mapped the exact affected range (360-900px) |
+| UX-NITA-024 | Fernando, confirmed by Claude | Contact page missing introductory copy before the form — flagged from the Figma board; Claude confirmed live at desktop and 375px |
+| UX-NITA-025 | Fernando, confirmed by Claude | "We're Here to Help" unexplained blank gap on Contact — flagged from the Figma board; Claude traced it to an empty subtitle paragraph plus table-based markup via the DOM |
+| UX-NITA-026 | Fernando, confirmed by Claude | Meeting Materials Category/Year filter reload losing scroll position on mobile — flagged manually by testing the live filter; Claude reproduced and confirmed the desktop/mobile difference |
+| UX-NITA-027 | Claude, confirmed by Fernando | CTA tag archive has no visible indication of which tag is being viewed — found while closing the sample page from the SEO representative list; Fernando independently flagged the same page as suspicious/possibly not real, unprompted, while doing his own parallel review |
+| UX-NITA-028 | Fernando, confirmed by Claude | Blog article newsletter sidebar leaves a large empty color block on long articles — Fernando flagged it as "sounds odd, maybe unavoidable" during his parallel review; Claude measured it via the DOM and confirmed it as a real, scoped (desktop-only) defect |
+| UX-NITA-029 | Claude | Ride Safe App's "Text" buttons use `tel:` instead of `sms:` — found while doing the full heuristic walkthrough of the page that was owed after it was first closed via a targeted Figma-flagged check only |
+
+## Page verification status
+
+Tracks, per page, whether Claude and/or Fernando have personally verified it — not just whether a finding exists. A page can be "closed" in the matrix because its findings are settled, without this table showing both reviewers, so check here before assuming a page had a two-person check.
+
+| Page | Verified by Claude | Verified by Fernando | Notes |
+| --- | --- | --- | --- |
+| Homepage | Yes (automated pass, 2026-11-24) | Not explicitly logged per-page | Working agreement implies parallel manual testing from this point on, but no page-specific sign-off is on record for the homepage itself |
+| Riders (`/riders`) | Yes | Not explicitly logged per-page | — |
+| How to ride | Yes | Not explicitly logged per-page | — |
+| Discounted Fare and Ride Free Programs | Yes | Not explicitly logged per-page | — |
+| Access Program | Yes | Not explicitly logged per-page | — |
+| Paying for your ride | Yes | Not explicitly logged per-page | — |
+| Accessible transit | Yes | Yes (flagged the Metra tab gap, `UX-NITA-020`) | — |
+| Communities | Yes | Not explicitly logged per-page | — |
+| Community Planning | Yes | Yes (confirmed the clipped table) | — |
+| Access to Transit | Yes | Not explicitly logged per-page | — |
+| 2027 Regional Transit Budget | Yes | Not explicitly logged per-page; re-checked by Claude again 2026-11-29 after a Figma annotation turned out to point elsewhere | — |
+| Ride Safe App (`/safety/app`) | Yes — full heuristic walkthrough completed 2026-11-29, found a 2nd defect (`UX-NITA-029`) beyond the originally flagged one | **Unclear — marked a red square near it in the Figma board, not confirmed he opened the live page himself** | Still needs Fernando's own live check |
+| Maintaining and improving the system | Yes (2026-11-29) | **Unclear — same as above, Figma marker only** | Downgraded |
+| Contact | Yes (2026-11-29) | **Likely, not confirmed — described 3 specific, detailed problems (missing intro copy, the blank gap, tabs not updating), which suggests he looked closely, but that's not the same as a full page check** | Downgraded from "Yes" |
+| Meeting Materials | Yes (2026-11-29) | **Yes — described testing the live category/year filter himself, including figuring out the category→year default behavior** | Clear evidence of a live, hands-on check |
+| Board of Directors | **No — not independently checked by Claude** | Yes — explicitly said "lo veo bien en los distintos tamaños" | Matrix row explicitly notes this was Fernando's own pass only |
+| Pension Committee and Board of Trustees | Yes (2026-11-29) | **Unclear — sent 3 screenshots (EN/PL/ES) from his Figma board; may not have opened the live page itself** | Downgraded |
+| How the system is working | Yes (2026-11-29) | Yes (2026-11-29) | Both independently found no issue |
+| On Track blog listing (`/blog`) | Yes (2026-11-29) | Yes (2026-11-29) | — |
+| Blog article (sample) | Yes (2026-11-29) | Yes (2026-11-29) | Found `UX-NITA-028` |
+| CTA tag archive | Yes (2026-11-29) | Yes (2026-11-29) | Found `UX-NITA-027` |
+| About NITA — overview | Yes (2026-11-29) | Yes (2026-11-29) | — |
+| About NITA — Transparency and oversight | Yes (2026-11-29) | No — Fernando reported it fine, but Claude's DOM check found 172px of silently clipped text (`UX-NITA-018`, 10th page) | This defect leaves no visible sign anything is missing, so a visual-only check missing it is expected, not a quality gap in Fernando's review |
+
+For the 11 pages marked "not explicitly logged per-page" under Fernando: this does not mean he skipped them, only that no record here confirms a page-specific check by him beyond what's in the working-agreement note. Worth a quick retroactive confirmation from Fernando if the team wants this table fully filled in.

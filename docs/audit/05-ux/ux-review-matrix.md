@@ -26,6 +26,7 @@ Each row states the control, the scope/method applied so far, the current status
 | 9e | Mobile responsiveness and usability | Footer's three-column layout fits the viewport at tablet widths | 700-1024px range tested, 2026-11-26, English/Tagalog/Polish (first noticed on `/riders/free-and-reduced-fare-programs`, outside the current page batch, since the footer is a shared site-wide component) | **Finding recorded** | Page-wide horizontal overflow from ~768px to ~950px, in every language tested, not just translated ones | `UX-NITA-017` |
 | 10 | Content readability and accessibility | Homepage copy readability (non-WCAG aspects: tone, scannability, jargon) | Not yet checked | **Not assessed** | — | — |
 | 11 | Consistency across pages and interface elements | Homepage interface patterns (buttons, color use, spacing) match inner pages | Desktop, 2026-11-24: compared with `/riders`, `/riders/paying-for-your-ride` | **Verified — no issue observed** | Header, typography, color palette, and button styling consistent across the three pages checked | — |
+| 12 | Navigation structure and information architecture | Mega-menu dropdown panels (Region, Communities, Riders, Public Safety, Funding, News, About NITA) give a visible affordance distinguishing clickable sub-page links from plain description text | Desktop, 2026-11-29; all 7 panels checked via a full DOM link extraction (not limited to manually opening a few), cross-checked against the SEO crawl baseline | **Finding recorded** (4 of 7 panels affected: Region, Communities, Riders, About NITA; Public Safety, Funding, News verified not to show the pattern) | 15 of the menu's 50 real destination pages (30%) are disguised sub-links; full inventory in [`mega-menu-link-inventory.md`](../../../evidence/ux/nita-illinois-gov/2026-11-29/mega-menu-link-inventory.md) | `UX-NITA-022` |
 
 ### Riders overview (`https://nita.illinois.gov/riders`)
 
@@ -74,7 +75,7 @@ Opened with the lighter spot-check protocol (page looked similar to others at a 
 | # | Proposal area | Control / method | Scope and method | Status | Evidence / notes | Related findings |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Visual hierarchy and content presentation | Intro banner renders all its content | Desktop, 2026-11-26; English, Spanish | **Verified — no issue observed** | This page's intro text is short enough to fit within the banner's fixed height in both languages tested | — |
-| 2 | Mobile responsiveness and usability | Fare comparison tables (CTA/Pace, Metra, others) fit the viewport at mobile width | 375×812, 2026-11-26 | **Finding recorded** | Tables overflow the viewport with no horizontal-scroll wrapper; the rightmost column (e.g. "Cash Reduced") ends up almost entirely off-screen with no scroll cue | `UX-NITA-019` |
+| 2 | Mobile responsiveness and usability | Fare comparison tables (CTA/Pace, Metra, others) fit the viewport at mobile width | 375×812, 2026-11-26; confirmed again at 360×740, 2026-11-29 | **Finding recorded** | Tables overflow the viewport with no horizontal-scroll wrapper; the rightmost column (e.g. "Cash Reduced") ends up almost entirely off-screen with no scroll cue; at 360px the layout viewport itself grows to fit the table | `UX-NITA-019` |
 | 3 | Consistency across pages and interface elements | Accordions (fare tables, by transit provider) expand/collapse correctly | Desktop, 2026-11-26 | **Verified — no issue observed** | CTA and Pace, Metra accordions tested, both expand correctly with accurate content | — |
 
 ### Accessible transit (`https://nita.illinois.gov/riders/accessible-transit`)
@@ -99,14 +100,14 @@ Opened with the lighter spot-check protocol (page looked similar to others at a 
 | # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Visual hierarchy and content presentation | Intro banner renders all its content | Desktop, 2026-11-26, English, Spanish | **Verified — no issue observed** | Fits within the fixed-height banner in both languages tested | — |
-| 2 | Mobile responsiveness and usability | "2026 Community Planning Program of Projects" table fits the viewport at mobile width | 375×812, 2026-11-26 | **Finding recorded** | Table is clipped by an ancestor `overflow-hidden`, not just page overflow — "Project Description" column (header and every row) cut mid-word with no way to reveal it | `UX-NITA-021` |
+| 2 | Mobile responsiveness and usability | "2026 Community Planning Program of Projects" table fits the viewport at mobile width | 375×812, 2026-11-26; confirmed again at 360×740, 2026-11-29 | **Finding recorded** | Table is clipped by an ancestor `overflow-hidden`, not just page overflow — "Project Description" column (header and every row) cut mid-word with no way to reveal it | `UX-NITA-021` |
 
 ### Access to Transit (`https://nita.illinois.gov/communities/access-to-transit-program`)
 
 | # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Visual hierarchy and content presentation | Intro banner renders all its content | Desktop, 2026-11-26, English | **Finding recorded** | Confirms `UX-NITA-018` on a 7th page: 100px hidden in English | `UX-NITA-018` |
-| 2 | Mobile responsiveness and usability | "2026 NITA Access to Transit Program of Projects" table fits the viewport at mobile width | 375×812, 2026-11-26 | **Finding recorded** | Confirms `UX-NITA-021` on a 2nd table/page: "Applicant" and "County" columns pushed entirely off-screen, unreachable | `UX-NITA-021` |
+| 2 | Mobile responsiveness and usability | "2026 NITA Access to Transit Program of Projects" table fits the viewport at mobile width | 375×812, 2026-11-26; confirmed again at 360×740, 2026-11-29 | **Finding recorded** | Confirms `UX-NITA-021` on a 2nd table/page: "Applicant" and "County" columns pushed entirely off-screen, unreachable | `UX-NITA-021` |
 
 ### 2027 Regional Transit Budget (`https://nita.illinois.gov/transit-funding/2027-regional-transit-budget`)
 
@@ -116,9 +117,117 @@ Opened with the lighter spot-check protocol (page looked similar to others at a 
 | 2 | Mobile responsiveness and usability | Budget tables fit the viewport at mobile width | 375×812, 2026-11-26 | **Verified — no issue observed** | Both tables on this page (327px) fit within the 375px viewport; narrower content than the project-listing tables | — |
 | 3 | Calls to action and user engagement opportunities | "Submit a comment" public-comment form: field alignment across languages | Desktop, 430px, 700px, 2026-11-26; English, Spanish | **Verified — no issue observed** | Unlike the footer form (`UX-NITA-016`), this form's fields stack to a single column at narrower widths rather than pairing side by side, so the two-label misalignment pattern does not apply here |  — |
 
+### Ride Safe App (`https://nita.illinois.gov/safety/app`)
+
+Added to scope 2026-11-29, outside the original 17-page sample: surfaced by the reviewer's consolidated Figma screenshot review, which flagged this page specifically. Given a full heuristic walkthrough (not only the flagged defect) on 2026-11-29.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mobile responsiveness and usability | Hero heading renders fully within the viewport at mobile and tablet widths | 360×740, 375×812, 768×1024, 1024×768, 2026-11-29; precise 391px cutoff confirmed by Fernando testing fixed-width 391/369/360px live | **Finding recorded** | Fixed 72px (`text-7xl`) heading with no responsive breakpoints; cuts off below 391px, and separately at 768px (narrower column next to the phone image); fits again at 1024px | `UX-NITA-023` |
+| 2 | User journeys and clarity of key actions | "Text 312.313.9015" buttons actually open a text-message composer | Desktop, 2026-11-29, full scroll + DOM check of every link | **Finding recorded** | Both buttons use `tel:` (phone call), not `sms:` (text message) — contradicts the page's own FAQ ("report... without making a call") | `UX-NITA-029` |
+| 3 | Consistency across pages and interface elements | Remaining content (How it works, What you can report, FAQ, diagonal CTA) renders correctly and matches known patterns | Desktop, 2026-11-29, full scroll | **Verified — no issue observed** | FAQ is static text (not a collapsible accordion, so not exposed to the `UX-NITA-010` tab-scroll pattern); all external links (CTA/Metra/Pace, Google Play, App Store) resolve correctly | — |
+
+### Maintaining and improving the system (`https://nita.illinois.gov/transit-funding/improving-the-system`)
+
+Added to scope 2026-11-29, outside the original 17-page sample: surfaced by the reviewer's consolidated Figma screenshot review, which flagged the Funding section.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mobile responsiveness and usability | Capital-investment-by-year tables (NITA, CTA, Metra, Pace, System) fit the viewport at mobile width | 360×740, 2026-11-29 | **Finding recorded** | Confirms `UX-NITA-021` on a 3rd page: table clipped by the same `overflow-hidden` page-shell ancestor, unscrollable, only ~2 of 6 columns partially visible | `UX-NITA-021` |
+| 2 | Mobile responsiveness and usability | Hero/heading text fits the viewport at mobile width | 360×740, 2026-11-29 | **Verified — no issue observed** | `h1` ("Maintaining and improving the system") uses a 36px responsive size; no overflow | — |
+
+### Contact (`https://nita.illinois.gov/contact`)
+
+Added to scope 2026-11-29, outside the original 17-page sample: surfaced by the reviewer's consolidated Figma screenshot review, which flagged this page specifically.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Calls to action and user engagement opportunities | Contact form is introduced with clear, inviting copy before the fields | Desktop, 375×812, 2026-11-29 | **Finding recorded** | Heading goes directly into the form with no introductory sentence | `UX-NITA-024` |
+| 2 | Visual hierarchy and content presentation | "We're Here to Help" section renders without unexplained blank space | Desktop, 375×812, 2026-11-29 | **Finding recorded** | Empty subtitle paragraph plus table-based markup produce a 280-330px blank gap before the office/phone listing | `UX-NITA-025` |
+| 3 | Mobile responsiveness and usability | Tabbed section (Individuals Needing Reasonable Accommodation / Whistleblower Hotline / OEIG / Title VI / Data Feedback) gives visible feedback when switching tabs on mobile | 375×812, 2026-11-29 | **Finding recorded** | Confirms `UX-NITA-010` on a 5th instance: clicking a tab changes its active state but the shared content panel below all headers shows no visible change in the current viewport | `UX-NITA-010` |
+
+### Meeting Materials (`https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials`)
+
+Added to scope 2026-11-29, outside the original 17-page sample: surfaced by the reviewer's consolidated Figma screenshot review, which flagged this page specifically for a closer look at its Category/Year filters.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | User journeys and clarity of key actions | Selecting a Category/Year filter gives clear feedback and keeps both filters reachable | Desktop, 375×812, 2026-11-29 | **Finding recorded** | Each filter selection reloads the page and scrolls to top; at mobile width this hides both filters off-screen, so the still-unset Year filter goes unnoticed | `UX-NITA-026` |
+
+### Board of Directors (`https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors`)
+
+Added to scope 2026-11-29, outside the original 17-page sample: surfaced by the reviewer's consolidated Figma screenshot review.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Consistency across pages and interface elements | Member grid and page layout hold up across desktop, tablet, and mobile | Desktop, tablet, mobile, 2026-11-29 (reviewer's own pass, not independently reproduced in this audit) | **Verified — no issue observed** | Reviewer checked this page at multiple sizes and found no issue | — |
+
+### Pension Committee and Board of Trustees (`https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee`)
+
+Added to scope 2026-11-29, outside the original 17-page sample: surfaced by the reviewer's consolidated Figma screenshot review, which flagged this page as an instance of the known intro-banner clipping pattern across English, Polish, and Spanish.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Visual hierarchy and content presentation | Intro banner renders all its content | Desktop, 2026-11-29, English | **Finding recorded** | Confirms `UX-NITA-018` on a 9th page: 296px hidden in English alone — the entire closing sentence, including its Meeting Materials cross-link | `UX-NITA-018` |
+
+### How the system is working (`https://nita.illinois.gov/region/how-system-working`)
+
+Closed 2026-11-29, resuming the structured one-page-at-a-time review per `ux-audit-plan.md`.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Visual hierarchy and content presentation | Intro banner renders all its content | Desktop, 2026-11-29 | **Verified — no issue observed** | 0px hidden; this page's intro text is short enough to fit | — |
+| 2 | Mobile responsiveness and usability | Page layout fits tablet/mobile widths without horizontal overflow | 768×1024 and 360×740, 2026-11-29 | **Finding recorded** (tablet only) | Shares the site-wide footer overflow defect at 768px; clean at 360px | `UX-NITA-017` |
+| 3 | Consistency across pages and interface elements | Remaining content (quick links, report-link sections, survey list) matches already-audited patterns | Desktop, 2026-11-29, full scroll | **Verified — no issue observed** | Plain text/link sections, no tables or tabs on this page; references to "the RTA" are correctly framed as historical, not a branding bug | — |
+
+### On Track blog listing (`https://nita.illinois.gov/blog`)
+
+Closed 2026-11-29, continuing the structured one-page-at-a-time review.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | User journeys and clarity of key actions | Year filter gives clear feedback | Desktop, 2026-11-29 | **Verified — no issue observed** | Also reloads the page (like Meeting Materials), but with only one filter, results are visible immediately after — no hidden second control | — |
+| 2 | Mobile responsiveness and usability | Page fits mobile/tablet widths | 360×740 and 768×1024, 2026-11-29 | **Finding recorded** (tablet only) | Shares the site-wide footer overflow defect at 768px; clean at 360px | `UX-NITA-017` |
+| 3 | User journeys and clarity of key actions | Pagination ("Next Page") works as expected | Desktop, 2026-11-29 | **Verified — no issue observed** | Plain link to `/blog/p2`, no issues | — |
+
+### Blog article — sample (`https://nita.illinois.gov/blog/2026/10/01/...income-based-reduced-fare-transit-regionwide`)
+
+Closed 2026-11-29. Representative article template, also reviewed earlier via the Figma pass (News section) and confirmed by Fernando at multiple sizes; re-checked here for the structured record.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mobile responsiveness and usability | Article template fits mobile/tablet widths | 360×740 and 768×1024, 2026-11-29 | **Finding recorded** (tablet only) | Clean at 360px (no overflow at all, not even recaptcha); shares the footer overflow at 768px | `UX-NITA-017` |
+| 2 | Visual hierarchy and content presentation | Newsletter sidebar renders proportionally next to the article body on long articles | Desktop, 2026-11-29; flagged by Fernando as uncertain, confirmed by Claude via DOM measurement | **Finding recorded** | Sidebar stretches to match article height via flexbox default, leaving ~1,900px (73%) of empty color below the form; desktop-only, fine at 768px (stacks full-width) | `UX-NITA-028` |
+
+### CTA tag archive (`https://nita.illinois.gov/blog/tags/cta`)
+
+Closed 2026-11-29.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Navigation structure and information architecture | Page identifies which tag/filter is being viewed | Desktop, 360×740, 2026-11-29 | **Finding recorded** | `<h1>` reads "Connections Blog" (a stale name); nothing on the page names the "CTA" tag | `UX-NITA-027` |
+
+### About NITA — overview (`https://nita.illinois.gov/about-nita`)
+
+Closed 2026-11-29. Fernando reviewed it independently and found it fine; Claude's own check below.
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Visual hierarchy and content presentation | Intro banner renders all its content | Desktop, 2026-11-29 | **Verified — no issue observed** | 0px hidden | — |
+| 2 | Mobile responsiveness and usability | Page fits mobile width | 360×740, 2026-11-29 | **Verified — no issue observed** | No overflow | — |
+
+### About NITA — Transparency and oversight (`https://nita.illinois.gov/about-nita/transparency`)
+
+Closed 2026-11-29. Fernando reviewed it independently and reported it fine; Claude's own DOM check caught a silent clipping instance he had not noticed, which is exactly this defect's known failure mode (nothing visually signals that content is missing).
+
+| # | Proposal area | Control / method | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Visual hierarchy and content presentation | Intro banner renders all its content | Desktop, 2026-11-29 | **Finding recorded** | Confirms `UX-NITA-018` on a 10th page: 172px hidden in English — the final sentence and its Data Transparency Portal link disappear | `UX-NITA-018` |
+| 2 | Mobile responsiveness and usability | Page fits mobile width | 360×740, 2026-11-29 | **Verified — no issue observed** | No overflow | — |
+
 ### Other NITA pages/journeys (per `ux-audit-plan.md` sample)
 
-Remaining pages (On Track blog, About NITA, Transparency/FOIA) not yet started.
+Remaining pages: none — this was the last item in the original 17-page sample's representative list (see `ux-audit-plan.md` Step 1). All NITA pages in the confirmed scope are now closed.
 
 ## mytransitbenefit.com
 
@@ -134,3 +243,11 @@ Not yet started.
 | 2026-11-26 | Access Program, Paying for your ride, Accessible transit, and Communities closed with the spot-check protocol: `UX-NITA-018` confirmed clipping on 3 more pages (worse in Spanish); `UX-NITA-019` added (fare tables overflow at mobile width, found via the new content on Paying for your ride); `UX-NITA-010` confirmed on 2 more tab instances. After Accessible transit was already closed, Fernando flagged a layout gap/misalignment in its Metra tab section, added as `UX-NITA-020`. Next: `/communities/community-planning`. |
 | 2026-11-26 | Discounted Fare and Ride Free Programs closed: no new page-specific defects found; confirmed it shares `UX-NITA-010` (tab scroll) and `UX-NITA-017` (footer overflow), and surfaced a new, more serious finding (`UX-NITA-018`, intro banner silently hiding text when longer than its photo) first noticed incidentally here, worse in Spanish than English. Access Program closed with a lighter spot-check protocol (see that page's matrix section) since it reuses only already-audited components; confirmed `UX-NITA-018` again on a 4th page. Next: continuing through the remaining pages, applying the spot-check protocol wherever a page turns out to reuse only known components. |
 | 2026-11-26 | How to ride closed: row 2 updated to cover both map dropdowns being unordered, correcting an earlier unverified claim that "Bus Connection Maps" was properly sorted (`UX-NITA-009`); row 4 upgraded to finding recorded, confirming the page's own tab component (CTA Buses/Trains/Metra/Pace) shares `UX-NITA-010`'s tablet scroll defect. Added homepage row 9e for a new footer finding (`UX-NITA-017`, page-wide horizontal overflow at ~768-950px), first noticed incidentally on `/riders/free-and-reduced-fare-programs` and confirmed to reproduce on How to ride and in every language tested. Next: `/riders/free-and-reduced-fare-programs`, already partially explored. |
+| 2026-11-29 | Fernando flagged that the global mega-menu dropdowns mix two text roles — plain descriptions and clickable sub-page links — in one identical visual style, which he had not recognized as links himself despite reviewing the menus throughout this audit. Added homepage row 12 and `UX-NITA-022` (High priority, site-wide). Followed up by extracting every link from the homepage DOM (all 7 mega-menu panels are present in the DOM at load, not injected on hover) to answer, precisely rather than by estimate, how many real pages the navigation exposes versus the SEO crawl's raw count: 50 distinct destination pages across the 7 top-level menus, of which 15 (30%, in Region/Communities/Riders/About NITA) are disguised sub-links; Public Safety, Funding, and News confirmed clear of the pattern. Full inventory in [`mega-menu-link-inventory.md`](../../../evidence/ux/nita-illinois-gov/2026-11-29/mega-menu-link-inventory.md). |
+| 2026-11-29 | Fernando flagged that several of the site's tables (fare comparison, project-listing) look broken at the narrower 360px mobile width. Confirmed directly at 360×740: `UX-NITA-019` (fare tables) reproduces and is slightly worse (the browser's own layout viewport grows to fit the table, rather than just the table overflowing within a 375px viewport); `UX-NITA-021` (project tables) reproduces identically (same `overflow-hidden` clipping, same unscrollable table). No new finding — both IDs' evidence updated with the 360px confirmation. |
+| 2026-11-29 | Fernando shared a Figma board consolidating desktop screenshots of every page for a holistic cross-check (not yet done for mobile) and flagged two specific spots in it (Public Safety and Funding). Reviewed live and confirmed both as new findings outside the original 17-page sample: added Ride Safe App (`UX-NITA-023`, High — 72px fixed-size hero heading overflows the viewport at 360-768px) and confirmed `UX-NITA-021` on a 3rd page, Maintaining and improving the system (capital-investment tables clipped by the same ancestor). Both pages added to scope; see `ux-audit-plan.md` for the updated page count. |
+| 2026-11-29 | Continuing the page-by-page Figma classification pass: Region, Communities, Riders, Public Safety, Funding, News, and "Contact y otras" all confirmed to reuse the same known modules, with no new issues beyond what was already flagged. One annotation near the 2027 Regional Budget page was checked and found **not** to indicate a defect on that specific page (the nearby defects already recorded, `UX-NITA-021` on Maintaining and improving the system and `UX-NITA-023` on Ride Safe App, are on neighboring pages in the board, not this one). In About NITA, Fernando found that selecting a Category filter on Meeting Materials reloads the page and scrolls to top, burying the still-unset Year filter off-screen on mobile; confirmed live and added as `UX-NITA-026` (Medium), with Board of Directors checked by Fernando directly and found fine at all sizes. Pension Committee and Board of Trustees confirmed as a 9th page for `UX-NITA-018` (296px hidden in English alone, the largest English-only instance found so far) — its evidence bullet was also given a compact "confirmed on N pages" summary line, since the growing list of pages had become hard to scan. |
+| 2026-11-29 | Fernando pointed to a third cluster in the Figma board ("Contact y otras," top right) and flagged two things on Contact specifically: the page jumping straight from heading to form with no introductory copy, and an empty-looking gap under "We're Here to Help"; he also noted a tab-like list (Individuals Needing Reasonable Accommodation, etc.) where clicking an option doesn't visibly show anything. Reviewed live and confirmed all three: added Contact to scope with `UX-NITA-024` (Low, missing intro copy), `UX-NITA-025` (Medium, 280-330px unexplained blank gap — empty subtitle paragraph plus table-based markup), and a 5th confirmed instance of `UX-NITA-010` (same shared tab component, clicking a middle tab on mobile gives no visible feedback because the content panel sits below all headers). The My Transit Benefit cluster was also reviewed (4 pages, no new findings there; an apparent missing map on the Employers page turned out to be a screenshot-capture timing artifact, confirmed fine live — see Limitations). |
+| 2026-11-29 | Resumed the structured one-page-at-a-time review (per the working agreement) after the Figma classification pass concluded. Closed `/region/how-system-working`: no new issues found; confirms `UX-NITA-017` (footer tablet overflow) once more, tallied only per the evidence-cap decision. Fernando independently re-confirmed this page himself; both reviewers' status now tracked per-page in `docs/internal-ux-review-log.md`. Next page: `/blog`. |
+| 2026-11-29 | Closed `/blog`, the sample blog article, and the CTA tag archive. `/blog` and the article: no new issues, both confirm `UX-NITA-017` (tally only); the Year filter on `/blog` also reloads the page like Meeting Materials, but with only one filter this causes no confusion (verified, no issue). The CTA tag archive surfaced a new finding, `UX-NITA-027` (Medium): the page's own `<h1>` reads "Connections Blog" (a stale name, inconsistent with the blog's current "On Track: A blog from NITA" branding) and nothing on the page names the tag being viewed. Next pages: `/about-nita` and `/about-nita/transparency`. |
+| 2026-11-29 | Fernando reviewed the same 5 pages independently (`/blog`, the sample article, the CTA tag archive, `/about-nita`, `/about-nita/transparency`) and reported back: `/blog` already seen and fine; on the sample article, flagged the newsletter sidebar's tall empty color block as something that "sounds odd" but possibly unavoidable — confirmed via DOM measurement as a real, scoped defect (`UX-NITA-028`, Medium, desktop-only); independently corroborated the CTA tag archive issue, unprompted, by asking whether the page was even real since it showed no title; `/about-nita` and `/about-nita/transparency` both confirmed fine. Page verification table in `docs/internal-ux-review-log.md` updated for all 5. Claude then independently checked `/about-nita` (clean) and `/about-nita/transparency` (not clean): the intro banner silently clips 172px of text there, a 10th confirmed page for `UX-NITA-018` that Fernando had not caught — expected, since this defect's whole character is that nothing on the page signals anything is missing. This closes the last 2 pages of the original 17-page NITA sample; see `ux-audit-plan.md` for what remains (My Transit Benefit, not yet formally started). |
