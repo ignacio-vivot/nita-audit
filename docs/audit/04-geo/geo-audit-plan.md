@@ -146,4 +146,5 @@ The GEO workstream is ready for consolidation when:
   - 32 URLs were requested with the default curl user agent and 12 AI and search crawler user agents (416 requests): every response was `200` with the same content;
   - the fare portal and the data hub, two NITA services on other hosts, were tested with the same user agents; both refuse most non-browser requests;
   - well-known files, feeds, sitemaps, and JSON-LD were inventoried on 27 pages, and the 91 PDFs linked from them were checked for extractable text and stored titles.
-- Next: Step 2 part B (entity and source review). Step 2 part C (platform answer sample) still awaits approval of the prompt set and the platform plan.
+- Step 2 part B completed 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2b/README.md)): 27 third-party sources reviewed for the name used, whether the RTA is presented as current, official links, and differences from the fact sheet, including Wikipedia and the NITA and RTA Wikidata items. Google's knowledge panel was not captured because Google limited searches.
+- Next: Step 2 part C (platform answer sample), which awaits approval of the prompt set and the platform plan. Step 3 parts A and B, which use only Step 2 parts A and B, can start before it.

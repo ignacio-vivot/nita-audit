@@ -1,0 +1,4 @@
+# Employer portal linked as the sign-up for the CTA and Ventra transit benefit pages, curl 8.7.1, 2026-11-30T19:42Z
+# status 200, final URL https://employer.mytransitbenefit.com/
+Visible text:
+mytransitbenefit.com New Employer Returning Employer Welcome to the NITA Transit Benefit Program. The NITA Transit Benefit Program provides employers with a convenient way to offer pre-tax commuter benefits to their employees. Ready to get started? Click New Employer on the left to register your company and establish your NITA Transit Benefit account. Please allow up to 10 business days for account approval. Already have an account? Click Returning Employer on the left to securely access your account. Terms of Use | Privacy Policy | © Edenred Commuter Benefits . All rights reserved.

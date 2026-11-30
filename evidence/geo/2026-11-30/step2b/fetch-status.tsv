@@ -1,0 +1,28 @@
+source_id	http_code	content_type	bytes	final_url
+S01	200	text/html; charset=UTF-8	54356	https://en.wikipedia.org/wiki/Northern_Illinois_Transit_Authority
+S02	200	text/html; charset=UTF-8	12972	https://www.wikidata.org/wiki/Q139741961
+S03	200	text/html; charset=UTF-8	15409	https://www.wikidata.org/wiki/Q3423544
+S04	200	text/html; charset=utf-8	33966	https://gov-pritzker-newsroom.prezly.com/gov-pritzker-signs-northern-illinois-transit-authority-act
+S05	200	text/html;charset=utf-8	15053	https://tax.illinois.gov/research/publications/bulletins/fy-2026-34.html
+S06	200	text/html;charset=utf-8	11148	https://ilaging.illinois.gov/benefitsaccess/ride-free-transit-benefit.html
+S07	200	text/html;charset=utf-8	13197	https://cms.illinois.gov/benefits/optional-tax-programs-fsa-hsa-and-csp/commutersavingsprogram.html
+S08	200	text/html; charset=utf-8	45124	https://www.transitchicago.com/reduced-fare-programs/
+S09	200	text/html; charset=utf-8	45633	https://www.transitchicago.com/transitbenefit/
+S10	403	text/html	919	https://metra.com/transit-benefits
+S11	403	text/html	919	https://metra.com/rdp
+S12	200	text/html; charset=UTF-8	12461	https://www.pacebus.com/reduced-and-ride-free-fares
+S13	200	text/html; charset=UTF-8	14226	https://www.pacebus.com/ada
+S14	200	text/html; charset=utf-8	22120	https://www.ventrachicago.com/fares/
+S15	200	text/html; charset=utf-8	25203	https://www.ventrachicago.com/transitbenefits/
+S16	200	text/html	16572	https://www.chicago.gov/city/en/depts/fin/supp_info/benefits_generalinfo/transit_benefit_questions.html
+S17	200	text/html;charset=UTF-8	21400	https://311.chicago.gov/s/article/Apply-for-Reduced-Fare-Program-RTA?language=en_US
+S18	200	text/html; charset=UTF-8	14674	https://www.cookcountyil.gov/service/commuter-benefits
+S19	403	text/html	528	https://www.villageofschaumburg.com/government/transportation/senior-disabled-transportation/rta-passes-for-seniors-those-with-disabilities
+S20	200	text/html; charset=utf-8	19208	https://www.stcharlesil.gov/Resources/Getting-Around/RTA-Ride-Free-and-Reduced-Fare-Programs
+S21	200	text/html; charset=UTF-8	15923	https://www.44thward.org/resources/seniors/senior-reduced-fare-regional-transportation-authority-rta/
+S22	403	text/html; charset=UTF-8	3249	https://news.wttw.com/2026/09/10/nita-board-elects-leaders-first-meeting-here-s-what-know-about-new-transit-oversight
+S23	200	text/html; charset=UTF-8	17810	https://www.mchenrycountyblog.com/2026/06/11/nita-new-name-for-rta-raising-sales-taxes-on-august-1st/
+S24	200	text/html; charset=UTF-8	27752	https://metroplanning.org/resources/nita-act-vision-for-implementation/
+S25	200	text/html; charset=UTF-8	45630	https://ogletree.com/insights-resources/blog-posts/illinois-employers-required-to-provide-public-transit-benefits-in-2024/
+S26	200	text/html; charset=utf-8	24753	https://www.jacksonlewis.com/insights/illinois-enacts-pre-tax-commuter-benefits-requirement
+S27	200	text/html; charset=UTF-8	11239	https://www.surency.com/knowledge-center/new-illinois-commuter-benefits-law
