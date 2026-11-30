@@ -1,0 +1,7 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+NRFHRS+GraphikXCond-Semibold         Type 1C           Custom           yes yes yes    327  0
+NRFHRS+Graphik-Regular               Type 1C           Custom           yes yes yes     58  0
+NRFHRS+Graphik-Bold                  Type 1C           Custom           yes yes yes     56  0
+NRFHRS+GraphikXCond-Medium           Type 1C           Custom           yes yes yes     57  0
+NRFHRS+GraphikXCond-Regular          Type 1C           Custom           yes yes yes     66  0

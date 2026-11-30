@@ -1,0 +1,37 @@
+Source: evidence/aeo/2026-11-26/step3c/foia/FOIA-Request-Form-9-30-2015-1.docx
+Files in package: 33
+
+Title (core.xml dc:title): (none)
+Default language (styles.xml w:lang): en-US
+Languages set on runs in document.xml: Counter()
+Paragraphs: 35; empty paragraphs (spacing): 15
+Paragraph styles used: Normal x35
+Heading styles used: (none)
+Tables: 1; with a header row (w:tblHeader): 0
+  table 1: 6 rows; first row cells: ['Name of Person Filing Request:', '']
+Images and drawings (wp:docPr): 1
+  id='4' | name='Text Box 4'
+VML shapes (w:pict): 1; text boxes (w:txbxContent): 2
+Legacy form fields: FORMTEXT 0, FORMCHECKBOX 2; content controls (w:sdt): 0
+Tab characters (w:tab in runs): 0; underscores used as blanks: 0
+
+Text in reading order (one line per paragraph, style in brackets):
+  [Normal] Freedom of Information Request
+  [Normal] The Illinois Freedom of Information Act (“FOIA” or the “Act”), as amended by Public Act 096-0542, was created by the state legislature to provide the public with access to public records. The Act was created to clearly define the records that are subject to public review and inspections, and to provide detailed guidelines on the procedures which are to be followed by both the public and the public body to whom the request is made.
+  [Normal] I, the undersigned, am requesting the following documents under the Act:
+  [Normal] This request is being made for commercial purposes, defined as “the use of any part of a public record or records, or information derived from public records, in any form for sale, resale, solicitation or advertisement for sales or services.” 5 ILCS 140/2(c-10). For commercial purposes, I understand that I will receive an initial response to this request within twenty-one (21) business days. Requests made by news media and non-profit, scientific or academic organizations shall not be considered to be made for commercial purposes when the principal purpose of the request is (i) to access and disseminate information concerning news and current or past events, (ii) for articles of opinion of features of interest to the public, or (iii) for the purpose of academic, scientific or public research or education.
+  [Normal] This request is not being made for a commercial purpose. For non-commercial requests I understand that I will receive an initial response to this request within five (5) business days of the date of the request.
+  [Normal] Name of Person Filing Request:
+  [Normal] Organization, Agency, Business Affiliation:
+  [Normal] Requestor’s Mailing Address:
+  [Normal] Phone Number:
+  [Normal] E-mail address:
+  [Normal] Signature:
+  [Normal] Date of FOIA Request:
+  [Normal] All FOIA requests to the RTA must be submitted in writing. For access to public records of the RTA, this form or a letter containing a FOIA request can be sent via U.S. Mail or e-mail to the RTA FOIA Officer at the address below. By submitting this request, you acknowledge that pursuant to the Act, the RTA may charge fees for the costs of copying and collecting certain documents responsive to this request.
+  [Normal] Paralegal, Freedom of Information Officer
+  [Normal] Regional Transportation Authority
+  [Normal] 175 W. Jackson Blvd., Suite 1650
+  [Normal] Chicago, IL 60604
+  [Normal] Phone: 312.913.3147
+  [Normal] Email: FOIA@rtachicago.org

@@ -1,0 +1,18 @@
+Creator:         Adobe InDesign 21.6 (Macintosh)
+Producer:        Adobe PDF Library 18.0
+CreationDate:    2026-10-07T12:36:21-05
+ModDate:         2026-10-07T12:36:21-05
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           6
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       94763 bytes
+Optimized:       yes
+PDF version:     1.7

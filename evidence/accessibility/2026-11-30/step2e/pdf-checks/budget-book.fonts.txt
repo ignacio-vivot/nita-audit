@@ -1,0 +1,165 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   2194  0
+AAAAAE+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   2196  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   1110  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   1112  0
+AAAAAK+ArialMT                       TrueType          WinAnsi          yes yes yes   1107  0
+AAAAAM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1109  0
+AAAAAO+ArialMT                       TrueType          WinAnsi          yes yes yes   1111  0
+LAGTPW+ArialMT                       CID TrueType      Identity-H       yes yes yes   1119  0
+QMBOCM+ArialMT                       CID TrueType      Identity-H       yes yes yes   2908  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   1123  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   1122  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   1121  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   1130  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   1126  0
+AAAAAM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1127  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   1129  0
+AAAABB+SymbolMT                      TrueType          MacRoman         yes yes no    1128  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   1137  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   1135  0
+AAAABB+SymbolMT                      TrueType          MacRoman         yes yes no    1136  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   1134  0
+AAAAAM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1133  0
+AAAAAK+ArialMT                       TrueType          WinAnsi          yes yes yes   1132  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   1138  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   1141  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   1139  0
+AAAAAK+ArialMT                       TrueType          WinAnsi          yes yes yes   1140  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   1145  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   1143  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   1142  0
+AAAAAM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1144  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   1148  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   1150  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   1149  0
+AAAAAM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1152  0
+AAAAAO+ArialMT                       TrueType          WinAnsi          yes yes yes   1147  0
+AAAAAY+TimesNewRomanPSMT             TrueType          WinAnsi          yes yes yes   1146  0
+AAAAAS+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1153  0
+AAAAAY+TimesNewRomanPSMT             TrueType          WinAnsi          yes yes yes   1156  0
+AAAAAY+TimesNewRomanPSMT             TrueType          WinAnsi          yes yes yes   1155  0
+AAAABB+SymbolMT                      TrueType          MacRoman         yes yes no    1157  0
+AAAAAQ+SegoeUI                       TrueType          WinAnsi          yes yes yes   1158  0
+AAAABD+ArialMT                       TrueType          WinAnsi          yes yes yes   1161  0
+AAAABE+Graphik-MediumItalic          Type 1C           MacRoman         yes yes no    1163  0
+AAAABF+Graphik-Medium                Type 1C           MacRoman         yes yes no    1162  0
+AAAABG+Graphik-Bold                  Type 1C           MacRoman         yes yes no    1165  0
+AAAABH+Graphik-Bold                  Type 1C           MacRoman         yes yes no    1168  0
+AAAAAM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   2201  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   2200  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   2198  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   2199  0
+AAAAAM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   2206  0
+AAAAAC+ArialMT                       TrueType          WinAnsi          yes yes yes   2204  0
+AAAABB+SymbolMT                      TrueType          MacRoman         yes yes no    2205  0
+AAAAAG+ArialMT                       TrueType          WinAnsi          yes yes yes   2202  0
+AAAAAI+ArialMT                       TrueType          WinAnsi          yes yes yes   2203  0
+AAAABJ+AptosDisplay                  TrueType          WinAnsi          yes yes yes   1170  0
+AAAABL+Arial-BoldItalicMT            TrueType          WinAnsi          yes yes yes   1172  0
+AAAAAU+Calibri                       TrueType          WinAnsi          yes yes yes   1174  0
+AAAABM+Graphik-MediumItalic          Type 1C           MacRoman         yes yes no    1175  0
+AAAABN+Graphik-Medium                Type 1C           MacRoman         yes yes no    1178  0
+AAAABO+Graphik-Medium                Type 1C           MacRoman         yes yes no    1176  0
+AAAABP+Graphik-Regular               Type 1C           MacRoman         yes yes no    1177  0
+AAAABR+TimesNewRomanPS-BoldMT        TrueType          WinAnsi          yes yes yes   1179  0
+AAAABT+ArialMT                       TrueType          WinAnsi          yes yes yes   1181  0
+AAAABV+ArialMT                       TrueType          WinAnsi          yes yes yes   1184  0
+AAAABV+ArialMT                       TrueType          WinAnsi          yes yes yes   1185  0
+AAAABZ+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1187  0
+AAAACB+SegoeUI                       TrueType          WinAnsi          yes yes yes   1186  0
+AAAACC+Helvetica-Bold                TrueType          MacRoman         yes yes no    1190  0
+AAAACE+Calibri                       TrueType          WinAnsi          yes yes yes   1191  0
+AAAACG+ArialMT                       TrueType          WinAnsi          yes yes yes   1192  0
+AAAACI+Calibri-Italic                TrueType          WinAnsi          yes yes yes   1193  0
+AAAABV+ArialMT                       TrueType          WinAnsi          yes yes yes   1194  0
+AAAACM+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1195  0
+AAAACO+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1196  0
+AAAACQ+Arial-ItalicMT                TrueType          WinAnsi          yes yes yes   1201  0
+AAAACR+GraphikRTA-Medium             Type 1C           MacRoman         yes yes no    1204  0
+AAAACT+Cambria                       TrueType          WinAnsi          yes yes yes   1207  0
+AAAACV+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1205  0
+AAAACR+GraphikRTA-Medium             Type 1C           MacRoman         yes yes no    1208  0
+AAAACR+GraphikRTA-Medium             Type 1C           MacRoman         yes yes no    1209  0
+AAAABV+ArialMT                       TrueType          WinAnsi          yes yes yes   1210  0
+AAAADB+Calibri-Bold                  TrueType          WinAnsi          yes yes yes   1211  0
+AAAAAK+ArialMT                       TrueType          WinAnsi          yes yes yes   2290  0
+AAAAAC+Aptos                         TrueType          WinAnsi          yes yes yes   2286  0
+AAAAAE+Aptos                         TrueType          WinAnsi          yes yes yes   2287  0
+AAAAAG+Aptos                         TrueType          WinAnsi          yes yes yes   2288  0
+AAAAAI+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   2289  0
+AAAAAM+Arial-ItalicMT                TrueType          WinAnsi          yes yes yes   2291  0
+AAAAAO+ArialMT                       TrueType          WinAnsi          yes yes yes   2292  0
+FTYJJI+ArialMT                       CID TrueType      Identity-H       yes yes yes   1222  0
+IKOSUC+ArialMT                       CID TrueType      Identity-H       yes yes yes   2293  0
+UBNVLE+ArialMT                       CID TrueType      Identity-H       yes yes yes   1223  0
+BBWCAQ+ArialMT                       CID TrueType      Identity-H       yes yes yes   2294  0
+KZRNBY+ArialMT                       CID TrueType      Identity-H       yes yes yes   1226  0
+TPUGSG+ArialMT                       CID TrueType      Identity-H       yes yes yes   2295  0
+OBWCAQ+ArialMT                       CID TrueType      Identity-H       yes yes yes   2296  0
+XEYEWY+ArialMT                       CID TrueType      Identity-H       yes yes yes   2427  0
+ZPSQYU+ArialMT                       CID TrueType      Identity-H       yes yes yes   2428  0
+POPRTO+ArialMT                       CID TrueType      Identity-H       yes yes yes   1232  0
+ASCWMS+ArialMT                       CID TrueType      Identity-H       yes yes yes   2429  0
+AAAADC+Aptos-Narrow                  TrueType          MacRoman         yes yes no    1233  0
+HCNVLE+ArialMT                       CID TrueType      Identity-H       yes yes yes   1234  0
+GEFGSG+ArialMT                       CID TrueType      Identity-H       yes yes yes   2430  0
+AAAADE+ArialNova-Light               TrueType          WinAnsi          yes yes yes   1235  0
+UXPMGE+ArialMT                       CID TrueType      Identity-H       yes yes yes   2431  0
+AAAAAG+Aptos                         TrueType          WinAnsi          yes yes yes   1244  0
+AAAAAK+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1243  0
+AAAAAM+ArialMT                       TrueType          WinAnsi          yes yes yes   1242  0
+AAAAAI+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1237  0
+IFZSUC+ArialMT                       CID TrueType      Identity-H       yes yes yes   2435  0
+AAAAAG+Aptos                         TrueType          WinAnsi          yes yes yes   2432  0
+AAAAAI+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   2433  0
+AAAAAM+ArialMT                       TrueType          WinAnsi          yes yes yes   2434  0
+OWHCAQ+ArialMT                       CID TrueType      Identity-H       yes yes yes   2439  0
+EULUQK+ArialMT                       CID TrueType      Identity-H       yes yes yes   2440  0
+USPMGE+ArialMT                       CID TrueType      Identity-H       yes yes yes   2441  0
+IBZSUC+ArialMT                       CID TrueType      Identity-H       yes yes yes   2442  0
+AAAAAQ+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1250  0
+AAAAAS+ArialMT                       TrueType          WinAnsi          yes yes yes   1253  0
+AAAACV+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1252  0
+AAAACV+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1251  0
+NJXWMS+ArialMT                       CID TrueType      Identity-H       yes yes yes   2443  0
+WYJYIA+ArialMT                       CID TrueType      Identity-H       yes yes yes   2444  0
+AAAAAY+CambriaMath                   TrueType          WinAnsi          yes yes yes   1256  0
+JYJYIA+ArialMT                       CID TrueType      Identity-H       yes yes yes   2445  0
+AZXWMS+ArialMT                       CID TrueType      Identity-H       yes yes yes   2446  0
+KBTEWY+ArialMT                       CID TrueType      Identity-H       yes yes yes   2447  0
+XWTEWY+ArialMT                       CID TrueType      Identity-H       yes yes yes   2448  0
+EALUQK+ArialMT                       CID TrueType      Identity-H       yes yes yes   2449  0
+IBZSUC+ArialMT                       CID TrueType      Identity-H       yes yes yes   2450  0
+JUJYIA+ArialMT                       CID TrueType      Identity-H       yes yes yes   2451  0
+EQLUQK+ArialMT                       CID TrueType      Identity-H       yes yes yes   2452  0
+VWZSUC+ArialMT                       CID TrueType      Identity-H       yes yes yes   2453  0
+MCNQYU+ArialMT                       CID TrueType      Identity-H       yes yes yes   2454  0
+ELLUQK+ArialMT                       CID TrueType      Identity-H       yes yes yes   2455  0
+QDBOCM+ArialMT                       CID TrueType      Identity-H       yes yes yes   2456  0
+HJPMGE+ArialMT                       CID TrueType      Identity-H       yes yes yes   2457  0
+VMZSUC+ArialMT                       CID TrueType      Identity-H       yes yes yes   2458  0
+JUJYIA+ArialMT                       CID TrueType      Identity-H       yes yes yes   2459  0
+KDTEWY+ArialMT                       CID TrueType      Identity-H       yes yes yes   2460  0
+DTBOCM+ArialMT                       CID TrueType      Identity-H       yes yes yes   2461  0
+QTBOCM+ArialMT                       CID TrueType      Identity-H       yes yes yes   2462  0
+ZINQYU+ArialMT                       CID TrueType      Identity-H       yes yes yes   2463  0
+QOBOCM+ArialMT                       CID TrueType      Identity-H       yes yes yes   2464  0
+GHFGSG+ArialMT                       CID TrueType      Identity-H       yes yes yes   2465  0
+PBRIOO+ArialMT                       CID TrueType      Identity-H       yes yes yes   2466  0
+HPPMGE+ArialMT                       CID TrueType      Identity-H       yes yes yes   2467  0
+VSZSUC+ArialMT                       CID TrueType      Identity-H       yes yes yes   2468  0
+EMLUQK+ArialMT                       CID TrueType      Identity-H       yes yes yes   2469  0
+FAVAEI+ArialMT                       CID TrueType      Identity-H       yes yes yes   2470  0
+CMRIOO+ArialMT                       CID TrueType      Identity-H       yes yes yes   2819  0
+SKVAEI+ArialMT                       CID TrueType      Identity-H       yes yes yes   2820  0
+LBDKKW+ArialMT                       CID TrueType      Identity-H       yes yes yes   2821  0
+BZHCAQ+ArialMT                       CID TrueType      Identity-H       yes yes yes   2822  0
+AAAABA+ArialMT                       TrueType          WinAnsi          yes yes yes   1257  0
+AAAABV+ArialMT                       TrueType          WinAnsi          yes yes yes   1258  0
+TNFGSG+ArialMT                       CID TrueType      Identity-H       yes yes yes   2823  0
+JLJYIA+ArialMT                       CID TrueType      Identity-H       yes yes yes   2824  0
+AMXWMS+ArialMT                       CID TrueType      Identity-H       yes yes yes   2825  0
+NMXWMS+ArialMT                       CID TrueType      Identity-H       yes yes yes   2826  0
+FAVAEI+ArialMT                       CID TrueType      Identity-H       yes yes yes   2827  0

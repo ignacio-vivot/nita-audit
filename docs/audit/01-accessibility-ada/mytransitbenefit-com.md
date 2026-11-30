@@ -11,7 +11,7 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), and D (keyboard) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md)). The two Medium-priority issues are the savings calculator, whose fields have no programmatic labels, and the header menu, which wraps each link in a button that does nothing. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, and the page landmarks and headings. The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Step 2 part D (keyboard) found no new issue: every focus stop has a visible indicator, there are no traps, and focus leaves the embedded map ([part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)). Component, form-error, and screen reader checks follow in Step 3, so this list is not yet complete.
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)). The three Medium-priority issues are the savings calculator, whose fields have no programmatic labels; the header menu, which wraps each link in a button that does nothing; and the employer set-up guide, an untagged PDF. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, and the page landmarks and headings. The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Step 2 part D (keyboard) found no new issue: every focus stop has a visible indicator, there are no traps, and focus leaves the embedded map ([part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)). Component, form-error, and screen reader checks follow in Step 3, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -23,6 +23,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | --- | --- | --- | --- |
 | [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels) | Savings calculator fields have no programmatic labels | Medium | Low |
 | [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Each header menu link is wrapped in a button that does nothing | Medium | Low |
+| [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | The transit benefit set-up guide is an untagged PDF | Medium | Low |
 | [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low |
 | [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low |
 | [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low |
@@ -52,6 +53,21 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Remove the `<button>` wrapper and keep the links, or, if submenus are planned, use a button that opens a list of links and updates `aria-expanded`.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A); also affects 2.4.3 Focus Order (Level A).
+
+### The transit benefit set-up guide is an untagged PDF
+
+- **Finding ID:** A11Y-MTB-008
+- **Page or component:** [NITA Transit Benefit Program set-up guide](https://www.mytransitbenefit.com/uploads/files/general/NITA-TBP-Set-Up-Guide-mk-v2.pdf), linked from a button on [Employers](https://www.mytransitbenefit.com/employers).
+- **Priority:** Medium
+- **Evidence:** Checked on 2026-11-30 with `pdfinfo` 24.11.0 and veraPDF 1.30.0 (PDF/UA-1 profile) on the live file, which is identical to the copy saved by the AEO review ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md#results), [`documents-summary.csv`](../../../evidence/accessibility/2026-11-30/step2e/documents-summary.csv)).
+  - The 6-page guide is untagged (`Tagged: no`, made with Adobe InDesign 21.6). veraPDF finds no structure tree and 688 content items that are neither tagged nor marked as decorative.
+  - Its visible headings (“Introduction”, “Setup Options”, “Decision 1: How will you handle employees whose monthly commute costs are greater than the pre-tax cap set by the IRS?”) and its bulleted options are therefore not available to assistive technology ([pages 2 and 3](../../../evidence/accessibility/2026-11-30/step2e/pages/tbp-setup-guide-2-3.png)).
+  - The guide has no title; a viewer shows the file name.
+  - The language is declared (`en-US`), and all text is real text.
+- **Impact:** The guide is how employers learn to set up the transit benefit, and it is organized as a series of decisions. A screen reader user hears it as one stream of text, with no headings to jump between decisions and no lists to tell the options apart.
+- **Recommendation:** Re-export the guide from InDesign with tags turned on, paragraph styles mapped to heading tags, and a document title (with “Show document title” turned on). Check the result with veraPDF or the Adobe Acrobat accessibility checker.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 2.4.2 Page Titled (Level A); WCAG techniques PDF9 (heading tags) and PDF18 (title).
 
 ### The current-page link in the header falls just below the contrast minimum
 
@@ -113,6 +129,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - The contact form labels every field with a connected `<label>`, including required-field markers in the label text ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
 - The navigation and footer are identical on all four pages, and every page declares `lang="en"` ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
 - The four pages keep all their content at 320 px, at 200% zoom, and with increased text spacing, and form fields (including the calculator's black ring) have strong boundary contrast ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
+- The employer set-up guide declares its language and is real text throughout, so its content can be read even before it is tagged ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
 ## Limitations
 

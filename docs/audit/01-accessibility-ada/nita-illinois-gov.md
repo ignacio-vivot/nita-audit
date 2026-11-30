@@ -4,26 +4,29 @@
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-30 (in progress)
-- **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and about ten key rider and program documents ([page, component, journey, and document scope](accessibility-review-matrix.md#page-level-review-scope)).
+- **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and 12 key documents (11 rider, program, and budget PDFs and the FOIA request form) ([page, component, journey, and document scope](accessibility-review-matrix.md#page-level-review-scope)).
 - **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites ([context](accessibility-audit-plan.md#ada-title-ii-context-and-how-the-audit-frames-it)).
 - **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone. SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
 - **Control checklist:** [accessibility review matrix](accessibility-review-matrix.md#review-controls-and-current-status) and [WCAG 2.1 Level AA coverage](accessibility-review-matrix.md#wcag-21-level-aa-coverage)
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 (automated and scripted checks) was completed on 2026-11-30 in four parts:
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 (automated and scripted checks) was completed on 2026-11-30 in five parts:
 - part A, rule-based scan ([evidence](../../../evidence/accessibility/2026-11-30/step2a/README.md));
 - part B, structure and semantics ([evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md));
 - part C, visual adaptation and contrast ([evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md));
-- part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)).
+- part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
+- part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
-Most issues come from a few shared templates rather than individual pages.
+Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
 
 The most serious barrier (Critical) is the tabbed-section component: on 9 core pages, including Access Program, Discounted Fare and Ride Free Programs, Accessible transit, and Contact, keyboard users cannot open any tab after the first. They therefore cannot reach how to apply for Access, how to renew or replace a Ride Free permit, or how to file a Title VI complaint.
 
-The two High-priority issues are:
+The four High-priority issues are:
 - the 78 blog tag archives show their text in white on white;
-- the trip planner, map selectors, and year filters have visible labels that are not connected to the fields.
+- the trip planner, map selectors, and year filters have visible labels that are not connected to the fields;
+- the Spanish Reduced Fare and Ride Free brochures are untagged and declare Arabic as their language;
+- the 300-page proposed 2027 budget book has no usable tags, language, or bookmarks, during its public comment period.
 
 Medium-priority issues:
 - the homepage carousel cannot be operated from the keyboard;
@@ -31,11 +34,12 @@ Medium-priority issues:
 - invisible text in the newsletter fields, and a contact-form checkbox announced only as “checkbox”;
 - tables without header cells, and 146 level-2 headings on Meeting Materials;
 - content cut off at 320 px and 200% zoom, and the intro banner hiding text with increased text spacing;
-- drop-down menus that open pages as soon as an option is chosen.
+- drop-down menus that open pages as soon as an option is chosen;
+- rider application PDFs with flat or missing tags and no fields that can be filled in on screen.
 
-Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator.
+Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, and the FOIA request form.
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, and focus follows the reading order. Component, form-error, and screen reader checks follow in Step 3, so this list is not yet complete.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, and every checked document is real text rather than a scanned image. Component, form-error, and screen reader checks follow in Step 3, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -48,6 +52,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable) | Tabbed sections cannot be operated with a keyboard, so their hidden content is unreachable | Critical | Medium |
 | [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low |
 | [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low |
+| [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | The Spanish rider brochures are untagged and declare Arabic as their language | High | Low |
+| [`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks) | The proposed 2027 budget book is a 300-page PDF without usable tags, language, or bookmarks | High | Medium |
 | [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low |
 | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
 | [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
@@ -58,6 +64,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | The intro banner hides more text when users increase text spacing | Medium | Low |
 | [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Ride Safe App hero text is hard to read over the lighter part of its gradient | Medium | Low |
 | [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning | Medium | Low |
+| [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen) | Rider application PDFs have flat or missing tags and cannot be filled in on screen | Medium | Medium |
 | [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low |
 | [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low |
 | [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low |
@@ -67,6 +74,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low |
 | [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | The footer's social-media icons make every page scroll sideways on narrow screens | Low | Low |
 | [`A11Y-NITA-022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names) | The search button and the back-to-top button show no focus indicator and have unclear names | Low | Low |
+| [`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags) | The budget executive summaries have images without alternative text, and the Spanish version has no heading tags | Low | Low |
+| [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | The checked documents show a file name instead of a title | Low | Low |
+| [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low |
 
 ## Findings
 
@@ -137,6 +147,43 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Restore the dark banner behind the archive header, or change the template's text colors to the standard dark text on white, so that the breadcrumb, H1, post titles, excerpts, dates, and pagination are visible. Then apply the H1 and title changes in `UX-NITA-027` and `SEO-NITA-001`.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
+
+### The Spanish rider brochures are untagged and declare Arabic as their language
+
+- **Finding ID:** A11Y-NITA-023
+- **Page or component:** The [Spanish Reduced Fare brochure](https://nita.illinois.gov/uploads/files/general/Riders/Reduced-Fare-Brochure-Spanish_v1.pdf) and the [Spanish Ride Free brochure](https://nita.illinois.gov/uploads/files/general/Riders/Ride-Free-Brochure-Spanish_v1.pdf), both linked from [Discounted Fare and Ride Free Programs](https://nita.illinois.gov/riders/free-and-reduced-fare-programs).
+- **Priority:** High
+- **Evidence:** Checked on 2026-11-30 with `pdfinfo` 24.11.0 and veraPDF 1.30.0 (PDF/UA-1 profile) on the live files, which are identical to the copies saved by the AEO review ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md#results), [`documents-summary.csv`](../../../evidence/accessibility/2026-11-30/step2e/documents-summary.csv)).
+  - Both brochures are untagged (`Tagged: no`). veraPDF finds no structure tree and 460 and 466 content items that are neither tagged nor marked as decorative.
+  - The document catalog of each file sets the language to Arabic: `/Lang(ar-SA)`.
+  - The English versions of the same brochures are tagged and declare `en-US`. The Spanish files were made with Adobe InDesign 19.1 for Windows, and the English ones with InDesign 19.2 for Mac.
+- **Impact:** The Reduced Fare and Ride Free programs serve seniors and people with disabilities, and these files are the programs' information in Spanish. Screen readers that follow the declared language may read the Spanish text with Arabic pronunciation rules or voice. Without tags, users also get no headings or lists to move through. The users who depend on both are Spanish-speaking blind and low-vision riders. How VoiceOver handles the file will be confirmed in Step 3 part D.
+- **Recommendation:** Re-export both brochures from InDesign with tags turned on and the document language set to Spanish (`es-US` or `es`). Set a document title, describe meaningful images, and mark decorative images as artifacts. Check the result with veraPDF or the Adobe Acrobat accessibility checker. The AEO review already recommends reissuing these brochures with the NITA name (`AEO-NITA-002`), so both changes can go into the same reissue.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 3.1.1 Language of Page (Level A) and 1.3.1 Info and Relationships (Level A); WCAG techniques PDF16 (document language) and PDF9 (heading tags).
+
+### The proposed 2027 budget book is a 300-page PDF without usable tags, language, or bookmarks
+
+- **Finding ID:** A11Y-NITA-024
+- **Page or component:** [Proposed 2027 NITA Regional Budget](https://nita.illinois.gov/uploads/files/general/Transit-Funding/2027/NITA-Proposed-Budget-Book.pdf) (link text “Download the Proposed 2027 NITA Regional Budget”) on [2027 regional transit budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget).
+- **Priority:** High
+- **Evidence:** Downloaded and checked on 2026-11-30 with `pdfinfo` and veraPDF (PDF/UA-1 profile) ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md#results), [`verapdf-rules.csv`](../../../evidence/accessibility/2026-11-30/step2e/verapdf-rules.csv)).
+  - The file is not marked as tagged, and its tag tree is damaged: `pdfinfo -struct` stops with “Nums object is wrong type”.
+  - veraPDF reports 81,041 content items that are neither tagged nor marked as decorative, 42,617 text items with no language, and 38 links without a tag or description.
+  - The file has no document language, no title, and no bookmarks.
+  - The producer is “macOS Version 26.7 Quartz PDFContext”. This suggests that the book was combined or saved through macOS, a route that does not keep tags.
+  - The text is real text, except on three pages that are images only: the cover, the “Appendix E: Debt Management” divider on page 250 ([render](../../../evidence/accessibility/2026-11-30/step2e/pages/budget-book-250.png)), and the back cover.
+  - The book contains many tables, for example the bodies and roles in the safety framework on page 30; none is marked as a table.
+  - Page 20 states that the budget is open for public comment from November 3 through December 4 ([render](../../../evidence/accessibility/2026-11-30/step2e/pages/budget-book-020.png)).
+- **Impact:** A screen reader user can only read the book as one continuous stream of 300 pages. There are no headings or bookmarks to jump to a chapter or appendix, table cells are read without their column headers, and the reader has no language to apply. This makes it hard for blind and low-vision residents to review the budget, including during the public comment period. The two executive summaries are tagged but cover only the highlights, and they have gaps of their own (`A11Y-NITA-026`).
+- **Recommendation:**
+  - Export the book from its source files with tags turned on. If sections are combined, combine them in Acrobat, which keeps tags, instead of through macOS Print or Preview.
+  - Set the language and the title, and add a bookmark for each chapter and appendix.
+  - Mark table header cells, and give the three image-only pages real text or alternative text.
+  - Check the result with veraPDF or the Acrobat accessibility checker, and add these steps to the publication checklist for future budgets.
+  - Until a corrected file is posted, say on the budget page how to request the budget in an accessible format.
+- **Implementation complexity:** Medium. This assumes that the source files (for example InDesign or Word) can be exported again with tags. If only the combined PDF is available, fixing 300 pages by hand would be High.
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A), 3.1.1 Language of Page (Level A), and 2.4.2 Page Titled (Level A); WCAG techniques PDF6 (table tags), PDF9 (heading tags), PDF16 (language), PDF18 (title), and PDF2 (bookmarks).
 
 ### Homepage carousel slides 2 to 4 cannot be reached with a keyboard
 
@@ -284,6 +331,27 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 3.2.2 On Input (Level A).
 
+### Rider application PDFs have flat or missing tags and cannot be filled in on screen
+
+- **Finding ID:** A11Y-NITA-025
+- **Page or component:** The [Ride Free application](https://nita.illinois.gov/uploads/files/general/Riders/RTA-Ride-Free-Application-240117-v11.pdf), the [Reduced Fare application](https://nita.illinois.gov/uploads/files/general/Riders/Reduced-Fare-Application-240301-mk-v12.pdf), and the [permit replacement application](https://nita.illinois.gov/uploads/files/general/Riders/RTA-FP-0056-Permit-Replacement-Application-Pad-24_v4-1.pdf). The same tagging pattern is found in the English [Reduced Fare](https://nita.illinois.gov/uploads/files/general/Riders/Reduced-Fare-Brochure-240301-mk-v7.pdf) and [Ride Free](https://nita.illinois.gov/uploads/files/general/Riders/Ride-Free-Brochure-240201-mk-v17.pdf) brochures. All five are linked from [Discounted Fare and Ride Free Programs](https://nita.illinois.gov/riders/free-and-reduced-fare-programs).
+- **Priority:** Medium
+- **Evidence:** Checked on 2026-11-30 with `pdfinfo` and veraPDF (PDF/UA-1 profile) on the live files ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md#results), [`documents-summary.csv`](../../../evidence/accessibility/2026-11-30/step2e/documents-summary.csv)).
+  - **Permit replacement application:** untagged and with no document language. It was made in Adobe Illustrator 26.5. veraPDF finds 163 content items neither tagged nor marked as decorative and 104 text items with no language. The fields (name, ID number, address, date of birth, signature) are drawn lines ([render](../../../evidence/accessibility/2026-11-30/step2e/pages/permit-replacement-1.png)).
+  - **Ride Free application (2 pages) and Reduced Fare application (4 pages):** tagged and declared `en-US`, but flat. Every block is tagged as a paragraph or span, with no headings, and their 2 and 3 images (icons, a QR code, and a phone graphic) have no alternative text ([render](../../../evidence/accessibility/2026-11-30/step2e/pages/ride-free-app-1.png)).
+  - **English brochures:** the same pattern, with no headings and one image without alternative text each.
+  - **No fillable fields:** none of the three applications has form fields (`Form: none`), so each must be printed and filled in by hand.
+  - **Online alternative:** page 1 of the Ride Free application says that new, renewal, and replacement permits can be requested online at fares.rtachicago.org. That portal is outside this audit and was not tested.
+- **Impact:** These programs serve seniors and people with disabilities. A screen reader user can hear the text of the applications and brochures but cannot jump between eligibility, instructions, and the form, because nothing is marked as a heading. On the permit replacement application, the text also has no structure or language. A blind user cannot complete any of the paper forms without help. Users who can use the online portal have an alternative, if the portal itself is accessible.
+- **Recommendation:**
+  - Re-export the applications and English brochures from InDesign with paragraph styles mapped to heading tags and a document title.
+  - Give meaningful images alternative text and mark decorative ones as artifacts.
+  - Rebuild the permit replacement application in InDesign, or tag it in Acrobat, with the language set.
+  - Either make the applications fillable, with labeled form fields in a logical tab order, or point clearly to the online application from the page and the PDFs and confirm that the portal is accessible.
+  - Combine this with the NITA-name reissue (`AEO-NITA-002`).
+- **Implementation complexity:** Medium
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A), 1.1.1 Non-text Content (Level A), and 3.1.1 Language of Page (Level A, permit replacement application); WCAG techniques PDF9 (heading tags), PDF1 and PDF4 (images), PDF16 (language), and PDF10 and PDF12 (form fields, if added).
+
 ### Empty links receive keyboard focus on How to ride, Section 5310, and two other pages
 
 - **Finding ID:** A11Y-NITA-003
@@ -390,6 +458,48 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 2.4.7 Focus Visible (Level AA) and 4.1.2 Name, Role, Value (Level A).
 
+### The budget executive summaries have images without alternative text, and the Spanish version has no heading tags
+
+- **Finding ID:** A11Y-NITA-026
+- **Page or component:** [2027 budget executive summary in English](https://nita.illinois.gov/uploads/files/general/Transit-Funding/2027/NITA-Budget-Executive-Summary.pdf) and [in Spanish](https://nita.illinois.gov/uploads/files/general/Transit-Funding/2027/NITA-Budget-Executive-Summary-Spanish.pdf), on [2027 regional transit budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget).
+- **Priority:** Low
+- **Evidence:** Checked on 2026-11-30 with `pdfinfo` and veraPDF (PDF/UA-1 profile) ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md#results)).
+  - Both 7-page summaries are tagged and declare their language (`en-US`, `es-ES`).
+  - 11 of 15 images in the English summary and 12 of 15 in the Spanish one have no alternative text. They are icons next to each section, illustrations, the CTA, Metra, and Pace logos (the agency names also appear as text), and a QR code whose address also appears as text ([pages 4 to 7](../../../evidence/accessibility/2026-11-30/step2e/pages/budget-exec-summary-en-4-7.png)).
+  - The English summary tags 4 headings, with one nesting error. The Spanish summary tags none, although it shows the same large headings (for example “¡Esto es lo que ofrece el presupuesto…”).
+  - veraPDF reports 74 and 73 content items neither tagged nor marked as decorative.
+- **Impact:** Screen reader users of the Spanish summary cannot move through it by heading, and in both versions the images are announced inconsistently or as unlabeled graphics. Most of the images repeat information that is already in the text, so little information is lost.
+- **Recommendation:** Mark the icons, illustrations, and logos as artifacts, and give the QR code alternative text that names its address. Map the Spanish file's heading styles to heading tags, correct the heading order in the English file, and set a title in both.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.1.1 Non-text Content (Level A) and 1.3.1 Info and Relationships (Level A); WCAG techniques PDF4 (decorative images as artifacts) and PDF9 (heading tags).
+
+### The checked documents show a file name instead of a title
+
+- **Finding ID:** A11Y-NITA-027
+- **Page or component:** The 11 NITA PDFs checked in Step 2 part E and the FOIA request form (DOCX); the pattern probably applies to other documents on the website.
+- **Priority:** Low
+- **Evidence:** veraPDF (PDF/UA-1 profile, 2026-11-30) reports that none of the 11 PDFs sets `DisplayDocTitle`, so viewers show the file name, for example `Ride-Free-Brochure-Spanish_v1.pdf` or `6a_NITA_Act_Summary_and_Timeline.pdf`, rather than a title. Nine of the 11 have no `dc:title` in their metadata; the NITA Act summary's is empty, and the permit replacement application's is its file code, “RTA-FP-0056 Permit Replacement Application Pad 24_v4”. The FOIA form has no title in its document properties ([`documents-summary.csv`](../../../evidence/accessibility/2026-11-30/step2e/documents-summary.csv), [`docx-check.txt`](../../../evidence/accessibility/2026-11-30/step2e/docx-check.txt)).
+- **Impact:** Screen reader users hear the file name when a document opens or when they switch between windows, which makes it harder to confirm they have the right document, especially when several are open.
+- **Recommendation:** Set a descriptive title in each document's properties and turn on “Show document title” in the PDF export (for example, “Ride Free Application — NITA”). Add the title to the document publication checklist.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 2.4.2 Page Titled (Level A); WCAG technique PDF18.
+
+### The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes
+
+- **Finding ID:** A11Y-NITA-028
+- **Page or component:** [FOIA request form](https://nita.illinois.gov/uploads/files/general/About-RTA/FOIA-Request-Form-9-30-2015-1.docx) (DOCX) on [FOIA](https://nita.illinois.gov/about-nita/transparency/foia).
+- **Priority:** Low
+- **Evidence:** The form's XML was read with a script on 2026-11-30; the live file is identical to the copy saved by the AEO review ([`docx-check.txt`](../../../evidence/accessibility/2026-11-30/step2e/docx-check.txt)).
+  - All 35 paragraphs use the Normal style, including the title “Freedom of Information Request”; there are no headings. 15 paragraphs are empty and only add spacing.
+  - The space for describing the requested records, after “I, the undersigned, am requesting the following documents under the Act:”, is an empty floating text box (“Text Box 4”) with no alternative text.
+  - The commercial and non-commercial purpose choices are legacy checkbox fields. Both are named `Check2`, and neither has help text.
+  - The requester details are in a six-row table of labels and blank cells, which works as a form layout.
+  - The language is set (`en-US`).
+- **Impact:** Screen reader users may not find the floating text box where the request is typed, because floating objects sit outside the reading order. The checkboxes are announced without a reliable label. The form states that a letter or email with the request is also accepted, which gives users an alternative.
+- **Recommendation:** Replace the floating text box with an in-line table cell or a content control that has a title. Replace the legacy checkboxes with checkbox content controls titled with their option text. Apply the Title and heading styles, and remove the empty spacing paragraphs. Offer an accessible PDF or a web form as well, and update the agency name and contacts (`AEO-NITA-007`).
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
+
 ## Positive Observations
 
 - The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
@@ -400,6 +510,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - Form field boundaries reach at least 3:1 against their background (footer fields 15.24:1, trip planner 14.26:1), pages show no orientation lock, and the homepage carousel heading has strong contrast over its slide (14.26:1) ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
 - Apart from the capital program tables, the sample pages keep all their content at 200% zoom.
 - There are no keyboard traps: focus moves through and out of the Vimeo embeds and the trip planner's date and time fields. Hidden mega-menu and mobile-menu links are kept out of the tab order, and links and menu buttons show the browser's focus ring ([Step 2 part D](../../../evidence/accessibility/2026-11-30/step2d/README.md)).
+- Every checked document is real text rather than a scanned image (except three cover and divider pages of the budget book), and all fonts are embedded. The NITA Act summary and timeline has 39 heading tags, list tags, a table, 33 bookmarks, and a declared language. The English rider brochures and applications are tagged and declare English ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
 ## Limitations
 
@@ -407,6 +518,6 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - Automated rules check only part of each WCAG criterion; no criterion is considered met on a clean automated result alone.
 - Forms are tested only with empty or invalid values; no form is submitted with valid data, so server-side errors and confirmation messages are not verified.
 - Mobile results come from Chromium device emulation, except the VoiceOver check on an iPhone. One screen reader (VoiceOver) is tested; others, such as JAWS, NVDA, and TalkBack, are not.
-- Documents are checked by machine only (`pdfinfo` and veraPDF); reading order, alternative-text quality, and whether tags match the content are not judged.
+- Documents are checked by machine only (`pdfinfo` and veraPDF for 11 PDFs, a script for the FOIA DOCX form); reading order, alternative-text quality, and whether tags match the content are not judged. About 836 other linked PDFs and 16 DOCX files were not checked.
 - No testing with people with disabilities, and no access to the CMS, so authoring controls such as required alternative-text fields cannot be verified.
 - Which ADA Title II compliance date applies to NITA, and whether a rule exception applies to any content, are legal determinations outside this audit.

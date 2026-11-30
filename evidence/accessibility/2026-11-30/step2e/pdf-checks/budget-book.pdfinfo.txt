@@ -1,0 +1,17 @@
+Producer:        macOS Version 26.7 (Build 25G229) Quartz PDFContext
+CreationDate:    2026-10-30T22:04:16Z
+ModDate:         2026-11-12T11:53:03-06
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            AcroForm
+JavaScript:      no
+Pages:           300
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       10202945 bytes
+Optimized:       no
+PDF version:     1.7

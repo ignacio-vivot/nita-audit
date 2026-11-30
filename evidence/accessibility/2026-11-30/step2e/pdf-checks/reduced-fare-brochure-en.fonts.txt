@@ -1,0 +1,6 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QPDJRB+Graphik-Regular               Type 1C           Custom           yes yes yes    133  0
+QPDJRB+GraphikRTA-Medium             Type 1C           WinAnsi          yes yes yes    134  0
+QPDJRB+GraphikRTA-Bold               Type 1C           Custom           yes yes yes    135  0
+QPDJRB+Graphik-Medium                Type 1C           Custom           yes yes yes    148  0

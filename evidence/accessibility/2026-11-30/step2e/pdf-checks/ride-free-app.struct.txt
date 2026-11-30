@@ -1,0 +1,231 @@
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element LI
+Syntax Warning: Wrong Attribute 'LineHeight' in element LI
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Syntax Warning: Wrong Attribute 'LineHeight' in element P
+Document
+  Art
+    Sect
+      P (block)
+        Span (inline):
+           /LineHeight 14
+        Span (inline):
+           /LineHeight 14
+        Span (inline):
+           /LineHeight 14
+    Sect
+      P (block):
+         /SpaceAfter 8
+         /TextAlign /Center
+        Span (inline):
+           /LineHeight 10
+    Sect
+      P (block):
+         /SpaceAfter 8
+        Span (inline):
+           /LineHeight 45
+    Sect
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+    Sect
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+      P (block):
+         /SpaceAfter 8
+    Sect
+      Figure:
+         /BBox [424.948 355.662 520.052 450.766]
+         /Placement /Block
+      Sect
+        P (block):
+           /SpaceAfter 8
+          Span (inline)
+    Sect
+      P (block):
+         /SpaceAfter 8
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+        Span (inline)
+      P (block):
+         /SpaceAfter 8
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+      P (block):
+         /SpaceAfter 8
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+        Span (inline):
+           /LineHeight 14
+        Span (inline):
+           /LineHeight 14
+    Sect
+      P (block)
+        Span (inline):
+           /LineHeight 14
+        Span (inline):
+           /LineHeight 14
+        Span (inline):
+           /LineHeight 14
+    Sect
+      P (block):
+         /SpaceAfter 8
+         /TextAlign /Center
+        Span (inline):
+           /LineHeight 10
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+      P (block):
+         /SpaceAfter 8
+        Span (inline)
+        Span (inline)
+      P (block)
+      P (block)
+        Span (inline)
+        Span (inline)
+    Sect
+      P (block):
+         /SpaceAfter 8
+      L (block)
+        LI (block):
+           /SpaceAfter 8
+           /StartIndent 22
+           /TextIndent -22
+          Lbl (block)
+            Span (inline):
+               /LineHeight 0
+          LBody (block)
+            Span (inline)
+        LI (block):
+           /SpaceAfter 8
+           /StartIndent 22
+           /TextIndent -22
+          Lbl (block)
+            Span (inline):
+               /LineHeight 0
+          LBody (block)
+      P (block)
+        Span (inline)
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Figure:
+       /BBox [501 73 592.513 128.508]
+       /Placement /Block
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+    Sect
+      P (block):
+         /SpaceAfter 8
+        Span (inline):
+           /LineHeight 7

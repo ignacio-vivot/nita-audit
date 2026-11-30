@@ -1,0 +1,22 @@
+Title:           
+Subject:         
+Keywords:        
+Author:          Joey Silberhorn
+Creator:         Acrobat PDFMaker 25 for Word
+Producer:        Adobe PDF Library 25.1.119
+CreationDate:    2026-01-26T15:26:14-06
+ModDate:         2026-01-26T15:26:20-06
+Custom Metadata: yes
+Metadata Stream: yes
+Tagged:          yes
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           41
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       478818 bytes
+Optimized:       yes
+PDF version:     1.6
