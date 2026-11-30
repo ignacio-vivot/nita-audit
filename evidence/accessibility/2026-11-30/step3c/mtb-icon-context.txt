@@ -1,0 +1,15 @@
+MTB icon context, 2026-11-30T20:16:27.406Z
+
+## /
+  alt="Apply" -> nearby text: "Registration Employers can sign up to enroll and begin offering this benefit to employees."
+  alt="Doing Business" -> nearby text: "Support NITA staff can answer any questions about the process or provide support."
+  alt="Fare Integration" -> nearby text: "Benefits Participants in the program can take advantage of various products with their pre-tax benefit."
+  alt="Transit Funding" -> nearby text: "Flexibility The program allows any size company to add to the benefits package."
+  alt="Transit benefit card" -> nearby text: "The NITA Transit Benefit Fare Program allows your employees to set aside pre-tax income, up to $340 each month. Learn More"
+  alt="Transit benefit card" -> nearby text: "Set aside pre-tax money for transit and parking costs to make your travel to work easier and less expensive. If your employer doesn’t offer "
+## /behind-the-benefits
+  alt="Apply" -> nearby text: "Registration Employers can sign up to enroll and begin offering this benefit to employees."
+  alt="Doing Business" -> nearby text: "Support NITA staff can answer any questions about the process or provide support."
+  alt="Fare Integration" -> nearby text: "Benefits Participants in the program can take advantage of various products with their pre-tax benefit."
+  alt="Transit Funding" -> nearby text: "Flexibility The program allows any size company to add to the benefits package."
+  alt="Community rv" -> nearby text: "Once the program is set up and offered to employees, participants in the program can take advantage of the following products with their pre"

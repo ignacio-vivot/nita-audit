@@ -1,0 +1,15 @@
+Incoming UX observations, 2026-11-30T20:17:56.846Z, Chrome 158.0.8127.88
+
+## UX-NITA-022, Riders panel
+background rgb(0, 41, 58); title color rgb(255, 255, 255); description "Learn how to plan a trip on CTA, Metra, " color rgb(239, 249, 254) (14.26:1 on background)
+  sub-link "Discounted Fare and Ride Free Programs": color rgb(255, 255, 255) (15.24:1 on background; 1.07:1 against the description color) underline=none — <a href="https://nita.illinois.gov/riders/free-and-reduced-fare-programs">Discounted Fare and Ride Free Programs</a>
+  sub-link "Registration Sites": color rgb(109, 207, 246) (8.64:1 on background; 1.65:1 against the description color) underline=none — <a href="https://nita.illinois.gov/riders/free-and-reduced-fare-programs/registration-sites" class=" text-nitaactiveblue-500 hover:text-nitaactiveblue-300">Regi
+  sub-link "How to ride": color rgb(255, 255, 255) (15.24:1 on background; 1.07:1 against the description color) underline=none — <a href="https://nita.illinois.gov/riders/how-to-ride">How to ride</a>
+  sub-link "Getting to the Obama Presidential Center": color rgb(109, 207, 246) (8.64:1 on background; 1.65:1 against the description color) underline=none — <a href="https://nita.illinois.gov/riders/how-to-ride/getting-to-the-obama-presidential-center" class=" text-nitaactiveblue-500 hover:text-nitaactiveblue-300">G
+
+## UX-NITA-029, Ride Safe App
+  "Text 312.313.9015" href=tel:3123139015 aria-label=null
+  "Or text 312.313.9015" href=tel:3123139015 aria-label=null
+
+## UX-MTB-001, Employers map
+  iframe title="NITA Transit Benefit Fare Program"; surrounding text: RTA on Facebook RTA on Instagram RTA on Twitter RTA on YouTube Regional Transportation Authority Behind the Benefits I'm an Employer I'm an Employee Login Save Money, Go Green, and Attract Talent! Commuting Made Easy for Your Employees! Employers Want to offer your employees a benefit that encourages them to come into the office, helps the environment, and saves both you and them money? The NITA Transit Benefit Fare Program allows your employees to set aside pre-tax income, up to $340 each month, for parking and transit fares on CTA, Metra, and Pace. Employers save money on payroll taxes and employees are incentivized to use transit to get to work, saving them money and time. The NITA Transi

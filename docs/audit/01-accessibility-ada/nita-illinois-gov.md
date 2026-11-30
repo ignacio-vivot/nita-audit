@@ -18,7 +18,7 @@
 - part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
 - part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
-Step 3 parts A (operation of interactive components) and B (forms and errors) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). Forms were tested with empty and invalid values only, with every submission blocked in the browser.
+Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). Forms were tested with empty and invalid values only, with every submission blocked in the browser.
 
 Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
 
@@ -34,6 +34,8 @@ Medium-priority issues:
 - the homepage carousel cannot be operated from the keyboard;
 - an open main-menu panel stays over the page and hides the focused element, the mobile menu's Back control cannot be reached by keyboard, and the video lightbox is not a keyboard-accessible dialog;
 - the contact and budget comment forms do not identify required fields or check entries before sending;
+- images use file names, photo codes, or the wrong brand as their text alternative, and no image is marked decorative;
+- every video has only auto-generated captions;
 - low contrast of the link color and of the Ride Safe App hero;
 - invisible text in the newsletter fields, and a contact-form checkbox announced only as “checkbox”;
 - tables without header cells, and 146 level-2 headings on Meeting Materials;
@@ -41,9 +43,9 @@ Medium-priority issues:
 - drop-down menus that open pages as soon as an option is chosen;
 - rider application PDFs with flat or missing tags and no fields that can be filled in on screen.
 
-Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, the FOIA request form, the language switcher's ARIA, and the trip planner's unannounced error message.
+Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, the FOIA request form, the language switcher's ARIA, the trip planner's unannounced error message, and accommodation instructions that point to a form “to the right” that is not there.
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. Content and screen reader checks follow in Step 3 parts C and D, so this list is not yet complete.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. The screen reader session follows in Step 3 part D, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -63,6 +65,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium |
 | [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | Medium | Medium |
 | [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | The contact and budget comment forms do not identify required fields or check entries before sending | Medium | Low |
+| [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) | Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative | Medium | Medium |
+| [`A11Y-NITA-036`](#videos-have-only-auto-generated-captions) | Videos have only auto-generated captions | Medium | Medium |
 | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
 | [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
 | [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
@@ -87,6 +91,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low |
 | [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low |
 | [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields) | The trip planner's error message is not announced or linked to the fields | Low | Low |
+| [`A11Y-NITA-037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) | The accommodation request instructions point to “the form to the right”, which is not there | Low | Low |
 
 ## Findings
 
@@ -286,6 +291,52 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - On a test environment, check that Freeform's server-side error and success banners are announced (`role="alert"` or a live region) and name the fields in error.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 3.3.2 Labels or Instructions (Level A), 1.3.1 Info and Relationships (Level A), and 3.3.1 Error Identification (Level A; server-side behavior not verifiable in public scope).
+
+### Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative
+
+- **Finding ID:** A11Y-NITA-035
+- **Page or component:** Image alternative text on all 24 sample pages. It affects shared components (the logo, header menu news cards, mobile-menu and section icons, blog cards) and content images. The pattern comes from the CMS, which fills `alt` from the asset title, itself derived from the file name.
+- **Priority:** Medium
+- **Evidence:** All images on the 24 pages were inventoried on 2026-11-30 with their `alt`, the name Chrome computes, and their link context, then classified and reviewed on the Step 2 part C contact sheets ([`alt-review.csv`](../../../evidence/accessibility/2026-11-30/step3c/alt-review.csv), [`alt-summary.txt`](../../../evidence/accessibility/2026-11-30/step3c/alt-summary.txt), [`alt-inventory.csv`](../../../evidence/accessibility/2026-11-30/step3c/alt-inventory.csv)). Of 174 unique images:
+  - **No `alt=""`:** none is marked as decorative. Every image has some `alt`, so screen readers announce all of them.
+  - **File names and codes:** 54 content images have a file name or camera code as their alternative, for example “People2”, “22 RTA 1234”, “Holiday graphic cropped”, “NITA Ride Safe App Graphic 4 3 v2”, “E Mlz Yh5 XYAAAB9 K”, and “Image”. One has a URL (“https://nita.illinois.gov/uploads/images/general/people3.png”).
+  - **Board of Directors portraits:** surnames or file names (“Atkins 2”, “Williams preferred”, “Management Dennis Mondero edited edited”).
+  - **Icons:** 32 icons are named from their file (“Icon CTA Train gray”, “Icon region rv”), although the text next to them already says the same thing.
+  - **Photo-library captions:** 7 photos have captions in capitals, some with library metadata (“SUMMER 2026 NITA IMAGE LIBRARY JEFFREY JUMP + DOWNTOWN BUSES”).
+  - **Image-only links:** on the blog listing, the CTA tag archive, and the news cards, 18 post photos are separate links whose only name is the photo's code, for example “22 RTA 1153” and “221107 RTA 1589”.
+  - **Logo:** the NITA logo linking to the homepage is named “RTA” on all 24 pages.
+  - **Good examples:** 75 images have written descriptions, most of them good, for example “Person in wheelchair boarding CTA L train.”
+- **Impact:** Screen reader users hear file names and codes in place of content and cannot tell what an image shows or whether it matters. They also hear icons that repeat the text next to them. On the blog pages, every post card adds a link announced as a string of letters and digits, and the logo announces the former agency's name. The noise makes pages slower to read, and the graphics that carry information (the Ride Safe phone graphic, the holiday service graphic with the agency logos) are not described.
+- **Recommendation:**
+  - In the CMS, separate the alternative-text field from the asset title, make it required, and add a “decorative” option that outputs `alt=""`.
+  - Give `alt=""` to icons and photos that only decorate, describe the images that carry information, and name the logo “NITA home”.
+  - On blog cards, mark the photo decorative or merge it with the title into one link.
+  - Fix the shared components first (the logo, menu icons, news cards, and blog cards), then the content images page by page.
+  - The SEO review recorded the same root cause for search (`SEO-NITA-017`).
+- **Implementation complexity:** Medium. The template and CMS change is small, but every existing image needs an editorial decision.
+- **Related standard:** WCAG 2.1 success criteria 1.1.1 Non-text Content (Level A) and 2.4.4 Link Purpose (In Context) (Level A, for the image-only links).
+
+### Videos have only auto-generated captions
+
+- **Finding ID:** A11Y-NITA-036
+- **Page or component:** Every video embedded in or linked from the sample:
+  - “How to Use Accessibility Features” (YouTube, 9 min) on [Accessible transit](https://nita.illinois.gov/riders/accessible-transit);
+  - “NITA Ride Safe General” (35 s) and “NITA Ride Safe Tutorial” (55 s) (Vimeo) on [Ride Safe App](https://nita.illinois.gov/safety/app);
+  - the 14 board and committee meeting recordings linked as “Watch” on [Meeting Materials](https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials) (YouTube, 1 to 5 hours each).
+- **Priority:** Medium
+- **Evidence:** Caption tracks were read on 2026-11-30 from the public YouTube player data and from inside the Vimeo players on the page ([`captions.csv`](../../../evidence/accessibility/2026-11-30/step3c/captions.csv), [`vimeo-captions.txt`](../../../evidence/accessibility/2026-11-30/step3c/vimeo-captions.txt)).
+  - Every YouTube video has only automatic captions (track kind `asr`) and no caption track uploaded by the channel. On YouTube, correcting automatic captions creates an uploaded track, so these have not been edited.
+  - Both Vimeo videos have only “English (auto-generated)” subtitles.
+  - The meeting recordings were live streams (`isLiveContent`). Whether they had captions while live could not be checked.
+  - One “Watch” link (the March 19, 2026 Board Meeting) points to `http://bBYSGRLeg4Y`, which is not a valid address.
+- **Impact:** Deaf and hard-of-hearing users depend on captions. Automatic captions commonly get names, place names, transit terms, and numbers wrong, so the accessible-features video, the Ride Safe instructions, and the record of public board meetings, including the budget public hearing, may be inaccurate or incomplete for them.
+- **Recommendation:**
+  - Review and correct the captions, starting with the three rider videos, and publish them as uploaded caption tracks.
+  - For meeting recordings, publish corrected captions or a transcript with each recording, and use live captioning (CART or reviewed automatic captioning) for future live streams.
+  - Check whether the Ride Safe tutorial and the accessible-features video show information only visually; if so, add audio description or a text alternative.
+  - Fix the March 19 link.
+- **Implementation complexity:** Medium. Short rider videos are quick to correct; the meeting recordings are long and recur monthly.
+- **Related standard:** WCAG 2.1 success criteria 1.2.2 Captions (Prerecorded) (Level A) and 1.2.4 Captions (Live) (Level AA). Audio description (1.2.3, 1.2.5) was not assessed.
 
 ### Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections
 
@@ -616,6 +667,20 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 4.1.3 Status Messages (Level AA) and 3.3.1 Error Identification (Level A).
 
+### The accommodation request instructions point to “the form to the right”, which is not there
+
+- **Finding ID:** A11Y-NITA-037
+- **Page or component:** “Individuals Needing Reasonable Accommodation” tab on [Contact](https://nita.illinois.gov/contact).
+- **Priority:** Low
+- **Evidence:** On 2026-11-30, the tab's text read: “Persons requiring assistance are requested to notify NITA by completing the form to the right with details about the necessary accommodations.” ([`contact-position.txt`](../../../evidence/accessibility/2026-11-30/step3c/contact-position.txt), [`sensory.txt`](../../../evidence/accessibility/2026-11-30/step3c/sensory.txt)).
+  - At 1280 px the text sits in the right-hand column, about 2,700 px below the only form on the page, which is the general contact form at the top. At 375 px the form is also far above it.
+  - Nothing to the right of the text is a form, and the sentence names no form or heading.
+  - Other position words on the sample pages also name the item they point to (for example “the comment box below”, “the table below”), and “the form above” elsewhere on Contact matches the reading order.
+- **Impact:** People who need a disability accommodation are sent to a form that is not where the text says. Screen reader users cannot use “to the right” at all. The text also does not say whether the general contact form at the top is the right channel for accommodation requests.
+- **Recommendation:** Name the channel instead of its position, for example “use the contact form at the top of this page” linked to it, or a dedicated accommodation request form or email address. Confirm with NITA which channel handles accommodation requests.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.3.3 Sensory Characteristics (Level A).
+
 ## Positive Observations
 
 - The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
@@ -628,6 +693,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - There are no keyboard traps: focus moves through and out of the Vimeo embeds and the trip planner's date and time fields. Hidden mega-menu and mobile-menu links are kept out of the tab order, and links and menu buttons show the browser's focus ring ([Step 2 part D](../../../evidence/accessibility/2026-11-30/step2d/README.md)).
 - The menu buttons on desktop and the mobile menu's open button expose their state with `aria-expanded`; desktop menus open only on click or Enter, not on hover. The accordions are native `<details>` elements that open with Enter and Space, the language switcher can be used with Tab and Enter, and the blog listing's pagination uses plain “Previous Page” and “Next Page” links ([Step 3 part A](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
 - Where a field is `type="email"` or `required` (the budget comment form's email field and the Mailchimp newsletter), the browser rejects an empty or invalid value with its own message and moves focus to the field. The trip planner shows a readable text message (14.26:1) when a location is missing, and the search results page (Google Programmable Search) shows a result count and a named search field ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)).
+- 75 of the 174 unique images on the sample pages have written descriptions, most of them good (for example “Person in wheelchair boarding CTA L train.”), and the agency logos linking to CTA, Metra, and Pace are named correctly. Every video offers captions, even if automatic. Generic link texts (“Learn more”, “here”) are preceded by a heading or sentence that gives their purpose, and position words such as “the table below” also name what they point to ([Step 3 part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)).
 - Every checked document is real text rather than a scanned image (except three cover and divider pages of the budget book), and all fonts are embedded. The NITA Act summary and timeline has 39 heading tags, list tags, a table, 33 bookmarks, and a declared language. The English rider brochures and applications are tagged and declare English ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
 ## Limitations

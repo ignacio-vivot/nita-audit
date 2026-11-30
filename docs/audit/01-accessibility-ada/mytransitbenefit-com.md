@@ -11,7 +11,7 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 parts A (interactive components) and B (forms and errors) on the same day ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). The Medium-priority issues are the savings calculator, whose fields have no programmatic labels and whose results are not announced; the header menu, which wraps each link in a button that does nothing; the employer set-up guide, an untagged PDF; and the contact form's required fields, marked only with a low-contrast asterisk that assistive technology does not receive. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, the page landmarks and headings, the mobile menu's focus handling, the Login drop-down's menu roles, and the calculator's handling of letters and negative amounts. The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Step 2 part D (keyboard) found no new issue: every focus stop has a visible indicator, there are no traps, and focus leaves the embedded map ([part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)). Content and screen reader checks follow in Step 3 parts C and D, so this list is not yet complete.
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 parts A (interactive components), B (forms and errors), and C (content) on the same day ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). The Medium-priority issues are the savings calculator, whose fields have no programmatic labels and whose results are not announced; the header menu, which wraps each link in a button that does nothing; the employer set-up guide, an untagged PDF; and the contact form's required fields, marked only with a low-contrast asterisk that assistive technology does not receive. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, the page landmarks and headings, the mobile menu's focus handling, the Login drop-down's menu roles, the calculator's handling of letters and negative amounts, and images named with file names (including feature icons whose names contradict their items). The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Step 2 part D (keyboard) found no new issue: every focus stop has a visible indicator, there are no traps, and focus leaves the embedded map ([part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)). The screen reader session follows in Step 3 part D, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -34,6 +34,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | The mobile menu does not close with Escape, and focus moves under the open menu | Low | Low |
 | [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | The Login menu on Employees and Employers is marked up as an application menu but works like a list of links | Low | Low |
 | [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings | Low | Low |
+| [`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency) | Images and icons use file names as their text alternative, and the logos name the former agency | Low | Low |
 
 ## Findings
 
@@ -211,6 +212,23 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 3.3.1 Error Identification (Level A) and 3.3.3 Error Suggestion (Level AA) apply once a website detects an input error. The calculator detects none, so this is recorded as a usability barrier closely related to them, not as a failure.
 
+### Images and icons use file names as their text alternative, and the logos name the former agency
+
+- **Finding ID:** A11Y-MTB-014
+- **Page or component:** Image alternative text on the four pages: header and footer logos, the navigation and section icons, and content images.
+- **Priority:** Low
+- **Evidence:** All images on the four pages were inventoried and classified on 2026-11-30 ([`alt-review.csv`](../../../evidence/accessibility/2026-11-30/step3c/alt-review.csv), [`alt-summary.txt`](../../../evidence/accessibility/2026-11-30/step3c/alt-summary.txt)). Of 30 unique images:
+  - **No `alt=""`:** none is marked as decorative.
+  - **Icons:** 10 icons are named from their file. On the homepage and Behind the benefits, the four feature icons are named “Apply”, “Doing Business”, “Fare Integration”, and “Transit Funding”, but they illustrate items titled “Registration”, “Support”, “Benefits”, and “Flexibility” ([`mtb-icon-context.txt`](../../../evidence/accessibility/2026-11-30/step3c/mtb-icon-context.txt)).
+  - **Content images:** 9 have file names, for example “Coworkers fn”, “Person on train fn”, “221107 NITA 1574 X3”, “Ventra iphone”, and “Vanpool”.
+  - **Footer logo:** named “RTA”.
+  - **Header logo link:** combines the image's “Northern Illinois Transit Authority Logo” with hidden text “Regional Transportation Authority”, so it is announced with both names.
+  - **Partner logos:** the transit-agency logos in the footer are named correctly (“CTA”, “Metra”, “Pace”, “Amtrak”, “Chicago Water Taxi”).
+- **Impact:** Screen reader users hear file names, and on the feature list a word that contradicts the item that follows (“Transit Funding, Flexibility”). The logos give two different agency names for the same link.
+- **Recommendation:** Give `alt=""` to the feature icons and other decorative images, describe the photos that carry information, and name both logo links “NITA home” (removing the hidden “Regional Transportation Authority” text). The SEO review recorded the same pattern (`SEO-MTB-005`).
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.1.1 Non-text Content (Level A).
+
 ## Positive Observations
 
 - The contact form labels every field with a connected `<label>` (how required fields are marked is covered in `A11Y-MTB-012`) ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
@@ -219,6 +237,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - The employer set-up guide declares its language and is real text throughout, so its content can be read even before it is tagged ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 - The mobile menu's open button is named and exposes `aria-expanded`, and the calculator updates its estimate as values are typed, without a separate submit step ([Step 3 part A](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
 - The contact form's email field is `type="email"`, so the browser rejects an invalid address with its own message and moves focus to the field ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)).
+- The partner logos in the footer (CTA, Metra, Pace, Amtrak, Chicago Water Taxi) are named correctly, and the website has no video or audio content ([Step 3 part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)).
 
 ## Limitations
 
