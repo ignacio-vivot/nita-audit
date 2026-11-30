@@ -4,12 +4,12 @@
 
 - **Website:** mytransitbenefit.com
 - **Review date:** 2026-11-29 (one incidental finding only; full review not started)
-- **Pages, templates, or journeys reviewed:** `https://www.mytransitbenefit.com/employers` (partial, mobile width only — the specific issue below)
-- **Methods and tools:** Manual check at 375×812 (Chrome DevTools device emulation), DOM/network inspection
+- **Pages, templates, or journeys reviewed:** `https://www.mytransitbenefit.com/employers` (partial, mobile width only); `https://www.mytransitbenefit.com/` homepage (partial, hero caption only) — see each finding below for exact scope
+- **Methods and tools:** Manual checks at 375×812 and at several widths between 768-1024px (Chrome DevTools device emulation), DOM/network inspection
 
 ## Summary
 
-_Audit not started._ One finding (`UX-MTB-001`) was recorded incidentally while the reviewer was cross-checking NITA UX evidence that referenced this page; it does not reflect a full review of this site.
+_Audit not started._ Two findings (`UX-MTB-001`, `UX-MTB-002`) were recorded incidentally while the reviewer was cross-checking NITA UX evidence and screenshots; neither reflects a full review of this site.
 
 ## Findings
 
@@ -24,6 +24,16 @@ Ordered by priority, then by user or business impact.
 - **Impact:** A mobile visitor — plausibly the majority on this page, an employer checking "whether their company qualifies" under the new law — cannot see the eligibility map at all, only an unreadable overlap of search-box placeholder and body text. The page's own call to action ("See if your employer qualifies using this map") is unusable on mobile, for the one interactive tool the page offers.
 - **Recommendation:** Confirm with the ArcGIS Instant App provider whether the embed has a minimum-width requirement or a lazy-load condition that fails to trigger inside this page's layout at mobile breakpoints; if so, either load the iframe unconditionally (remove the lazy-load gate) or switch to a static map image with a link to the full interactive version at narrow widths.
 - **Implementation complexity:** Medium
+
+### Homepage hero caption becomes unreadable at a mid-width range (~861-1023px)
+
+- **Finding ID:** UX-MTB-002
+- **Page or component:** `https://www.mytransitbenefit.com/` (homepage), hero photo caption "Discover the Future of Commuting in Chicagoland!"
+- **Priority:** Medium
+- **Evidence:** Flagged by the reviewer, who tested across several widths and pinned down where it breaks. Confirmed in this audit via the DOM: the caption is white text (`text-white`) with a transparent background of its own — it's only readable because it normally sits inside a dark-navy band that wraps the hero photo. The photo's wrapping container has a responsive fixed height (`h-[300px] md:h-[475px] lg:h-[600px]`), but the caption's vertical offset only has two breakpoint values (`mt-[150px] lg:mt-[275px]`, no `md:` value) — so between the `md` and `lg` breakpoints, the container has already grown to 475px but the caption's offset hasn't adjusted, and the caption is pushed below the dark band into the page's plain light background, where white text is nearly invisible. Measured precisely: fits at 768px and 860px (caption 3px inside the dark band), overflows by 26px at 919px, still broken at 960px (reviewer's screenshot), fits again at 1024px (the `lg` breakpoint, where `mt-[275px]` applies to the now-600px-tall container). The defect's exact range is **862px to 1023px** — a common range for small laptops, tablets in landscape, and browser windows that aren't maximized. Screenshots: [`home-caption-visible-859px.webp`](../../../evidence/ux/mytransitbenefit-com/2026-11-29/home-caption-visible-859px.webp) (859px, readable), [`home-caption-invisible-919px.webp`](../../../evidence/ux/mytransitbenefit-com/2026-11-29/home-caption-invisible-919px.webp) (919px, reviewer's capture), [`home-caption-invisible-960px-reproduced.jpg`](../../../evidence/ux/mytransitbenefit-com/2026-11-29/home-caption-invisible-960px-reproduced.jpg) (960px, reproduced in this audit).
+- **Impact:** A visitor browsing the homepage at a very common range of in-between window widths sees a caption that is present in the markup but effectively invisible — white text on a near-white background — directly below the site's main hero photo, the first thing most visitors see. It doesn't block any task, but it's a visible polish defect on the homepage, in a width range wide enough to affect a meaningful share of real desktop and tablet traffic.
+- **Recommendation:** Add the missing `md:mt-[...]` value to the caption's offset so it tracks the same breakpoints as the photo container's height (e.g. `mt-[150px] md:mt-[220px] lg:mt-[275px]`, tuned to keep the caption inside the dark band at every breakpoint), or restructure the caption to be positioned relative to the bottom of the dark band (e.g. `bottom-0` within a `relative` wrapper) instead of a fixed top offset, so it can't drift outside the band regardless of breakpoint.
+- **Implementation complexity:** Low
 
 Use this format for each new finding. Order findings by priority, then by user or business impact.
 
