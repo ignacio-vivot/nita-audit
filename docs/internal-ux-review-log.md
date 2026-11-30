@@ -22,7 +22,7 @@ Tracks who found each UX finding and how, for the team's own reference. This fil
 | UX-NITA-016 | Fernando | Footer form Email/Home Phone field misalignment — flagged manually at 768px in Polish/Tagalog in a real browser; Claude's first attempt (at 756/974px) failed to reproduce it, then confirmed and measured at the exact width Fernando reported |
 | UX-NITA-017 | Fernando | Footer page-wide horizontal overflow at ~768-950px — spotted incidentally in Tagalog/Polish while browsing outside the current review batch (`/riders/free-and-reduced-fare-programs`); Claude confirmed it also happens in English and mapped the exact width range |
 | UX-NITA-018 | Fernando | Intro banner hiding "Travel Assistance Digital Library" text on `/riders/free-and-reduced-fare-programs` — spotted incidentally in the same browsing session; Claude traced it to a fixed-height `overflow:hidden` container and confirmed the same component exists (non-clipping) on `/riders` |
-| UX-NITA-019 | Claude, confirmed by Fernando | Fare comparison tables overflowing at mobile width on `/riders/paying-for-your-ride` — found during the lighter spot-check pass after Fernando noted the page looked similar to others; Fernando independently confirmed the table overflowing its box after being pointed to it |
+| UX-NITA-019 | Claude, confirmed by Fernando | Fare comparison tables overflowing at mobile width on `/riders/paying-for-your-ride` — found during the lighter spot-check pass after Fernando noted the page looked similar to others; Fernando independently confirmed the table overflowing its box after being pointed to it. 2nd instance (Registration Site Alerts address table on `/riders/free-and-reduced-fare-programs`) found by Fernando on 2026-11-29 while retroactively re-checking the page, confirmed live by Claude |
 | UX-NITA-020 | Fernando | Gap and column misalignment in the Metra tab section on `/riders/accessible-transit` — flagged manually with a screenshot after the page was already closed; Claude measured it precisely via the DOM at two widths (default and 1024px) |
 | UX-NITA-021 | Claude, confirmed by Fernando | Projects table silently clipped at mobile width on `/communities/community-planning` (confirmed again on `/communities/access-to-transit-program`, then on `/transit-funding/improving-the-system`) — found during the lighter spot-check pass; Fernando independently confirmed seeing the same clipped-with-no-scroll table; a new, more severe variant of the already-known fare-table overflow (`UX-NITA-019`) |
 | UX-NITA-022 | Fernando | Mega-menu sub-pages styled as plain description text — flagged manually from screenshots of the live menu; Claude extracted the full DOM link inventory (50 pages, 15 disguised) to quantify it |
@@ -40,23 +40,23 @@ Tracks, per page, whether Claude and/or Fernando have personally verified it —
 
 | Page | Verified by Claude | Verified by Fernando | Notes |
 | --- | --- | --- | --- |
-| Homepage | Yes (automated pass, 2026-11-24) | Not explicitly logged per-page | Working agreement implies parallel manual testing from this point on, but no page-specific sign-off is on record for the homepage itself |
-| Riders (`/riders`) | Yes | Not explicitly logged per-page | — |
-| How to ride | Yes | Not explicitly logged per-page | — |
-| Discounted Fare and Ride Free Programs | Yes | Not explicitly logged per-page | — |
-| Access Program | Yes | Not explicitly logged per-page | — |
-| Paying for your ride | Yes | Not explicitly logged per-page | — |
+| Homepage | Yes (automated pass, 2026-11-24) | Yes (confirmed retroactively, 2026-11-29 — these were the first findings of the audit) | — |
+| Riders (`/riders`) | Yes | Yes (confirmed retroactively, 2026-11-29 — recalls finding several of these himself) | — |
+| How to ride | Yes | Yes (confirmed retroactively, 2026-11-29) | — |
+| Discounted Fare and Ride Free Programs | Yes | Yes (confirmed retroactively, 2026-11-29 — also caught a new issue Claude's original pass had missed, the Registration Site Alerts table at 360px, added to `UX-NITA-019`) | — |
+| Access Program | Yes | Yes (confirmed retroactively, 2026-11-29) | — |
+| Paying for your ride | Yes | Yes (confirmed retroactively, 2026-11-29 — confirms it's generic across several fare accordions, not just CTA/Pace, matching the finding's existing evidence) | — |
 | Accessible transit | Yes | Yes (flagged the Metra tab gap, `UX-NITA-020`) | — |
-| Communities | Yes | Not explicitly logged per-page | — |
+| Communities | Yes | Yes (confirmed retroactively, 2026-11-29) | — |
 | Community Planning | Yes | Yes (confirmed the clipped table) | — |
-| Access to Transit | Yes | Not explicitly logged per-page | — |
-| 2027 Regional Transit Budget | Yes | Not explicitly logged per-page; re-checked by Claude again 2026-11-29 after a Figma annotation turned out to point elsewhere | — |
-| Ride Safe App (`/safety/app`) | Yes — full heuristic walkthrough completed 2026-11-29, found a 2nd defect (`UX-NITA-029`) beyond the originally flagged one | **Unclear — marked a red square near it in the Figma board, not confirmed he opened the live page himself** | Still needs Fernando's own live check |
-| Maintaining and improving the system | Yes (2026-11-29) | **Unclear — same as above, Figma marker only** | Downgraded |
-| Contact | Yes (2026-11-29) | **Likely, not confirmed — described 3 specific, detailed problems (missing intro copy, the blank gap, tabs not updating), which suggests he looked closely, but that's not the same as a full page check** | Downgraded from "Yes" |
-| Meeting Materials | Yes (2026-11-29) | **Yes — described testing the live category/year filter himself, including figuring out the category→year default behavior** | Clear evidence of a live, hands-on check |
-| Board of Directors | **No — not independently checked by Claude** | Yes — explicitly said "lo veo bien en los distintos tamaños" | Matrix row explicitly notes this was Fernando's own pass only |
-| Pension Committee and Board of Trustees | Yes (2026-11-29) | **Unclear — sent 3 screenshots (EN/PL/ES) from his Figma board; may not have opened the live page itself** | Downgraded |
+| Access to Transit | Yes | Yes (confirmed retroactively, 2026-11-29 — also reproduced `UX-NITA-021` in Tagalog) | — |
+| 2027 Regional Transit Budget | Yes | Yes (confirmed retroactively, 2026-11-29 — "ya la revisamos y pasamos algunos comentarios") | Re-checked by Claude again 2026-11-29 after a Figma annotation turned out to point elsewhere (confirmed clean) |
+| Ride Safe App (`/safety/app`) | Yes — full heuristic walkthrough completed 2026-11-29, found a 2nd defect (`UX-NITA-029`) beyond the originally flagged one | Yes — tested live himself at 391/369/360px in Chrome DevTools and Firefox responsive mode, pinning down the exact 391px cutoff | — |
+| Maintaining and improving the system | Yes — full heuristic walkthrough 2026-11-29, found a 6th confirmed instance of `UX-NITA-010` | Yes (confirmed live, 2026-11-29) | — |
+| Contact | Yes — full heuristic walkthrough 2026-11-29 (also noted form fields use `type="text"` for email/phone, a minor accessibility-adjacent note, not logged as a separate UX finding) | Yes (confirmed, 2026-11-29) | — |
+| Meeting Materials | Yes — full heuristic walkthrough added 2026-11-29 | **Yes — described testing the live category/year filter himself, including figuring out the category→year default behavior** | Clear evidence of a live, hands-on check |
+| Board of Directors | Yes (confirmed live, 2026-11-29 — desktop and 360px, no clipping, no overflow) | Yes — explicitly said "lo veo bien en los distintos tamaños" | — |
+| Pension Committee and Board of Trustees | Yes — full heuristic walkthrough 2026-11-29 | Yes (confirmed, 2026-11-29 — "es una página simple") | — |
 | How the system is working | Yes (2026-11-29) | Yes (2026-11-29) | Both independently found no issue |
 | On Track blog listing (`/blog`) | Yes (2026-11-29) | Yes (2026-11-29) | — |
 | Blog article (sample) | Yes (2026-11-29) | Yes (2026-11-29) | Found `UX-NITA-028` |
@@ -64,4 +64,4 @@ Tracks, per page, whether Claude and/or Fernando have personally verified it —
 | About NITA — overview | Yes (2026-11-29) | Yes (2026-11-29) | — |
 | About NITA — Transparency and oversight | Yes (2026-11-29) | No — Fernando reported it fine, but Claude's DOM check found 172px of silently clipped text (`UX-NITA-018`, 10th page) | This defect leaves no visible sign anything is missing, so a visual-only check missing it is expected, not a quality gap in Fernando's review |
 
-For the 11 pages marked "not explicitly logged per-page" under Fernando: this does not mean he skipped them, only that no record here confirms a page-specific check by him beyond what's in the working-agreement note. Worth a quick retroactive confirmation from Fernando if the team wants this table fully filled in.
+All 11 originally-unconfirmed pages were retroactively confirmed by Fernando on 2026-11-29, going through each one's finding list page by page; one of those passes (Discounted Fare and Ride Free Programs) also turned up a new confirmed instance of `UX-NITA-019` (the Registration Site Alerts address table) that Claude's original pass had missed. The table above is now fully filled in for all NITA pages in scope, aside from the remaining open items already called out in their own rows (Ride Safe App, Maintaining and improving the system, Contact, and Pension Committee still need Fernando's own live confirmation beyond the Figma board).
