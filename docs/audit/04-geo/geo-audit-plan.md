@@ -128,8 +128,8 @@ The GEO workstream is ready for consolidation when:
 
 ## Open decisions for the team
 
-- Approve the fact sheet and prompt set (Step 1).
-- Confirm the platforms and modes to test. On 2026-11-26 all four could be used signed out, so no sign-in is needed; using them means accepting their terms of use.
+- Approved 2026-11-30: the fact sheet, the prompt set, and the use of the four platforms signed out.
+- Perplexity: decide whether a team member signs in so that the remaining 37 prompts can be run there; signed out, it required sign-in after three prompts.
 
 ## Current work status — 2026-11-30
 
@@ -147,4 +147,6 @@ The GEO workstream is ready for consolidation when:
   - the fare portal and the data hub, two NITA services on other hosts, were tested with the same user agents; both refuse most non-browser requests;
   - well-known files, feeds, sitemaps, and JSON-LD were inventoried on 27 pages, and the 91 PDFs linked from them were checked for extractable text and stored titles.
 - Step 2 part B completed 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2b/README.md)): 27 third-party sources reviewed for the name used, whether the RTA is presented as current, official links, and differences from the fact sheet, including Wikipedia and the NITA and RTA Wikidata items. Google's knowledge panel was not captured because Google limited searches.
-- Next: Step 2 part C (platform answer sample), which awaits approval of the prompt set and the platform plan. Step 3 parts A and B, which use only Step 2 parts A and B, can start before it.
+- 2026-11-30: the team approved the prompt set and the use of ChatGPT, Perplexity, Gemini, and Google AI Mode signed out.
+- Step 2 part C first pass, 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2c/README.md)): all 40 prompts were sent to ChatGPT with web search, and the answers and cited sources were captured. Perplexity answered 3 prompts and then required sign-in, so testing there stopped. 222 cited URLs were classified by source.
+- Next: Step 2 part C second pass (Gemini, Google AI Mode, the second run of the 11 marked prompts, and accuracy scoring against the fact sheet).

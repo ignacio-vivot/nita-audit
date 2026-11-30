@@ -1,0 +1,10 @@
+# Former RTA URLs cited by the platforms, followed with curl 8.7.1 on 2026-11-30T20:32Z
+# url -> status, final URL, redirects
+https://www.rtachicago.org/riders/free-and-reduced-fare-programs -> 200 https://nita.illinois.gov/riders/free-and-reduced-fare-programs redirects=1
+https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Brochure-Website.pdf -> 200 https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Brochure-Website.pdf redirects=1
+https://fares.rtachicago.org/ -> 403 https://fares.nita.illinois.gov/ redirects=1
+https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/ADA-Paratransit/RTA-ADA-Paratransit-Brochure-Website.pdf -> 200 https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/ADA-Paratransit/RTA-ADA-Paratransit-Brochure-Website.pdf redirects=1
+https://www.rtachicago.org/plan-your-trip -> 200 https://nita.illinois.gov/riders/how-to-ride redirects=2
+https://www.rtachicago.org/blog/tags/climate -> 200 https://nita.illinois.gov/blog/tags/climate redirects=1
+https://www.rtachicago.org/index.php?Itemid=18 -> 200 https://nita.illinois.gov/index.php?Itemid=18 redirects=1
+https://www.rtachicago.org/uploads/files/general/Coalition-QA-formatted.pdf -> 200 https://nita.illinois.gov/uploads/files/general/Coalition-QA-formatted.pdf redirects=1
