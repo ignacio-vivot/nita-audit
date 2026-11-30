@@ -9,11 +9,21 @@
 
 ## Summary
 
-The first full pass of this site closed all 4 known pages. Two findings started this (`UX-MTB-001`, the Employers map embed; `UX-MTB-002`, the hero caption, found on 3 of 4 pages) came from the reviewer cross-checking earlier NITA evidence and screenshots; completing the pass surfaced two more: `UX-MTB-003`, a data error in the Employee Savings Calculator that shows a lower tax rate for a higher income bracket, and `UX-MTB-004`, mixed "RTA"/"NITA" branding on the one physical card product (a redesign is already noted as planned on the page itself). No page-verification table exists yet for this site in `docs/internal-ux-review-log.md`'s style — see that file for who found/confirmed each finding.
+The first full pass of this site closed all 4 known pages. Two findings started this (`UX-MTB-001`, the Employers map embed; `UX-MTB-002`, the hero caption, found on 3 of 4 pages) came from the reviewer cross-checking earlier NITA evidence and screenshots; completing the pass surfaced two more: `UX-MTB-003`, a data error in the Employee Savings Calculator that shows a lower tax rate for a higher income bracket, and `UX-MTB-004`, mixed "RTA"/"NITA" branding on the one physical card product (a redesign is already noted as planned on the page itself). The reviewer then flagged a 5th, site-wide issue: `UX-MTB-005`, this site has no language switcher or translated version at all, unlike nita.illinois.gov. No page-verification table exists yet for this site in `docs/internal-ux-review-log.md`'s style — see that file for who found/confirmed each finding.
 
 ## Findings
 
 Ordered by priority, then by user or business impact.
+
+### Site has no language switcher at all, unlike nita.illinois.gov
+
+- **Finding ID:** UX-MTB-005
+- **Page or component:** Site-wide (shared header component, all 4 known pages)
+- **Priority:** High
+- **Evidence:** Flagged by the reviewer, confirmed 2026-11-29. Checked the DOM for any translation mechanism: no Weglot script (the tool nita.illinois.gov uses), no `[hreflang]` links, no visible language-selector element anywhere in the header, footer, or page content, and `<html lang="en">` with no alternate-language version at any URL. This is the same NITA agency's own benefits program, aimed at employers and employees across the same six-county region that nita.illinois.gov explicitly serves in 7 languages (Spanish, Polish, Arabic, Chinese Simplified, Tagalog, Urdu, Gujarati) — noted as a strength of that site in this same audit (see nita-illinois-gov.md Positive Observations).
+- **Impact:** An employee whose employer offers this pre-tax transit benefit, but who does not read English comfortably, has no way to learn what the program is, how much they could save, or how to ask their employer to enroll — the entire informational and sign-up site is a single-language barrier to a benefit that could meaningfully reduce their commuting costs. This is a larger gap than a translation-quality issue found elsewhere in this audit (e.g. `UX-NITA-001`-`006`): there, the content exists in multiple languages with defects; here, there is no non-English version at all.
+- **Recommendation:** Evaluate adding the same translation mechanism nita.illinois.gov uses (or an equivalent) to mytransitbenefit.com, prioritized by the languages most common among the region's workforce. At minimum, confirm with the client whether this is an intentional scope decision (e.g., employer-facing content assumed English-fluent) or an oversight, since the employee-facing pages (`/employees`, the homepage) serve the same multilingual population as nita.illinois.gov.
+- **Implementation complexity:** High (adding a sitewide translation layer, or integrating an existing one, to a second site)
 
 ### Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box
 
@@ -85,4 +95,4 @@ Use this format for each new finding. Order findings by priority, then by user o
 
 - This is a first pass across all 4 known pages of the site, not an exhaustive review — it follows the same heuristic walkthrough method used for nita.illinois.gov, but has not yet been cross-checked by a second reviewer the way the NITA findings were.
 - Two stale `sr-only` (screen-reader-only) accessibility labels were noticed in passing — the site logo's accessible name reads "Regional Transportation Authority" and the footer social icons' accessible names read "RTA on Facebook" etc. — but these are not visible to sighted users and sit closer to the Accessibility section's scope (accurate accessible names) than a UX finding; not logged as a separate UX finding here.
-- Language switching, translated-content rendering, and the Employer/Employee login flows (behind authentication) were not assessed — out of this audit's public-access scope.
+- The Employer/Employee login flows (behind authentication) were not assessed — out of this audit's public-access scope. Language switching was assessed and is covered by `UX-MTB-005` (no switcher exists site-wide).
