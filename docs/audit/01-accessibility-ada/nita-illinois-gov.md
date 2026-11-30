@@ -11,17 +11,31 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), and C (visual adaptation and contrast) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md)). Most issues come from a few shared templates rather than individual pages. The two High-priority issues are:
-- the 78 blog tag archives show their text in white on white, so only the photos are visible;
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 (automated and scripted checks) was completed on 2026-11-30 in four parts:
+- part A, rule-based scan ([evidence](../../../evidence/accessibility/2026-11-30/step2a/README.md));
+- part B, structure and semantics ([evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md));
+- part C, visual adaptation and contrast ([evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md));
+- part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)).
+
+Most issues come from a few shared templates rather than individual pages.
+
+The most serious barrier (Critical) is the tabbed-section component: on 9 core pages, including Access Program, Discounted Fare and Ride Free Programs, Accessible transit, and Contact, keyboard users cannot open any tab after the first. They therefore cannot reach how to apply for Access, how to renew or replace a Ride Free permit, or how to file a Title VI complaint.
+
+The two High-priority issues are:
+- the 78 blog tag archives show their text in white on white;
 - the trip planner, map selectors, and year filters have visible labels that are not connected to the fields.
 
 Medium-priority issues:
-- the link color falls just short of the contrast minimum on light-blue sections, and the Ride Safe App hero text is low-contrast over its gradient;
-- the newsletter fields show typed text in white on white, and the newsletter checkbox in the contact forms is announced only as “checkbox”;
-- the Metra fare and project tables have no header cells, and Meeting Materials has 146 level-2 headings;
-- tables are cut off at 320 px and 200% zoom, and the intro banner hides text when text spacing is increased.
+- the homepage carousel cannot be operated from the keyboard;
+- low contrast of the link color and of the Ride Safe App hero;
+- invisible text in the newsletter fields, and a contact-form checkbox announced only as “checkbox”;
+- tables without header cells, and 146 level-2 headings on Meeting Materials;
+- content cut off at 320 px and 200% zoom, and the intro banner hiding text with increased text spacing;
+- drop-down menus that open pages as soon as an option is chosen.
 
-Lower-priority issues cover heading levels, landmarks, empty links, the breadcrumb, field autofill, a button name, video titles, and the footer's sideways scrolling. The global navigation is consistent on every page, the page language is set correctly, form field borders have enough contrast, and pages work in both orientations. Keyboard, component, form-error, and screen reader checks follow in the next parts, so this list is not yet complete.
+Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator.
+
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, and focus follows the reading order. Component, form-error, and screen reader checks follow in Step 3, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -31,8 +45,10 @@ Findings are listed in report order, by priority. IDs are stable references assi
 
 | ID | Finding | Priority | Complexity |
 | --- | --- | --- | --- |
+| [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable) | Tabbed sections cannot be operated with a keyboard, so their hidden content is unreachable | Critical | Medium |
 | [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low |
 | [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low |
+| [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low |
 | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
 | [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
 | [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
@@ -41,6 +57,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium |
 | [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | The intro banner hides more text when users increase text spacing | Medium | Low |
 | [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Ride Safe App hero text is hard to read over the lighter part of its gradient | Medium | Low |
+| [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning | Medium | Low |
 | [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low |
 | [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low |
 | [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low |
@@ -49,8 +66,46 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | The main landmark sits inside the header and wraps only the introduction, and there is no skip link | Low | Medium |
 | [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low |
 | [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | The footer's social-media icons make every page scroll sideways on narrow screens | Low | Low |
+| [`A11Y-NITA-022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names) | The search button and the back-to-top button show no focus indicator and have unclear names | Low | Low |
 
 ## Findings
+
+### Tabbed sections cannot be operated with a keyboard, so their hidden content is unreachable
+
+- **Finding ID:** A11Y-NITA-019
+- **Page or component:** Tabbed-section component on 9 of the 24 sample pages:
+  - [Riders](https://nita.illinois.gov/riders) (“Pay for your ride”, “Free and discounted fare programs”);
+  - [How to ride](https://nita.illinois.gov/riders/how-to-ride) (CTA Trains, Metra Trains, Pace Buses);
+  - [Discounted Fare and Ride Free Programs](https://nita.illinois.gov/riders/free-and-reduced-fare-programs) (“How to renew Ride Free Permits”, “How to replace your Ride Free Permit”);
+  - [Accessible transit](https://nita.illinois.gov/riders/accessible-transit) (CTA Trains, Metra);
+  - [Access Program](https://nita.illinois.gov/riders/access) (“How do I get Access?”);
+  - [Communities](https://nita.illinois.gov/communities);
+  - [Access to Transit](https://nita.illinois.gov/communities/access-to-transit-program);
+  - [Contact](https://nita.illinois.gov/contact) (Whistle Blower Hotline, Office of Executive Inspector General, Title VI Program and Complaint Form, Data Feedback);
+  - [Maintaining and improving the system](https://nita.illinois.gov/transit-funding/improving-the-system).
+- **Priority:** Critical
+- **Evidence:** Checked on 2026-11-30 with Playwright and Chrome ([`tabs-carousel.txt`](../../../evidence/accessibility/2026-11-30/step2d/tabs-carousel.txt), [`pointer-only.csv`](../../../evidence/accessibility/2026-11-30/step2d/pointer-only.csv), [Step 2 part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)):
+  - Each tab label is a `<div class="py-4 text-center cursor-pointer …" data-target="…">` with no `role`, no `tabindex`, and no keyboard handler. It responds only to a mouse click or tap.
+  - The panels of the tabs that are not selected have the class `hidden` (`display: none`).
+  - Pressing Tab from the element before the tab row skips the labels and goes into the first panel's content.
+  - The scripted keyboard traversal never reached a tab label on any of the 9 pages.
+
+  The content of every tab except the first can therefore not be displayed from the keyboard. Because hidden panels are also removed from the accessibility tree, screen readers do not read it until someone clicks the label.
+- **Impact:** People who use a keyboard instead of a mouse, including many people with motor disabilities and screen reader users, cannot reach essential rider and civil-rights information, for example:
+  - how to apply for the income-based Access Program;
+  - how to renew or replace a Ride Free permit (a program for older adults and people with disabilities);
+  - the accessibility of CTA trains and Metra;
+  - how to file a Title VI complaint or reach the whistle-blower hotline.
+
+  The barrier blocks these tasks completely for those users and affects the pages most used by riders with disabilities, which is why it is rated Critical.
+- **Recommendation:** Rebuild the tab component as an accessible tab pattern:
+  - each label a `<button role="tab">` with `aria-selected` and `aria-controls`, inside a `role="tablist"`;
+  - panels with `role="tabpanel"` and `aria-labelledby`;
+  - Enter and Space activate a tab, and the arrow keys move between tabs.
+
+  Alternatively, replace the tabs with headings and sections that are always visible, or with the `<details>` accordions already used elsewhere on the website. Fix the shared component so every page that uses it is corrected at once, and confirm the result with VoiceOver in Step 3.
+- **Implementation complexity:** Medium (one shared component, but it needs scripting, ARIA, and testing).
+- **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A) and 4.1.2 Name, Role, Value (Level A).
 
 ### Trip planner, map selectors, and year filters have visible labels that are not connected to the fields
 
@@ -82,6 +137,22 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Restore the dark banner behind the archive header, or change the template's text colors to the standard dark text on white, so that the breadcrumb, H1, post titles, excerpts, dates, and pagination are visible. Then apply the H1 and title changes in `UX-NITA-027` and `SEO-NITA-001`.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
+
+### Homepage carousel slides 2 to 4 cannot be reached with a keyboard
+
+- **Finding ID:** A11Y-NITA-020
+- **Page or component:** [Homepage](https://nita.illinois.gov/) hero carousel and its indicator bar (`ul#dot-navigation`).
+- **Priority:** Medium
+- **Evidence:** The four indicators are `<li class="cursor-pointer h-3 w-30 …">` elements with no role, name, or `tabindex` (raw HTML and DOM, 2026-11-30). Slides 2–4 have `visibility: hidden` and `opacity: 0` until a slide is chosen with the mouse ([`tabs-carousel.txt`](../../../evidence/accessibility/2026-11-30/step2d/tabs-carousel.txt)):
+  - slide 2: “Weigh in on NITA's draft regional budget”;
+  - slide 3: “Municipalities can apply for assistance in adhering to POPA”;
+  - slide 4: “Ride into the holidays with CTA, Metra, and Pace”.
+
+  The keyboard traversal of the homepage reached slide 1's “Learn more” link but no indicator and no link on slides 2–4. The carousel does not advance on its own (UX review), so keyboard users only ever see slide 1.
+- **Impact:** Keyboard and screen reader users miss three of the four homepage announcements, including the invitation to comment on the budget. The pages behind them are also in the main menu, so the information can be found another way, which limits the impact.
+- **Recommendation:** Make each indicator a `<button>` with an accessible name (“Show slide 2: Weigh in on NITA's draft regional budget”) and `aria-current` on the active one, or add Previous and Next buttons. Alternatively, replace the carousel with a static list of the current announcements.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A) and 4.1.2 Name, Role, Value (Level A).
 
 ### Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections
 
@@ -197,6 +268,22 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
+### Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning
+
+- **Finding ID:** A11Y-NITA-021
+- **Page or component:** Homepage Quick Links menu; the four map selectors on [How to ride](https://nita.illinois.gov/riders/how-to-ride); the year filters on the [blog](https://nita.illinois.gov/blog) and [press-release listing](https://nita.illinois.gov/news/press-releases); the category and year filters on [Meeting Materials](https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials).
+- **Priority:** Medium
+- **Evidence:** On 2026-11-30 each menu was focused and its second option chosen ([`select-change.txt`](../../../evidence/accessibility/2026-11-30/step2d/select-change.txt)):
+  - Quick Links went straight to About NITA.
+  - The map selector opened the 35th Lou Jones neighborhood map PDF in a new tab.
+  - The year and category filters reloaded the page with the filter applied. The Meeting Materials category filter loads a page under the former `/about-rta/` path.
+
+  None of these menus has a Go or Apply button, and the text next to them does not say that choosing an option opens a page. The state menu in the Contact form, tested as a control case, does not act on change.
+- **Impact:** With a keyboard on Windows, pressing the down arrow on a closed menu selects the next option immediately, so the page changes before the user can look at the other options; screen reader users are moved to a new page or tab without warning. For people with cognitive or visual disabilities an unexpected new tab with a PDF is disorienting.
+- **Recommendation:** Add a Go or Apply button and act only when it is pressed, or turn the Quick Links and map menus into lists of links. If a menu must act on change, say so in its label (for example “Choose a map to open it as a PDF in a new tab”).
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 3.2.2 On Input (Level A).
+
 ### Empty links receive keyboard focus on How to ride, Section 5310, and two other pages
 
 - **Finding ID:** A11Y-NITA-003
@@ -292,6 +379,17 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.10 Reflow (Level AA).
 
+### The search button and the back-to-top button show no focus indicator and have unclear names
+
+- **Finding ID:** A11Y-NITA-022
+- **Page or component:** Header search button (the arrow next to the “Search” field) on every page; back-to-top button (`#myBtn`) that appears at the bottom right of long pages after scrolling.
+- **Priority:** Low
+- **Evidence:** In the keyboard traversal on 2026-11-30, with CSS transitions disabled, both buttons gain only a transparent outline (`outline: 2px solid rgba(0, 0, 0, 0)`) when focused, with no change of border, background, or shadow ([`focus-indicator-missing.csv`](../../../evidence/accessibility/2026-11-30/step2d/focus-indicator-missing.csv)). The focused and unfocused screenshots of the search button are identical ([unfocused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--unfocused.png), [focused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--focused.png)). The search button is the 12th focus stop on all 24 NITA sample pages, and its accessible name is “Submit”. The back-to-top button (42×42 px) was reached on 4 long pages; it is an `<a href="#">` with no text or accessible name.
+- **Impact:** A keyboard user who tabs from the search field cannot see that focus is on the search button. On long pages they reach an unnamed, invisible-on-focus control near the end of the page. Screen reader users hear “Submit” instead of “Search”, and nothing for the back-to-top link.
+- **Recommendation:** Give both buttons a visible focus style (for example the site's `focus:ring` style or a 2 px dark outline with offset), name the search button “Search” (`aria-label="Search"`), and give the back-to-top link a name such as “Back to top”.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 2.4.7 Focus Visible (Level AA) and 4.1.2 Name, Role, Value (Level A).
+
 ## Positive Observations
 
 - The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
@@ -301,6 +399,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - The accessible-features video on Accessible transit has captions (UX review, 2026-11-26).
 - Form field boundaries reach at least 3:1 against their background (footer fields 15.24:1, trip planner 14.26:1), pages show no orientation lock, and the homepage carousel heading has strong contrast over its slide (14.26:1) ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
 - Apart from the capital program tables, the sample pages keep all their content at 200% zoom.
+- There are no keyboard traps: focus moves through and out of the Vimeo embeds and the trip planner's date and time fields. Hidden mega-menu and mobile-menu links are kept out of the tab order, and links and menu buttons show the browser's focus ring ([Step 2 part D](../../../evidence/accessibility/2026-11-30/step2d/README.md)).
 
 ## Limitations
 

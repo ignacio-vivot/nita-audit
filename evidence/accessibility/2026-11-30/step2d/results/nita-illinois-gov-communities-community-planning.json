@@ -1,0 +1,2061 @@
+{
+ "url": "https://nita.illinois.gov/communities/community-planning",
+ "date": "2026-11-30T15:24:32.258Z",
+ "chrome": "158.0.8127.88",
+ "stops": [
+  {
+   "id": "46647732",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Careers",
+   "href": "/careers",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1097,
+    "y": 11,
+    "w": 53,
+    "h": 17
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 1,
+   "noVisibleChange": false
+  },
+  {
+   "id": "66147211",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Contact",
+   "href": "/contact",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1177,
+    "y": 11,
+    "w": 55,
+    "h": 17
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 2,
+   "noVisibleChange": false
+  },
+  {
+   "id": "63794840",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "NITA",
+   "href": "/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 24,
+    "y": 64,
+    "w": 134,
+    "h": 64
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 3,
+   "noVisibleChange": false
+  },
+  {
+   "id": "41837538",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "Region",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 198,
+    "y": 84,
+    "w": 77,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 4,
+   "noVisibleChange": false
+  },
+  {
+   "id": "37838106",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "Communities",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 292,
+    "y": 84,
+    "w": 126,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 5,
+   "noVisibleChange": false
+  },
+  {
+   "id": "89792781",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "Riders",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 434,
+    "y": 84,
+    "w": 72,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 6,
+   "noVisibleChange": false
+  },
+  {
+   "id": "22446568",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "Public Safety",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 522,
+    "y": 84,
+    "w": 125,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 7,
+   "noVisibleChange": false
+  },
+  {
+   "id": "36304544",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "Funding",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 664,
+    "y": 84,
+    "w": 86,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 8,
+   "noVisibleChange": false
+  },
+  {
+   "id": "69066730",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "News",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 766,
+    "y": 84,
+    "w": 66,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 9,
+   "noVisibleChange": false
+  },
+  {
+   "id": "03168130",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "About NITA",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 848,
+    "y": 84,
+    "w": 111,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 10,
+   "noVisibleChange": false
+  },
+  {
+   "id": "03247038",
+   "tag": "input",
+   "type": "search",
+   "role": "",
+   "name": "",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 999,
+    "y": 75,
+    "w": 211,
+    "h": 42
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(109, 207, 246) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(107, 114, 128) 1px rgb(107, 114, 128) 1px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 11,
+   "noVisibleChange": false
+  },
+  {
+   "id": "94511920",
+   "tag": "button",
+   "type": "submit",
+   "role": "",
+   "name": "Submit",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1214,
+    "y": 75,
+    "w": 42,
+    "h": 42
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "none",
+    "border": "rgba(0, 0, 0, 0) 1px rgba(0, 0, 0, 0) 1px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgba(0, 0, 0, 0) 1px rgba(0, 0, 0, 0) 1px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 12,
+   "noVisibleChange": false
+  },
+  {
+   "id": "56525802",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Communities",
+   "href": "https://nita.illinois.gov/communities",
+   "region": "header",
+   "tabindex": null,
+   "rect": {
+    "x": 24,
+    "y": 172,
+    "w": 125,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(10, 127, 174)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(10, 127, 174)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(10, 127, 174)",
+    "deco": "none"
+   },
+   "n": 13,
+   "noVisibleChange": false
+  },
+  {
+   "id": "18771972",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "2025 Local Planning Annual Report",
+   "href": "https://storymaps.arcgis.com/stories/e46ca3fb239a4748b49f0aded25bb318",
+   "region": "header",
+   "tabindex": null,
+   "rect": {
+    "x": 56,
+    "y": 483,
+    "w": 310,
+    "h": 22
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(10, 127, 174)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(10, 127, 174)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(10, 127, 174)",
+    "deco": "none"
+   },
+   "n": 14,
+   "noVisibleChange": false
+  },
+  {
+   "id": "54092913",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA announces ten new Community Planning projects that will ",
+   "href": "https://nita.illinois.gov/blog/2026/07/27/rta-announces-ten-new-community-planning-projects-that-will-advance-under-nita",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 684,
+    "y": 370,
+    "w": 522,
+    "h": 60
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 15,
+   "noVisibleChange": false
+  },
+  {
+   "id": "00937549",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA announces largest Access to Transit program, bringing $1",
+   "href": "https://nita.illinois.gov/blog/2026/06/24/rta-announces-largest-access-to-transit-program-bringing-11-million-of-bicycle-and-pedestrian-improvements-to-stations-throughout-region",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 684,
+    "y": 594,
+    "w": 502,
+    "h": 124
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 16,
+   "noVisibleChange": false
+  },
+  {
+   "id": "04896873",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Recently completed Community Planning projects to improve mo",
+   "href": "https://nita.illinois.gov/blog/2026/06/11/recently-completed-community-planning-projects-to-improve-mobility-in-bronzeville-sauk-village",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 684,
+    "y": 354,
+    "w": 551,
+    "h": 92
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 17,
+   "noVisibleChange": false
+  },
+  {
+   "id": "63677794",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "312-913-3200",
+   "href": "tel:3129133200",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 24,
+    "y": 391,
+    "w": 101,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 18,
+   "noVisibleChange": false
+  },
+  {
+   "id": "13272789",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "312-913-3110",
+   "href": "tel:3129133110",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 107,
+    "y": 463,
+    "w": 93,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 19,
+   "noVisibleChange": false
+  },
+  {
+   "id": "93010416",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "NITA Travel Information 312-836-7000",
+   "href": "tel:3128367000",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 64,
+    "y": 509,
+    "w": 174,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 20,
+   "noVisibleChange": false
+  },
+  {
+   "id": "53885790",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "NITA Transit Benefit Fare Program 1-888-782-1008",
+   "href": "tel:18887821008",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 64,
+    "y": 573,
+    "w": 250,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 21,
+   "noVisibleChange": false
+  },
+  {
+   "id": "90497601",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "NITA Mobility Services Helpline 312-663-HELP (4357)",
+   "href": "tel:3126634357",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 64,
+    "y": 637,
+    "w": 233,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 22,
+   "noVisibleChange": false
+  },
+  {
+   "id": "57001129",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Ride Free and Reduced Fare Programs 312-913-3110",
+   "href": "tel:3129133310",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 64,
+    "y": 701,
+    "w": 285,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 23,
+   "noVisibleChange": false
+  },
+  {
+   "id": "48682743",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Region",
+   "href": "https://nita.illinois.gov/region",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 295,
+    "w": 52,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 24,
+   "noVisibleChange": false
+  },
+  {
+   "id": "62023551",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Communities",
+   "href": "https://nita.illinois.gov/communities",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 335,
+    "w": 100,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 25,
+   "noVisibleChange": false
+  },
+  {
+   "id": "60838104",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Riders",
+   "href": "https://nita.illinois.gov/riders",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 375,
+    "w": 47,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 26,
+   "noVisibleChange": false
+  },
+  {
+   "id": "61019770",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Public Safety",
+   "href": "https://nita.illinois.gov/safety",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 415,
+    "w": 97,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 27,
+   "noVisibleChange": false
+  },
+  {
+   "id": "11278257",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Funding",
+   "href": "https://nita.illinois.gov/transit-funding",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 455,
+    "w": 61,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 28,
+   "noVisibleChange": false
+  },
+  {
+   "id": "86833707",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "News",
+   "href": "https://nita.illinois.gov/news",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 495,
+    "w": 41,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 29,
+   "noVisibleChange": false
+  },
+  {
+   "id": "70349426",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "About NITA",
+   "href": "https://nita.illinois.gov/about-nita",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 535,
+    "w": 85,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 30,
+   "noVisibleChange": false
+  },
+  {
+   "id": "11904161",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Careers",
+   "href": "/careers",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 647,
+    "w": 58,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 31,
+   "noVisibleChange": false
+  },
+  {
+   "id": "02163379",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Contact",
+   "href": "/contact",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 687,
+    "w": 60,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 32,
+   "noVisibleChange": false
+  },
+  {
+   "id": "34390505",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Whistleblower Policy",
+   "href": "/whistleblower-policy",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 727,
+    "w": 155,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 33,
+   "noVisibleChange": false
+  },
+  {
+   "id": "59686586",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Privacy Policy",
+   "href": "/privacy-policy",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 445,
+    "y": 767,
+    "w": 103,
+    "h": 19
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 34,
+   "noVisibleChange": false
+  },
+  {
+   "id": "99456102",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "First Name",
+   "href": null,
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 317,
+    "w": 389,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(109, 207, 246) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(255, 255, 255) 1px rgb(255, 255, 255) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 35,
+   "noVisibleChange": false
+  },
+  {
+   "id": "61424218",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "Last Name",
+   "href": null,
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 403,
+    "w": 389,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(109, 207, 246) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(255, 255, 255) 1px rgb(255, 255, 255) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 36,
+   "noVisibleChange": false
+  },
+  {
+   "id": "05104769",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "Email",
+   "href": null,
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 489,
+    "w": 183,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(109, 207, 246) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(255, 255, 255) 1px rgb(255, 255, 255) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 37,
+   "noVisibleChange": false
+  },
+  {
+   "id": "85894939",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "Home Phone",
+   "href": null,
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 1073,
+    "y": 489,
+    "w": 183,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(109, 207, 246) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(255, 255, 255) 1px rgb(255, 255, 255) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 38,
+   "noVisibleChange": false
+  },
+  {
+   "id": "71710470",
+   "tag": "textarea",
+   "type": "textarea",
+   "role": "",
+   "name": "Message",
+   "href": null,
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 599,
+    "w": 389,
+    "h": 86
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(109, 207, 246) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(255, 255, 255) 1px rgb(255, 255, 255) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 39,
+   "noVisibleChange": false
+  },
+  {
+   "id": "59193808",
+   "tag": "input",
+   "type": "checkbox",
+   "role": "",
+   "name": "checkbox",
+   "href": null,
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 719,
+    "w": 16,
+    "h": 16
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgba(0, 0, 0, 0)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px, rgb(37, 99, 235) 0px 0px 0px 4px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(209, 213, 219) 1px rgb(209, 213, 219) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 99, 235)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(37, 99, 235)",
+    "shadow": "none",
+    "border": "rgb(209, 213, 219) 1px rgb(209, 213, 219) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(37, 99, 235)",
+    "deco": "none"
+   },
+   "n": 40,
+   "noVisibleChange": false
+  },
+  {
+   "id": "27057448",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Privacy Policy",
+   "href": "https://policies.google.com/privacy",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 1144,
+    "y": 764,
+    "w": 72,
+    "h": 13
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 41,
+   "noVisibleChange": false
+  },
+  {
+   "id": "01107193",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Terms of Service",
+   "href": "https://policies.google.com/terms",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 781,
+    "w": 87,
+    "h": 13
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 42,
+   "noVisibleChange": false
+  },
+  {
+   "id": "48219802",
+   "tag": "button",
+   "type": "submit",
+   "role": "",
+   "name": "Submit",
+   "href": null,
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 430,
+    "w": 159,
+    "h": 54
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgba(0, 0, 0, 0) 1px rgba(0, 0, 0, 0) 1px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgba(0, 0, 0, 0) 1px rgba(0, 0, 0, 0) 1px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 43,
+   "noVisibleChange": false
+  },
+  {
+   "id": "32778472",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Facebook",
+   "href": "https://www.facebook.com/NITAchicago/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 867,
+    "y": 532,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 44,
+   "noVisibleChange": false
+  },
+  {
+   "id": "09697979",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Instagram",
+   "href": "https://www.instagram.com/nita_chicago/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 923,
+    "y": 532,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 45,
+   "noVisibleChange": false
+  },
+  {
+   "id": "43251057",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Twitter",
+   "href": "https://x.com/NITA_Chicago",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 979,
+    "y": 532,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 46,
+   "noVisibleChange": false
+  },
+  {
+   "id": "75733590",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on YouTube",
+   "href": "https://www.youtube.com/@NITAChicagoland",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 1035,
+    "y": 532,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 47,
+   "noVisibleChange": false
+  },
+  {
+   "id": "13451613",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Threads",
+   "href": "https://www.threads.com/@nita_chicago",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 1091,
+    "y": 532,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 48,
+   "noVisibleChange": false
+  },
+  {
+   "id": "57347279",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on TikTok",
+   "href": "https://www.tiktok.com/@nita_chicago",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 1147,
+    "y": 532,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 49,
+   "noVisibleChange": false
+  },
+  {
+   "id": "22854485",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 328,
+    "y": 620,
+    "w": 140,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 50,
+   "noVisibleChange": false
+  },
+  {
+   "id": "23113487",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://www.transitchicago.com/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 506,
+    "y": 620,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 51,
+   "noVisibleChange": false
+  },
+  {
+   "id": "30171475",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://metra.com/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 662,
+    "y": 620,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 52,
+   "noVisibleChange": false
+  },
+  {
+   "id": "69744365",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://www.pacebus.com/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 818,
+    "y": 620,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 53,
+   "noVisibleChange": false
+  },
+  {
+   "id": "17670865",
+   "tag": "div",
+   "type": "",
+   "role": "combobox",
+   "name": "Language Switcher: English",
+   "href": null,
+   "region": "content",
+   "tabindex": "0",
+   "rect": {
+    "x": 1164,
+    "y": 762,
+    "w": 96,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 54,
+   "noVisibleChange": false
+  }
+ ],
+ "end": "focus left the page or returned to the document after 54 stops",
+ "pointerOnly": []
+}

@@ -1,0 +1,97 @@
+Tabs and carousel keyboard check, 2026-11-30T15:19:27.264Z, Chrome 158.0.8127.88, 1280x800
+
+## /riders
+Tab headers: [{"label":"Plan your trip","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":3},{"label":"Pay for your ride","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":3},{"label":"Free and discounted fare programs","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":2,"groupSize":3}]
+Hidden content blocks (display:none) outside navigation: 4
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 2 links | Pay for your ride Riders can pay using cash, the Ventra Card, or via the Ventra mobile app
+   - div.bg-nitalightblue-500 hidden panel#panel3 | 1 links | Free and discounted fare programs Riders with disabilities, low incomes, older adults, and
+After focusing the element before the tabs and pressing Tab, focus is on: a Trip planner, maps, and schedules
+Mouse click on the second tab reveals hidden blocks: now hidden = 5
+
+## /riders/how-to-ride
+Tab headers: [{"label":"CTA Buses","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":4},{"label":"CTA Trains","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":4},{"label":"Metra Trains","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":2,"groupSize":4},{"label":"Pace Buses","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":3,"groupSize":4}]
+Hidden content blocks (display:none) outside navigation: 5
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 3 links | CTA Trains Today's 'L' system has eight rapid transit routes and consists of 145 stations.
+   - div.bg-nitalightblue-500 hidden panel#panel3 | 3 links | Metra Trains Metra stations are located in all six counties and Chicago. You can buy Metra
+   - div.bg-nitalightblue-500 hidden panel#panel4 | 3 links | Pace Buses The destination sign above the bus windshield shows the route number, route nam
+After focusing the element before the tabs and pressing Tab, focus is on: a Pay your exact fare
+Mouse click on the second tab reveals hidden blocks: now hidden = 6
+
+## /riders/free-and-reduced-fare-programs
+Tab headers: [{"label":"How to apply for a Ride Free Permit","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":3},{"label":"How to renew Ride Free Permits","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":3},{"label":"How to replace your Ride Free Permit","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":2,"groupSize":3}]
+Hidden content blocks (display:none) outside navigation: 4
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 1 links | How to renew Ride Free Permits Approximately two months before your permit’s expiration da
+   - div.bg-nitalightblue-500 hidden panel#panel3 | 2 links | How to replace your Ride Free Permit If your reduced fare permit is lost, stolen or damage
+After focusing the element before the tabs and pressing Tab, focus is on: a Illinois Department of Aging's
+Mouse click on the second tab reveals hidden blocks: now hidden = 5
+
+## /riders/accessible-transit
+Tab headers: [{"label":"CTA and Pace Buses","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":3},{"label":"CTA Trains","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":3},{"label":"Metra","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":2,"groupSize":3}]
+Hidden content blocks (display:none) outside navigation: 4
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 3 links | CTA Trains More than 70 percent of CTA 'L' stations are accessible, and more stations are 
+   - div.bg-nitalightblue-500 hidden panel#panel3 | 2 links | Metra More than 75 percent of Metra stations are accessible, and work to increase the numb
+After focusing the element before the tabs and pressing Tab, focus is on: a Pace’s Taxi Access Program (TAP)
+Mouse click on the second tab reveals hidden blocks: now hidden = 5
+
+## /riders/access
+Tab headers: [{"label":"Who is eligible?","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":2},{"label":"How do I get Access?","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":2}]
+Hidden content blocks (display:none) outside navigation: 3
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 3 links | How do I get Access? The fastest way to get a permit is to apply online at GetAccess.org. 
+After focusing the element before the tabs and pressing Tab, focus is on: a SNAP eligibility
+Mouse click on the second tab reveals hidden blocks: now hidden = 4
+
+## /communities
+Tab headers: [{"label":"Community Planning","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":2},{"label":"Access to Transit","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":2}]
+Hidden content blocks (display:none) outside navigation: 3
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 1 links | Access to Transit The Access to Transit program was launched in 2012 to support small-scal
+After focusing the element before the tabs and pressing Tab, focus is on: a Careers
+Mouse click on the second tab reveals hidden blocks: now hidden = 4
+
+## /communities/access-to-transit-program
+Tab headers: [{"label":"Brookfield","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":4},{"label":"Chicago Ridge","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":4},{"label":"Richton Park","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":2,"groupSize":4},{"label":"Melrose Park","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":3,"groupSize":4}]
+Hidden content blocks (display:none) outside navigation: 5
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 0 links | Chicago Ridge Completed in 2021, the Village of Chicago Ridge installed an improved pedest
+   - div.bg-nitalightblue-500 hidden panel#panel3 | 0 links | Richton Park Completed in 2020, the Village of Richton Park installed pedestrian infrastru
+   - div.bg-nitalightblue-500 hidden panel#panel4 | 0 links | Melrose Park Completed in 2023, the Village of Melrose Park installed various pedestrian i
+After focusing the element before the tabs and pressing Tab, focus is on: a RTA announces largest Access to Transit program, b
+Mouse click on the second tab reveals hidden blocks: now hidden = 6
+
+## /contact
+Tab headers: [{"label":"Individuals Needing Reasonable Accommodation","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":5},{"label":"NITA Whistle Blower Hotline","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":5},{"label":"Office of Executive Inspector General","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":2,"groupSize":5},{"label":"Title VI Program and Complaint Form","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":3,"groupSize":5},{"label":"Data Feedback","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":4,"groupSize":5}]
+Hidden content blocks (display:none) outside navigation: 7
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.hidden#custom-content | 0 links | Thank you! We have received your submission. A NITA reprasentative will be reaching out to
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 1 links | NITA Whistle Blower Hotline To report any wrongdoing, fraud, corruption or waste within NI
+   - div.bg-nitalightblue-500 hidden panel#panel3 | 3 links | Office of Executive Inspector General Reports of fraud, waste and abuse within NITA, CTA, 
+   - div.bg-nitalightblue-500 hidden panel#panel4 | 4 links | Title VI Program and Complaint Form Title VI of the Civil Rights Act of 1964 provides that
+   - div.bg-nitalightblue-500 hidden panel#panel5 | 1 links | Data Feedback Input and ideas on the NITA Data Portal or additional data to capture servic
+After focusing the element before the tabs and pressing Tab, focus is on: a 312-913-3200
+Mouse click on the second tab reveals hidden blocks: now hidden = 8
+
+## /transit-funding/improving-the-system
+Tab headers: [{"label":"Where does capital funding come from?","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":0,"groupSize":2},{"label":"How is capital funding spent?","role":null,"tabindex":null,"ariaSelected":null,"attrs":"class data-target","idx":1,"groupSize":2}]
+Hidden content blocks (display:none) outside navigation: 3
+   - div.flex z-10 mr-2 my-2 lg:hidden | 1 links | Contact Open menu
+   - div.hidden absolute z-50 top-0 inset-x-0 transition tr#mobilenav | 45 links | NITA Close menu Search Region Back Region — Overview How the system is working NITA Data P
+   - div.bg-nitalightblue-500 hidden panel#panel2 | 3 links | How is capital funding spent? In conjunction with the regional strategic plan, Transit is 
+After focusing the element before the tabs and pressing Tab, focus is on: a Adopted 2026 Operating Budget, Two-Year Financial 
+Mouse click on the second tab reveals hidden blocks: now hidden = 4
+
+## Homepage carousel
+Slides: [{"slide":1,"display":"block","visibility":"visible","opacity":"1","height":600,"heading":"NITA Ride Safe App Launches","links":["https://nita.illinois.gov/safety/app"]},{"slide":2,"display":"list-item","visibility":"hidden","opacity":"0","height":600,"heading":"Weigh in on NITA's draft regional budget","links":["https://nita.illinois.gov/transit-funding/2027-regional-transit-budget"]},{"slide":3,"display":"list-item","visibility":"hidden","opacity":"0","height":600,"heading":"Municipalities can apply for assistance in adhering to POPA","links":["https://nita.illinois.gov/communities/people-over-parking-act"]},{"slide":4,"display":"list-item","visibility":"hidden","opacity":"0","height":600,"heading":"Ride into the holidays with CTA, Metra, and Pace","links":["https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-invites-the-region-to-ride-into-the-holidays-with-cta-metra-and-pace"]}]
+Dots: [{"tabindex":null,"role":null,"label":null,"cls":"cursor-pointer h-3 w-30 bg-nitadarkblue-500 active"},{"tabindex":null,"role":null,"label":null,"cls":"cursor-pointer h-3 w-30 bg-nitadarkblue-500"},{"tabindex":null,"role":null,"label":null,"cls":"cursor-pointer h-3 w-30 bg-nitadarkblue-500"},{"tabindex":null,"role":null,"label":null,"cls":"cursor-pointer h-3 w-30 bg-nitadarkblue-500"}]
