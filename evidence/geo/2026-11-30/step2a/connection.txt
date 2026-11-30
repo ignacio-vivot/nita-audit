@@ -1,0 +1,9 @@
+Connection for GEO Step 2 part A (2026-11-30)
+
+curl requests: ipinfo.io/json requested with curl from the same connection during the test:
+Chicago, Illinois, US; AS11878 tzulo, inc.
+
+Built-in browser (data hub home page and robots.txt, Bing crawler documentation):
+same connection, not signed in.
+
+curl 8.7.1 (SecureTransport, LibreSSL 3.3.6); poppler pdfinfo and pdftotext 24.11.0; Python 3 standard library.

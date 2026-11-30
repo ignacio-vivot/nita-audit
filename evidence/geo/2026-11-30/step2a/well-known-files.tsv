@@ -1,0 +1,27 @@
+url	http_code	content_type	bytes	final_url
+https://nita.illinois.gov/llms.txt	404	text/html; charset=UTF-8	114161	https://nita.illinois.gov/llms.txt
+https://nita.illinois.gov/llms-full.txt	404	text/html; charset=UTF-8	114166	https://nita.illinois.gov/llms-full.txt
+https://nita.illinois.gov/.well-known/ai.txt	404	text/html; charset=UTF-8	114171	https://nita.illinois.gov/.well-known/ai.txt
+https://nita.illinois.gov/ai.txt	404	text/html; charset=UTF-8	114159	https://nita.illinois.gov/ai.txt
+https://nita.illinois.gov/feed	404	text/html; charset=UTF-8	114157	https://nita.illinois.gov/feed
+https://nita.illinois.gov/rss	404	text/html; charset=UTF-8	114156	https://nita.illinois.gov/rss
+https://nita.illinois.gov/feed.xml	404	text/html; charset=UTF-8	114161	https://nita.illinois.gov/feed.xml
+https://nita.illinois.gov/rss.xml	404	text/html; charset=UTF-8	114160	https://nita.illinois.gov/rss.xml
+https://nita.illinois.gov/blog/feed	404	text/html; charset=UTF-8	114162	https://nita.illinois.gov/blog/feed
+https://nita.illinois.gov/blog.rss	404	text/html; charset=UTF-8	114161	https://nita.illinois.gov/blog.rss
+https://nita.illinois.gov/blog/rss	200	application/rss+xml; charset=UTF-8	23722	https://nita.illinois.gov/blog/rss
+https://nita.illinois.gov/sitemap.xml	200	text/xml; charset=utf-8	879	https://nita.illinois.gov/sitemaps-1-sitemap.xml
+https://nita.illinois.gov/sitemap_index.xml	404	text/html; charset=UTF-8	114170	https://nita.illinois.gov/sitemap_index.xml
+https://www.mytransitbenefit.com/llms.txt	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/llms.txt
+https://www.mytransitbenefit.com/llms-full.txt	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/llms-full.txt
+https://www.mytransitbenefit.com/.well-known/ai.txt	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/.well-known/ai.txt
+https://www.mytransitbenefit.com/ai.txt	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/ai.txt
+https://www.mytransitbenefit.com/feed	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/feed
+https://www.mytransitbenefit.com/rss	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/rss
+https://www.mytransitbenefit.com/feed.xml	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/feed.xml
+https://www.mytransitbenefit.com/rss.xml	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/rss.xml
+https://www.mytransitbenefit.com/blog/feed	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/blog/feed
+https://www.mytransitbenefit.com/blog.rss	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/blog.rss
+https://www.mytransitbenefit.com/blog/rss	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/blog/rss
+https://www.mytransitbenefit.com/sitemap.xml	200	text/xml; charset=utf-8	317	https://www.mytransitbenefit.com/sitemaps-2-sitemap.xml
+https://www.mytransitbenefit.com/sitemap_index.xml	404	text/html; charset=UTF-8	33133	https://www.mytransitbenefit.com/sitemap_index.xml
