@@ -18,7 +18,7 @@
 - part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
 - part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
-Step 3 part A (operation of interactive components) was completed on 2026-11-30 ([evidence](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
+Step 3 parts A (operation of interactive components) and B (forms and errors) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). Forms were tested with empty and invalid values only, with every submission blocked in the browser.
 
 Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
 
@@ -33,6 +33,7 @@ The four High-priority issues are:
 Medium-priority issues:
 - the homepage carousel cannot be operated from the keyboard;
 - an open main-menu panel stays over the page and hides the focused element, the mobile menu's Back control cannot be reached by keyboard, and the video lightbox is not a keyboard-accessible dialog;
+- the contact and budget comment forms do not identify required fields or check entries before sending;
 - low contrast of the link color and of the Ride Safe App hero;
 - invisible text in the newsletter fields, and a contact-form checkbox announced only as “checkbox”;
 - tables without header cells, and 146 level-2 headings on Meeting Materials;
@@ -40,9 +41,9 @@ Medium-priority issues:
 - drop-down menus that open pages as soon as an option is chosen;
 - rider application PDFs with flat or missing tags and no fields that can be filled in on screen.
 
-Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, the FOIA request form, and the language switcher's ARIA.
+Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, the FOIA request form, the language switcher's ARIA, and the trip planner's unannounced error message.
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. Form-error, content, and screen reader checks follow in Step 3 parts B to D, so this list is not yet complete.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. Content and screen reader checks follow in Step 3 parts C and D, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -61,6 +62,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | An open main-menu panel stays open over the page and hides the focused element | Medium | Low |
 | [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium |
 | [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | Medium | Medium |
+| [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | The contact and budget comment forms do not identify required fields or check entries before sending | Medium | Low |
 | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
 | [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
 | [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
@@ -84,6 +86,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | The checked documents show a file name instead of a title | Low | Low |
 | [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low |
 | [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low |
+| [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields) | The trip planner's error message is not announced or linked to the fields | Low | Low |
 
 ## Findings
 
@@ -264,6 +267,25 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - If the library cannot be configured this way, replace it with an accessible modal or embed the video in the page.
 - **Implementation complexity:** Medium. The lightbox is a third-party library; the effort depends on whether it can be configured or must be replaced.
 - **Related standard:** WCAG 2.1 success criteria 2.4.3 Focus Order (Level A), 2.1.1 Keyboard (Level A), 4.1.2 Name, Role, Value (Level A), 2.4.4 Link Purpose (In Context) (Level A), and 2.4.7 Focus Visible (Level AA).
+
+### The contact and budget comment forms do not identify required fields or check entries before sending
+
+- **Finding ID:** A11Y-NITA-033
+- **Page or component:** The Freeform forms: the footer contact form (on every page with the footer form), the [Contact](https://nita.illinois.gov/contact) page form, and the public comment form on [2027 regional transit budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget).
+- **Priority:** Medium
+- **Evidence:** Tested on 2026-11-30 with empty and clearly invalid values ([`forms-inventory.txt`](../../../evidence/accessibility/2026-11-30/step3b/forms-inventory.txt), [`form-errors.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-errors.txt), [`form-details.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-details.txt)). Every POST request was blocked in the browser, so nothing reached NITA.
+  - **Required fields:** no field has `required` or `aria-required`, and no form explains which fields are required. On the budget form, only Email is marked: its label has the class `required`, which adds an asterisk with CSS (8.64:1). The footer and Contact forms mark nothing.
+  - **Email format:** the footer and Contact email fields are `type="text"`, so “not-an-email” is accepted. On the budget form the field is `type="email"`, and the browser shows its own message and moves focus to the field.
+  - **No check before sending:** submitted empty, all three forms tried to send the data to the server at once. With an invalid email, the footer and Contact forms also tried to send. The blocked requests contained the empty fields.
+  - **Server response not observed:** how the website reports server-side errors (Freeform's banner, “Sorry, there was an error submitting the form. Please try again.”) was not observed, because that requires sending the form. The audit's access boundary rules this out.
+- **Impact:** Users cannot tell before sending which fields they must complete, and screen reader users get no required state for any field. A user who leaves out required information, or mistypes an email address on the footer or Contact form, learns about it only from the server's response. Whether that response names the field and is announced could not be checked. The budget form is how residents comment on the 2027 budget during the public comment period.
+- **Recommendation:**
+  - Mark required fields in the label text (for example “Email (required)”) and with the `required` attribute, and state at the top of each form which fields are required.
+  - Use `type="email"` and `type="tel"` on the footer and Contact forms.
+  - Validate before sending. Show each error as text next to its field, linked with `aria-describedby` and marked with `aria-invalid="true"`, and move focus to the first field with an error, or to an error summary.
+  - On a test environment, check that Freeform's server-side error and success banners are announced (`role="alert"` or a live region) and name the fields in error.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 3.3.2 Labels or Instructions (Level A), 1.3.1 Info and Relationships (Level A), and 3.3.1 Error Identification (Level A; server-side behavior not verifiable in public scope).
 
 ### Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections
 
@@ -579,6 +601,21 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low. This depends on the third party: the switcher is Weglot's code.
 - **Related standard:** WCAG 2.1 success criteria 4.1.2 Name, Role, Value (Level A) and 2.4.3 Focus Order (Level A).
 
+### The trip planner's error message is not announced or linked to the fields
+
+- **Finding ID:** A11Y-NITA-034
+- **Page or component:** Trip planner on [How to ride](https://nita.illinois.gov/riders/how-to-ride).
+- **Priority:** Low
+- **Evidence:** Tested on 2026-11-30. Submitting the form empty, or with only the starting location, keeps the user on the page and shows “*Please add a Starting Location and Destination” below the Submit button ([screenshot](../../../evidence/accessibility/2026-11-30/step3b/tripplanner-empty-block.png), [`form-details.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-details.txt), [`tripplanner-position.txt`](../../../evidence/accessibility/2026-11-30/step3b/tripplanner-position.txt)).
+  - The message is an `<h2 id="error">`, hidden until submission. It is not in a live region and is not referenced by the fields (`aria-describedby`). Neither field gets `aria-invalid`.
+  - Focus stays on Submit.
+  - The text is readable (14.26:1).
+  - The fields' visible labels are not connected to them (`A11Y-NITA-001`).
+- **Impact:** Sighted users see the message, but screen reader users hear nothing after pressing Submit. They have to read on to find the message, and the fields do not say which one is missing. Marking the message as a heading also adds an error to the page's heading outline.
+- **Recommendation:** Put the message in a live region (`role="alert"`) or move focus to it. Name the missing field (“Enter a destination”), and link the message to that field with `aria-describedby` and `aria-invalid="true"`. Use a paragraph instead of a heading. Fix the labels as recommended in `A11Y-NITA-001`.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 4.1.3 Status Messages (Level AA) and 3.3.1 Error Identification (Level A).
+
 ## Positive Observations
 
 - The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
@@ -590,6 +627,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - Apart from the capital program tables, the sample pages keep all their content at 200% zoom.
 - There are no keyboard traps: focus moves through and out of the Vimeo embeds and the trip planner's date and time fields. Hidden mega-menu and mobile-menu links are kept out of the tab order, and links and menu buttons show the browser's focus ring ([Step 2 part D](../../../evidence/accessibility/2026-11-30/step2d/README.md)).
 - The menu buttons on desktop and the mobile menu's open button expose their state with `aria-expanded`; desktop menus open only on click or Enter, not on hover. The accordions are native `<details>` elements that open with Enter and Space, the language switcher can be used with Tab and Enter, and the blog listing's pagination uses plain “Previous Page” and “Next Page” links ([Step 3 part A](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
+- Where a field is `type="email"` or `required` (the budget comment form's email field and the Mailchimp newsletter), the browser rejects an empty or invalid value with its own message and moves focus to the field. The trip planner shows a readable text message (14.26:1) when a location is missing, and the search results page (Google Programmable Search) shows a result count and a named search field ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)).
 - Every checked document is real text rather than a scanned image (except three cover and divider pages of the budget book), and all fonts are embedded. The NITA Act summary and timeline has 39 heading tags, list tags, a table, 33 bookmarks, and a declared language. The English rider brochures and applications are tagged and declare English ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
 ## Limitations

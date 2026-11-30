@@ -1,0 +1,90 @@
+Form error handling, 2026-11-30T19:34:22.979Z, Chrome 158.0.8127.88, 1280x800. All POST requests and off-site top-level navigations aborted, except reCAPTCHA.
+
+## footer-empty — https://nita.illinois.gov/ #footer-form values={}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect || POST nita.illinois.gov/ fields: formHash,action,CRAFT_CSRF_TOKEN,formSourceUrl,freeform-action,formReturnUrl,firstName,lastName,email,homePhone,message,g-recaptcha-response,freeform_payload,submit || POST analytics.google.com/g/collect || POST www.google.com/g/collect
+  native validation: checkValidity=true; invalid fields: none
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: body#__home__ name=; url after: https://nita.illinois.gov/
+
+## footer-invalid — https://nita.illinois.gov/ #footer-form values={"#formEmail":"not-an-email","#formHomePhone":"abc"}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect || POST analytics.google.com/g/collect || POST www.google.com/g/collect || POST nita.illinois.gov/ fields: formHash,action,CRAFT_CSRF_TOKEN,formSourceUrl,freeform-action,formReturnUrl,firstName,lastName,email,homePhone,message,g-recaptcha-response,freeform_payload,submit || POST analytics.google.com/g/collect || POST www.google.com/g/collect
+  native validation: checkValidity=true; invalid fields: none
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: body#__home__ name=; url after: https://nita.illinois.gov/
+
+## contact-empty — https://nita.illinois.gov/contact #long-form values={}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST www.google-analytics.com/j/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST nita.illinois.gov/contact fields: formHash,action,CRAFT_CSRF_TOKEN,formSourceUrl,freeform-action,formReturnUrl,firstName,lastName,email,homePhone,address,city,state,zipCode,message,g-recaptcha-response,freeform_payload,submit
+  native validation: checkValidity=true; invalid fields: none
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: body#contact name=; url after: https://nita.illinois.gov/contact
+
+## contact-invalid — https://nita.illinois.gov/contact #long-form values={"#formEmail":"not-an-email","#formHomePhone":"abc","#formZipCode":"abc"}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect || POST nita.illinois.gov/contact fields: formHash,action,CRAFT_CSRF_TOKEN,formSourceUrl,freeform-action,formReturnUrl,firstName,lastName,email,homePhone,address,city,state,zipCode,message,g-recaptcha-response,freeform_payload,submit || POST analytics.google.com/g/collect || POST www.google.com/g/collect
+  native validation: checkValidity=true; invalid fields: none
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: body#contact name=; url after: https://nita.illinois.gov/contact
+
+## budget-empty — https://nita.illinois.gov/transit-funding/2027-regional-transit-budget #custom-form values={}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect || POST nita.illinois.gov/transit-funding/2027-regional-transit-budget fields: formHash,tag,action,CRAFT_CSRF_TOKEN,formSourceUrl,freeform-action,firstName,lastName,email,city,message,g-recaptcha-response,freeform_payload,form_page_submit
+  native validation: checkValidity=true; invalid fields: none
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: body#2027-regional-transit-budget name=; url after: https://nita.illinois.gov/transit-funding/2027-regional-transit-budget
+
+## budget-invalid — https://nita.illinois.gov/transit-funding/2027-regional-transit-budget #custom-form values={"#form-input-email":"not-an-email"}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect || POST analytics.google.com/g/collect || POST www.google.com/g/collect
+  native validation: checkValidity=false; invalid fields: email ("Please include an '@' in the email address. 'not-an-email' is missing an '@'.")
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: input#form-input-email name=email; url after: https://nita.illinois.gov/transit-funding/2027-regional-transit-budget
+
+## newsletter-empty — https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide #mc-embedded-subscribe-form values={}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect
+  native validation: checkValidity=false; invalid fields: EMAIL ("Please fill out this field.")
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: input#mce-EMAIL name=EMAIL; url after: https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide
+
+## newsletter-invalid — https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide #mc-embedded-subscribe-form values={"#mce-EMAIL":"not-an-email"}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect || POST analytics.google.com/g/collect || POST www.google.com/g/collect
+  native validation: checkValidity=false; invalid fields: EMAIL ("Please include an '@' in the email address. 'not-an-email' is missing an '@'.")
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: input#mce-EMAIL name=EMAIL; url after: https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide
+
+## tripplanner-empty — https://nita.illinois.gov/riders/how-to-ride #tripPlanner values={}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST analytics.google.com/g/collect || POST stats.g.doubleclick.net/g/collect || POST www.google.com/g/collect || POST www.google-analytics.com/j/collect
+  native validation: checkValidity=true; invalid fields: none
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: "*Please add a Starting Location and Destination"
+  focus after: button name=btnsubmit; url after: https://nita.illinois.gov/riders/how-to-ride
+
+## mtb-contact-empty — https://www.mytransitbenefit.com/employers #custom-form values={}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST www.google-analytics.com/g/collect || POST www.google.com/g/collect || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST cognito-identity.us-east-1.amazonaws.com/ || POST www.mytransitbenefit.com/employers fields: formHash,action,CRAFT_CSRF_TOKEN,formSourceUrl,freeform-action,firstName,lastName,email,homePhone,howDidYouHearFromUs,companyName,message,g-recaptcha-response,freeform_payload,form_page_submit || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST www.google-analytics.com/g/collect || POST www.google.com/g/collect
+  native validation: checkValidity=true; invalid fields: none
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: body#employers name=; url after: https://www.mytransitbenefit.com/employers
+
+## mtb-contact-invalid — https://www.mytransitbenefit.com/employers #custom-form values={"#form-input-email":"not-an-email","#form-input-homePhone":"abc"}
+  requests attempted (aborted): POST www.google.com/ccm/collect || POST ad.doubleclick.net/ccm/s/collect || POST www.google-analytics.com/g/collect || POST www.google.com/g/collect || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST cognito-identity.us-east-1.amazonaws.com/ || POST www.google-analytics.com/g/collect || POST www.google.com/g/collect || POST rtagis.maps.arcgis.com/sharing/rest/oauth2/platformSelf fields: f,expiration || POST www.google-analytics.com/g/collect || POST www.google.com/g/collect
+  native validation: checkValidity=false; invalid fields: email ("Please include an '@' in the email address. 'not-an-email' is missing an '@'.")
+  aria-invalid: none
+  visible error elements: none
+  new text after submit: none
+  focus after: input#form-input-email name=email; url after: https://www.mytransitbenefit.com/employers
+

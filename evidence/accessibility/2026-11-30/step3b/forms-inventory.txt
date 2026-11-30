@@ -1,0 +1,123 @@
+Form inventory, 2026-11-30T19:31:04.991Z, Chrome 158.0.8127.88, 1280x800
+
+## NITA homepage (footer form, search) — https://nita.illinois.gov/
+Form 1 (content): id= class=hidden lg:block action=/search method=get novalidate=false data-attrs=
+  field: input[search] name=q id=search-bar label="Search" aria-label=null placeholder="Search" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+Form 2 (footer): id=footer-form class= action=null method=post novalidate=false data-attrs=data-gtm-event,data-freeform,data-id,data-handle,data-ajax,data-disable-submit,data-show-processing-spinner,data-auto-scroll,data-show-processing-text,data-processing-text,data-success-message,data-error-message,data-csrf-name
+  field: input[text] name=firstName id=formFirstName label="First Name / " aria-label="First Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=lastName id=formLastName label="Last Name / " aria-label="Last Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=email id=formEmail label="Email / " aria-label="Email" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=homePhone id=formHomePhone label="Home Phone / " aria-label="Home Phone" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: textarea[textarea] name=message id=formMessage label="Message / " aria-label="Message" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=dqNBon131 id=formCheckbox label="" aria-label="checkbox" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+
+## NITA Contact — https://nita.illinois.gov/contact
+Form 1 (content): id= class=hidden lg:block action=/search method=get novalidate=false data-attrs=
+  field: input[search] name=q id=search-bar label="Search" aria-label=null placeholder="Search" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+Form 2 (content): id=long-form class= action=null method=post novalidate=false data-attrs=data-gtm-event,data-freeform,data-id,data-handle,data-ajax,data-disable-submit,data-show-processing-spinner,data-auto-scroll,data-show-processing-text,data-processing-text,data-success-message,data-error-message,data-csrf-name
+  field: input[text] name=firstName id=formFirstName label="First Name / " aria-label="First Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=lastName id=formLastName label="Last Name / " aria-label="Last Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=email id=formEmail label="Email / " aria-label="Email" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=homePhone id=formHomePhone label="Home Phone / " aria-label="Home Phone" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=address id=formAddress label="Address / " aria-label="Address" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=city id=formCity label="City / " aria-label="city" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: select[select-one] name=state id=formState label="State Select a State Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware District of Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New Hampshire New Jersey New Mexico New York North Carolina North Dakota Ohio Oklahoma Oregon Pennsylvania Rhode Island South Carolina South Dakota Tennessee Texas Utah Vermont Virginia Washington West Virginia Wisconsin Wyoming / Select a State Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware District of Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New Hampshire New Jersey New Mexico New York North Carolina North Dakota Ohio Oklahoma Oregon Pennsylvania Rhode Island South Carolina South Dakota Tennessee Texas Utah Vermont Virginia Washington West Virginia Wisconsin Wyoming" aria-label="State Select" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=zipCode id=formZipCode label="Zip Code / " aria-label="Zip Code" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: textarea[textarea] name=message id=formMessage label="Message / " aria-label="Message" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=WGKPmwrrW id=formCheckbox label="" aria-label="Checkbox" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+
+## NITA 2027 budget (comment form) — https://nita.illinois.gov/transit-funding/2027-regional-transit-budget
+Form 1 (content): id= class=hidden lg:block action=/search method=get novalidate=false data-attrs=
+  field: input[search] name=q id=search-bar label="Search" aria-label=null placeholder="Search" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+Form 2 (content): id=custom-form class= action=null method=post novalidate=false data-attrs=data-gtm-event,data-freeform,data-id,data-handle,data-ajax,data-disable-submit,data-show-processing-spinner,data-auto-scroll,data-show-processing-text,data-processing-text,data-success-message,data-error-message,data-success-banner-attributes,data-error-banner-attributes,data-csrf-name
+  field: input[text] name=firstName id=form-input-firstName label="First Name" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=lastName id=form-input-lastName label="Last Name" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[email] name=email id=form-input-email label="Email" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=city id=form-input-city label="City" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: textarea[textarea] name=message id=form-input-message label="Message" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label=null
+  instruction text: none
+  live regions: none
+Form 3 (footer): id=footer-form class= action=null method=post novalidate=false data-attrs=data-gtm-event,data-freeform,data-id,data-handle,data-ajax,data-disable-submit,data-show-processing-spinner,data-auto-scroll,data-show-processing-text,data-processing-text,data-success-message,data-error-message,data-csrf-name
+  field: input[text] name=firstName id=formFirstName label="First Name / " aria-label="First Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=lastName id=formLastName label="Last Name / " aria-label="Last Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=email id=formEmail label="Email / " aria-label="Email" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=homePhone id=formHomePhone label="Home Phone / " aria-label="Home Phone" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: textarea[textarea] name=message id=formMessage label="Message / " aria-label="Message" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=dqNBon131 id=formCheckbox label="" aria-label="checkbox" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+
+## NITA blog article (newsletter) — https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide
+Form 1 (content): id= class=hidden lg:block action=/search method=get novalidate=false data-attrs=
+  field: input[search] name=q id=search-bar label="Search" aria-label=null placeholder="Search" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+Form 2 (content): id=mc-embedded-subscribe-form class=validate action=https://rtachicago.us3.list-manage.com/subscribe/post?u=74f0b5efbfb69c449788d102b&id=a7dbfdbcf5&f_id=00ea4ae2f0 method=post novalidate=false data-attrs=
+  field: input[email] name=EMAIL id=mce-EMAIL label="Email Address *" aria-label=null placeholder=null required=true aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=FNAME id=mce-FNAME label="First Name" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=LNAME id=mce-LNAME label="Last Name" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=group[477366][1] id=mce-group[477366]-477366-0 label="NITA News e-newsletter (twice monthly)" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=group[477366][2] id=mce-group[477366]-477366-1 label="NITA Data Hub" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=group[477366][4] id=mce-group[477366]-477366-2 label="Latest On Track blog posts" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=group[477366][8] id=mce-group[477366]-477366-3 label="Media alerts" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=b_74f0b5efbfb69c449788d102b_a7dbfdbcf5 id= label="" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Subscribe" aria-label="Submit"
+  instruction text: none
+  live regions: none
+
+## NITA How to ride (trip planner) — https://nita.illinois.gov/riders/how-to-ride
+Form 1 (content): id= class=hidden lg:block action=/search method=get novalidate=false data-attrs=
+  field: input[search] name=q id=search-bar label="Search" aria-label=null placeholder="Search" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+Form 2 (content): id=tripPlanner class= action=https://www.google.com/maps method=get novalidate=false data-attrs=
+  field: input[text] name=saddr id=start label="" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=daddr id=end label="" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[date] name=dateIn id= label="" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[time] name=time id= label="" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label=null
+  instruction text: none
+  live regions: none
+Form 3 (footer): id=footer-form class= action=null method=post novalidate=false data-attrs=data-gtm-event,data-freeform,data-id,data-handle,data-ajax,data-disable-submit,data-show-processing-spinner,data-auto-scroll,data-show-processing-text,data-processing-text,data-success-message,data-error-message,data-csrf-name
+  field: input[text] name=firstName id=formFirstName label="First Name / " aria-label="First Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=lastName id=formLastName label="Last Name / " aria-label="Last Name" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=email id=formEmail label="Email / " aria-label="Email" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=homePhone id=formHomePhone label="Home Phone / " aria-label="Home Phone" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: textarea[textarea] name=message id=formMessage label="Message / " aria-label="Message" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[checkbox] name=dqNBon131 id=formCheckbox label="" aria-label="checkbox" placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label="Submit"
+  instruction text: none
+  live regions: none
+
+## MTB Employers (contact form, calculator) — https://www.mytransitbenefit.com/employers
+Form 1 (content): id=custom-form class= action=null method=post novalidate=false data-attrs=data-gtm-event,data-freeform,data-id,data-handle,data-ajax,data-disable-submit,data-show-processing-spinner,data-auto-scroll,data-show-processing-text,data-processing-text,data-success-message,data-error-message,data-success-banner-attributes,data-error-banner-attributes,data-csrf-name
+  field: input[text] name=firstName id=form-input-firstName label="First Name" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=lastName id=form-input-lastName label="Last Name" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[email] name=email id=form-input-email label="Email" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=homePhone id=form-input-homePhone label="Phone Number" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: select[select-one] name=howDidYouHearFromUs id=form-input-howDidYouHearFromUs label="How did you hear from us?" aria-label=null placeholder=null required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: input[text] name=companyName id=form-input-companyName label="Company Name" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  field: textarea[textarea] name=message id=form-input-message label="Message" aria-label=null placeholder="" required=false aria-required=null pattern=null maxlength=null autocomplete=null describedby=-
+  submit: button[submit] "Submit" aria-label=null
+  instruction text: none
+  live regions: none
+

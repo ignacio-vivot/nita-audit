@@ -11,7 +11,7 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 part A (interactive components) on the same day ([evidence](../../../evidence/accessibility/2026-11-30/step3a/README.md)). The four Medium-priority issues are the savings calculator, whose fields have no programmatic labels and whose results are not announced; the header menu, which wraps each link in a button that does nothing; and the employer set-up guide, an untagged PDF. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, the page landmarks and headings, the mobile menu's focus handling, and the Login drop-down's menu roles. The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Step 2 part D (keyboard) found no new issue: every focus stop has a visible indicator, there are no traps, and focus leaves the embedded map ([part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)). Form-error, content, and screen reader checks follow in Step 3 parts B to D, so this list is not yet complete.
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 parts A (interactive components) and B (forms and errors) on the same day ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). The Medium-priority issues are the savings calculator, whose fields have no programmatic labels and whose results are not announced; the header menu, which wraps each link in a button that does nothing; the employer set-up guide, an untagged PDF; and the contact form's required fields, marked only with a low-contrast asterisk that assistive technology does not receive. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, the page landmarks and headings, the mobile menu's focus handling, the Login drop-down's menu roles, and the calculator's handling of letters and negative amounts. The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Step 2 part D (keyboard) found no new issue: every focus stop has a visible indicator, there are no traps, and focus leaves the embedded map ([part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)). Content and screen reader checks follow in Step 3 parts C and D, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -25,6 +25,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Each header menu link is wrapped in a button that does nothing | Medium | Low |
 | [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | The transit benefit set-up guide is an untagged PDF | Medium | Low |
 | [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) | The savings calculator's results are not announced | Medium | Low |
+| [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology) | Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology | Medium | Low |
 | [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low |
 | [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low |
 | [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low |
@@ -32,6 +33,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low |
 | [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | The mobile menu does not close with Escape, and focus moves under the open menu | Low | Low |
 | [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | The Login menu on Employees and Employers is marked up as an application menu but works like a list of links | Low | Low |
+| [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings | Low | Low |
 
 ## Findings
 
@@ -86,6 +88,26 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Wrap the estimate in a polite live region (`role="status"`) so changes are announced once the values are complete. Use `inputmode="decimal"` (or `numeric` for the number of employees) to bring up a number keypad on phones.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 4.1.3 Status Messages (Level AA).
+
+### Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology
+
+- **Finding ID:** A11Y-MTB-012
+- **Page or component:** Contact form at the bottom of all four pages; tested on [Employers](https://www.mytransitbenefit.com/employers).
+- **Priority:** Medium
+- **Evidence:** Tested on 2026-11-30 with empty and clearly invalid values; every POST request was blocked in the browser ([`form-errors.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-errors.txt), [`form-details.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-details.txt), [`search-contrast.txt`](../../../evidence/accessibility/2026-11-30/step3b/search-contrast.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3b/mtb-contact-form-labels.png)).
+  - **Asterisks:** six of the seven fields (First Name, Last Name, Email, Phone Number, Company Name, Message) have a red asterisk added with CSS to labels with the class `required`.
+  - **Contrast:** the asterisk is `#dd0000` on the dark-blue form background, 2.96:1.
+  - **No explanation:** no text in the form says what the asterisk means.
+  - **Not exposed:** no input has `required` or `aria-required`. Chrome's accessibility tree gives the First Name field the name “First Name*” with `required=false`.
+  - **No check before sending:** submitted empty, the form tried to send at once. With “not-an-email” in the `type="email"` field, the browser showed its own message and moved focus to the field.
+  - **Server response not observed:** the server's error response was not observed, because sending the form is outside the audit's access boundary.
+- **Impact:** Users with low vision may not see the asterisks, and no user is told what they mean. Screen reader users hear “star” in the field names at best, and are not told that the fields are required. Errors for empty required fields are left to the server's response, which could not be checked.
+- **Recommendation:**
+  - Write “(required)” in the label text, or add a legend explaining the asterisk, and raise its contrast to at least 4.5:1.
+  - Add `required` to the required inputs and validate before sending, with errors next to the fields linked by `aria-describedby`.
+  - On a test environment, check that the error and success banners are announced.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 3.3.2 Labels or Instructions (Level A), 1.3.1 Info and Relationships (Level A), and 1.4.3 Contrast (Minimum) (Level AA).
 
 ### The current-page link in the header falls just below the contrast minimum
 
@@ -173,13 +195,30 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A); opening a new window without notice is covered by advisory technique G201.
 
+### The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings
+
+- **Finding ID:** A11Y-MTB-013
+- **Page or component:** Savings calculator on [Employees](https://www.mytransitbenefit.com/employees) (and the same fields on [Employers](https://www.mytransitbenefit.com/employers)).
+- **Priority:** Low
+- **Evidence:** Tested on 2026-11-30 ([`form-details.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-details.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3b/mtb-calculator-abc.png)). With a salary range chosen, the monthly expense field gave these results:
+  - “abc”: “Savings Estimate $NaN Monthly $NaN Yearly”.
+  - “-50”: “-$6.33 Monthly -$75.96 Yearly”.
+  - “1e3”: read as 1,000.
+  
+  In every case the field is a plain text input with no format hint and no message.
+- **Impact:** Users who make a typing error, including users with cognitive disabilities and screen reader users who cannot easily check what they typed, get a meaningless or negative estimate instead of being told what to enter.
+- **Recommendation:** Accept digits and a decimal point only (`inputmode="decimal"` with validation). When the value is not a positive amount, show a short message next to the field, such as “Enter a monthly amount in dollars, for example 120”, linked with `aria-describedby`, and do not show an estimate.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 3.3.1 Error Identification (Level A) and 3.3.3 Error Suggestion (Level AA) apply once a website detects an input error. The calculator detects none, so this is recorded as a usability barrier closely related to them, not as a failure.
+
 ## Positive Observations
 
-- The contact form labels every field with a connected `<label>`, including required-field markers in the label text ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
+- The contact form labels every field with a connected `<label>` (how required fields are marked is covered in `A11Y-MTB-012`) ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
 - The navigation and footer are identical on all four pages, and every page declares `lang="en"` ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
 - The four pages keep all their content at 320 px, at 200% zoom, and with increased text spacing, and form fields (including the calculator's black ring) have strong boundary contrast ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
 - The employer set-up guide declares its language and is real text throughout, so its content can be read even before it is tagged ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 - The mobile menu's open button is named and exposes `aria-expanded`, and the calculator updates its estimate as values are typed, without a separate submit step ([Step 3 part A](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
+- The contact form's email field is `type="email"`, so the browser rejects an invalid address with its own message and moves focus to the field ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)).
 
 ## Limitations
 
