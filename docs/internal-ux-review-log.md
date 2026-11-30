@@ -33,6 +33,7 @@ Tracks who found each UX finding and how, for the team's own reference. This fil
 | UX-NITA-027 | Claude, confirmed by Fernando | CTA tag archive has no visible indication of which tag is being viewed — found while closing the sample page from the SEO representative list; Fernando independently flagged the same page as suspicious/possibly not real, unprompted, while doing his own parallel review |
 | UX-NITA-028 | Fernando, confirmed by Claude | Blog article newsletter sidebar leaves a large empty color block on long articles — Fernando flagged it as "sounds odd, maybe unavoidable" during his parallel review; Claude measured it via the DOM and confirmed it as a real, scoped (desktop-only) defect |
 | UX-NITA-029 | Claude | Ride Safe App's "Text" buttons use `tel:` instead of `sms:` — found while doing the full heuristic walkthrough of the page that was owed after it was first closed via a targeted Figma-flagged check only |
+| UX-MTB-001 | Fernando, confirmed by Claude | Employers page map embed never loads at mobile width, leaving paragraph text visible inside the empty widget — flagged when Fernando asked Claude to re-review screenshots taken earlier in the session; Claude confirmed via network request log that the iframe's request never fires at 375px, reproduced across reloads |
 
 ## Page verification status
 
