@@ -1,0 +1,144 @@
+Tables inside accordions, 2026-11-30T14:08:55.529Z, Chrome 158.0.8127.88
+
+# https://nita.illinois.gov/riders/paying-for-your-ride
+## table 1 [CTA and Pace] th=5 thead=true caption=""
+   row 1: th: | th:Ventra: Full Fare | th:Ventra: Reduced Fare ** | th:Cash Fare | th:Cash Reduced**
+   col 1: td:CTA 'L' train fare | td:CTA Bus fare | td:Pace Bus fare
+   - table:
+     - rowgroup:
+       - 'row "Ventra: Full Fare Ventra: Reduced Fare ** Cash Fare Cash Reduced**"':
+         - columnheader
+         - 'columnheader "Ventra: Full Fare"'
+         - 'columnheader "Ventra: Reduced Fare **"'
+         - columnheader "Cash Fare"
+         - columnheader "Cash Reduced**"
+     - rowgroup:
+       - row "CTA 'L' train fare $2.50* $1.25* $2.50* $1.25*":
+         - cell "CTA 'L' train fare"
+         - cell "$2.50*"
+## table 2 [CTA and Pace] th=3 thead=true caption=""
+   row 1: th:Passes | th:Full | th:Reduced*
+   col 1: td:1-Day CTA/Pace Pass | td:3-Day CTA/Pace Pass | td:7-Day CTA/Pace Pass
+   - table:
+     - rowgroup:
+       - row "Passes Full Reduced*":
+         - columnheader "Passes"
+         - columnheader "Full"
+         - columnheader "Reduced*"
+     - rowgroup:
+       - row "1-Day CTA/Pace Pass $5 ---":
+         - cell "1-Day CTA/Pace Pass"
+         - cell "$5"
+         - cell "---"
+       - row "3-Day CTA/Pace Pass $15 ---":
+## table 3 [Metra] th=0 thead=false caption=""
+   row 1: td:Zone | td:1 – 2 | td:1 – 3 | td:1 – 4 | td:2 – 4
+   col 1: td:One-Way | td:Reduced One-Way*
+   - table:
+     - rowgroup:
+       - row "Zone 1 – 2 1 – 3 1 – 4 2 – 4":
+         - cell "Zone":
+           - strong: Zone
+         - cell "1 – 2":
+           - strong: 1 – 2
+         - cell "1 – 3":
+           - strong: 1 – 3
+         - cell "1 – 4":
+           - strong: 1 – 4
+         - cell "2 – 4":
+## table 4 [Metra] th=0 thead=false caption=""
+   row 1: td:Zone | td:1 – 2 | td:1 – 3 | td:1 – 4 | td:2 – 4
+   col 1: td:Day Pass | td:Reduced Day Pass* | td:Day Pass 5-Pack
+   - table:
+     - rowgroup:
+       - row "Zone 1 – 2 1 – 3 1 – 4 2 – 4":
+         - cell "Zone":
+           - strong: Zone
+         - cell "1 – 2":
+           - strong: 1 – 2
+         - cell "1 – 3":
+           - strong: 1 – 3
+         - cell "1 – 4":
+           - strong: 1 – 4
+         - cell "2 – 4":
+## table 5 [Metra] th=0 thead=false caption=""
+   row 1: td:Zone | td:1 – 2 | td:1 – 3 | td:1 – 4 | td:2 – 4
+   col 1: td:Monthly | td:Reduced Monthly*
+   - table:
+     - rowgroup:
+       - row "Zone 1 – 2 1 – 3 1 – 4 2 – 4":
+         - cell "Zone":
+           - strong: Zone
+         - cell "1 – 2":
+           - strong: 1 – 2
+         - cell "1 – 3":
+           - strong: 1 – 3
+         - cell "1 – 4":
+           - strong: 1 – 4
+         - cell "2 – 4":
+## table 6 [Regional Passes] th=0 thead=false caption=""
+   row 1: td:Metra Zones | td:Full Fare/Reduced Fare*** | td:Full Fare RDP Saturday/Su
+   col 1: td:1-1, 1-2, 
+
+2-3-4 | td:1-3 | td:1-4
+   - table:
+     - rowgroup:
+       - row "Metra Zones Full Fare/Reduced Fare*** RDP Weekday Full Fare RDP Saturday/Sunday/Holidays":
+         - cell "Metra Zones":
+           - strong: Metra Zones
+         - cell "Full Fare/Reduced Fare*** RDP Weekday":
+           - strong: Full Fare/Reduced Fare*** RDP Weekday
+         - cell "Full Fare RDP Saturday/Sunday/Holidays":
+           - strong: Full Fare RDP Saturday/Sunday/Holidays
+       - row "1-1, 1-2, 2-3-4 $10/$6 $9.50":
+         - cell "1-1, 1-2, 2-3-4":
+           - paragraph: 1-1, 1-2,
+## table 7 [Children] th=3 thead=true caption=""
+   row 1: th: | th:Ages 7-11 | th:Under 7
+   col 1: td:CTA | td:Pace | td:Metra
+   - table:
+     - rowgroup:
+       - row "Ages 7-11 Under 7":
+         - columnheader
+         - columnheader "Ages 7-11":
+           - paragraph: Ages 7-11
+         - columnheader "Under 7":
+           - paragraph: Under 7
+     - rowgroup:
+       - row "CTA Reduced Fare Free with fare-paying customer":
+         - cell "CTA"
+         - cell "Reduced Fare"
+## table 8 [Students] th=3 thead=true caption=""
+   row 1: th: | th:Fare | th:Eligibility
+   col 1: td:CTA | td:Pace | td:Metra
+   - table:
+     - rowgroup:
+       - row "Fare Eligibility":
+         - columnheader
+         - columnheader "Fare"
+         - columnheader "Eligibility"
+     - rowgroup:
+       - row "CTA $0.75 Free transfer Ages 7-20 with valid CTA riding permit":
+         - cell "CTA"
+         - cell "$0.75 Free transfer"
+         - cell "Ages 7-20 with valid CTA riding permit"
+       - row "Pace $0.75 Free Transfer Grade school and high school students. Valid school ID needed with cash.":
+
+# https://nita.illinois.gov/riders/free-and-reduced-fare-programs
+## table 1 [Registration Site Alerts] th=0 thead=false caption=""
+   row 1: td:City of Chicago 
+Family & | td:Southwest Center
+Regional | td:Southeast Center (Atlas)
+ | td:Northeast (Levy) Senior C
+   col 1: 
+   - table:
+     - rowgroup:
+       - row "City of Chicago Family & Support Services City Hall, Room 100 121 N. LaSalle St. Chicago, IL Southwest Center Regional Senior Center 6117 S. Kedzie Ave. Chicago, IL Southeast Center (Atlas) Regional Senior Center 1767 E. 79th St. Chicago, IL Northeast (Levy) Senior Center 2019 West Lawrence Avenue Chicago, IL":
+         - cell "City of Chicago Family & Support Services City Hall, Room 100 121 N. LaSalle St. Chicago, IL"
+         - cell "Southwest Center Regional Senior Center 6117 S. Kedzie Ave. Chicago, IL"
+         - cell "Southeast Center (Atlas) Regional Senior Center 1767 E. 79th St. Chicago, IL":
+           - text: Southeast Center (Atlas) Regional Senior Center 1767 E. 79
+           - superscript: th
+           - text: St. Chicago, IL
+         - cell "Northeast (Levy) Senior Center 2019 West Lawrence Avenue Chicago, IL"
+

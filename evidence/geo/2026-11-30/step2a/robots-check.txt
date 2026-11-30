@@ -1,0 +1,17 @@
+# robots.txt check, 2026-11-30T17:22Z, curl 8.7.1 default user agent
+# url -> status, final url, redirects
+https://nita.illinois.gov/robots.txt -> 200 https://nita.illinois.gov/robots.txt redirects=0
+http://nita.illinois.gov/robots.txt -> 200 http://nita.illinois.gov/robots.txt redirects=0
+https://www.nita.illinois.gov/robots.txt -> 200 https://nita.illinois.gov/robots.txt redirects=1
+https://www.mytransitbenefit.com/robots.txt -> 200 https://www.mytransitbenefit.com/robots.txt redirects=0
+http://www.mytransitbenefit.com/robots.txt -> 200 https://www.mytransitbenefit.com/robots.txt redirects=1
+https://mytransitbenefit.com/robots.txt -> 200 https://www.mytransitbenefit.com/robots.txt redirects=1
+https://fares.nita.illinois.gov/robots.txt -> 403 https://fares.nita.illinois.gov/robots.txt redirects=0
+https://datahub.nita.illinois.gov/robots.txt -> 403 https://datahub.nita.illinois.gov/robots.txt redirects=0
+
+# Live files compared with the SEO copies of 2026-11-19 (evidence/public-technical/2026-11-19/):
+nita-robots.txt: identical (sha256 9f76364866e8ecbf)
+mytransitbenefit-robots.txt: identical (sha256 bcb3c69a02695c27)
+
+# fares.nita.illinois.gov returns a Cloudflare challenge (cf-mitigated: challenge) to curl, including for /robots.txt.
+# datahub.nita.illinois.gov returns a CloudFront 403 to curl; its robots.txt was read in the built-in browser (datahub-robots.txt, 2141 bytes, the same size as the 200 responses in datahub-results.csv).

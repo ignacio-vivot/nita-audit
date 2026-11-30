@@ -1,0 +1,14 @@
+My Transit Benefit follow-up, 2026-11-30T19:08:31.135Z
+
+## Mobile menu
+After the last menu item (9 Tabs from the open button): focused a "Behind the benefits" at y=382; element on top: p "Currently enrolled Employers/E"; inside the open menu: true
+Close menu with Enter: focus=body#__home__ "Regional Transportation Authority Contac"; open button expanded=false
+
+## Login dropdown on Employees (1280x800)
+Markup: <div x-data="{ open: false }" class="hidden lg:block relative"> <button @click="open = !open" class="hidden lg:flex rounded-3xl font-heading bg-nitaactiveblue-500 py-3 px-5 items-center" data-probe="login"> Login <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 fill-nitaactiveblue-500 ml-2"> </path> </svg> </button> <div x-show="open" @click.away="open = false" class="absolute mt-2 w-max rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5" style="display: none;"> <div class="py-1" role="menu" aria-orientation="vertical" aria-labelledby="options-menu"> <a href="https://employer.mytransitbenefit.com/" class="block px-4 w-full py-2 text-lg text-gray-700 hover:bg-gray-100 border-b border-nitalightblue-500" role="menuitem" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 inline fill-nitaactiveblue-500"> </path> </svg> Employer</a> <a href="https://employee.mytransitbenefit.com/" class="block px-4 py-2 text-lg text-gray-700 hover:bg-gray-100" role="menuitem" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 inline"> </path> </svg> Employee</a> </div> </div> </div>
+Accessibility tree: button "Login"
+Closed: "Employer" visible=false, "Employee" visible=false
+Enter: button "Login"; "Employer" visible=true, "Employee" visible=true; focus=button "Login"
+Tab x3: a "Employer" | a "Employee" | a "Employee Login"; "Employer" visible=true, "Employee" visible=true
+Escape: "Employer" visible=true, "Employee" visible=true
+Click outside: "Employer" visible=false, "Employee" visible=false

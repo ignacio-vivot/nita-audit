@@ -1,0 +1,8 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+KBPGLY+GraphikRTA-Bold               Type 1C           Custom           yes yes yes     43  0
+KBPGLY+Graphik-Regular               Type 1C           Custom           yes yes yes     50  0
+KBPGLY+Graphik-Semibold              Type 1C           Custom           yes yes yes     23  0
+KBPGLY+Graphik-MediumItalic          Type 1C           Custom           yes yes yes     13  0
+KBPGLY+Graphik-Regular               Type 1C           Custom           yes yes yes     24  0
+KBPGLY+Graphik-Medium                Type 1C           Custom           yes yes yes     26  0

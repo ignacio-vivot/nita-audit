@@ -1,0 +1,33 @@
+url,el,text,parent
+https://nita.illinois.gov/communities/access-to-transit-program,div.py-4 text-center cursor-pointer font-heading text-,Brookfield,div
+https://nita.illinois.gov/communities/access-to-transit-program,div.py-4 text-center cursor-pointer font-heading text-,Chicago Ridge,div
+https://nita.illinois.gov/communities/access-to-transit-program,div.py-4 text-center cursor-pointer font-heading text-,Richton Park,div
+https://nita.illinois.gov/communities/access-to-transit-program,div.py-4 text-center cursor-pointer font-heading text-,Melrose Park,div
+https://nita.illinois.gov/communities,div.py-4 text-center cursor-pointer font-heading text-,Community Planning,div
+https://nita.illinois.gov/communities,div.py-4 text-center cursor-pointer font-heading text-,Access to Transit,div
+https://nita.illinois.gov/contact,div.py-4 text-center cursor-pointer font-heading text-,Individuals Needing Reasonable Accommodation,div
+https://nita.illinois.gov/contact,div.py-4 text-center cursor-pointer font-heading text-,NITA Whistle Blower Hotline,div
+https://nita.illinois.gov/contact,div.py-4 text-center cursor-pointer font-heading text-,Office of Executive Inspector General,div
+https://nita.illinois.gov/contact,div.py-4 text-center cursor-pointer font-heading text-,Title VI Program and Complaint Form,div
+https://nita.illinois.gov/contact,div.py-4 text-center cursor-pointer font-heading text-,Data Feedback,div
+https://nita.illinois.gov/riders/access,div.py-4 text-center cursor-pointer font-heading text-,Who is eligible?,div
+https://nita.illinois.gov/riders/access,div.py-4 text-center cursor-pointer font-heading text-,How do I get Access?,div
+https://nita.illinois.gov/riders/accessible-transit,div.py-4 text-center cursor-pointer font-heading text-,CTA and Pace Buses,div
+https://nita.illinois.gov/riders/accessible-transit,div.py-4 text-center cursor-pointer font-heading text-,CTA Trains,div
+https://nita.illinois.gov/riders/accessible-transit,div.py-4 text-center cursor-pointer font-heading text-,Metra,div
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,div.py-4 text-center cursor-pointer font-heading text-,How to apply for a Ride Free Permit,div
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,div.py-4 text-center cursor-pointer font-heading text-,How to renew Ride Free Permits,div
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,div.py-4 text-center cursor-pointer font-heading text-,How to replace your Ride Free Permit,div
+https://nita.illinois.gov/riders/how-to-ride,div.py-4 text-center cursor-pointer font-heading text-,CTA Buses,div
+https://nita.illinois.gov/riders/how-to-ride,div.py-4 text-center cursor-pointer font-heading text-,CTA Trains,div
+https://nita.illinois.gov/riders/how-to-ride,div.py-4 text-center cursor-pointer font-heading text-,Metra Trains,div
+https://nita.illinois.gov/riders/how-to-ride,div.py-4 text-center cursor-pointer font-heading text-,Pace Buses,div
+https://nita.illinois.gov/riders,div.py-4 text-center cursor-pointer font-heading text-,Plan your trip,div
+https://nita.illinois.gov/riders,div.py-4 text-center cursor-pointer font-heading text-,Pay for your ride,div
+https://nita.illinois.gov/riders,div.py-4 text-center cursor-pointer font-heading text-,Free and discounted fare programs,div
+https://nita.illinois.gov/transit-funding/improving-the-system,div.py-4 text-center cursor-pointer font-heading text-,Where does capital funding come from?,div
+https://nita.illinois.gov/transit-funding/improving-the-system,div.py-4 text-center cursor-pointer font-heading text-,How is capital funding spent?,div
+https://nita.illinois.gov/,li.cursor-pointer h-3 w-30 bg-nitadarkblue-500 active,,ul#dot-navigation
+https://nita.illinois.gov/,li.cursor-pointer h-3 w-30 bg-nitadarkblue-500,,ul#dot-navigation
+https://nita.illinois.gov/,li.cursor-pointer h-3 w-30 bg-nitadarkblue-500,,ul#dot-navigation
+https://nita.illinois.gov/,li.cursor-pointer h-3 w-30 bg-nitadarkblue-500,,ul#dot-navigation

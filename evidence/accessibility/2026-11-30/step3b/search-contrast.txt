@@ -1,0 +1,32 @@
+Search results and asterisk contrast, 2026-11-30T19:40:47.003Z, Chrome 158.0.8127.88
+
+## Search results for "fare": {
+ "gsc": true,
+ "results": 20,
+ "firstTitles": [
+  "Discounted Fare and Ride Free Programs",
+  "Discounted Fare and Ride Free Programs",
+  "Northern Illinois Transit Authority | Affordable and seamles",
+  "Northern Illinois Transit Authority | Affordable and seamles"
+ ],
+ "count": "About 1,320 results (0.17 seconds)",
+ "searchBoxes": [
+  "search-bar value=\"\" aria-label=null title=null",
+  "gsc-i-id1 value=\"fare\" aria-label=search title=search"
+ ],
+ "title": "NITA | Northern Illinois Transit Authority",
+ "headings": [
+  "H1 Search Results"
+ ]
+}
+Links mentioning "fare" in the accessibility tree: ["NITA Transit Benefit Fare Program 1-888-782-1008","Ride Free and Reduced Fare Programs 312-913-3110","Discounted Fare and Ride Free Programs","Which Fare Program is right for you? - Illinois.gov","Reduced Fare - NITA | Northern Illinois Transit Authority"]
+
+## Asterisks on https://www.mytransitbenefit.com/employers
+  First Name: rgb(221, 0, 0) on rgb(0, 41, 58) = 2.96:1 (16px, weight 500)
+  Last Name: rgb(221, 0, 0) on rgb(0, 41, 58) = 2.96:1 (16px, weight 500)
+  Email: rgb(221, 0, 0) on rgb(0, 41, 58) = 2.96:1 (16px, weight 500)
+  Phone Number: rgb(221, 0, 0) on rgb(0, 41, 58) = 2.96:1 (16px, weight 500)
+  Company Name: rgb(221, 0, 0) on rgb(0, 41, 58) = 2.96:1 (16px, weight 500)
+  Message: rgb(221, 0, 0) on rgb(0, 41, 58) = 2.96:1 (16px, weight 500)
+## Asterisks on https://nita.illinois.gov/transit-funding/2027-regional-transit-budget
+  Email: rgb(109, 207, 246) on rgb(0, 41, 58) = 8.64:1 (16px, weight 500)

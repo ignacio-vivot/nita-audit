@@ -1,0 +1,96 @@
+{
+ "url": "https://www.mytransitbenefit.com/",
+ "date": "2026-11-30T14:52:55.320Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1288,
+   "bodyScrollWidth": 1288,
+   "pageHeight": 5582,
+   "overflow": [
+    {
+     "el": "div.mx-auto.max-w-screen-xl.mt-6 > div.flex.flex-wrap.-mx-2 > div.w-full.md:w-1/2.px-2",
+     "tag": "div",
+     "right": 1288,
+     "text": "Transit Benefit Fare Program adds parking option to increase",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 7399,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 325,
+   "bodyScrollWidth": 325,
+   "pageHeight": 8310,
+   "overflow": [
+    {
+     "el": "div.w-full.rounded-3xl.bg-nitadarkblue-500 > div.text-white.prose-lg.prose-a:font-bold > p > strong",
+     "tag": "strong",
+     "right": 325,
+     "text": "Currently enrolled Employers/Employees, please contact our c",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/www-mytransitbenefit-com--reflow320.jpg"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1288,
+   "bodyScrollWidth": 1288,
+   "pageHeight": 6135,
+   "overflow": [
+    {
+     "el": "div.mx-auto.max-w-screen-xl.mt-6 > div.flex.flex-wrap.-mx-2 > div.w-full.md:w-1/2.px-2",
+     "tag": "div",
+     "right": 1288,
+     "text": "Transit Benefit Fare Program adds parking option to increase",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/www-mytransitbenefit-com--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 812,
+   "scrollWidth": 812,
+   "bodyScrollWidth": 812,
+   "pageHeight": 6714,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  }
+ }
+}

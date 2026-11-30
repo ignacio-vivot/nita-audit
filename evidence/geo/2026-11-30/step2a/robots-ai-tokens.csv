@@ -1,0 +1,41 @@
+url,user_agent_groups_in_file,GPTBot,OAI-SearchBot,ChatGPT-User,PerplexityBot,Perplexity-User,ClaudeBot,Claude-User,Claude-SearchBot,Googlebot,Google-Extended,bingbot,CCBot,Applebot,Applebot-Extended
+https://nita.illinois.gov/,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/riders,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/riders/how-to-ride,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/riders/paying-for-your-ride,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/riders/access,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/riders/accessible-transit,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/communities,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/communities/community-planning,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/communities/access-to-transit-program,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/region/how-system-working,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/blog,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/blog/tags/cta,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://www.mytransitbenefit.com/,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://www.mytransitbenefit.com/behind-the-benefits,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://www.mytransitbenefit.com/employees,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://www.mytransitbenefit.com/employers,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/about-nita,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/about-nita/transparency/foia,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/communities/people-over-parking-act,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/contact,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/safety/app,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://www.mytransitbenefit.com/uploads/files/general/NITA-TBP-Set-Up-Guide-mk-v2.pdf,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/robots.txt,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://www.mytransitbenefit.com/robots.txt,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/sitemaps-1-sitemap.xml,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://www.mytransitbenefit.com/sitemaps-2-sitemap.xml,*,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed,allowed
+https://nita.illinois.gov/cpresources/x (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed
+https://nita.illinois.gov/vendor/x (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed
+https://nita.illinois.gov/.env (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed
+https://nita.illinois.gov/cache/x (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed
+https://www.mytransitbenefit.com/cpresources/x (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed
+https://www.mytransitbenefit.com/vendor/x (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed
+https://www.mytransitbenefit.com/.env (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed
+https://www.mytransitbenefit.com/cache/x (control),,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed,disallowed

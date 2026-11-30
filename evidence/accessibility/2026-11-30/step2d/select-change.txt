@@ -1,0 +1,51 @@
+Select change test, 2026-11-30T15:10:50.706Z, Chrome 158.0.8127.88, 1280x800
+
+## Homepage Quick Links
+URL: https://nita.illinois.gov/
+Options: 5; chosen value: https://nita.illinois.gov/about-nita
+Submit or Go button next to it: false; onchange attribute: none (script listener)
+Text near the control: Select an option About NITA Careers How to ride Meeting Materials
+Result: page navigated to https://nita.illinois.gov/about-nita
+
+## How to ride: first map selector
+URL: https://nita.illinois.gov/riders/how-to-ride
+Options: 30; chosen value: https://nita.illinois.gov/uploads/files/general/35th_Lou_Jones_Neighborhood_Map.pdf
+Submit or Go button next to it: false; onchange attribute: none (script listener)
+Text near the control: Neighborhood Maps Neighborhood Maps highlight local transit options within individual communities. These maps show bus stops, rail stations, and nearby destinat
+Result: opened a new tab/window: https://nita.illinois.gov/uploads/files/general/35th_Lou_Jones_Neighborhood_Map.pdf
+
+## Blog: year filter
+URL: https://nita.illinois.gov/blog
+Options: 14; chosen value: 2026
+Submit or Go button next to it: false; onchange attribute: none (script listener)
+Text near the control: Filter news by year: Select year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014
+Result: page navigated to https://nita.illinois.gov/blog?year=2026
+
+## Press releases: year filter
+URL: https://nita.illinois.gov/news/press-releases
+Options: 16; chosen value: 2025
+Submit or Go button next to it: false; onchange attribute: none (script listener)
+Text near the control: Filter news by year: Select year 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011
+Result: page navigated to https://nita.illinois.gov/news/press-releases?year=2025
+
+## Meeting Materials: category filter
+URL: https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials
+Options: 15; chosen value: board-meeting
+Submit or Go button next to it: false; onchange attribute: none (script listener)
+Text near the control: Category: Select Category Board Meeting Citizen Advisory Board Pension Committee Pension Board of Trustees Finance Committee Planning and Administration Committ
+Result: page navigated to https://nita.illinois.gov/about-rta/boards-and-committees/meeting-materials/category/board-meeting
+
+## Meeting Materials: year filter
+URL: https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials
+Options: 13; chosen value: 2025
+Submit or Go button next to it: false; onchange attribute: none (script listener)
+Text near the control: Year: Select year 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014
+Result: page navigated to https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials?year=2025
+
+## Contact: state select (form field, control case)
+URL: https://nita.illinois.gov/contact
+Options: 52; chosen value: AL
+Submit or Go button next to it: true; onchange attribute: none (script listener)
+Text near the control: State Select a State Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware District of Columbia Florida Georgia Hawaii Idaho Illinois Indiana
+Result: no change of context
+

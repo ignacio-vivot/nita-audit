@@ -1,0 +1,3 @@
+Weglot aria-controls targets, 2026-11-30T17:23:02.566Z
+closed: language-list: missing; weglot-listbox: missing; listbox id=""
+open: language-list: missing; weglot-listbox: missing; listbox id=""

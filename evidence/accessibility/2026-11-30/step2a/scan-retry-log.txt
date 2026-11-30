@@ -1,0 +1,6 @@
+desktop https://nita.illinois.gov/saveada: network idle not reached; scanned after load + 5 s
+desktop https://nita.illinois.gov/saveada: 1 violation rules, 3 needs-review rules
+desktop https://nita.illinois.gov/take-action: network idle not reached; scanned after load + 5 s
+desktop https://nita.illinois.gov/take-action: 1 violation rules, 3 needs-review rules
+desktop https://nita.illinois.gov/take-action/: network idle not reached; scanned after load + 5 s
+desktop https://nita.illinois.gov/take-action/: 1 violation rules, 3 needs-review rules

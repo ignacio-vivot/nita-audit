@@ -1,0 +1,7 @@
+Trip planner date field keyboard test, 2026-11-30T15:17:47.032Z, Chrome 158.0.8127.88
+empty: input[date] dateIn -> input[date] dateIn -> input[date] dateIn -> input[time] time -> input[time] time -> input[time] time -> input[time] time -> button[submit] btnsubmit
+listeners on the date input: change
+document listeners: DOMContentLoaded, click, scroll, freeform-ready, freeform-on-submit, freeform-ajax-success, auxclick, change, submit, visibilitychange
+typed: input[date] dateIn -> input[time] time -> input[time] time -> input[time] time -> input[time] time -> button[submit] btnsubmit -> a Pay your exact fare -> select[select-one] Please select
+35th Lou Jones N
+shift-tab: input[text] daddr -> input[text] saddr -> a Schedules and Trackers -> a  -> a How to ride -> a Plan your ride -> a Learn more here. -> a Interactive System Map

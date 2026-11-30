@@ -1,0 +1,7 @@
+nita.illinois.gov global navigation: 24 pages, 1 variant(s); most common has 95 links on 24 pages
+nita.illinois.gov footer: 24 pages, 2 variant(s); most common has 25 links on 21 pages
+  differs: https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide (+[] -['https://policies.google.com/privacy', 'https://policies.google.com/terms'])
+  differs: https://nita.illinois.gov/blog/tags/cta (+[] -['https://policies.google.com/privacy', 'https://policies.google.com/terms'])
+  differs: https://nita.illinois.gov/contact (+[] -['https://policies.google.com/privacy', 'https://policies.google.com/terms'])
+www.mytransitbenefit.com global navigation: 4 pages, 1 variant(s); most common has 6 links on 4 pages
+www.mytransitbenefit.com footer: 4 pages, 1 variant(s); most common has 15 links on 4 pages

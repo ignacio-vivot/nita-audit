@@ -1,0 +1,107 @@
+{
+ "url": "https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties",
+ "date": "2026-11-30T14:48:13.503Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 8255,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 11491,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 20124,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 336,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1349,
+   "bodyScrollWidth": 1349,
+   "pageHeight": 8778,
+   "overflow": [
+    {
+     "el": "div.lg:flex.max-w-screen-2xl.mx-auto > div.flex-initial.lg:w-1/4.bg-nitadarkblue-500 > span.text-xl > a.text-nitaactiveblue-500",
+     "tag": "a",
+     "right": 1349,
+     "text": "Melissa.Meyer@nita.illinois.gov",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/nita-illinois-gov-about-rta-press-releases-northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-s--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 8921,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 867,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div#weglot-switcher-1.weglot-container.wg-default > div.weglot_switcher.default_dropdown.closed > div.language-option.en.wgcurrent > a#weglot-language-en",
+     "tag": "a",
+     "right": 846,
+     "text": "English",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  }
+ }
+}

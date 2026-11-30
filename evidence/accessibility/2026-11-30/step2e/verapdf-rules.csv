@@ -1,0 +1,78 @@
+id,rule,failed_checks,tags,description
+ride-free-app,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+ride-free-app,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+ride-free-app,7.1-3,16,artifact,Content shall be marked as Artifact or tagged as real content
+ride-free-app,7.3-1,2,figure alt-text structure,"Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+ride-free-app,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+reduced-fare-app,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+reduced-fare-app,7.1-3,34,artifact,Content shall be marked as Artifact or tagged as real content
+reduced-fare-app,7.3-1,3,figure alt-text structure,"Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+reduced-fare-app,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+reduced-fare-app,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+permit-replacement,7.1-11,1,structure,"The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, as described in ISO 32000-1:2008, 14.7"
+permit-replacement,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+permit-replacement,6.2-1,1,syntax,"The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true"
+permit-replacement,7.2-34,104,text lang,Natural language for text in page content shall be determined
+permit-replacement,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+permit-replacement,7.1-3,163,artifact,Content shall be marked as Artifact or tagged as real content
+permit-replacement,7.2-33,1,metadata lang,Natural language for document metadata shall be determined
+permit-replacement,7.10-1,1,syntax,"Each optional content configuration dictionary that forms the value of the D key, or that is an element in the array that forms the value of the Configs key in the OCProperties dictionary, shall contain the Name key"
+reduced-fare-brochure-en,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+reduced-fare-brochure-en,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+reduced-fare-brochure-en,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+reduced-fare-brochure-en,7.1-3,4,artifact,Content shall be marked as Artifact or tagged as real content
+reduced-fare-brochure-en,7.3-1,1,figure alt-text structure,"Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+reduced-fare-brochure-es,7.1-11,1,structure,"The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, as described in ISO 32000-1:2008, 14.7"
+reduced-fare-brochure-es,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+reduced-fare-brochure-es,6.2-1,1,syntax,"The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true"
+reduced-fare-brochure-es,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+reduced-fare-brochure-es,7.1-3,460,artifact,Content shall be marked as Artifact or tagged as real content
+reduced-fare-brochure-es,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+ride-free-brochure-en,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+ride-free-brochure-en,7.1-3,4,artifact,Content shall be marked as Artifact or tagged as real content
+ride-free-brochure-en,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+ride-free-brochure-en,7.3-1,1,figure alt-text structure,"Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+ride-free-brochure-en,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+ride-free-brochure-es,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+ride-free-brochure-es,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+ride-free-brochure-es,7.1-11,1,structure,"The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, as described in ISO 32000-1:2008, 14.7"
+ride-free-brochure-es,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+ride-free-brochure-es,7.1-3,466,artifact,Content shall be marked as Artifact or tagged as real content
+ride-free-brochure-es,6.2-1,1,syntax,"The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true"
+nita-act-summary,7.18.5-2,1,annotation alt-text structure,"Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3"
+nita-act-summary,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+nita-act-summary,7.2-19,1,list structure,"L element may contain only L, LI and Caption elements"
+nita-act-summary,7.1-3,77,artifact,Content shall be marked as Artifact or tagged as real content
+nita-act-summary,7.21.4.2-2,1,font,"If the FontDescriptor dictionary of an embedded CID font contains a CIDSet stream, then it shall identify all CIDs which are present in the font program, regardless of whether a CID in the font is referenced or used by the PDF or not"
+nita-act-summary,7.2-18,1,list structure,LBody element should be contained in LI element
+nita-act-summary,7.4.2-1,2,heading structure,"For documents that are not strongly structured, as described in ISO 32000-1:2008, 14.8.4.3.5, heading tags shall be used as follows: (*) If any heading tags are used, H1 shall be the first. (*) A document may use more than one instance of any specific tag level. For example, a tag level may be repeated if document content requires it. (*) If document semantics require a descending sequence of headers, such a sequence shall proceed in strict numerical order and shall not skip an intervening heading level. (*) A document may increment its heading sequence without restarting at H1 if document semantics require it"
+nita-act-summary,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+nita-act-summary,7.18.1-2,1,annotation alt-text,"An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element"
+budget-exec-summary-en,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+budget-exec-summary-en,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+budget-exec-summary-en,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+budget-exec-summary-en,7.1-3,74,artifact,Content shall be marked as Artifact or tagged as real content
+budget-exec-summary-en,7.3-1,11,figure alt-text structure,"Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+budget-exec-summary-en,7.4.2-1,1,heading structure,"For documents that are not strongly structured, as described in ISO 32000-1:2008, 14.8.4.3.5, heading tags shall be used as follows: (*) If any heading tags are used, H1 shall be the first. (*) A document may use more than one instance of any specific tag level. For example, a tag level may be repeated if document content requires it. (*) If document semantics require a descending sequence of headers, such a sequence shall proceed in strict numerical order and shall not skip an intervening heading level. (*) A document may increment its heading sequence without restarting at H1 if document semantics require it"
+budget-exec-summary-es,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+budget-exec-summary-es,7.1-3,73,artifact,Content shall be marked as Artifact or tagged as real content
+budget-exec-summary-es,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+budget-exec-summary-es,7.3-1,12,figure alt-text structure,"Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323"
+budget-exec-summary-es,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+budget-book,7.1-3,81041,artifact,Content shall be marked as Artifact or tagged as real content
+budget-book,7.18.3-1,15,page,"Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S"
+budget-book,6.2-1,1,syntax,"The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true"
+budget-book,7.2-34,42617,text lang,Natural language for text in page content shall be determined
+budget-book,7.18.5-2,38,annotation alt-text structure,"Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3"
+budget-book,7.18.1-2,38,annotation alt-text,"An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element"
+budget-book,7.21.4.2-2,53,font,"If the FontDescriptor dictionary of an embedded CID font contains a CIDSet stream, then it shall identify all CIDs which are present in the font program, regardless of whether a CID in the font is referenced or used by the PDF or not"
+budget-book,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+budget-book,7.18.5-1,38,annotation,"Links shall be tagged according to ISO 32000-1:2008, 14.8.4.4.2, Link Element"
+budget-book,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+budget-book,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+tbp-setup-guide,5-1,1,metadata,The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema
+tbp-setup-guide,7.1-9,1,metadata,"The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema as defined in the XMP specification, which clearly identifies the document"
+tbp-setup-guide,7.1-10,1,syntax,"The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+tbp-setup-guide,7.1-11,1,structure,"The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, as described in ISO 32000-1:2008, 14.7"
+tbp-setup-guide,7.1-3,688,artifact,Content shall be marked as Artifact or tagged as real content
+tbp-setup-guide,6.2-1,1,syntax,"The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true"

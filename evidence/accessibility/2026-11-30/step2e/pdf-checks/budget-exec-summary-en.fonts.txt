@@ -1,0 +1,7 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QPIOHM+GraphikXCond-Semibold         Type 1C           Custom           yes yes yes    312  0
+QPIOHM+Graphik-Regular               Type 1C           Custom           yes yes yes     59  0
+QPIOHM+Graphik-Bold                  Type 1C           Custom           yes yes yes     60  0
+QPIOHM+GraphikXCond-Medium           Type 1C           Custom           yes yes yes     47  0
+QPIOHM+GraphikXCond-Regular          Type 1C           Custom           yes yes yes     65  0

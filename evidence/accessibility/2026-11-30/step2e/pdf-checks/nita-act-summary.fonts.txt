@@ -1,0 +1,8 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QQNKYC+ArialMT                       TrueType          WinAnsi          yes yes yes   1566  0
+BRVYWG+Arial-BoldMT                  TrueType          WinAnsi          yes yes yes   1568  0
+LOYGGM+Arial-ItalicMT                TrueType          WinAnsi          yes yes yes   1570  0
+JLUUEQ+SymbolMT                      CID TrueType      Identity-H       yes yes yes    113  0
+JLUUEQ+CourierNewPSMT                TrueType          WinAnsi          yes yes yes    114  0
+JLUUEQ+Arial-BoldItalicMT            TrueType          WinAnsi          yes yes yes    117  0

@@ -2,25 +2,229 @@
 
 ## Assessment Scope
 
-- **Website:** mytransitbenefit.com
-- **Review date:** _To be recorded_
-- **Pages, templates, or journeys reviewed:** _To be recorded_
+- **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
+- **Review date:** 2026-11-30 (in progress)
+- **Pages, templates, or journeys reviewed:** all four pages of the website (Homepage, Behind the benefits, Employees, Employers), two key journeys (reach Login as an employee; estimate savings as an employer), and the transit benefit set-up guide ([scope](accessibility-review-matrix.md#page-level-review-scope)).
+- **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites ([context](accessibility-audit-plan.md#ada-title-ii-context-and-how-the-audit-frames-it)).
+- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for the set-up guide; a VoiceOver session on macOS Safari and an iPhone. SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
+- **Control checklist:** [accessibility review matrix](accessibility-review-matrix.md#review-controls-and-current-status) and [WCAG 2.1 Level AA coverage](accessibility-review-matrix.md#wcag-21-level-aa-coverage)
+
+## Summary
+
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 parts A (interactive components) and B (forms and errors) on the same day ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). The Medium-priority issues are the savings calculator, whose fields have no programmatic labels and whose results are not announced; the header menu, which wraps each link in a button that does nothing; the employer set-up guide, an untagged PDF; and the contact form's required fields, marked only with a low-contrast asterisk that assistive technology does not receive. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, the page landmarks and headings, the mobile menu's focus handling, the Login drop-down's menu roles, and the calculator's handling of letters and negative amounts. The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Step 2 part D (keyboard) found no new issue: every focus stop has a visible indicator, there are no traps, and focus leaves the embedded map ([part D evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md)). Content and screen reader checks follow in Step 3 parts C and D, so this list is not yet complete.
+
+This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
+
+### Findings at a glance
+
+Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created.
+
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels) | Savings calculator fields have no programmatic labels | Medium | Low |
+| [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Each header menu link is wrapped in a button that does nothing | Medium | Low |
+| [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | The transit benefit set-up guide is an untagged PDF | Medium | Low |
+| [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) | The savings calculator's results are not announced | Medium | Low |
+| [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology) | Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology | Medium | Low |
+| [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low |
+| [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low |
+| [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low |
+| [`A11Y-MTB-006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) | Pages have no main landmark, and slogans and the Login label are marked as headings | Low | Low |
+| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low |
+| [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | The mobile menu does not close with Escape, and focus moves under the open menu | Low | Low |
+| [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | The Login menu on Employees and Employers is marked up as an application menu but works like a list of links | Low | Low |
+| [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings | Low | Low |
 
 ## Findings
 
-_No findings documented yet._
+### Savings calculator fields have no programmatic labels
 
-### Finding Template
+- **Finding ID:** A11Y-MTB-001
+- **Page or component:** Savings calculators on [Employees](https://www.mytransitbenefit.com/employees) (“Average transportation expenses per month” and the salary range) and [Employers](https://www.mytransitbenefit.com/employers) (“Number of employees” and “Average monthly transportation expense per employee”).
+- **Priority:** Medium
+- **Evidence:** Axe-core 4.14.1 reported `label` and `select-name` violations on both pages on 2026-11-30 at desktop and mobile widths ([`rule-summary.csv`](../../../evidence/accessibility/2026-11-30/step2a/rule-summary.csv)). On the live pages, each field's visible label is an `<h3>` above it, for example `<h3 class="text-xl pt-6 pb-2">Number of employees</h3> <input … id="employees" type="text">`; the inputs `trans_expense` and `employees` and the select `salary_rate` have no `<label>`, `aria-label`, or `aria-labelledby` ([`context-check.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/context-check.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/mtb-calculator.png)). The contact form on the same pages labels every field correctly.
+- **Impact:** Screen reader users reach fields announced only as “edit text” or “pop-up button”, so they must leave the field to find out what to enter; voice-control users cannot name the fields. The calculator is the main interactive feature for both audiences. Marking the labels as headings also puts field labels into the page outline that screen reader users navigate by (noted by the AEO review).
+- **Recommendation:** Replace each `<h3>` with a `<label for="…">` styled the same way (or keep the visual style and add `aria-labelledby` pointing at it), and give the salary-range select a label that names it.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
 
-Use this template for each finding:
+### Each header menu link is wrapped in a button that does nothing
 
-```markdown
-### [Short finding title]
+- **Finding ID:** A11Y-MTB-002
+- **Page or component:** Header menu on all four pages (“Behind the Benefits”, “I'm an Employer”, “I'm an Employee”).
+- **Priority:** Medium
+- **Evidence:** Axe-core `nested-interactive` violation on all four pages on 2026-11-30 (desktop). On the live homepage each item is `<button type="button" class="droptrigger …" aria-expanded="false"> <a href="…/behind-the-benefits">Behind the Benefits</a> </button>`. A keyboard test with Playwright on 2026-11-30 found two focus stops per item, the button and then the link; pressing Enter on the button does not open a menu or change the page, and `aria-expanded` stays `false`. The accessibility tree exposes each item as a button containing a link ([`mtb-menu-keyboard.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/mtb-menu-keyboard.txt)).
+- **Impact:** Keyboard users need six Tab presses instead of three to cross the main navigation, and the first stop of each pair does nothing. The accessibility tree gives each button a collapsed state, so screen reader users are likely to hear something like “Behind the Benefits, button, collapsed”, which suggests a submenu that never opens; how VoiceOver announces it is checked in Step 3. Some assistive technologies do not expose links nested inside buttons at all.
+- **Recommendation:** Remove the `<button>` wrapper and keep the links, or, if submenus are planned, use a button that opens a list of links and updates `aria-expanded`.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A); also affects 2.4.3 Focus Order (Level A).
 
-- **Page or component:**
-- **Priority:** Critical / High / Medium / Low
-- **Evidence:**
-- **Impact:**
+### The transit benefit set-up guide is an untagged PDF
+
+- **Finding ID:** A11Y-MTB-008
+- **Page or component:** [NITA Transit Benefit Program set-up guide](https://www.mytransitbenefit.com/uploads/files/general/NITA-TBP-Set-Up-Guide-mk-v2.pdf), linked from a button on [Employers](https://www.mytransitbenefit.com/employers).
+- **Priority:** Medium
+- **Evidence:** Checked on 2026-11-30 with `pdfinfo` 24.11.0 and veraPDF 1.30.0 (PDF/UA-1 profile) on the live file, which is identical to the copy saved by the AEO review ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md#results), [`documents-summary.csv`](../../../evidence/accessibility/2026-11-30/step2e/documents-summary.csv)).
+  - The 6-page guide is untagged (`Tagged: no`, made with Adobe InDesign 21.6). veraPDF finds no structure tree and 688 content items that are neither tagged nor marked as decorative.
+  - Its visible headings (“Introduction”, “Setup Options”, “Decision 1: How will you handle employees whose monthly commute costs are greater than the pre-tax cap set by the IRS?”) and its bulleted options are therefore not available to assistive technology ([pages 2 and 3](../../../evidence/accessibility/2026-11-30/step2e/pages/tbp-setup-guide-2-3.png)).
+  - The guide has no title; a viewer shows the file name.
+  - The language is declared (`en-US`), and all text is real text.
+- **Impact:** The guide is how employers learn to set up the transit benefit, and it is organized as a series of decisions. A screen reader user hears it as one stream of text, with no headings to jump between decisions and no lists to tell the options apart.
+- **Recommendation:** Re-export the guide from InDesign with tags turned on, paragraph styles mapped to heading tags, and a document title (with “Show document title” turned on). Check the result with veraPDF or the Adobe Acrobat accessibility checker.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 2.4.2 Page Titled (Level A); WCAG techniques PDF9 (heading tags) and PDF18 (title).
+
+### The savings calculator's results are not announced
+
+- **Finding ID:** A11Y-MTB-010
+- **Page or component:** Savings calculators on [Employees](https://www.mytransitbenefit.com/employees) and [Employers](https://www.mytransitbenefit.com/employers).
+- **Priority:** Medium
+- **Evidence:** Operated with the keyboard on 2026-11-30 at 1280×800 ([`mtb-components.txt`](../../../evidence/accessibility/2026-11-30/step3a/mtb-components.txt), screenshots [`mtb-calculator-employees.png`](../../../evidence/accessibility/2026-11-30/step3a/mtb-calculator-employees.png) and [`mtb-calculator-employers.png`](../../../evidence/accessibility/2026-11-30/step3a/mtb-calculator-employers.png)).
+  - Typing values and moving on with Tab updates the results without a button. On Employees, entering $150 and choosing a salary range shows “Estimated Total Tax Rate: 12.65%” and “Savings Estimate $18.98 Monthly $227.76 Yearly”. On Employers, 25 employees at $120 shows “$253.50 Monthly $3,042.00 Yearly”.
+  - The calculators contain no live region (`aria-live`, `role="status"`, or `<output>`), so nothing is announced when the results appear or change.
+  - Focus moves on to the next element on the page, not to the results.
+  - The fields are plain text inputs with no numeric input mode.
+- **Impact:** Screen reader users get no signal that the estimate appeared or changed. They have to look for it in the content after the fields each time they change a value. The calculator is the main interactive feature for both audiences, and its fields are also unlabeled (`A11Y-MTB-001`).
+- **Recommendation:** Wrap the estimate in a polite live region (`role="status"`) so changes are announced once the values are complete. Use `inputmode="decimal"` (or `numeric` for the number of employees) to bring up a number keypad on phones.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 4.1.3 Status Messages (Level AA).
+
+### Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology
+
+- **Finding ID:** A11Y-MTB-012
+- **Page or component:** Contact form at the bottom of all four pages; tested on [Employers](https://www.mytransitbenefit.com/employers).
+- **Priority:** Medium
+- **Evidence:** Tested on 2026-11-30 with empty and clearly invalid values; every POST request was blocked in the browser ([`form-errors.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-errors.txt), [`form-details.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-details.txt), [`search-contrast.txt`](../../../evidence/accessibility/2026-11-30/step3b/search-contrast.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3b/mtb-contact-form-labels.png)).
+  - **Asterisks:** six of the seven fields (First Name, Last Name, Email, Phone Number, Company Name, Message) have a red asterisk added with CSS to labels with the class `required`.
+  - **Contrast:** the asterisk is `#dd0000` on the dark-blue form background, 2.96:1.
+  - **No explanation:** no text in the form says what the asterisk means.
+  - **Not exposed:** no input has `required` or `aria-required`. Chrome's accessibility tree gives the First Name field the name “First Name*” with `required=false`.
+  - **No check before sending:** submitted empty, the form tried to send at once. With “not-an-email” in the `type="email"` field, the browser showed its own message and moved focus to the field.
+  - **Server response not observed:** the server's error response was not observed, because sending the form is outside the audit's access boundary.
+- **Impact:** Users with low vision may not see the asterisks, and no user is told what they mean. Screen reader users hear “star” in the field names at best, and are not told that the fields are required. Errors for empty required fields are left to the server's response, which could not be checked.
 - **Recommendation:**
-- **Implementation complexity:** Low / Medium / High
-```
+  - Write “(required)” in the label text, or add a legend explaining the asterisk, and raise its contrast to at least 4.5:1.
+  - Add `required` to the required inputs and validate before sending, with errors next to the fields linked by `aria-describedby`.
+  - On a test environment, check that the error and success banners are announced.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 3.3.2 Labels or Instructions (Level A), 1.3.1 Info and Relationships (Level A), and 1.4.3 Contrast (Minimum) (Level AA).
+
+### The current-page link in the header falls just below the contrast minimum
+
+- **Finding ID:** A11Y-MTB-003
+- **Page or component:** Header link for the current page (for example “I'm an Employee” on [Employees](https://www.mytransitbenefit.com/employees)), on Behind the Benefits, Employees, and Employers.
+- **Priority:** Low
+- **Evidence:** Axe-core `color-contrast` violation on 2026-11-30, confirmed by computed styles: `#0a7fae` text at 20 px on the header background `#eff9fe` gives 4.22:1, below the 4.5:1 minimum ([`confirmation.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/confirmation.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/mtb-nav-link.png)). The color and background are the same pair as on nita.illinois.gov (`A11Y-NITA-002`).
+- **Impact:** The link that tells users which page they are on is slightly harder to read for people with low vision.
+- **Recommendation:** Use the darker link color recommended for nita.illinois.gov (for example `#0979a7`, 4.57:1 on `#eff9fe`) so both websites share one corrected value.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
+
+### The contact form's personal-information fields do not identify their purpose for autofill
+
+- **Finding ID:** A11Y-MTB-004
+- **Page or component:** Contact form on all four pages (first name, last name, email, phone number, company name).
+- **Priority:** Low
+- **Evidence:** None of the fields has an `autocomplete` attribute ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv), DOM read on 2026-11-30). The fields are otherwise correctly labeled.
+- **Impact:** People with cognitive or motor disabilities, and anyone on a phone, rely on the browser to fill in their details reliably; without `autocomplete`, browsers must guess, and assistive tools cannot identify the fields.
+- **Recommendation:** Add `autocomplete="given-name"`, `"family-name"`, `"email"`, `"tel"`, and `"organization"` to the matching fields, as recommended for nita.illinois.gov (`A11Y-NITA-012`).
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.3.5 Identify Input Purpose (Level AA).
+
+### Four “Learn More” links on the homepage lead to different pages
+
+- **Finding ID:** A11Y-MTB-005
+- **Page or component:** [Homepage](https://www.mytransitbenefit.com/): the employer and employee cards and the two news cards.
+- **Priority:** Low
+- **Evidence:** Chrome's accessibility tree on 2026-11-30 ([`aria-snapshots.txt`](../../../evidence/accessibility/2026-11-30/step2b/aria-snapshots.txt)) shows four links named “Learn More”, to `/employers`, `/employees`, and two former RTA blog posts. The text that explains each one is in a separate paragraph or plain text in the card, not in the same paragraph, list item, or a heading, so the link's purpose cannot be determined from the link and its programmatic context. Both product cards also use the same image text, “Transit benefit card”.
+- **Impact:** Screen reader users who list links or move from link to link hear “Learn More” four times and cannot tell which is for employers, employees, or each news story without reading the surrounding text.
+- **Recommendation:** Make each link name its destination, for example “Learn more about the program for employers” (visible text, or visually hidden text appended to “Learn More”), and give the news cards headings that the links follow.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 2.4.4 Link Purpose (In Context) (Level A).
+
+### Pages have no main landmark, and slogans and the Login label are marked as headings
+
+- **Finding ID:** A11Y-MTB-006
+- **Page or component:** Page template on all four pages.
+- **Priority:** Low
+- **Evidence:** Chrome's accessibility tree and DOM on 2026-11-30 ([`landmarks.csv`](../../../evidence/accessibility/2026-11-30/step2b/landmarks.csv), [`headings.csv`](../../../evidence/accessibility/2026-11-30/step2b/headings.csv)): no page has a `<main>` element or skip link; the H1 and the content that follows it are inside `<header>` or outside any landmark. On the homepage, Employees, and Employers, a slogan subtitle is an H3 directly under the H1 (for example “Simplify Your Commute and Save Big!”), skipping H2. On Employees, “Login” is a second H1. The calculator field labels marked as H3 are covered by `A11Y-MTB-001`.
+- **Impact:** Screen reader users cannot jump to the main content by landmark, and the heading outline starts with slogans and a “Login” heading rather than the page sections. Headings still let users reach the content, so this is not a blocking barrier.
+- **Recommendation:** Wrap the page content after the header in a single `<main>`, add a “Skip to main content” link, show the slogan subtitles as styled paragraphs, and present “Login” as a link or button rather than a heading (see also `SEO-MTB-003`).
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.3.1 Info and Relationships (Level A); the skip link supports 2.4.1 Bypass Blocks (Level A).
+
+### The homepage hero caption loses its dark background at medium widths
+
+- **Finding ID:** A11Y-MTB-007
+- **Page or component:** [Homepage](https://www.mytransitbenefit.com/) hero caption (“Discover the Future of Commuting in Chicagoland!”), at widths of about 861–1023 px.
+- **Priority:** Low
+- **Evidence:** At 900 px on 2026-11-30, the background behind the white caption was captured with the text hidden and compared with the text color pixel by pixel ([`contrast-results.csv`](../../../evidence/accessibility/2026-11-30/step2c/contrast-results.csv), case 158). The caption sits partly outside its dark band: 31.6% of the background is below 4.5:1, and the worst 5% is 1.07:1 (white on white). The UX review identified the affected width range (`UX-MTB-002`).
+- **Impact:** On tablets in landscape and small laptop windows, part of the homepage's opening line is unreadable for everyone, and harder still for people with low vision.
+- **Recommendation:** Keep the dark band behind the caption at every width (the layout fix in `UX-MTB-002`), or give the caption its own dark background.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
+
+### The mobile menu does not close with Escape, and focus moves under the open menu
+
+- **Finding ID:** A11Y-MTB-009
+- **Page or component:** Mobile menu, shown at phone widths on all four pages.
+- **Priority:** Low
+- **Evidence:** Operated with the keyboard at 375×812 in a desktop browser on 2026-11-30 ([`mtb-components.txt`](../../../evidence/accessibility/2026-11-30/step3a/mtb-components.txt), [`mtb-followup.txt`](../../../evidence/accessibility/2026-11-30/step3a/mtb-followup.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3a/mtb-mobile-menu-covers-focus.png)).
+  - The “Open menu” button is named and exposes `aria-expanded`. Enter opens the menu, and Tab moves through its links in order: Behind the Benefits, I'm an Employer, I'm an Employee, Employer Login, Employee Login, and the help email.
+  - After the last menu link, Tab moves into the page. The first page link (“Behind the benefits”) is covered by the open menu.
+  - Escape does nothing. Pressing Enter again on “Open menu” does not close the menu, and `aria-expanded` stays `true`.
+  - “Close menu” closes it but leaves focus on the page body.
+- **Impact:** Keyboard users of the phone layout, or of a zoomed-in browser, can use the menu. But after its last link they move to links they cannot see, and after closing it they start again from the top of the page.
+- **Recommendation:** Keep Tab inside the open menu or close it when focus leaves, close it on Escape, and return focus to “Open menu” when it closes.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 2.4.3 Focus Order (Level A) and 2.4.7 Focus Visible (Level AA).
+
+### The Login menu on Employees and Employers is marked up as an application menu but works like a list of links
+
+- **Finding ID:** A11Y-MTB-011
+- **Page or component:** The “Login” button and its drop-down (Employer, Employee) in the content of [Employees](https://www.mytransitbenefit.com/employees) and [Employers](https://www.mytransitbenefit.com/employers), at desktop widths.
+- **Priority:** Low
+- **Evidence:** Operated with the keyboard on Employees on 2026-11-30 ([`mtb-followup.txt`](../../../evidence/accessibility/2026-11-30/step3a/mtb-followup.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3a/mtb-login-open.png)); markup checked on both pages with curl.
+  - The button (`<button @click="open = !open">Login</button>`) has no `aria-expanded` or `aria-haspopup`, so its state is not exposed.
+  - Enter opens the drop-down, and Tab reaches its two links.
+  - The drop-down has `role="menu"` and its links `role="menuitem"`, but the arrow keys do nothing. Its `aria-labelledby="options-menu"` points to an id that does not exist.
+  - Escape does not close the drop-down; a click outside it does.
+  - Both items open the account portals in a new tab (`target="_blank"`) without saying so.
+- **Impact:** Screen reader users are told that a menu opened and that the arrow keys move through it, but they have to use Tab. They are not told whether the drop-down is open, and the portal opens in a new tab without warning, which can be disorienting.
+- **Recommendation:** Remove `role="menu"` and `role="menuitem"` and treat the drop-down as a disclosure: add `aria-expanded` to the button, close the drop-down on Escape, and fix or remove `aria-labelledby`. Add “(opens in a new tab)” to the item names, or open the portals in the same tab.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A); opening a new window without notice is covered by advisory technique G201.
+
+### The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings
+
+- **Finding ID:** A11Y-MTB-013
+- **Page or component:** Savings calculator on [Employees](https://www.mytransitbenefit.com/employees) (and the same fields on [Employers](https://www.mytransitbenefit.com/employers)).
+- **Priority:** Low
+- **Evidence:** Tested on 2026-11-30 ([`form-details.txt`](../../../evidence/accessibility/2026-11-30/step3b/form-details.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3b/mtb-calculator-abc.png)). With a salary range chosen, the monthly expense field gave these results:
+  - “abc”: “Savings Estimate $NaN Monthly $NaN Yearly”.
+  - “-50”: “-$6.33 Monthly -$75.96 Yearly”.
+  - “1e3”: read as 1,000.
+  
+  In every case the field is a plain text input with no format hint and no message.
+- **Impact:** Users who make a typing error, including users with cognitive disabilities and screen reader users who cannot easily check what they typed, get a meaningless or negative estimate instead of being told what to enter.
+- **Recommendation:** Accept digits and a decimal point only (`inputmode="decimal"` with validation). When the value is not a positive amount, show a short message next to the field, such as “Enter a monthly amount in dollars, for example 120”, linked with `aria-describedby`, and do not show an estimate.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 3.3.1 Error Identification (Level A) and 3.3.3 Error Suggestion (Level AA) apply once a website detects an input error. The calculator detects none, so this is recorded as a usability barrier closely related to them, not as a failure.
+
+## Positive Observations
+
+- The contact form labels every field with a connected `<label>` (how required fields are marked is covered in `A11Y-MTB-012`) ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
+- The navigation and footer are identical on all four pages, and every page declares `lang="en"` ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
+- The four pages keep all their content at 320 px, at 200% zoom, and with increased text spacing, and form fields (including the calculator's black ring) have strong boundary contrast ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
+- The employer set-up guide declares its language and is real text throughout, so its content can be read even before it is tagged ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
+- The mobile menu's open button is named and exposes `aria-expanded`, and the calculator updates its estimate as values are typed, without a separate submit step ([Step 3 part A](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
+- The contact form's email field is `type="email"`, so the browser rejects an invalid address with its own message and moves focus to the field ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)).
+
+## Limitations
+
+- Automated rules check only part of each WCAG criterion; no criterion is considered met on a clean automated result alone.
+- The savings calculator is tested with sample values only. The transit benefit account portal reached through Login is a separate service and is not audited.
+- Mobile results come from Chromium device emulation, except the VoiceOver check on an iPhone. One screen reader (VoiceOver) is tested; others, such as JAWS, NVDA, and TalkBack, are not.
+- The set-up guide is checked by machine only (`pdfinfo` and veraPDF); reading order, alternative-text quality, and whether tags match the content are not judged.
+- No testing with people with disabilities, and no access to the CMS.
+- Which ADA Title II compliance date applies, and whether a rule exception applies to any content, are legal determinations outside this audit.

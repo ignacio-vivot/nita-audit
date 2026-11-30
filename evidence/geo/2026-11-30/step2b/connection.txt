@@ -1,0 +1,7 @@
+Connection for GEO Step 2 part B (2026-11-30)
+
+ipinfo.io/json requested with curl from the same connection at 19:42 UTC:
+Chicago, Illinois, US; AS11878 tzulo, inc.
+
+The built-in browser used the same connection, not signed in.
+curl 8.7.1; Python 3 standard library.

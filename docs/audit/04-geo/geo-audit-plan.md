@@ -131,7 +131,7 @@ The GEO workstream is ready for consolidation when:
 - Approve the fact sheet and prompt set (Step 1).
 - Confirm the platforms and modes to test. On 2026-11-26 all four could be used signed out, so no sign-in is needed; using them means accepting their terms of use.
 
-## Current work status — 2026-11-26
+## Current work status — 2026-11-30
 
 - Plan drafted 2026-11-24. The AEO section, whose question inventory and answer map GEO reuses, was completed on 2026-11-26.
 - Step 1 drafted 2026-11-26 ([evidence](../../../evidence/geo/2026-11-26/README.md); summary in the [matrix](geo-review-matrix.md)). Work done:
@@ -141,4 +141,10 @@ The GEO workstream is ready for consolidation when:
   - ChatGPT, Perplexity, Gemini, and Google AI Mode were found to open signed out through a US connection with a Chicago, Illinois IP address, without sending any prompt.
 
   Awaiting team approval of the prompt set and the platform plan, including use of the platforms signed out under their terms of use.
-- Next: Step 2 part A (AI crawler access test and machine-readable inventory), which does not depend on the prompt set.
+- Step 2 part A completed 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2a/README.md); summary in the [matrix](geo-review-matrix.md)). Work done:
+  - the `robots.txt` of both websites was checked for 14 AI crawler tokens; neither file has an AI crawler rule;
+  - 32 URLs were requested with the default curl user agent and 12 AI and search crawler user agents (416 requests): every response was `200` with the same content;
+  - the fare portal and the data hub, two NITA services on other hosts, were tested with the same user agents; both refuse most non-browser requests;
+  - well-known files, feeds, sitemaps, and JSON-LD were inventoried on 27 pages, and the 91 PDFs linked from them were checked for extractable text and stored titles.
+- Step 2 part B completed 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2b/README.md)): 27 third-party sources reviewed for the name used, whether the RTA is presented as current, official links, and differences from the fact sheet, including Wikipedia and the NITA and RTA Wikidata items. Google's knowledge panel was not captured because Google limited searches.
+- Next: Step 2 part C (platform answer sample), which awaits approval of the prompt set and the platform plan. Step 3 parts A and B, which use only Step 2 parts A and B, can start before it.

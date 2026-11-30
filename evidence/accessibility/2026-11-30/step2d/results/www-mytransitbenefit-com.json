@@ -1,0 +1,1643 @@
+{
+ "url": "https://www.mytransitbenefit.com/",
+ "date": "2026-11-30T15:28:05.457Z",
+ "chrome": "158.0.8127.88",
+ "stops": [
+  {
+   "id": "55005855",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Facebook",
+   "href": "https://www.facebook.com/NITAchicago/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1112,
+    "y": 8,
+    "w": 24,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 1,
+   "noVisibleChange": false
+  },
+  {
+   "id": "15419402",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Instagram",
+   "href": "https://www.instagram.com/nita_chicago/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1152,
+    "y": 8,
+    "w": 24,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 2,
+   "noVisibleChange": false
+  },
+  {
+   "id": "64086772",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Twitter",
+   "href": "https://x.com/NITA_Chicago",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1192,
+    "y": 8,
+    "w": 24,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 3,
+   "noVisibleChange": false
+  },
+  {
+   "id": "74903824",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on YouTube",
+   "href": "https://www.youtube.com/@NITAChicagoland",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1232,
+    "y": 8,
+    "w": 24,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 4,
+   "noVisibleChange": false
+  },
+  {
+   "id": "45307820",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Regional Transportation Authority",
+   "href": "/",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 24,
+    "y": 64,
+    "w": 437,
+    "h": 64
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 5,
+   "noVisibleChange": false
+  },
+  {
+   "id": "93401641",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "Behind the Benefits",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 501,
+    "y": 82,
+    "w": 210,
+    "h": 28
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 6,
+   "noVisibleChange": false
+  },
+  {
+   "id": "96624279",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Behind the Benefits",
+   "href": "https://www.mytransitbenefit.com/behind-the-benefits",
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 501,
+    "y": 82,
+    "w": 186,
+    "h": 28
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 7,
+   "noVisibleChange": false
+  },
+  {
+   "id": "47393045",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "I'm an Employer",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 727,
+    "y": 82,
+    "w": 177,
+    "h": 28
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 8,
+   "noVisibleChange": false
+  },
+  {
+   "id": "42704118",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "I'm an Employer",
+   "href": "https://www.mytransitbenefit.com/employers",
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 727,
+    "y": 82,
+    "w": 153,
+    "h": 28
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 9,
+   "noVisibleChange": false
+  },
+  {
+   "id": "80368532",
+   "tag": "button",
+   "type": "button",
+   "role": "",
+   "name": "I'm an Employee",
+   "href": null,
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 920,
+    "y": 82,
+    "w": 181,
+    "h": 28
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 10,
+   "noVisibleChange": false
+  },
+  {
+   "id": "75783286",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "I'm an Employee",
+   "href": "https://www.mytransitbenefit.com/employees",
+   "region": "nav",
+   "tabindex": null,
+   "rect": {
+    "x": 920,
+    "y": 82,
+    "w": 157,
+    "h": 28
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 11,
+   "noVisibleChange": false
+  },
+  {
+   "id": "31660918",
+   "tag": "button",
+   "type": "submit",
+   "role": "",
+   "name": "Login",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 1141,
+    "y": 72,
+    "w": 115,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 12,
+   "noVisibleChange": false
+  },
+  {
+   "id": "43612979",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Behind the benefits",
+   "href": "/behind-the-benefits",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 40,
+    "y": 376,
+    "w": 189,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 13,
+   "noVisibleChange": false
+  },
+  {
+   "id": "78063475",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Learn More",
+   "href": "/employers",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 660,
+    "y": 376,
+    "w": 127,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 14,
+   "noVisibleChange": false
+  },
+  {
+   "id": "46753679",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Learn More",
+   "href": "/employees",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 660,
+    "y": 376,
+    "w": 127,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 15,
+   "noVisibleChange": false
+  },
+  {
+   "id": "62088720",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Learn More",
+   "href": "https://www.rtachicago.org/blog/2023/07/25/legislation-expands-transit-benefit-program-to-workplaces-across-the-chicago-region",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 0,
+    "y": 376,
+    "w": 127,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 16,
+   "noVisibleChange": false
+  },
+  {
+   "id": "25844251",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Learn More",
+   "href": "https://www.rtachicago.org/blog/2021/07/23/transit-benefit-fare-program-adds-parking-option-to-increase-flexibility-as-riders-return",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 648,
+    "y": 376,
+    "w": 127,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 17,
+   "noVisibleChange": false
+  },
+  {
+   "id": "26420203",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "help@mytransitbenefit.com",
+   "href": "mailto:help@mytransitbenefit.com",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 624,
+    "y": 778,
+    "w": 247,
+    "h": 22
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(109, 207, 246)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(109, 207, 246)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(109, 207, 246)",
+    "deco": "none"
+   },
+   "n": 18,
+   "noVisibleChange": false
+  },
+  {
+   "id": "05743544",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 288,
+    "y": 381,
+    "w": 344,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgb(109, 207, 246)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(148, 163, 184) 1px rgb(148, 163, 184) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 19,
+   "noVisibleChange": false
+  },
+  {
+   "id": "61185322",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 648,
+    "y": 381,
+    "w": 344,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgb(109, 207, 246)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(148, 163, 184) 1px rgb(148, 163, 184) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 20,
+   "noVisibleChange": false
+  },
+  {
+   "id": "36523067",
+   "tag": "input",
+   "type": "email",
+   "role": "",
+   "name": "",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 288,
+    "y": 463,
+    "w": 344,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgb(109, 207, 246)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(148, 163, 184) 1px rgb(148, 163, 184) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 21,
+   "noVisibleChange": false
+  },
+  {
+   "id": "42276228",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 648,
+    "y": 463,
+    "w": 344,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgb(109, 207, 246)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(148, 163, 184) 1px rgb(148, 163, 184) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 22,
+   "noVisibleChange": false
+  },
+  {
+   "id": "15723371",
+   "tag": "select",
+   "type": "select-one",
+   "role": "",
+   "name": "Media/TV/Radio Company I work for Word of mouth Online/Socia",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 288,
+    "y": 545,
+    "w": 344,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgb(109, 207, 246)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(148, 163, 184) 1px rgb(148, 163, 184) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 23,
+   "noVisibleChange": false
+  },
+  {
+   "id": "02531760",
+   "tag": "input",
+   "type": "text",
+   "role": "",
+   "name": "",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 648,
+    "y": 545,
+    "w": 344,
+    "h": 38
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgb(109, 207, 246)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(148, 163, 184) 1px rgb(148, 163, 184) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 24,
+   "noVisibleChange": false
+  },
+  {
+   "id": "78552580",
+   "tag": "textarea",
+   "type": "textarea",
+   "role": "",
+   "name": "",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 288,
+    "y": 627,
+    "w": 704,
+    "h": 118
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "solid 2px rgb(109, 207, 246)",
+    "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "border": "rgb(109, 207, 246) 1px rgb(109, 207, 246) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(148, 163, 184) 1px rgb(148, 163, 184) 1px",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 25,
+   "noVisibleChange": false
+  },
+  {
+   "id": "17320392",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Privacy Policy",
+   "href": "https://policies.google.com/privacy",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 565,
+    "y": 762,
+    "w": 72,
+    "h": 13
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 26,
+   "noVisibleChange": false
+  },
+  {
+   "id": "69106398",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Terms of Service",
+   "href": "https://policies.google.com/terms",
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 663,
+    "y": 762,
+    "w": 87,
+    "h": 13
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 27,
+   "noVisibleChange": false
+  },
+  {
+   "id": "56034375",
+   "tag": "button",
+   "type": "submit",
+   "role": "",
+   "name": "Submit",
+   "href": null,
+   "region": "content",
+   "tabindex": null,
+   "rect": {
+    "x": 288,
+    "y": 746,
+    "w": 127,
+    "h": 54
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgba(0, 0, 0, 0) 1px rgba(0, 0, 0, 0) 1px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgba(0, 0, 0, 0) 1px rgba(0, 0, 0, 0) 1px",
+    "bg": "rgb(109, 207, 246)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 28,
+   "noVisibleChange": false
+  },
+  {
+   "id": "75878646",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 153,
+    "y": 488,
+    "w": 135,
+    "h": 48
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 29,
+   "noVisibleChange": false
+  },
+  {
+   "id": "59105179",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://www.transitchicago.com/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 332,
+    "y": 456,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 30,
+   "noVisibleChange": false
+  },
+  {
+   "id": "52733717",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://metra.com/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 500,
+    "y": 456,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 31,
+   "noVisibleChange": false
+  },
+  {
+   "id": "16808243",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://www.pacebus.com/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 668,
+    "y": 456,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 32,
+   "noVisibleChange": false
+  },
+  {
+   "id": "48665398",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://www.chicagowatertaxi.com/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 836,
+    "y": 456,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 33,
+   "noVisibleChange": false
+  },
+  {
+   "id": "62819838",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "",
+   "href": "https://www.amtrak.com/home",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 1004,
+    "y": 456,
+    "w": 112,
+    "h": 112
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(0, 41, 58)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 41, 58)",
+    "deco": "none"
+   },
+   "n": 34,
+   "noVisibleChange": false
+  },
+  {
+   "id": "68314006",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "Behind the Benefits",
+   "href": "https://www.mytransitbenefit.com/behind-the-benefits",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 384,
+    "y": 618,
+    "w": 182,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 35,
+   "noVisibleChange": false
+  },
+  {
+   "id": "97028553",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "I'm an Employer",
+   "href": "https://www.mytransitbenefit.com/employers",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 588,
+    "y": 618,
+    "w": 149,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 36,
+   "noVisibleChange": false
+  },
+  {
+   "id": "91308254",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "I'm an Employee",
+   "href": "https://www.mytransitbenefit.com/employees",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 758,
+    "y": 618,
+    "w": 153,
+    "h": 24
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 37,
+   "noVisibleChange": false
+  },
+  {
+   "id": "95904780",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Facebook",
+   "href": "https://www.facebook.com/NITAchicago/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 484,
+    "y": 676,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 38,
+   "noVisibleChange": false
+  },
+  {
+   "id": "48564758",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Instagram",
+   "href": "https://www.instagram.com/nita_chicago/",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 540,
+    "y": 676,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 39,
+   "noVisibleChange": false
+  },
+  {
+   "id": "37228062",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Twitter",
+   "href": "https://x.com/NITA_Chicago",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 596,
+    "y": 676,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 40,
+   "noVisibleChange": false
+  },
+  {
+   "id": "16904956",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on YouTube",
+   "href": "https://www.youtube.com/@NITAChicagoland",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 652,
+    "y": 676,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 41,
+   "noVisibleChange": false
+  },
+  {
+   "id": "47312611",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on Threads",
+   "href": "https://www.threads.com/@nita_chicago",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 708,
+    "y": 676,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 42,
+   "noVisibleChange": false
+  },
+  {
+   "id": "78685245",
+   "tag": "a",
+   "type": "",
+   "role": "",
+   "name": "RTA on TikTok",
+   "href": "https://www.tiktok.com/@nita_chicago",
+   "region": "footer",
+   "tabindex": null,
+   "rect": {
+    "x": 764,
+    "y": 676,
+    "w": 32,
+    "h": 32
+   },
+   "zeroSize": false,
+   "offscreen": false,
+   "hiddenBy": null,
+   "inIframe": false,
+   "style": {
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "blurred": {
+    "outline": "none 3px rgb(255, 255, 255)",
+    "shadow": "none",
+    "border": "rgb(229, 231, 235) 0px rgb(229, 231, 235) 0px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "deco": "none"
+   },
+   "n": 43,
+   "noVisibleChange": false
+  }
+ ],
+ "end": "focus left the page or returned to the document after 43 stops",
+ "pointerOnly": []
+}

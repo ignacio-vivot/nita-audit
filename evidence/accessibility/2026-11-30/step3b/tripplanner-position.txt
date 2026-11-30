@@ -1,0 +1,3 @@
+Trip planner message, 2026-11-30T19:41:34.408Z
+Before: present before submit: display=none, text=""
+After empty submit: message top=445 button bottom=421; message is below the button; DOM order: after the button

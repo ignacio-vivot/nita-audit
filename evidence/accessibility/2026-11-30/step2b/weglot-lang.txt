@@ -1,0 +1,17 @@
+Weglot language test, 2026-11-30T14:10:53.430Z, Chrome 158.0.8127.88, locale en-US
+
+## https://nita.illinois.gov/ -> Español (option clicked: true)
+options: English[lang=en], Español[lang=es], Polski[lang=pl], العربية‏[lang=ar], 中文 (简体)[lang=zh], Tagalog[lang=tl], اردو[lang=ur], ગુજરાતી[lang=gu]
+before: {"lang":"en","dir":"","h1":"NITA Ride Safe App Launches"}
+after:  {"lang":"es","dir":"","url":"https://nita.illinois.gov/","h1":"NITA Ride Safe App Launches","switcherLabel":"Selector de idioma: Español"}
+
+## https://nita.illinois.gov/riders -> Polski (option clicked: true)
+options: English[lang=en], Español[lang=es], Polski[lang=pl], العربية‏[lang=ar], 中文 (简体)[lang=zh], Tagalog[lang=tl], اردو[lang=ur], ગુજરાતી[lang=gu]
+before: {"lang":"en","dir":"","h1":"Riders"}
+after:  {"lang":"pl","dir":"","url":"https://nita.illinois.gov/riders","h1":"Kolarze","switcherLabel":"Przełącznik języka: Polski"}
+
+## https://nita.illinois.gov/riders -> العربية (option clicked: true)
+options: English[lang=en], Español[lang=es], Polski[lang=pl], العربية‏[lang=ar], 中文 (简体)[lang=zh], Tagalog[lang=tl], اردو[lang=ur], ગુજરાતી[lang=gu]
+before: {"lang":"en","dir":"","h1":"Riders"}
+after:  {"lang":"ar","dir":"","url":"https://nita.illinois.gov/riders","h1":"الراكبون","switcherLabel":"مبدل اللغة: العربية‏"}
+

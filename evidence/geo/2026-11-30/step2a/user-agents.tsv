@@ -1,0 +1,14 @@
+agent	operator	user_agent	source
+baseline-curl	curl	curl/8.7.1	curl default (no -A option)
+GPTBot	OpenAI	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; GPTBot/1.4; +https://openai.com/gptbot	https://developers.openai.com/api/docs/bots
+OAI-SearchBot	OpenAI	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; +https://openai.com/searchbot	https://developers.openai.com/api/docs/bots
+ChatGPT-User	OpenAI	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot	https://developers.openai.com/api/docs/bots
+PerplexityBot	Perplexity	Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)	https://docs.perplexity.ai/docs/resources/perplexity-crawlers
+Perplexity-User	Perplexity	Mozilla/5.0 (compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)	https://docs.perplexity.ai/docs/resources/perplexity-crawlers
+ClaudeBot	Anthropic	Mozilla/5.0 (compatible; ClaudeBot/1.0)	token from https://support.claude.com/en/articles/8896518 (page publishes tokens, not full strings)
+Claude-User	Anthropic	Mozilla/5.0 (compatible; Claude-User/1.0)	token from https://support.claude.com/en/articles/8896518 (page publishes tokens, not full strings)
+Claude-SearchBot	Anthropic	Mozilla/5.0 (compatible; Claude-SearchBot/1.0)	token from https://support.claude.com/en/articles/8896518 (page publishes tokens, not full strings)
+Googlebot	Google	Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)	https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
+bingbot	Microsoft	Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)	https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0
+CCBot	Common Crawl	CCBot/2.0 (https://commoncrawl.org/faq/)	https://commoncrawl.org/ccbot
+Applebot	Apple	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15 (Applebot/0.1; +http://www.apple.com/go/applebot)	https://support.apple.com/en-us/119829

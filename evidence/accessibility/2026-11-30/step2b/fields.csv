@@ -1,0 +1,218 @@
+url,region,tag,type,id,computed_name,name_source,aria_label,autocomplete,required
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,nav,select,,catFilterMeetings,Category,attribute,Category,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,nav,select,,yearFilterMeetings,Year,attribute,Year,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/about-nita/transparency,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/about-nita/transparency,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/about-nita/transparency,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/about-nita/transparency,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/about-nita/transparency,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/about-nita/transparency,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/about-nita/transparency,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/about-nita,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/about-nita,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/about-nita,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/about-nita,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/about-nita,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/about-nita,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/about-nita,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,email,mce-EMAIL,Email Address *,relatedElement,,,True
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,text,mce-FNAME,First Name,relatedElement,,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,text,mce-LNAME,Last Name,relatedElement,,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,checkbox,mce-group[477366]-477366-0,NITA News e-newsletter (twice monthly),relatedElement,,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,checkbox,mce-group[477366]-477366-1,NITA Data Hub,relatedElement,,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,checkbox,mce-group[477366]-477366-2,Latest On Track blog posts,relatedElement,,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,checkbox,mce-group[477366]-477366-3,Media alerts,relatedElement,,,False
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,none,input,text,,,,,,False
+https://nita.illinois.gov/blog/tags/cta,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/blog,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/blog,nav,select,,yearFilterNews,,,,,False
+https://nita.illinois.gov/blog,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/blog,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/blog,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/blog,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/blog,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/blog,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/communities/access-to-transit-program,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/communities/access-to-transit-program,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/communities/access-to-transit-program,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/communities/access-to-transit-program,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/communities/access-to-transit-program,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/communities/access-to-transit-program,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/communities/access-to-transit-program,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/communities/community-planning,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/communities/community-planning,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/communities/community-planning,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/communities/community-planning,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/communities/community-planning,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/communities/community-planning,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/communities/community-planning,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/communities,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/communities,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/communities,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/communities,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/communities,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/communities,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/communities,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/contact,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/contact,none,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/contact,none,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/contact,none,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/contact,none,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/contact,none,input,address,formAddress,Address,attribute,Address,,False
+https://nita.illinois.gov/contact,none,input,text,formCity,city,attribute,city,,False
+https://nita.illinois.gov/contact,none,select,,formState,State Select,attribute,State Select,,False
+https://nita.illinois.gov/contact,none,input,text,formZipCode,Zip Code,attribute,Zip Code,,False
+https://nita.illinois.gov/contact,none,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/contact,none,input,checkbox,formCheckbox,Checkbox,attribute,Checkbox,,False
+https://nita.illinois.gov/region/how-system-working,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/region/how-system-working,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/region/how-system-working,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/region/how-system-working,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/region/how-system-working,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/region/how-system-working,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/region/how-system-working,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/riders/access,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/riders/access,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/riders/access,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/riders/access,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/riders/access,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/riders/access,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/riders/access,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/riders/accessible-transit,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/riders/accessible-transit,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/riders/accessible-transit,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/riders/accessible-transit,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/riders/accessible-transit,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/riders/accessible-transit,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/riders/accessible-transit,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/riders/how-to-ride,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,input,text,start,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,input,text,end,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,input,date,,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,input,time,,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,select,,,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,select,,,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,select,,,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,none,select,,,,,,,False
+https://nita.illinois.gov/riders/how-to-ride,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/riders/how-to-ride,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/riders/how-to-ride,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/riders/how-to-ride,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/riders/how-to-ride,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/riders/how-to-ride,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/riders/paying-for-your-ride,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/riders/paying-for-your-ride,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/riders/paying-for-your-ride,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/riders/paying-for-your-ride,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/riders/paying-for-your-ride,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/riders/paying-for-your-ride,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/riders/paying-for-your-ride,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/riders,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/riders,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/riders,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/riders,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/riders,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/riders,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/riders,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/safety/app,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/safety/app,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/safety/app,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/safety/app,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/safety/app,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/safety/app,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/safety/app,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,none,input,text,form-input-firstName,First Name,relatedElement,,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,none,input,text,form-input-lastName,Last Name,relatedElement,,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,none,input,email,form-input-email,Email*,relatedElement,,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,none,input,text,form-input-city,City,relatedElement,,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,none,textarea,,form-input-message,Message,relatedElement,,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/transit-funding/improving-the-system,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/transit-funding/improving-the-system,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/transit-funding/improving-the-system,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/transit-funding/improving-the-system,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/transit-funding/improving-the-system,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/transit-funding/improving-the-system,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/transit-funding/improving-the-system,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://nita.illinois.gov/,none,input,search,search-bar,Search,relatedElement,,,False
+https://nita.illinois.gov/,header,select,select,quickLinksSelect,Select an Option,attribute,Select an Option,,False
+https://nita.illinois.gov/,footer,input,text,formFirstName,First Name,attribute,First Name,,False
+https://nita.illinois.gov/,footer,input,text,formLastName,Last Name,attribute,Last Name,,False
+https://nita.illinois.gov/,footer,input,text,formEmail,Email,attribute,Email,,False
+https://nita.illinois.gov/,footer,input,text,formHomePhone,Home Phone,attribute,Home Phone,,False
+https://nita.illinois.gov/,footer,textarea,,formMessage,Message,attribute,Message,,False
+https://nita.illinois.gov/,footer,input,checkbox,formCheckbox,checkbox,attribute,checkbox,,False
+https://www.mytransitbenefit.com/behind-the-benefits,none,input,text,form-input-firstName,First Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/behind-the-benefits,none,input,text,form-input-lastName,Last Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/behind-the-benefits,none,input,email,form-input-email,Email*,relatedElement,,,False
+https://www.mytransitbenefit.com/behind-the-benefits,none,input,text,form-input-homePhone,Phone Number*,relatedElement,,,False
+https://www.mytransitbenefit.com/behind-the-benefits,none,select,,form-input-howDidYouHearFromUs,How did you hear from us?,relatedElement,,,False
+https://www.mytransitbenefit.com/behind-the-benefits,none,input,text,form-input-companyName,Company Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/behind-the-benefits,none,textarea,,form-input-message,Message*,relatedElement,,,False
+https://www.mytransitbenefit.com/employees,none,input,text,trans_expense,,,,,False
+https://www.mytransitbenefit.com/employees,none,select,,salary_rate,,,,,False
+https://www.mytransitbenefit.com/employees,none,input,text,form-input-firstName,First Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/employees,none,input,text,form-input-lastName,Last Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/employees,none,input,email,form-input-email,Email*,relatedElement,,,False
+https://www.mytransitbenefit.com/employees,none,input,text,form-input-homePhone,Phone Number*,relatedElement,,,False
+https://www.mytransitbenefit.com/employees,none,select,,form-input-howDidYouHearFromUs,How did you hear from us?,relatedElement,,,False
+https://www.mytransitbenefit.com/employees,none,input,text,form-input-companyName,Company Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/employees,none,textarea,,form-input-message,Message*,relatedElement,,,False
+https://www.mytransitbenefit.com/employers,none,input,text,employees,,,,,False
+https://www.mytransitbenefit.com/employers,none,input,text,trans_expense,,,,,False
+https://www.mytransitbenefit.com/employers,none,input,text,form-input-firstName,First Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/employers,none,input,text,form-input-lastName,Last Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/employers,none,input,email,form-input-email,Email*,relatedElement,,,False
+https://www.mytransitbenefit.com/employers,none,input,text,form-input-homePhone,Phone Number*,relatedElement,,,False
+https://www.mytransitbenefit.com/employers,none,select,,form-input-howDidYouHearFromUs,How did you hear from us?,relatedElement,,,False
+https://www.mytransitbenefit.com/employers,none,input,text,form-input-companyName,Company Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/employers,none,textarea,,form-input-message,Message*,relatedElement,,,False
+https://www.mytransitbenefit.com/,none,input,text,form-input-firstName,First Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/,none,input,text,form-input-lastName,Last Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/,none,input,email,form-input-email,Email*,relatedElement,,,False
+https://www.mytransitbenefit.com/,none,input,text,form-input-homePhone,Phone Number*,relatedElement,,,False
+https://www.mytransitbenefit.com/,none,select,,form-input-howDidYouHearFromUs,How did you hear from us?,relatedElement,,,False
+https://www.mytransitbenefit.com/,none,input,text,form-input-companyName,Company Name*,relatedElement,,,False
+https://www.mytransitbenefit.com/,none,textarea,,form-input-message,Message*,relatedElement,,,False

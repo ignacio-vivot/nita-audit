@@ -1,0 +1,91 @@
+Accordions and video modal, 2026-11-30T17:23:33.797Z, Chrome 158.0.8127.88, 1280x800
+
+## /riders/free-and-reduced-fare-programs: 9 <details> (9 visible without opening a tab); other aria-expanded controls in content: none
+  - Registration Site Alerts
+  - Senior Reduced Fare
+  - Persons with Disabilities Reduced Fare
+  - Medicare card holders:
+  - Renewing Reduced Fare Permits
+  - Replace Lost, Stolen or Damaged Reduced Fare Cards
+  - CTA
+  - Metra
+  - Pace
+  First summary markup: <summary class="flex h-20 max-h-20 items-center text-nitadarkblue-500 font-heading text-lg md:text-xl lg:text-2xl justify-between p-6 group-open:bg-nitaactiveblue-500 bg-nitalightblue-500 transition duration-500 cursor-pointer group ease hover:bg-nitaactiveblue-500"> Registration Site Alerts <svg class="h-8 w-8 rotate-0 transform text-nitadarkblue-500 group-open:rotate-180 transition duration-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"> </path> </svg> </summary>
+  focus on first visible summary: summary "Registration Site Alerts"
+  Enter: open=true
+  Space: open=false
+
+## /riders/accessible-transit: 3 <details> (3 visible without opening a tab); other aria-expanded controls in content: none
+  - Paratransit Certification
+  - Types of Eligibility
+  - Visitors
+  First summary markup: <summary class="flex h-20 max-h-20 items-center text-nitadarkblue-500 font-heading text-lg md:text-xl lg:text-2xl justify-between p-6 group-open:bg-nitaactiveblue-500 bg-nitalightblue-500 transition duration-500 cursor-pointer group ease hover:bg-nitaactiveblue-500"> Paratransit Certification <svg class="h-8 w-8 rotate-0 transform text-nitadarkblue-500 group-open:rotate-180 transition duration-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"> </path> </svg> </summary>
+  focus on first visible summary: summary "Paratransit Certification"
+  Enter: open=true
+  Space: open=false
+
+## /riders/paying-for-your-ride: 6 <details> (6 visible without opening a tab); other aria-expanded controls in content: none
+  - CTA and Pace
+  - Metra
+  - Regional Passes
+  - Children
+  - Students
+  - NICTD (South Shore Line)
+  First summary markup: <summary class="flex h-20 max-h-20 items-center text-nitadarkblue-500 font-heading text-lg md:text-xl lg:text-2xl justify-between p-6 group-open:bg-nitaactiveblue-500 bg-nitalightblue-500 transition duration-500 cursor-pointer group ease hover:bg-nitaactiveblue-500"> CTA and Pace <svg class="h-8 w-8 rotate-0 transform text-nitadarkblue-500 group-open:rotate-180 transition duration-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"> </path> </svg> </summary>
+  focus on first visible summary: summary "CTA and Pace"
+  Enter: open=true
+  Space: open=false
+
+## /riders/access: 3 <details> (3 visible without opening a tab); other aria-expanded controls in content: none
+  - How is this different than the current NITA Reduced Fare pro
+  - Is the program available on CTA and Pace?
+  - Who is paying for the Access Program?
+  First summary markup: <summary class="flex h-20 max-h-20 items-center text-nitadarkblue-500 font-heading text-lg md:text-xl lg:text-2xl justify-between p-6 group-open:bg-nitaactiveblue-500 bg-nitalightblue-500 transition duration-500 cursor-pointer group ease hover:bg-nitaactiveblue-500"> How is this different than the current NITA Reduced Fare program? <svg class="h-8 w-8 rotate-0 transform text-nitadarkblue-500 group-open:rotate-180 transition duration-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"> </path> </svg> </summary>
+  focus on first visible summary: summary "How is this different than the current NITA Reduce"
+  Enter: open=true
+  Space: open=false
+
+## Video modal on Accessible transit
+Candidate triggers:
+  a tabindex=0 role=null "" <a data-fslightbox="" href="//www.youtube.com/embed/439Aw3fSoBE" data-probe-video="0"> <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white"> <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1" stroke="currentColor" class="w-20 h-20 md:w-28 md:h-28 "> </path> </path> </svg> </div> <img src="https://nita.illinois.gov/uploads/images/general/_copyWithImage/22-RTA-0095-1.jpg" alt="Person in wheelchair about to board onto a 
+  a tabindex=0 role=null "RTA on YouTube" <a href="https://www.youtube.com/@NITAChicagoland" class="text-white hover:text-nitaactiveblue-500 transition duration-300 ease-in-out" target="_blank" data-probe-video="1"> <svg class="w-8 h-8 fill-white" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --></path></svg> <span class="sr-only">RTA on YouTube</spa
+focus on trigger: a ""
+After Enter: url=https://nita.illinois.gov/riders/accessible-transit; visible iframes: iframe title="" src=https://www.youtube.com/embed/439Aw3fSoBE?enablejsapi=1; dialog: html role=null aria-modal=null aria-label=null labelledby=null class=no-js fslightbox-open; buttons: "Careers", "Contact", "NITA", "Contact", "Open menu", "Region", "Region — Overview
+                                                The Northern Illinois Transit Authority (NITA) coordinates the Chicago region’s transit system.", "How the system is working
+                                                  Understanding how well the Chicago region’s transit system is working and how we compare to our peers.", "NITA Data Portal", "Section 5310
+                                                  Funding mobility programs that provide independence for older adults and riders with disabilities.", "A Stronger Region Moves Together", "Upcoming public meetings on transit service", "Communities", "Communities — Overview
+                                                NITA provides planning support and funding opportunities to municipalities and transportation agencies.", "Community Planning
+                                                  Partnering with local governments to plan for transit-friendly policies, zoning, and development.", "Access to Transit
+                                                  Investing in bicycle and pedestrian infrastructure near transit to make the system safer and more accessible for riders.", "Toolkits and education", "Parking Strategies for TOD", "Funding guide", "Zoning Guide", "What are mobility hubs?", "Transit-Friendly Communities Guide", "People Over Parking Act
+                                                  An element of the Northern Illinois Transit Authority (NITA) Act is the creation of the People Ov...", "Riders", "Riders — Overview
+                                                Learn how to plan a trip on CTA, Metra, Pace, and ADA Paratransit.", "Access Program
+                                                  Learn more about how riders experiencing low incomes can apply for reduced Metra fares", "Accessible transit
+                                                  Learn about ADA Paratransit Service and how the transit system is accessible for riders with disabilities.", "Discounted Fare and Ride Free Programs", "Registration Sites", "How to ride", "Getting to the Obama Presidential Center", "Paying for your ride
+                                                  Find out how much it costs to ride transit, how to pay, and how to apply for discounted and free rides.", "Travel Assistance Digital Library
+                                                  Download documents for NITA Rider programs such as Ride Free and Access.", "Transit Education
+                                                  Mobility outreach and travel training help riders gain independence.", "Transit Benefit Fare Program", "Public Safety", "Public Safety — Overview
+                                                Every rider and employee deserves to feel safe on public transit. The NITA Act establishes a new ...", "Ride Safe App
+                                                  One free app and one text number for CTA, Metra, and Pace.", "Funding", "Funding — Overview
+                                                NITA plays a vital role in financing the region’s public transit system.", "Moving the system
+                                                  Learn about how we fund daily operations of buses and trains in our region.", "Maintaining and improving the system
+                                                  See how major capital investments are improving our transit infrastructure and where more funding is needed.", "2027 NITA Regional Budget
+                                                  View the next year’s budget, provide public comment, or attend a public hearing to get involved.", "Financial Documents
+                                                  Historic and current financial documents including annual budgets, quarterly financial reports, and more.", "News", "NITA launches Ride Safe, one safety incident reporting app and text number for CTA, Metra, and Pace riders", "How to use transit to celebrate the holidays in the Chicago region", "On Track: A blog from NITA", "Press Releases", "Sign up for our newsletter", "NITA Community Planning projects across the region kick off to grow transit-f...", "What moves you? Thousands weigh in on their regional transit priorities via o...", "About NITA", "About NITA — Overview
+                                                The Northern Illinois Transit Authority (NITA), formerly the Regional Transportation Authority, w...", "Boards and Committees", "Meeting Materials", "Board of Directors", "NITA Committees", "Pension Committee and Board of Trustees", "Transparency and oversight", "Oversight audits", "Ethics & OEIG", "FOIA", "Doing Business
+                                                  Sign up for our supplier portal, learn about procurement and contracting, and apply for opportunities to do business with NITA", "Investor relations
+                                                  Disclaimer, quick reference to financial and other information for potential bond transactions and investors.", "Submit", "NITA", "Close menu", "", "Region", "Region — Overview", "How the system is working", "NITA Data Portal", "Section 5310", "A Stronger Region Moves Together", "Communities", "Communities — Overview", "Community Planning", "Access to Transit", "Toolkits and education", "People Over Parking Act", "Riders", "Riders — Overview", "Access Program", "Accessible transit", "Discounted Fare and Ride Free Programs", "How to ride", "Paying for your ride", "Travel Assistance Digital Library", "Transit Education", "Transit Benefit Fare Program", "Public Safety", "Public Safety — Overview", "Ride Safe App", "Funding", "Funding — Overview", "Moving the system", "Maintaining and improving the system", "2027 NITA Regional Budget", "Financial Documents", "News", "News — Overview", "On Track: A blog from NITA", "Press Releases", "Sign up for our newsletter", "About NITA", "About NITA — Overview", "Boards and Committees", "Transparency and oversight", "Doing Business", "Investor relations", "Careers", "Contact", "Riders", "Travel Assistance Digital Library", "Transit Accessibility", "ADA Paratransit", "Rideshare Access Program (RAP) and Taxi Access Program (TAP)", "(none)", "(none)", "All Stations Accessible Program (ASAP)", "trip planner and maps", "(none)", "More than 75 percent", "Visit Metra’s website to learn more", "(none)", "(none)", "Pace’s Taxi Access Program (TAP)", "Pace’s Rideshare Access Program (RAP)", "programmatic changes", "https://fares.RTAChicago.org", "CTA", "Metra", "Pace fixed routes", "here", "Pace Suburban Bus", "Passenger.Services@PaceBus.com", "Making Chicago’s transit system accessible for all", "RTA debuts new ADA Paratransit, Ride Free, and Reduced Fare materials to improve user experience", "33 years with the ADA: How Paratransit provides opportunities and independence to people with disabilities", "(none)", "312-913-3200", "(none)", "(none)", "For the nearest customer service location,
+please call", "312-913-3110", ".", "(none)", "(none)", "(none)", "(none)", "NITA Travel Information
+312-836-7000", "NITA Transit Benefit Fare Program
+1-888-782-1008", "NITA Mobility Services Helpline
+312-663-HELP (4357)", "Ride Free and Reduced Fare Programs
+312-913-3110", "Region", "Communities", "Riders", "Public Safety", "Funding", "News", "About NITA", "Careers", "Contact", "Whistleblower Policy", "Privacy Policy", "Privacy Policy", "Terms of Service", "Submit", "RTA on Facebook", "RTA on Instagram", "RTA on Twitter", "RTA on YouTube", "RTA on Threads", "RTA on TikTok", "(none)", "(none)", "(none)", "(none)", "English", "Español", "Polski", "العربية‏", "中文 (简体)", "Tagalog", "اردو", "ગુજરાતી"; focus=a ""
+Tab x8:
+  a "Pace’s Taxi Access Program (TAP)" [in dialog]
+  a "Pace’s Rideshare Access Program (RAP)" [in dialog]
+  a "programmatic changes" [in dialog]
+  a "https://fares.RTAChicago.org" [in dialog]
+  a "CTA" [in dialog]
+  a "Metra" [in dialog]
+  a "Pace fixed routes" [in dialog]
+  a "here" [in dialog]
+Escape: dialog visible=true; focus=a "here"

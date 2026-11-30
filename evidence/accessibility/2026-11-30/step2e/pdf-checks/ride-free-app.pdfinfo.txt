@@ -1,0 +1,18 @@
+Creator:         Adobe InDesign 19.0 (Macintosh)
+Producer:        Adobe PDF Library 17.0
+CreationDate:    2024-01-17T09:11:51-06
+ModDate:         2024-01-17T09:11:51-06
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          yes
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           2
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       77434 bytes
+Optimized:       yes
+PDF version:     1.4

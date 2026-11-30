@@ -1,0 +1,14 @@
+# Former RTA URLs linked from the sources (Wikipedia, Wikidata, Ventra, Schaumburg, 44th Ward), followed with curl 8.7.1 on 2026-11-30 at 19:40 UTC
+# url -> status, final URL, redirects
+https://www.rtachicago.org/about-rta/press-releases/nita-act-advances-to-next-phase-transit-riders-to-see-public-safety-service-improvements-this-summer -> 200 https://nita.illinois.gov/about-rta/press-releases/nita-act-advances-to-next-phase-transit-riders-to-see-public-safety-service-improvements-this-summer r=1
+https://www.rtachicago.org/about-us -> 200 https://nita.illinois.gov/about-nita r=3
+https://www.rtachicago.org/blog/2026/01/13/what-happens-next-key-dates-and-deadlines-as-rta-transitions-to-nita-in-2026 -> 200 https://nita.illinois.gov/blog/2026/01/13/what-happens-next-key-dates-and-deadlines-as-rta-transitions-to-nita-in-2026 r=1
+https://www.rtachicago.org/blog/2026/01/27/how-the-nita-act-can-advance-a-regional-transit-network-across-six-counties -> 200 https://nita.illinois.gov/blog/2026/01/27/how-the-nita-act-can-advance-a-regional-transit-network-across-six-counties r=1
+https://www.rtachicago.org/rider-resources/reduced-fare/ride-free-permits -> 200 https://nita.illinois.gov/riders r=2
+https://www.rtachicago.org/rider-resources/rta-fare-programs/ride-free-reduced-fare-assistance-sites -> 200 https://nita.illinois.gov/riders r=2
+https://www.rtachicago.org/riders/free-and-reduced-fare-programs -> 200 https://nita.illinois.gov/riders/free-and-reduced-fare-programs r=1
+https://www.rtachicago.org/sites/default/files/2019-02/RTA%20Persons%20with%20Disabilites%20Application%20012319%20V5.pdf -> 200 http://nita.illinois.gov/uploads/files/general/Drupal-Old/2019-02/RTA%20Persons%20with%20Disabilites%20Application%20012319%20V5.pdf r=2
+https://www.rtachicago.org/sites/default/files/2019-02/RTA%20Senior%20Permit%20Application%20012119%20V5.pdf -> 200 http://nita.illinois.gov/uploads/files/general/Drupal-Old/2019-02/RTA%20Senior%20Permit%20Application%20012119%20V5.pdf r=2
+https://www.rtachicago.org/sites/default/files/documents/RTA%20Reduced%20Fare%20Brochure.pdf -> 200 http://nita.illinois.gov/uploads/files/general/Drupal-Old/documents/RTA%20Reduced%20Fare%20Brochure.pdf r=2
+https://www.rtachicago.org/sites/default/files/documents/riderservices/RTA-Permit-Replacement.pdf -> 200 http://nita.illinois.gov/uploads/files/general/Drupal-Old/documents/riderservices/RTA-Permit-Replacement.pdf r=2
+https://www.rtachicago.org/sites/default/files/documents/riderservices/rta16004_Mobility_v3-1%20JJ%20Reduced%20Fare_SP_Web.pdf -> 200 http://nita.illinois.gov/uploads/files/general/Drupal-Old/documents/riderservices/rta16004_Mobility_v3-1%20JJ%20Reduced%20Fare_SP_Web.pdf r=2

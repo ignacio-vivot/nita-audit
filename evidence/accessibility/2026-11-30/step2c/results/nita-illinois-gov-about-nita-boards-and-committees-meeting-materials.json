@@ -1,0 +1,132 @@
+{
+ "url": "https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials",
+ "date": "2026-11-30T14:51:21.214Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 5098,
+   "overflow": [],
+   "clipped": [
+    {
+     "el": "header.w-full.bg-nitalightblue-500.pb-10 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 21,
+      "x": 0
+     },
+     "text": "About NITA / Boards and Committees / Meeting Materials Meeting Materials Find ma"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 11411,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 12101,
+   "overflow": [
+    {
+     "el": "span.block.mt-5.prose-lg > p > a > strong",
+     "tag": "strong",
+     "right": 375,
+     "text": "communications@nita.illinois.gov",
+     "scrollContainer": null,
+     "clippedBy": "header.w-full.bg-nitalightblue-500.pb-10 > div.lg:flex.text-center.lg:text-left"
+    },
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 336,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [
+    {
+     "el": "header.w-full.bg-nitalightblue-500.pb-10 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 0,
+      "x": 80
+     },
+     "text": "About NITA / Boards and Committees / Meeting Materials Meeting Materials Find ma"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/nita-illinois-gov-about-nita-boards-and-committees-meeting-materials--reflow320.jpg"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 5242,
+   "overflow": [],
+   "clipped": [
+    {
+     "el": "header.w-full.bg-nitalightblue-500.pb-10 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 228,
+      "x": 0
+     },
+     "text": "About NITA / Boards and Committees / Meeting Materials Meeting Materials Find ma"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false,
+   "screenshot": "screenshots/nita-illinois-gov-about-nita-boards-and-committees-meeting-materials--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 6780,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 867,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div#weglot-switcher-1.weglot-container.wg-default > div.weglot_switcher.default_dropdown.closed > div.language-option.en.wgcurrent > a#weglot-language-en",
+     "tag": "a",
+     "right": 846,
+     "text": "English",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  }
+ }
+}

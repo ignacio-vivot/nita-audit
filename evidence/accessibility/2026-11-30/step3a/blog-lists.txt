@@ -1,0 +1,22 @@
+Blog pagination and related posts, 2026-11-30T19:06:47.752Z, Chrome 158.0.8127.88, 1280x800
+
+## https://nita.illinois.gov/blog
+Pagination container: <div class="flex justify-center items-center pt-16 space-x-4"> <span> <a href="https://nita.illinois.gov/blog/p2" class="font-heading text-xl">Next Page <svg xmlns="http://www.w3.org/2000/svg" class="inline ml-2 h-6 w-6 text-nitalinkblue-500" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"> </path> </svg> </a> </span> </div>
+Pagination links: "Next Page" -> https://nita.illinois.gov/blog/p2 aria-current=null aria-label=null
+Related block: none found
+
+## https://nita.illinois.gov/blog/p2
+Pagination container: <div class="flex justify-center items-center pt-16 space-x-4"> <span> <a href="https://nita.illinois.gov/blog" class="font-heading text-xl"> <svg xmlns="http://www.w3.org/2000/svg" class="inline mr-2 h-6 w-6 text-nitalinkblue-500" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"> </path> </svg> Previous Page</a> </span> <span>|</span> <span> <a href="https://nita.illinois.gov/blog/p3" class="font-heading text-xl">Next Page <svg xmlns="http://www.w3.org/2000/svg" class="inline ml-2 h-6 w-6 text-nitalinkblue-500" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"> </path> </svg> </a> </span> </div>
+Pagination links: "Previous Page" -> https://nita.illinois.gov/blog aria-current=null aria-label=null; "Next Page" -> https://nita.illinois.gov/blog/p3 aria-current=null aria-label=null
+Related block: none found
+
+## https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide
+Pagination: none found
+Related block heading: <h2> "More from NITA"; lists inside: 1; articles: 0; links: 7 to 6 destinations
+  https://fares.nita.illinois.gov/: "GetAccess.org"
+  https://www.cookcountyil.gov/content/about-fair-transit: "Fair Transit South Cook Pilot"
+  : "15 percent of CTA riders and 20" | "$650 a year"
+  /news/sign-up-for-our-newsletter: "Register online"
+  /blog: "On Track: A blog from NITA"
+  /about-nita/boards-and-committees/meeting-materials: "Meeting Materials page"
+

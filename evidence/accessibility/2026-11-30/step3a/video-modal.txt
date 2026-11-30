@@ -1,0 +1,19 @@
+Video modal, 2026-11-30T17:24:25.574Z, Chrome 158.0.8127.88, 1280x800, https://nita.illinois.gov/riders/accessible-transit
+
+Lightbox triggers on the page: 1
+Trigger in the accessibility tree: link "Person in wheelchair about to board onto a handicap lift on a CTA bus."; href=//www.youtube.com/embed/439Aw3fSoBE
+After Enter on the trigger: div role=null aria-modal=null aria-label=null position=fixed size=1280x800; controls: div title="Enter fullscreen" aria-label="null" tabindex=-1; div title="Close" aria-label="null" tabindex=-1; iframes: title=""
+Focus: a "" [OUTSIDE lightbox] (covered by the lightbox)
+Tab x10:
+  a "Pace’s Taxi Access Program (TAP)" [OUTSIDE lightbox] (covered by the lightbox)
+  a "Pace’s Rideshare Access Program (RAP)" [OUTSIDE lightbox] (covered by the lightbox)
+  a "programmatic changes" [OUTSIDE lightbox] (covered by the lightbox)
+  a "https://fares.RTAChicago.org" [OUTSIDE lightbox] (covered by the lightbox)
+  a "CTA" [OUTSIDE lightbox] (covered by the lightbox)
+  a "Metra" [OUTSIDE lightbox] (covered by the lightbox)
+  a "Pace fixed routes" [OUTSIDE lightbox] (covered by the lightbox)
+  a "here" [OUTSIDE lightbox] (covered by the lightbox)
+  a "Pace Suburban Bus" [OUTSIDE lightbox] (covered by the lightbox)
+  a "Passenger.Services@PaceBus.com" [OUTSIDE lightbox] (covered by the lightbox)
+Escape: lightbox present=false; focus: a "Passenger.Services@PaceBus.com" [no lightbox]
+Reopen then Escape at once: lightbox present=false; focus: a "" [no lightbox]
