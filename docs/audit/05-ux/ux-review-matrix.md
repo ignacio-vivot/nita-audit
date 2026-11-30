@@ -241,7 +241,47 @@ Remaining pages: none — this was the last item in the original 17-page sample'
 
 ## mytransitbenefit.com
 
-Not yet started.
+First full heuristic pass completed 2026-11-29 (all 4 known pages); not yet cross-confirmed by a second reviewer the way nita.illinois.gov's pages were — see `docs/internal-ux-review-log.md`.
+
+### Homepage (`https://www.mytransitbenefit.com/`)
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Visual hierarchy and content presentation | Hero photo caption renders readably at all common widths | Desktop (500-1024px tested), 2026-11-29 | **Finding recorded** | Caption overflows its dark background band between 862-1023px, becoming unreadable white-on-white | `UX-MTB-002` |
+| 2 | Content readability and accessibility | Site offers a non-English language option | All pages, 2026-11-29 | **Finding recorded** | No Weglot, no hreflang, no visible switcher anywhere on the site | `UX-MTB-005` |
+| 3 | Consistency across pages and interface elements | Cards, CTAs, forms, footer, mobile nav match a consistent pattern | Desktop, 360×740, 2026-11-29, full scroll | **Verified — no issue observed** | Mobile menu covers full viewport height (unlike `UX-NITA-007`'s equivalent gap) | — |
+| 4 | User journeys and clarity of key actions | "Recent News" links lead to working, current content | Desktop, 2026-11-29 | **Verified — no issue observed** | Links point to legacy `rtachicago.org` URLs but redirect correctly to current `nita.illinois.gov` pages | — |
+
+### I'm an Employer (`https://www.mytransitbenefit.com/employers`)
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | User journeys and clarity of key actions | Eligibility map embed loads and is usable | 375×812 and desktop, 2026-11-29 | **Finding recorded** | Map iframe's network request never fires at mobile width; works at desktop | `UX-MTB-001` |
+| 2 | Visual hierarchy and content presentation | Hero photo caption renders readably at all common widths | 500-768px tested, 2026-11-29 | **Finding recorded** | Confirms `UX-MTB-002` on a 2nd page, broken at 531-767px (longer caption than homepage) | `UX-MTB-002` |
+| 3 | User journeys and clarity of key actions | Employer Savings Calculator updates correctly | Desktop, 2026-11-29 | **Verified — no issue observed** | Live-updates correctly for number of employees × monthly expense | — |
+| 4 | Mobile responsiveness and usability | Page fits mobile width | 360×740, 2026-11-29 | **Verified — no issue observed** | No overflow | — |
+
+### I'm an Employee (`https://www.mytransitbenefit.com/employees`)
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Visual hierarchy and content presentation | Hero photo caption renders readably at all common widths | 650px tested, 2026-11-29 | **Finding recorded** | Confirms `UX-MTB-002` on a 3rd page (tallied), 75px overflow at 650px | `UX-MTB-002` |
+| 2 | User journeys and clarity of key actions | Employee Savings Calculator produces consistent results across income brackets | Desktop, 2026-11-29, tested 2 adjacent brackets | **Finding recorded** | A higher income bracket shows a lower tax rate and smaller savings than the bracket below it | `UX-MTB-003` |
+| 3 | Mobile responsiveness and usability | Page fits mobile width | 360×740, 2026-11-29 | **Verified — no issue observed** | No overflow | — |
+
+### Behind the Benefits (`https://www.mytransitbenefit.com/behind-the-benefits`)
+
+| # | Proposal area | Control / question | Scope and method | Status | Evidence / notes | Related findings |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Content readability and accessibility | Product names and branding are consistent | Desktop, 2026-11-29, full scroll | **Finding recorded** | "RTA/NITA" mixed in the Prepaid Mastercard heading, artwork, and body copy; redesign already noted as planned on the page | `UX-MTB-004` |
+| 2 | Consistency across pages and interface elements | Remaining product sections (Ventra Direct Loads, Pace Vanpool) match known patterns | Desktop, 2026-11-29, full scroll | **Verified — no issue observed** | No new component or defect found |  — |
+| 3 | Mobile responsiveness and usability | Page fits mobile width | 360×740, 2026-11-29 | **Verified — no issue observed** | No overflow; this page does not use the hero-caption component, so `UX-MTB-002` does not apply here | — |
+
+## Change log (mytransitbenefit.com)
+
+| Date | Change |
+| --- | --- |
+| 2026-11-29 | First full heuristic pass of all 4 known MTB pages. Findings `UX-MTB-001` (map embed, Employers) and `UX-MTB-002` (hero caption, Home/Employers/Employees) started from the reviewer cross-checking earlier NITA screenshots; completing the pass added `UX-MTB-003` (Employee Savings Calculator tax-rate data error), `UX-MTB-004` (RTA/NITA mixed branding on the prepaid card), and `UX-MTB-005` (no language switcher anywhere on the site, High priority). Not yet cross-confirmed by a second reviewer. |
 
 ## Change log
 
