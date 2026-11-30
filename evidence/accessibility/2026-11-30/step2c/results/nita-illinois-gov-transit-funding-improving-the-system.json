@@ -1,0 +1,927 @@
+{
+ "url": "https://nita.illinois.gov/transit-funding/improving-the-system",
+ "date": "2026-11-30T14:50:15.074Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 11298,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 13374,
+   "overflow": [
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 732,
+     "text": "2030",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 871,
+     "text": "2031",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "Total",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 744,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 883,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1023,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 732,
+     "text": "$204,342,826",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 871,
+     "text": "$206,386,254",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "$1,023,050,174",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 732,
+     "text": "$247,890,464",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 871,
+     "text": "$250,369,369",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "$1,239,721,821",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 732,
+     "text": "$14,633,274",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 871,
+     "text": "$14,779,606",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "$72,068,386",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 732,
+     "text": "$466,866,564",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 871,
+     "text": "$471,535,229",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1023,
+     "text": "$2,334,840,381",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 744,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 883,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1023,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 732,
+     "text": "$103,164,683",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 871,
+     "text": "$104,196,330",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "$483,422,036",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 732,
+     "text": "$174,410,156",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    }
+   ],
+   "clipped": [
+    {
+     "el": "div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 383
+     },
+     "text": "The 2026-2030 Capital Program The current capital program is available in the Ad"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false,
+   "screenshot": "screenshots/nita-illinois-gov-transit-funding-improving-the-system--zoom200.jpg"
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 20690,
+   "overflow": [
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 325,
+     "text": "2027",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 459,
+     "text": "2028",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 594,
+     "text": "2029",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 732,
+     "text": "2030",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 871,
+     "text": "2031",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "Total",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 337,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 471,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 606,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 744,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 883,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1023,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 325,
+     "text": "$202,079,500",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 459,
+     "text": "$204,100,296",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 594,
+     "text": "$206,141,298",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 732,
+     "text": "$204,342,826",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 871,
+     "text": "$206,386,254",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "$1,023,050,174",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 325,
+     "text": "$244,698,851",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 459,
+     "text": "$247,145,839",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 594,
+     "text": "$249,617,298",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 732,
+     "text": "$247,890,464",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 871,
+     "text": "$250,369,369",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1023,
+     "text": "$1,239,721,821",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 325,
+     "text": "$14,077,260",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    }
+   ],
+   "clipped": [
+    {
+     "el": "div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 703
+     },
+     "text": "The 2026-2030 Capital Program The current capital program is available in the Ad"
+    },
+    {
+     "el": "div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 34
+     },
+     "text": "Strategic Asset Management NITA, as part of its financial oversight function, ha"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/nita-illinois-gov-transit-funding-improving-the-system--reflow320.jpg"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 12546,
+   "overflow": [
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "Total",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1373,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "$1,023,050,174",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "$1,239,721,821",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "$72,068,386",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1373,
+     "text": "$2,334,840,381",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1373,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "$483,422,036",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "$851,082,305",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1373,
+     "text": "$1,334,504,341",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1373,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1373,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "$260,108,794",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1373,
+     "text": "$8,279,788",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1373,
+     "text": "$268,388,582",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1373,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1373,
+     "text": "$3,937,733,304",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 1300,
+     "text": "Total",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1300,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1300,
+     "text": "$930,781,053",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1300,
+     "text": "$930,781,053",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1300,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1300,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1300,
+     "text": "$3,035,126,544",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1300,
+     "text": "$934,866,327",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    }
+   ],
+   "clipped": [
+    {
+     "el": "header > div.bg-nitalightblue-500 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 124,
+      "x": 0
+     },
+     "text": "Funding / Maintaining and improving the system Maintaining and improving the sys"
+    },
+    {
+     "el": "div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 93
+     },
+     "text": "The 2026-2030 Capital Program The current capital program is available in the Ad"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false,
+   "screenshot": "screenshots/nita-illinois-gov-transit-funding-improving-the-system--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 13344,
+   "overflow": [
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 895,
+     "text": "2031",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "thead > tr > th > div",
+     "tag": "div",
+     "right": 1047,
+     "text": "Total",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 907,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1047,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 895,
+     "text": "$206,386,254",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1047,
+     "text": "$1,023,050,174",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 895,
+     "text": "$250,369,369",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1047,
+     "text": "$1,239,721,821",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 895,
+     "text": "$14,779,606",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1047,
+     "text": "$72,068,386",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 895,
+     "text": "$471,535,229",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1047,
+     "text": "$2,334,840,381",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 907,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1047,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 895,
+     "text": "$104,196,330",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1047,
+     "text": "$483,422,036",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 895,
+     "text": "$176,154,258",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 1047,
+     "text": "$851,082,305",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 895,
+     "text": "$280,350,588",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > div > strong",
+     "tag": "strong",
+     "right": 1047,
+     "text": "$1,334,504,341",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 907,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1047,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 907,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 1047,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > div",
+     "tag": "div",
+     "right": 895,
+     "text": "$49,799,591",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    }
+   ],
+   "clipped": [
+    {
+     "el": "div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 235
+     },
+     "text": "The 2026-2030 Capital Program The current capital program is available in the Ad"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/nita-illinois-gov-transit-funding-improving-the-system--landscape.jpg"
+  }
+ }
+}

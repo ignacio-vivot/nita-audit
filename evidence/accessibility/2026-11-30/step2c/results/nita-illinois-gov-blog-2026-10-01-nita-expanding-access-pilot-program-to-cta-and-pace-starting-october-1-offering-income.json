@@ -1,0 +1,97 @@
+{
+ "url": "https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide",
+ "date": "2026-11-30T14:47:13.281Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 5387,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 10749,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 11655,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 336,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 6188,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 6769,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 867,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div#weglot-switcher-1.weglot-container.wg-default > div.weglot_switcher.default_dropdown.closed > div.language-option.en.wgcurrent > a#weglot-language-en",
+     "tag": "a",
+     "right": 846,
+     "text": "English",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  }
+ }
+}

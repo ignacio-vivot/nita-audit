@@ -1,0 +1,77 @@
+{
+ "url": "https://www.mytransitbenefit.com/behind-the-benefits",
+ "date": "2026-11-30T14:53:24.118Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 5612,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 7892,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 325,
+   "bodyScrollWidth": 325,
+   "pageHeight": 9837,
+   "overflow": [
+    {
+     "el": "div.w-full.rounded-3xl.bg-nitadarkblue-500 > div.text-white.prose-lg.prose-a:font-bold > p > strong",
+     "tag": "strong",
+     "right": 325,
+     "text": "Currently enrolled Employers/Employees, please contact our c",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/www-mytransitbenefit-com-behind-the-benefits--reflow320.jpg"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 6466,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 812,
+   "scrollWidth": 812,
+   "bodyScrollWidth": 812,
+   "pageHeight": 7978,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  }
+ }
+}

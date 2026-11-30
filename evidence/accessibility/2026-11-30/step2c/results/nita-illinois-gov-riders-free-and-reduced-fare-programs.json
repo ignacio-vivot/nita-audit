@@ -1,0 +1,149 @@
+{
+ "url": "https://nita.illinois.gov/riders/free-and-reduced-fare-programs",
+ "date": "2026-11-30T14:42:27.957Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 7352,
+   "overflow": [
+    {
+     "el": "div.relative.bg-nitalightblue-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g",
+     "tag": "g",
+     "right": 1781,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.flex.flex-col.lg:flex-row > div.relative.bg-nitalightblue-500.w-full > div.hidden.lg:block.absolute > svg.h-full"
+    }
+   ],
+   "clipped": [
+    {
+     "el": "header > div.bg-nitalightblue-500 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 28,
+      "x": 0
+     },
+     "text": "Riders / Discounted Fare and Ride Free Programs Discounted Fare and Ride Free Pr"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 8224,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 10436,
+   "overflow": [
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 322,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 408,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 336,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/nita-illinois-gov-riders-free-and-reduced-fare-programs--reflow320.jpg"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 7717,
+   "overflow": [
+    {
+     "el": "div.relative.bg-nitalightblue-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g",
+     "tag": "g",
+     "right": 1781,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.flex.flex-col.lg:flex-row > div.relative.bg-nitalightblue-500.w-full > div.hidden.lg:block.absolute > svg.h-full"
+    }
+   ],
+   "clipped": [
+    {
+     "el": "header > div.bg-nitalightblue-500 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 208,
+      "x": 0
+     },
+     "text": "Riders / Discounted Fare and Ride Free Programs Discounted Fare and Ride Free Pr"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false,
+   "screenshot": "screenshots/nita-illinois-gov-riders-free-and-reduced-fare-programs--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 8804,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 867,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div#weglot-switcher-1.weglot-container.wg-default > div.weglot_switcher.default_dropdown.closed > div.language-option.en.wgcurrent > a#weglot-language-en",
+     "tag": "a",
+     "right": 846,
+     "text": "English",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  }
+ }
+}

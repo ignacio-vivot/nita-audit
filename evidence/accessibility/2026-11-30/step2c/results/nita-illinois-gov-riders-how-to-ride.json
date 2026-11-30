@@ -1,0 +1,107 @@
+{
+ "url": "https://nita.illinois.gov/riders/how-to-ride",
+ "date": "2026-11-30T14:41:25.125Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 5365,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 8478,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 9988,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 336,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 5908,
+   "overflow": [],
+   "clipped": [
+    {
+     "el": "header > div.bg-nitalightblue-500 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 70,
+      "x": 0
+     },
+     "text": "Riders / How to ride How to ride The Chicago region is home to the second larges"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false,
+   "screenshot": "screenshots/nita-illinois-gov-riders-how-to-ride--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 6749,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 867,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div#weglot-switcher-1.weglot-container.wg-default > div.weglot_switcher.default_dropdown.closed > div.language-option.en.wgcurrent > a#weglot-language-en",
+     "tag": "a",
+     "right": 846,
+     "text": "English",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  }
+ }
+}

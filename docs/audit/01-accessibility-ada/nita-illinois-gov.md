@@ -11,14 +11,17 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 part A (rule-based scan with axe-core, confirmed on live pages) and part B (structure and semantics from Chrome's accessibility tree) were completed on 2026-11-30 ([part A evidence](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md)). Most issues come from a few shared templates rather than individual pages:
-- the trip planner, map selectors, and year filters have visible labels that are not connected to the fields (High);
-- the link color falls just short of the contrast minimum on light-blue sections;
-- the newsletter checkbox in the contact forms is announced only as “checkbox”;
-- the Metra fare and project tables have no header cells;
-- Meeting Materials has 146 level-2 headings.
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), and C (visual adaptation and contrast) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md)). Most issues come from a few shared templates rather than individual pages. The two High-priority issues are:
+- the 78 blog tag archives show their text in white on white, so only the photos are visible;
+- the trip planner, map selectors, and year filters have visible labels that are not connected to the fields.
 
-Lower-priority structural issues follow: heading levels, landmark placement, empty links, the breadcrumb, field autofill, a button name, and video titles. The global navigation is consistent on every page, and the page language is set correctly, including after a language change. Keyboard, visual-adaptation, component, form-error, and screen reader checks follow in the next parts, so this list is not yet complete.
+Medium-priority issues:
+- the link color falls just short of the contrast minimum on light-blue sections, and the Ride Safe App hero text is low-contrast over its gradient;
+- the newsletter fields show typed text in white on white, and the newsletter checkbox in the contact forms is announced only as “checkbox”;
+- the Metra fare and project tables have no header cells, and Meeting Materials has 146 level-2 headings;
+- tables are cut off at 320 px and 200% zoom, and the intro banner hides text when text spacing is increased.
+
+Lower-priority issues cover heading levels, landmarks, empty links, the breadcrumb, field autofill, a button name, video titles, and the footer's sideways scrolling. The global navigation is consistent on every page, the page language is set correctly, form field borders have enough contrast, and pages work in both orientations. Keyboard, component, form-error, and screen reader checks follow in the next parts, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -29,10 +32,15 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | ID | Finding | Priority | Complexity |
 | --- | --- | --- | --- |
 | [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low |
+| [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low |
 | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
 | [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
 | [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
 | [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Meeting Materials marks dates, meeting types, and link labels all as level-2 headings | Medium | Low |
+| [`A11Y-NITA-014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field) | Text typed into the newsletter sign-up is white on a white field | Medium | Low |
+| [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium |
+| [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | The intro banner hides more text when users increase text spacing | Medium | Low |
+| [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Ride Safe App hero text is hard to read over the lighter part of its gradient | Medium | Low |
 | [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low |
 | [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low |
 | [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low |
@@ -40,6 +48,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-010`](#heading-levels-on-several-pages-do-not-match-the-page-structure) | Heading levels on several pages do not match the page structure | Low | Low |
 | [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | The main landmark sits inside the header and wraps only the introduction, and there is no skip link | Low | Medium |
 | [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low |
+| [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | The footer's social-media icons make every page scroll sideways on narrow screens | Low | Low |
 
 ## Findings
 
@@ -56,6 +65,23 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Connect each visible label to its field: change the trip planner's `<span>` elements to `<label>` elements and point every `for` at the field's `id` (for example `for="start"`); add `<label>` elements (or `aria-labelledby` pointing at the visible heading) to the map selectors and the year filters. These are template changes, so each fix applies to every page that uses the component.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
+
+### Text on all blog tag archives is white on a white background
+
+- **Finding ID:** A11Y-NITA-013
+- **Page or component:** Blog tag archive template: all 78 tag archives in the 2026-11-19 baseline, for example [CTA](https://nita.illinois.gov/blog/tags/cta), [Metra](https://nita.illinois.gov/blog/tags/metra), and [Accessibility](https://nita.illinois.gov/blog/tags/accessibility).
+- **Priority:** High
+- **Evidence:** On 2026-11-30 the H1 “Connections Blog” measured `#ffffff` text on the `#ffffff` page background (1:1) on all 78 archives ([`tag-archives.csv`](../../../evidence/accessibility/2026-11-30/step2c/tag-archives.csv)). Axe-core found 40 text elements at 1:1 on each of the CTA, Metra, Pace, and Accessibility archives:
+  - the breadcrumb, including the tag name (for example “Metra”);
+  - the H1;
+  - every post title, excerpt, and date;
+  - “Next Page”.
+
+  At desktop and mobile widths the CTA archive shows only the breadcrumb links “News” and “Connections Blog” and the post photos; everything else is invisible ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/tag-archive-cta--desktop.jpg), [Step 2 part C evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md)). The template gives these elements the class `text-white` while the background behind them is white.
+- **Impact:** Sighted users cannot read anything on these pages except the photos; they cannot see which tag they are viewing, what the posts are, or how to reach the next page. Screen reader users get the text, so the barrier falls on everyone who reads the screen, including people with low vision. The UX review recorded that these pages do not say which tag is shown (`UX-NITA-027`); the tag name is in fact in the breadcrumb, but invisible.
+- **Recommendation:** Restore the dark banner behind the archive header, or change the template's text colors to the standard dark text on white, so that the breadcrumb, H1, post titles, excerpts, dates, and pagination are visible. Then apply the H1 and title changes in `UX-NITA-027` and `SEO-NITA-001`.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
 ### Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections
 
@@ -111,6 +137,65 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Keep one heading per meeting that combines the date and type (for example H2 “Board Meeting, November 12, 2026”) and turn the “Agenda”, “Minutes”, “Slides”, and “Watch” labels into plain link text, optionally with visually hidden context (“Agenda, Board Meeting, November 12, 2026”). Group meetings under H2 sections (“Upcoming meetings”, “Past meetings”) with each meeting as H3 if a further level is useful.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 2.4.6 Headings and Labels (Level AA).
+
+### Text typed into the newsletter sign-up is white on a white field
+
+- **Finding ID:** A11Y-NITA-014
+- **Page or component:** Newsletter sign-up (Mailchimp form) in the blog article sidebar and on the news and press-release listings, for example [NITA expands the Access fare pilot](https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide).
+- **Priority:** Medium
+- **Evidence:** On 2026-11-30 sample text was typed into the email, first-name, and last-name fields without submitting. Each field's computed text color is `rgb(255, 255, 255)` on a `rgb(255, 255, 255)` field (1:1), and the typed text does not appear ([`input-text-check.txt`](../../../evidence/accessibility/2026-11-30/step2c/input-text-check.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/newsletter-typed.png)). Axe-core flagged the same fields for review in Step 2 part A.
+- **Impact:** Anyone signing up cannot see or check what they type, so typing mistakes in the email address go unnoticed and the sign-up may fail silently. People with cognitive or motor disabilities, who are more likely to need to review their input, are most affected.
+- **Recommendation:** Set the field text color to the site's dark text color (for example `#00293a`, 15.24:1 on white) in the newsletter form's styles, and check the placeholder and focus styles at the same time.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
+
+### Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom
+
+- **Finding ID:** A11Y-NITA-015
+- **Page or component:** Content sections wrapped in `div.overflow-hidden` on [Maintaining and improving the system](https://nita.illinois.gov/transit-funding/improving-the-system), [Access to Transit](https://nita.illinois.gov/communities/access-to-transit-program), [Community Planning](https://nita.illinois.gov/communities/community-planning), [Contact](https://nita.illinois.gov/contact), the [2027 budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget), and [Accessible transit](https://nita.illinois.gov/riders/accessible-transit); report-type lists on [Ride Safe App](https://nita.illinois.gov/safety/app).
+- **Priority:** Medium
+- **Evidence:** On 2026-11-30 each page was rendered at 320 px wide (the equivalent of 400% zoom) and at 640 px with double pixel density (200% zoom) ([`visual-summary.csv`](../../../evidence/accessibility/2026-11-30/step2c/visual-summary.csv)). Containers with `overflow: hidden` cut off content with no scroll bar:
+  - Maintaining and improving the system: the capital program tables lose the 2030, 2031, and Total columns at 200% zoom (383 px hidden) and more at 320 px (703 px) ([screenshot at 200%](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-improving-table--zoom200.png)).
+  - Access to Transit: the Project Description column at 320 px (226 px hidden; [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-access-to-transit-table--reflow320.png)).
+  - Community Planning (99 px), Contact (190 px), the 2027 budget highlights and steps (14–28 px), and Accessible transit (18 px), all at 320 px.
+  - On Ride Safe App, the 72 px H1 is cut off at 320 px, showing “somethin” and “discreetl” ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-ride-safe-hero--reflow320.png); recorded in `UX-NITA-023`), and the report-type lists in a layout table widen the page to 391 px.
+
+  The UX review recorded the Community Planning table on mobile (`UX-NITA-021`) and the Ride Safe heading (`UX-NITA-023`).
+- **Impact:** People who zoom in or use large text cannot reach the hidden columns at all: the capital program totals and project descriptions disappear without any sign that something is missing. On Ride Safe App they must scroll sideways to read each line.
+- **Recommendation:** Wrap each data table in a container that scrolls horizontally (`overflow-x: auto`, with `tabindex="0"` and an accessible name so keyboard users can scroll it), or let narrow tables stack their cells. Remove `overflow: hidden` from the content section wrappers, give the Ride Safe heading responsive font sizes, and lay out the budget highlights and Ride Safe report types with flexible columns instead of tables.
+- **Implementation complexity:** Medium (shared section wrapper plus several tables; assumes the wrapper is one template component).
+- **Related standard:** WCAG 2.1 success criteria 1.4.10 Reflow (Level AA) and 1.4.4 Resize Text (Level AA). Data tables are exempt from reflow only if their content can still be reached by scrolling.
+
+### The intro banner hides more text when users increase text spacing
+
+- **Finding ID:** A11Y-NITA-017
+- **Page or component:** Intro banner (text and photo) at the top of inner pages; 10 of the 24 sample pages.
+- **Priority:** Medium
+- **Evidence:** On 2026-11-30 each page was rendered at 1280×800 with the WCAG text-spacing values applied (line height 1.5, paragraph spacing 2em, letter spacing 0.12em, word spacing 0.16em) ([`visual-summary.csv`](../../../evidence/accessibility/2026-11-30/step2c/visual-summary.csv)). The banner's fixed height with `overflow: hidden` then hides 48–316 px of its text:
+  - On 3 pages nothing is hidden at default spacing: [How to ride](https://nita.illinois.gov/riders/how-to-ride) (70 px), the 2027 budget (48 px), and Maintaining and improving the system (124 px).
+  - On 7 pages text is already hidden at default spacing and more is hidden with spacing, for example [Pension Committee](https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee) (152 px, then 316 px; [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-pension-banner--spacing.png)) and Meeting Materials (21 px, then 228 px).
+
+  The UX review recorded the default-spacing problem (`UX-NITA-018`).
+- **Impact:** People who use custom style sheets or browser extensions to space text more widely, often because of dyslexia or low vision, lose the end of the page introduction, which on several pages states what the program is or who to contact.
+- **Recommendation:** Remove the fixed height and `overflow: hidden` from the banner's text column so it grows with its content (the fix for `UX-NITA-018`), then re-test with the text-spacing values.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.12 Text Spacing (Level AA).
+
+### Ride Safe App hero text is hard to read over the lighter part of its gradient
+
+- **Finding ID:** A11Y-NITA-018
+- **Page or component:** Hero section of [Ride Safe App](https://nita.illinois.gov/safety/app).
+- **Priority:** Medium
+- **Evidence:** The hero background runs from dark blue at the top to light blue at the bottom. On 2026-11-30 the background behind each text element was captured with the text hidden, and the contrast was computed against every pixel ([`contrast-results.csv`](../../../evidence/accessibility/2026-11-30/step2c/contrast-results.csv), [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/ride-safe-hero--desktop.jpg)):
+  - the white subtitle “One free app and one text number for CTA, Metra, and Pace.” is 4.36:1 at desktop width;
+  - the white label of the “Text 312.313.9015” button, on a transparent button, is 3.41:1;
+  - the “Public Safety” breadcrumb link (`#0a7fae`) is 2.77–3.05:1.
+
+  The minimum for this text size is 4.5:1.
+- **Impact:** The page's main actions and the line that explains the service are harder to read for people with low vision, on the page riders use to report safety concerns. The same “Text” button also starts a phone call instead of a text message (`UX-NITA-029`).
+- **Recommendation:** Keep the hero text on the dark part of the gradient or add a solid dark backing behind the text column; give the “Text” button a solid dark fill with white text (it reaches 15.24:1 on `#00293a`); and use the light link color `#6dcff6` for the breadcrumb on dark backgrounds (`A11Y-NITA-002`).
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
 ### Empty links receive keyboard focus on How to ride, Section 5310, and two other pages
 
@@ -196,6 +281,17 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.5 Identify Input Purpose (Level AA).
 
+### The footer's social-media icons make every page scroll sideways on narrow screens
+
+- **Finding ID:** A11Y-NITA-016
+- **Page or component:** Footer social-link row on every page.
+- **Priority:** Low
+- **Evidence:** On 2026-11-30, every one of the 24 sample pages was 336 px wide at a 320 px viewport, and 867 px wide at 812 px landscape (where the fixed language switcher also extends past the edge). In both cases the element past the edge is the footer's row of social-media links (`div.flex.mt-12.space-x-6`); at 320 px the TikTok icon is cut off ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-footer-social--reflow320.png), [`visual-summary.csv`](../../../evidence/accessibility/2026-11-30/step2c/visual-summary.csv)). The UX review recorded footer overflow at 768–950 px (`UX-NITA-017`).
+- **Impact:** People who zoom in or use a small phone get a page that moves sideways as they scroll, which makes reading harder, and the last social link is partly hidden.
+- **Recommendation:** Let the social-link row wrap (`flex-wrap`) or reduce the spacing between icons at narrow widths; fix it together with `UX-NITA-017`.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.10 Reflow (Level AA).
+
 ## Positive Observations
 
 - The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
@@ -203,6 +299,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - The CTA and Pace fares, passes, children's fares, and student fares tables use header cells that are exposed as column headers ([`accordion-tables.txt`](../../../evidence/accessibility/2026-11-30/step2b/accordion-tables.txt)).
 - The 2027 budget comment form and the newsletter sign-up label every field with a connected `<label>`, and the YouTube embeds have descriptive titles.
 - The accessible-features video on Accessible transit has captions (UX review, 2026-11-26).
+- Form field boundaries reach at least 3:1 against their background (footer fields 15.24:1, trip planner 14.26:1), pages show no orientation lock, and the homepage carousel heading has strong contrast over its slide (14.26:1) ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
+- Apart from the capital program tables, the sample pages keep all their content at 200% zoom.
 
 ## Limitations
 

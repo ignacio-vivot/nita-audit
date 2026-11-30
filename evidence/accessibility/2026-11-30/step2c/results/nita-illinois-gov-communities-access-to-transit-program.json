@@ -1,0 +1,316 @@
+{
+ "url": "https://nita.illinois.gov/communities/access-to-transit-program",
+ "date": "2026-11-30T14:45:02.562Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 10288,
+   "overflow": [],
+   "clipped": [
+    {
+     "el": "header > div.bg-nitalightblue-500 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 36,
+      "x": 0
+     },
+     "text": "Communities / Access to Transit Access to Transit NITA launched the Access to Tr"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 19574,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 27530,
+   "overflow": [
+    {
+     "el": "tbody > tr > td > strong",
+     "tag": "strong",
+     "right": 348,
+     "text": "Project Type",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > strong",
+     "tag": "strong",
+     "right": 533,
+     "text": "Project Description",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Phase II and Construction Bike and Pedestrian Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Village of Bensenville has received funding to construct",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Construction Only - Bike and Pedestrian Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Village of Berkeley has received funding to provide safe",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Phase II and Construction Trail Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Chicago Department of Transportation and the Forest Pres",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Phase II and Construction Pedestrian Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The City of Des Plaines has received funding to construct a ",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Construction Only - Bike and Pedestrian Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Village of Downers Grove has received funding to constru",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Trail Supportive Development Infrastructure",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Village of Fox Lake has received funding to construct a ",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Phase II and Construction Pedestrian Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The City of Harvard has received funding to install a six-fo",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Phase I",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The City of Harvey has received preliminary engineering fund",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Construction Only - Bike and Pedestrian Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Village of Hillside has received funding to improve acce",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Phase I",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Village of Homewood has received funding to complete pre",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Phase II and Construction Bike and Pedestrian Improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 546,
+     "text": "The Illinois Medical District Commission (IMDC) has received",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "table > tbody > tr > td",
+     "tag": "td",
+     "right": 369,
+     "text": "Construction",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    }
+   ],
+   "clipped": [
+    {
+     "el": "div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 226
+     },
+     "text": "Applicant County Project Type Project Description Bensenville DuPage Phase II an"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/nita-illinois-gov-communities-access-to-transit-program--reflow320.jpg"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 13614,
+   "overflow": [],
+   "clipped": [
+    {
+     "el": "header > div.bg-nitalightblue-500 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 97,
+      "x": 0
+     },
+     "text": "Communities / Access to Transit Access to Transit NITA launched the Access to Tr"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false,
+   "screenshot": "screenshots/nita-illinois-gov-communities-access-to-transit-program--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 14140,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 867,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div#weglot-switcher-1.weglot-container.wg-default > div.weglot_switcher.default_dropdown.closed > div.language-option.en.wgcurrent > a#weglot-language-en",
+     "tag": "a",
+     "right": 846,
+     "text": "English",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  }
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "url": "https://nita.illinois.gov/transit-funding/2027-regional-transit-budget",
+ "date": "2026-11-30T14:45:36.240Z",
+ "chrome": "158.0.8127.88",
+ "conditions": {
+  "base": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 9940,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "zoom200": {
+   "viewportWidth": 640,
+   "innerWidth": 640,
+   "scrollWidth": 640,
+   "bodyScrollWidth": 640,
+   "pageHeight": 11558,
+   "overflow": [],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false
+  },
+  "reflow320": {
+   "viewportWidth": 320,
+   "innerWidth": 320,
+   "scrollWidth": 336,
+   "bodyScrollWidth": 336,
+   "pageHeight": 16708,
+   "overflow": [
+    {
+     "el": "span.prose-lg.prose-a:text-nitalinkblue-500.prose-a:font-bold > p > a > span",
+     "tag": "span",
+     "right": 324,
+     "text": "communications@nita.illinois.gov",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "div.w-full.px-6.lg:px-0 > span.prose-lg.prose-a:text-nitalinkblue-500.prose-a:font-bold > p > span",
+     "tag": "span",
+     "right": 329,
+     "text": ".",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "p > i > span > strong",
+     "tag": "strong",
+     "right": 334,
+     "text": "",
+     "scrollContainer": null,
+     "clippedBy": "div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > img",
+     "tag": "img",
+     "right": 336,
+     "text": "Safer Trips",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > h3",
+     "tag": "h3",
+     "right": 336,
+     "text": "More Frequent, Reliable Service",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Expanding the CTA Frequent Bus Network",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "6 CTA bus routes added to Owl 24/7 Service",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "New Sunday service on select Pace routes",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Expanded service on Rock Island Line",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Improving rail slow zones across the system",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > img",
+     "tag": "img",
+     "right": 336,
+     "text": "Affordable, Connected Travel",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > h3",
+     "tag": "h3",
+     "right": 336,
+     "text": "Accessible Trips, Clearer Information",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Accessible stations and replacement paratransit vehicles",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Real-time arrival and elevator status signs and clearer wayf",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Multilingual information",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Regional study of Dial-A-Ride",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > img",
+     "tag": "img",
+     "right": 336,
+     "text": "Sustainable Transit",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > h3",
+     "tag": "h3",
+     "right": 336,
+     "text": "Better Places to Ride and Work",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Increased cleaning and maintenance",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Bus shelters, benches, and station improvements",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tr > td > ul > li",
+     "tag": "li",
+     "right": 336,
+     "text": "Operator restrooms, crew facilities, and garage upgrades",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "tbody > tr > td > img",
+     "tag": "img",
+     "right": 336,
+     "text": "Transit-Oriented Development",
+     "scrollContainer": null,
+     "clippedBy": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto"
+    },
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 336,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [
+    {
+     "el": "div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 14
+     },
+     "text": "Three ways to get involved today 1. Download the Proposed 2027 NITA Budget and E"
+    },
+    {
+     "el": "div.bg-nitalightblue-500 > div.overflow-hidden.max-w-screen-2xl.mx-auto",
+     "hiddenPx": {
+      "y": 0,
+      "x": 28
+     },
+     "text": "Safer Trips Includes funding for additional regional safety initiatives includin"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": "screenshots/nita-illinois-gov-transit-funding-2027-regional-transit-budget--reflow320.jpg"
+  },
+  "spacing": {
+   "viewportWidth": 1280,
+   "innerWidth": 1280,
+   "scrollWidth": 1280,
+   "bodyScrollWidth": 1280,
+   "pageHeight": 10857,
+   "overflow": [],
+   "clipped": [
+    {
+     "el": "header > div.bg-nitalightblue-500 > div.lg:flex.text-center.lg:text-left",
+     "hiddenPx": {
+      "y": 48,
+      "x": 0
+     },
+     "text": "Funding / 2027 NITA Regional Budget 2027 NITA Regional Budget In 2027, our promi"
+    }
+   ],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": false,
+   "screenshot": "screenshots/nita-illinois-gov-transit-funding-2027-regional-transit-budget--spacing.jpg"
+  },
+  "landscape": {
+   "viewportWidth": 812,
+   "innerWidth": 867,
+   "scrollWidth": 867,
+   "bodyScrollWidth": 867,
+   "pageHeight": 10988,
+   "overflow": [
+    {
+     "el": "div.grid.grid-cols-1.gap-8 > div.mb-12.text-white > div.flex.mt-12.space-x-6 > a.text-white.hover:text-nitaactiveblue-500.transition",
+     "tag": "a",
+     "right": 867,
+     "text": "RTA on TikTok",
+     "scrollContainer": null,
+     "clippedBy": null
+    },
+    {
+     "el": "div#weglot-switcher-1.weglot-container.wg-default > div.weglot_switcher.default_dropdown.closed > div.language-option.en.wgcurrent > a#weglot-language-en",
+     "tag": "a",
+     "right": 846,
+     "text": "English",
+     "scrollContainer": null,
+     "clippedBy": null
+    }
+   ],
+   "clipped": [],
+   "orientationRules": [],
+   "rotateMessage": false,
+   "horizontalOverflow": true,
+   "screenshot": null,
+   "screenshotNote": "removed: only the footer social-link row (and, in landscape, the language switcher) overflows; see screenshots/crop-footer-social--reflow320.png"
+  }
+ }
+}

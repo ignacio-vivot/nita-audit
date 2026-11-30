@@ -1,0 +1,141 @@
+url,condition,viewport_width,page_width,horizontal_overflow,footer_social_row_overflows,other_overflowing_elements,clipped_text,orientation_rules,rotate_message,screenshot
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,base,1280,1280,False,False,,e-500.pb-10 > div.lg:flex.text-center.lg:text-left hides x0 y21: About NITA / Boards and Committees / Mee,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,reflow320,320,336,True,True,"span.block.mt-5.prose-lg > p > a > strong (right 375, clipped by container)",e-500.pb-10 > div.lg:flex.text-center.lg:text-left hides x80 y0: About NITA / Boards and Committees / Mee,0,False,screenshots/nita-illinois-gov-about-nita-boards-and-committees-meeting-materials--reflow320.jpg
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,spacing,1280,1280,False,False,,e-500.pb-10 > div.lg:flex.text-center.lg:text-left hides x0 y228: About NITA / Boards and Committees / Mee,0,False,screenshots/nita-illinois-gov-about-nita-boards-and-committees-meeting-materials--spacing.jpg
+https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,base,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y152: About NITA / Boards and Committees / Pen,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,spacing,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y316: About NITA / Boards and Committees / Pen,0,False,screenshots/nita-illinois-gov-about-nita-boards-and-committees-pension-committee--spacing.jpg
+https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/about-nita/transparency,base,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y76: About NITA / Transparency and oversight ,0,False,
+https://nita.illinois.gov/about-nita/transparency,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/about-nita/transparency,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/about-nita/transparency,spacing,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y154: About NITA / Transparency and oversight ,0,False,screenshots/nita-illinois-gov-about-nita-transparency--spacing.jpg
+https://nita.illinois.gov/about-nita/transparency,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/about-nita,base,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",,0,False,
+https://nita.illinois.gov/about-nita,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/about-nita,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/about-nita,spacing,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",,0,False,
+https://nita.illinois.gov/about-nita,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,spacing,1280,1349,True,False,-nitadarkblue-500 > span.text-xl > a.text-nitaactiveblue-500 (right 1349),,0,False,screenshots/nita-illinois-gov-about-rta-press-releases-northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-s--spacing.jpg
+https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/blog/tags/cta,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/blog/tags/cta,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/blog/tags/cta,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/blog/tags/cta,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/blog/tags/cta,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/blog,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/blog,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/blog,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/blog,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/blog,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/communities/access-to-transit-program,base,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y36: Communities / Access to Transit Access t,0,False,
+https://nita.illinois.gov/communities/access-to-transit-program,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/communities/access-to-transit-program,reflow320,320,336,True,False,"tbody > tr > td > strong (right 348, clipped by container) | tbody > tr > td > strong (right 533, clipped by container) | table > tbody > tr > td (right 369, clipped by container) | table > tbody > tr > td (right 546, clipped by container) | table > tbody > tr > td (right 369, clipped by container)",div.overflow-hidden.max-w-screen-2xl.mx-auto hides x226 y0: Applicant County Project Type Project De,0,False,screenshots/nita-illinois-gov-communities-access-to-transit-program--reflow320.jpg
+https://nita.illinois.gov/communities/access-to-transit-program,spacing,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y97: Communities / Access to Transit Access t,0,False,screenshots/nita-illinois-gov-communities-access-to-transit-program--spacing.jpg
+https://nita.illinois.gov/communities/access-to-transit-program,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/communities/community-planning,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/communities/community-planning,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/communities/community-planning,reflow320,320,336,True,True,"tbody > tr > td > strong (right 401, clipped by container) | table > tbody > tr > td (right 419, clipped by container) | table > tbody > tr > td (right 419, clipped by container) | table > tbody > tr > td (right 419, clipped by container) | table > tbody > tr > td (right 419, clipped by container)",div.overflow-hidden.max-w-screen-2xl.mx-auto hides x99 y0: 2026 Community Planning Program of Proje,0,False,screenshots/nita-illinois-gov-communities-community-planning--reflow320.jpg
+https://nita.illinois.gov/communities/community-planning,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/communities/community-planning,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/communities,base,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",,0,False,
+https://nita.illinois.gov/communities,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/communities,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/communities,spacing,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",,0,False,
+https://nita.illinois.gov/communities,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/contact,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/contact,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/contact,reflow320,320,336,True,True,,div.overflow-hidden.max-w-screen-2xl.mx-auto hides x190 y0: Questions/Complaints/Recommendations abo,0,False,screenshots/nita-illinois-gov-contact--reflow320.jpg
+https://nita.illinois.gov/contact,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/contact,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/region/how-system-working,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/region/how-system-working,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/region/how-system-working,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/region/how-system-working,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/region/how-system-working,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/riders/access,base,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y36: Riders / Access Program Access Program T,0,False,
+https://nita.illinois.gov/riders/access,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/riders/access,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/riders/access,spacing,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y97: Riders / Access Program Access Program T,0,False,screenshots/nita-illinois-gov-riders-access--spacing.jpg
+https://nita.illinois.gov/riders/access,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/riders/accessible-transit,base,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y28: Riders / Accessible transit Accessible t,0,False,
+https://nita.illinois.gov/riders/accessible-transit,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/riders/accessible-transit,reflow320,320,336,True,True,"e-lg.prose-a:text-nitalinkblue-500.prose-a:font-bold > p > a (right 333, clipped by container)",div.overflow-hidden.max-w-screen-2xl.mx-auto hides x18 y0: Rideshare Access Program (RAP) and Taxi ,0,False,screenshots/nita-illinois-gov-riders-accessible-transit--reflow320.jpg
+https://nita.illinois.gov/riders/accessible-transit,spacing,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y73: Riders / Accessible transit Accessible t,0,False,screenshots/nita-illinois-gov-riders-accessible-transit--spacing.jpg
+https://nita.illinois.gov/riders/accessible-transit,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,base,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y28: Riders / Discounted Fare and Ride Free P,0,False,
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,reflow320,320,336,True,True,table > tbody > tr > td (right 322) | table > tbody > tr > td (right 408),,0,False,screenshots/nita-illinois-gov-riders-free-and-reduced-fare-programs--reflow320.jpg
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,spacing,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y208: Riders / Discounted Fare and Ride Free P,0,False,screenshots/nita-illinois-gov-riders-free-and-reduced-fare-programs--spacing.jpg
+https://nita.illinois.gov/riders/free-and-reduced-fare-programs,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/riders/how-to-ride,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/riders/how-to-ride,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/riders/how-to-ride,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/riders/how-to-ride,spacing,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y70: Riders / How to ride How to ride The Chi,0,False,screenshots/nita-illinois-gov-riders-how-to-ride--spacing.jpg
+https://nita.illinois.gov/riders/how-to-ride,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/riders/paying-for-your-ride,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/riders/paying-for-your-ride,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/riders/paying-for-your-ride,reflow320,320,336,True,False,table > thead > tr > th (right 372) | table > thead > tr > th (right 465) | table > tbody > tr > td (right 372) | table > tbody > tr > td (right 465) | table > tbody > tr > td (right 372),,0,False,screenshots/nita-illinois-gov-riders-paying-for-your-ride--reflow320.jpg
+https://nita.illinois.gov/riders/paying-for-your-ride,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/riders/paying-for-your-ride,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/riders,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/riders,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/riders,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/riders,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/riders,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/safety/app,base,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",,0,False,
+https://nita.illinois.gov/safety/app,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/safety/app,reflow320,320,391,True,True,tr > td > ul > li (right 327) | tr > td > ul > li (right 327) | tr > td > ul > li (right 327),,0,False,screenshots/nita-illinois-gov-safety-app--reflow320.jpg
+https://nita.illinois.gov/safety/app,spacing,1280,1280,False,False,"e-500.w-full > div.hidden.lg:block.absolute > svg.h-full > g (right 1781, clipped by container)",,0,False,
+https://nita.illinois.gov/safety/app,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,reflow320,320,336,True,True,"ose-a:text-nitalinkblue-500.prose-a:font-bold > p > a > span (right 324, clipped by container) | g.prose-a:text-nitalinkblue-500.prose-a:font-bold > p > span (right 329, clipped by container) | p > i > span > strong (right 334, clipped by container) | tbody > tr > td > img (right 336, clipped by container) | tbody > tr > td > h3 (right 336, clipped by container)",div.overflow-hidden.max-w-screen-2xl.mx-auto hides x14 y0: Three ways to get involved today 1. Down | 500 > div.overflow-hidden.max-w-screen-2xl.mx-auto hides x28 y0: Safer Trips Includes funding for additio,0,False,screenshots/nita-illinois-gov-transit-funding-2027-regional-transit-budget--reflow320.jpg
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,spacing,1280,1280,False,False,,ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y48: Funding / 2027 NITA Regional Budget 2027,0,False,screenshots/nita-illinois-gov-transit-funding-2027-regional-transit-budget--spacing.jpg
+https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,landscape,812,867,True,True,,,0,False,
+https://nita.illinois.gov/transit-funding/improving-the-system,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/transit-funding/improving-the-system,zoom200,640,640,False,False,"thead > tr > th > div (right 732, clipped by container) | thead > tr > th > div (right 871, clipped by container) | thead > tr > th > div (right 1023, clipped by container) | table > tbody > tr > td (right 744, clipped by container) | table > tbody > tr > td (right 883, clipped by container)",div.overflow-hidden.max-w-screen-2xl.mx-auto hides x383 y0: The 2026-2030 Capital Program The curren,0,False,screenshots/nita-illinois-gov-transit-funding-improving-the-system--zoom200.jpg
+https://nita.illinois.gov/transit-funding/improving-the-system,reflow320,320,336,True,False,"thead > tr > th > div (right 325, clipped by container) | thead > tr > th > div (right 459, clipped by container) | thead > tr > th > div (right 594, clipped by container) | thead > tr > th > div (right 732, clipped by container) | thead > tr > th > div (right 871, clipped by container)","div.overflow-hidden.max-w-screen-2xl.mx-auto hides x703 y0: The 2026-2030 Capital Program The curren | div.overflow-hidden.max-w-screen-2xl.mx-auto hides x34 y0: Strategic Asset Management NITA, as part",0,False,screenshots/nita-illinois-gov-transit-funding-improving-the-system--reflow320.jpg
+https://nita.illinois.gov/transit-funding/improving-the-system,spacing,1280,1280,False,False,"thead > tr > th > div (right 1373, clipped by container) | table > tbody > tr > td (right 1373, clipped by container) | tbody > tr > td > div (right 1373, clipped by container) | tbody > tr > td > div (right 1373, clipped by container) | tbody > tr > td > div (right 1373, clipped by container)",ghtblue-500 > div.lg:flex.text-center.lg:text-left hides x0 y124: Funding / Maintaining and improving the  | div.overflow-hidden.max-w-screen-2xl.mx-auto hides x93 y0: The 2026-2030 Capital Program The curren,0,False,screenshots/nita-illinois-gov-transit-funding-improving-the-system--spacing.jpg
+https://nita.illinois.gov/transit-funding/improving-the-system,landscape,812,867,True,False,"thead > tr > th > div (right 895, clipped by container) | thead > tr > th > div (right 1047, clipped by container) | table > tbody > tr > td (right 907, clipped by container) | table > tbody > tr > td (right 1047, clipped by container) | tbody > tr > td > div (right 895, clipped by container)",div.overflow-hidden.max-w-screen-2xl.mx-auto hides x235 y0: The 2026-2030 Capital Program The curren,0,False,screenshots/nita-illinois-gov-transit-funding-improving-the-system--landscape.jpg
+https://nita.illinois.gov/,base,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/,zoom200,640,640,False,False,,,0,False,
+https://nita.illinois.gov/,reflow320,320,336,True,True,,,0,False,
+https://nita.illinois.gov/,spacing,1280,1280,False,False,,,0,False,
+https://nita.illinois.gov/,landscape,812,867,True,True,,,0,False,
+https://www.mytransitbenefit.com/behind-the-benefits,base,1280,1280,False,False,,,0,False,
+https://www.mytransitbenefit.com/behind-the-benefits,zoom200,640,640,False,False,,,0,False,
+https://www.mytransitbenefit.com/behind-the-benefits,reflow320,320,325,True,False,500 > div.text-white.prose-lg.prose-a:font-bold > p > strong (right 325),,0,False,screenshots/www-mytransitbenefit-com-behind-the-benefits--reflow320.jpg
+https://www.mytransitbenefit.com/behind-the-benefits,spacing,1280,1280,False,False,,,0,False,
+https://www.mytransitbenefit.com/behind-the-benefits,landscape,812,812,False,False,,,0,False,
+https://www.mytransitbenefit.com/employees,base,1280,1280,False,False,,,0,False,
+https://www.mytransitbenefit.com/employees,zoom200,640,640,False,False,,,0,False,
+https://www.mytransitbenefit.com/employees,reflow320,320,325,True,False,500 > div.text-white.prose-lg.prose-a:font-bold > p > strong (right 325),div.overflow-hidden.max-w-screen-xl.mx-auto hides x25 y0: Employees Participating in the NITA Tran,0,False,screenshots/www-mytransitbenefit-com-employees--reflow320.jpg
+https://www.mytransitbenefit.com/employees,spacing,1280,1280,False,False,,,0,False,
+https://www.mytransitbenefit.com/employees,landscape,812,812,False,False,,,0,False,
+https://www.mytransitbenefit.com/employers,base,1280,1280,False,False,,,0,False,
+https://www.mytransitbenefit.com/employers,zoom200,640,640,False,False,,,0,False,
+https://www.mytransitbenefit.com/employers,reflow320,320,325,True,False,500 > div.text-white.prose-lg.prose-a:font-bold > p > strong (right 325),div.overflow-hidden.max-w-screen-xl.mx-auto hides x14 y0: Employers Want to offer your employees a | div.overflow-hidden.max-w-screen-xl.mx-auto hides x13 y0: New law requires employers to offer tran,0,False,screenshots/www-mytransitbenefit-com-employers--reflow320.jpg
+https://www.mytransitbenefit.com/employers,spacing,1280,1280,False,False,,,0,False,
+https://www.mytransitbenefit.com/employers,landscape,812,812,False,False,,,0,False,
+https://www.mytransitbenefit.com/,base,1280,1288,True,False,l.mt-6 > div.flex.flex-wrap.-mx-2 > div.w-full.md:w-1/2.px-2 (right 1288),,0,False,
+https://www.mytransitbenefit.com/,zoom200,640,640,False,False,,,0,False,
+https://www.mytransitbenefit.com/,reflow320,320,325,True,False,500 > div.text-white.prose-lg.prose-a:font-bold > p > strong (right 325),,0,False,screenshots/www-mytransitbenefit-com--reflow320.jpg
+https://www.mytransitbenefit.com/,spacing,1280,1288,True,False,l.mt-6 > div.flex.flex-wrap.-mx-2 > div.w-full.md:w-1/2.px-2 (right 1288),,0,False,screenshots/www-mytransitbenefit-com--spacing.jpg
+https://www.mytransitbenefit.com/,landscape,812,812,False,False,,,0,False,

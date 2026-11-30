@@ -11,7 +11,7 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 part A (rule-based scan with axe-core, confirmed on live pages) and part B (structure and semantics from Chrome's accessibility tree) were completed on 2026-11-30 ([part A evidence](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md)). The two Medium-priority issues are the savings calculator, whose fields have no programmatic labels, and the header menu, which wraps each link in a button that does nothing. Lower-priority issues are the current-page link contrast, contact form autofill, repeated “Learn More” links, and the page landmarks and headings. The contact form is labeled correctly, and the navigation and footer are identical on all four pages. Keyboard, visual-adaptation, component, form-error, and screen reader checks follow in the next parts, so this list is not yet complete.
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), and C (visual adaptation and contrast) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md)). The two Medium-priority issues are the savings calculator, whose fields have no programmatic labels, and the header menu, which wraps each link in a button that does nothing. Lower-priority issues are the current-page link contrast, the hero caption at medium widths, contact form autofill, repeated “Learn More” links, and the page landmarks and headings. The contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. Keyboard, component, form-error, and screen reader checks follow in the next parts, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -27,6 +27,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low |
 | [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low |
 | [`A11Y-MTB-006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) | Pages have no main landmark, and slogans and the Login label are marked as headings | Low | Low |
+| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low |
 
 ## Findings
 
@@ -96,10 +97,22 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.1 Info and Relationships (Level A); the skip link supports 2.4.1 Bypass Blocks (Level A).
 
+### The homepage hero caption loses its dark background at medium widths
+
+- **Finding ID:** A11Y-MTB-007
+- **Page or component:** [Homepage](https://www.mytransitbenefit.com/) hero caption (“Discover the Future of Commuting in Chicagoland!”), at widths of about 861–1023 px.
+- **Priority:** Low
+- **Evidence:** At 900 px on 2026-11-30, the background behind the white caption was captured with the text hidden and compared with the text color pixel by pixel ([`contrast-results.csv`](../../../evidence/accessibility/2026-11-30/step2c/contrast-results.csv), case 158). The caption sits partly outside its dark band: 31.6% of the background is below 4.5:1, and the worst 5% is 1.07:1 (white on white). The UX review identified the affected width range (`UX-MTB-002`).
+- **Impact:** On tablets in landscape and small laptop windows, part of the homepage's opening line is unreadable for everyone, and harder still for people with low vision.
+- **Recommendation:** Keep the dark band behind the caption at every width (the layout fix in `UX-MTB-002`), or give the caption its own dark background.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
+
 ## Positive Observations
 
 - The contact form labels every field with a connected `<label>`, including required-field markers in the label text ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
 - The navigation and footer are identical on all four pages, and every page declares `lang="en"` ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
+- The four pages keep all their content at 320 px, at 200% zoom, and with increased text spacing, and form fields (including the calculator's black ring) have strong boundary contrast ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
 
 ## Limitations
 
