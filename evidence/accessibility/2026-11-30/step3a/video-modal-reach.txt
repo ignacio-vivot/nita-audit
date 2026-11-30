@@ -1,0 +1,3 @@
+Video lightbox reachability, 2026-11-30T17:24:55.988Z, Chrome 158.0.8127.88, 1280x800
+Tab: focus entered the lightbox after 55 presses (iframe "")
+Shift+Tab: focus entered the lightbox after 19 presses (iframe "")

@@ -1,0 +1,23 @@
+Weglot switcher, 2026-11-30T17:22:18.907Z, Chrome 158.0.8127.88, 1280x800
+
+Markup: <div class="weglot-container wg-default" data-switcher-id="1" id="weglot-switcher-1"><div data-wg-notranslate="true" aria-label="Language Switcher: English" aria-expanded="false" aria-haspopup="listbox" aria-controls="language-list" role="combobox" tabindex="0" class="weglot_switcher default_dropdown closed wg-down"><div data-l="en" tabindex="-1" role="combobox" aria-activedescendant="" aria-label="Language selected: English" aria-expanded="false" aria-controls="weglot-listbox" class="language-option en wgcurrent active-language"><a target="_self" id="weglot-language-en" lang="en" tabindex="-1">English</a></div><div role="listbox" aria-label="Language list" class="language-list" style="display: none;"><div data-l="es" tabindex="-1" role="option" id="wg-es" class="language-option es"><a href="#" id="weglot-language-es" lang="es" tabindex="-1">Español</a></div><div data-l="pl" tabindex="-1" role="option" id="wg-pl" class="language-option pl"><a href="#" id="weglot-language-pl" lang="pl" tabindex="-1">Polski</a></div><div data-l="ar" tabindex="-1" role="option" id="wg-ar" class="language-option ar"><a href="#" id="weglot-language-ar" lang="ar" tabindex="-1">العربية‏</a></div><div data-l="zh" tabindex="-1" role="option" id="wg-zh" class="language-option zh"><a href="#" id="weglot-language-zh" lang="zh" tabindex="-1">中文 (简体)</a></div><div data-l="tl" tabindex="-1" role="option" id="wg-tl" class="language-option tl"><a href="#" id="weglot-language-tl" lang="tl" tabindex="-1">Tagalog</a></div><div data-l="ur" tabindex="-1" role="option" id="wg-ur" class="language-option ur"><a href="#" id="weglot-language-ur" lang="ur" tabindex="-1">اردو</a></div><div data-l="gu" tabindex="-1" role="option" id="wg-gu" class="language-option gu"><a href="#" id="weglot-language-gu" lang="gu" tabindex="-1">ગુજરાતી</a></div></div></div></div>
+
+Accessibility tree nodes (closed):
+  combobox "Language Switcher: English" focusable=true expanded=undefined
+  combobox "Language selected: English" focusable=true expanded=undefined
+
+Reached by Tab after 51 presses: div role=combobox "English" lang=null expanded=false
+Enter: focus=div role=combobox "English Español Polski العربية‏ 中文 (简体) " lang=null expanded=true; list visible=true height=268
+ArrowDown: focus=div role=combobox "English Español Polski العربية‏ 中文 (简体) " lang=null expanded=true; list visible=true height=268
+ArrowUp: focus=div role=combobox "English Español Polski العربية‏ 中文 (简体) " lang=null expanded=true; list visible=true height=268
+Tab x6 after opening:
+  div#wg-es role=option "Español" lang=null expanded=null
+  div#wg-pl role=option "Polski" lang=null expanded=null
+  div#wg-ar role=option "العربية‏" lang=null expanded=null
+  div#wg-zh role=option "中文 (简体)" lang=null expanded=null
+  div#wg-tl role=option "Tagalog" lang=null expanded=null
+  div#wg-ur role=option "اردو" lang=null expanded=null
+  list visible=true height=268
+Escape: focus=body#__home__ role=null "Careers Contact NITA Region Communities " lang=null expanded=null; list visible=false height=0
+Tabbed to Spanish option: div#wg-es role=option "Español" lang=null expanded=null
+After Enter: url=https://nita.illinois.gov/ html lang=es focus=body#__home__ role=null "Empleo Póngase en contacto con NITA Regi" lang=null expanded=null

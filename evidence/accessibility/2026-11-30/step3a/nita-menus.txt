@@ -1,0 +1,212 @@
+NITA header menus, 2026-11-30T17:13:30.361Z, Chrome 158.0.8127.88, 1280x800, https://nita.illinois.gov/
+
+Panels:
+  Region: panel <div class="dropitem transition ease-out duration-500 opacity-0 translate-y-1 absolute z-50 left-0 w-full justify-center bg-nitadark">; 6 links; headings 0; lists 0; id=
+  Communities: panel <div class="dropitem transition ease-out duration-500 opacity-0 translate-y-1 absolute z-50 left-0 w-full justify-center bg-nitadark">; 10 links; headings 0; lists 0; id=
+  Riders: panel <div class="dropitem transition ease-out duration-500 opacity-0 translate-y-1 absolute z-50 left-0 w-full justify-center bg-nitadark">; 11 links; headings 0; lists 0; id=
+  Public Safety: panel <div class="dropitem transition ease-out duration-500 opacity-0 translate-y-1 absolute z-50 left-0 w-full justify-center bg-nitadark">; 2 links; headings 0; lists 0; id=
+  Funding: panel <div class="dropitem transition ease-out duration-500 opacity-0 translate-y-1 absolute z-50 left-0 w-full justify-center bg-nitadark">; 5 links; headings 0; lists 0; id=
+  News: panel <div class="dropitem transition ease-out duration-500 opacity-0 translate-y-1 absolute z-50 left-0 w-full justify-center bg-nitadark">; 7 links; headings 0; lists 0; id=
+  About NITA: panel <div class="dropitem transition ease-out duration-500 opacity-0 translate-y-1 absolute z-50 left-0 w-full justify-center bg-nitadark">; 12 links; headings 0; lists 0; id=
+
+## Region
+  focused: open=[] aria-expanded=true on [] focus=button "Region"
+  after Enter: open=[Region] aria-expanded=true on [Region=true] focus=button "Region"
+  Tab presses spent inside the panel: 6; then focus=button "Communities"; open=[Region]
+  Tab once after opening: open=[Region] aria-expanded=true on [Region=true] focus=a "Region — Overview
+
+The Northern Illinois Transit A" (inside a panel)
+  Escape from first panel link: open=[Region] aria-expanded=true on [Region=true] focus=a "Region — Overview
+
+The Northern Illinois Transit A" (inside a panel)
+  Escape on the button: open=[Region] aria-expanded=true on [Region=true] focus=button "Region"
+  Enter again (toggle): open=[] aria-expanded=true on [] focus=button "Region"
+  after Space: open=[Region] aria-expanded=true on [Region=true] focus=button "Region"
+  ArrowDown on closed button: open=[] aria-expanded=true on [] focus=button "Region"
+  Shift+Tab from the open button: open=[Region] aria-expanded=true on [Region=true] focus=a "NITA"
+  pointer hover only: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+  click: open=[Region] aria-expanded=true on [Region=true] focus=button "Region"
+  click outside the panel: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+
+## Communities
+  focused: open=[] aria-expanded=true on [] focus=button "Communities"
+  after Enter: open=[Communities] aria-expanded=true on [Communities=true] focus=button "Communities"
+  Tab presses spent inside the panel: 10; then focus=button "Riders"; open=[Communities]
+  Tab once after opening: open=[Communities] aria-expanded=true on [Communities=true] focus=a "Communities — Overview
+
+NITA provides planning sup" (inside a panel)
+  Escape from first panel link: open=[Communities] aria-expanded=true on [Communities=true] focus=a "Communities — Overview
+
+NITA provides planning sup" (inside a panel)
+  Escape on the button: open=[Communities] aria-expanded=true on [Communities=true] focus=button "Communities"
+  Enter again (toggle): open=[] aria-expanded=true on [] focus=button "Communities"
+  after Space: open=[Communities] aria-expanded=true on [Communities=true] focus=button "Communities"
+  ArrowDown on closed button: open=[] aria-expanded=true on [] focus=button "Communities"
+  Shift+Tab from the open button: open=[Communities] aria-expanded=true on [Communities=true] focus=button "Region"
+  pointer hover only: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+  click: open=[Communities] aria-expanded=true on [Communities=true] focus=button "Communities"
+  click outside the panel: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+
+## Riders
+  focused: open=[] aria-expanded=true on [] focus=button "Riders"
+  after Enter: open=[Riders] aria-expanded=true on [Riders=true] focus=button "Riders"
+  Tab presses spent inside the panel: 11; then focus=button "Public Safety"; open=[Riders]
+  Tab once after opening: open=[Riders] aria-expanded=true on [Riders=true] focus=a "Riders — Overview
+
+Learn how to plan a trip on CTA" (inside a panel)
+  Escape from first panel link: open=[Riders] aria-expanded=true on [Riders=true] focus=a "Riders — Overview
+
+Learn how to plan a trip on CTA" (inside a panel)
+  Escape on the button: open=[Riders] aria-expanded=true on [Riders=true] focus=button "Riders"
+  Enter again (toggle): open=[] aria-expanded=true on [] focus=button "Riders"
+  after Space: open=[Riders] aria-expanded=true on [Riders=true] focus=button "Riders"
+  ArrowDown on closed button: open=[] aria-expanded=true on [] focus=button "Riders"
+  Shift+Tab from the open button: open=[Riders] aria-expanded=true on [Riders=true] focus=button "Communities"
+  pointer hover only: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+  click: open=[Riders] aria-expanded=true on [Riders=true] focus=button "Riders"
+  click outside the panel: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+
+## Public Safety
+  focused: open=[] aria-expanded=true on [] focus=button "Public Safety"
+  after Enter: open=[Public Safety] aria-expanded=true on [Public Safety=true] focus=button "Public Safety"
+  Tab presses spent inside the panel: 2; then focus=button "Funding"; open=[Public Safety]
+  Tab once after opening: open=[Public Safety] aria-expanded=true on [Public Safety=true] focus=a "Public Safety — Overview
+
+Every rider and employee" (inside a panel)
+  Escape from first panel link: open=[Public Safety] aria-expanded=true on [Public Safety=true] focus=a "Public Safety — Overview
+
+Every rider and employee" (inside a panel)
+  Escape on the button: open=[Public Safety] aria-expanded=true on [Public Safety=true] focus=button "Public Safety"
+  Enter again (toggle): open=[] aria-expanded=true on [] focus=button "Public Safety"
+  after Space: open=[Public Safety] aria-expanded=true on [Public Safety=true] focus=button "Public Safety"
+  ArrowDown on closed button: open=[] aria-expanded=true on [] focus=button "Public Safety"
+  Shift+Tab from the open button: open=[Public Safety] aria-expanded=true on [Public Safety=true] focus=button "Riders"
+  pointer hover only: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+  click: open=[Public Safety] aria-expanded=true on [Public Safety=true] focus=button "Public Safety"
+  click outside the panel: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+
+## Funding
+  focused: open=[] aria-expanded=true on [] focus=button "Funding"
+  after Enter: open=[Funding] aria-expanded=true on [Funding=true] focus=button "Funding"
+  Tab presses spent inside the panel: 5; then focus=button "News"; open=[Funding]
+  Tab once after opening: open=[Funding] aria-expanded=true on [Funding=true] focus=a "Funding — Overview
+
+NITA plays a vital role in fin" (inside a panel)
+  Escape from first panel link: open=[Funding] aria-expanded=true on [Funding=true] focus=a "Funding — Overview
+
+NITA plays a vital role in fin" (inside a panel)
+  Escape on the button: open=[Funding] aria-expanded=true on [Funding=true] focus=button "Funding"
+  Enter again (toggle): open=[] aria-expanded=true on [] focus=button "Funding"
+  after Space: open=[Funding] aria-expanded=true on [Funding=true] focus=button "Funding"
+  ArrowDown on closed button: open=[] aria-expanded=true on [] focus=button "Funding"
+  Shift+Tab from the open button: open=[Funding] aria-expanded=true on [Funding=true] focus=button "Public Safety"
+  pointer hover only: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+  click: open=[Funding] aria-expanded=true on [Funding=true] focus=button "Funding"
+  click outside the panel: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+
+## News
+  focused: open=[] aria-expanded=true on [] focus=button "News"
+  after Enter: open=[News] aria-expanded=true on [News=true] focus=button "News"
+  Tab presses spent inside the panel: 7; then focus=button "About NITA"; open=[News]
+  Tab once after opening: open=[News] aria-expanded=true on [News=true] focus=a "NITA launches Ride Safe, one safety incident repor" (inside a panel)
+  Escape from first panel link: open=[News] aria-expanded=true on [News=true] focus=a "NITA launches Ride Safe, one safety incident repor" (inside a panel)
+  Escape on the button: open=[News] aria-expanded=true on [News=true] focus=button "News"
+  Enter again (toggle): open=[] aria-expanded=true on [] focus=button "News"
+  after Space: open=[News] aria-expanded=true on [News=true] focus=button "News"
+  ArrowDown on closed button: open=[] aria-expanded=true on [] focus=button "News"
+  Shift+Tab from the open button: open=[News] aria-expanded=true on [News=true] focus=button "Funding"
+  pointer hover only: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+  click: open=[News] aria-expanded=true on [News=true] focus=button "News"
+  click outside the panel: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+
+## About NITA
+  focused: open=[] aria-expanded=true on [] focus=button "About NITA"
+  after Enter: open=[About NITA] aria-expanded=true on [About NITA=true] focus=button "About NITA"
+  Tab presses spent inside the panel: 12; then focus=input ""; open=[About NITA]
+  Tab once after opening: open=[About NITA] aria-expanded=true on [About NITA=true] focus=a "About NITA — Overview
+
+The Northern Illinois Trans" (inside a panel)
+  Escape from first panel link: open=[About NITA] aria-expanded=true on [About NITA=true] focus=a "About NITA — Overview
+
+The Northern Illinois Trans" (inside a panel)
+  Escape on the button: open=[About NITA] aria-expanded=true on [About NITA=true] focus=button "About NITA"
+  Enter again (toggle): open=[] aria-expanded=true on [] focus=button "About NITA"
+  after Space: open=[About NITA] aria-expanded=true on [About NITA=true] focus=button "About NITA"
+  ArrowDown on closed button: open=[] aria-expanded=true on [] focus=button "About NITA"
+  Shift+Tab from the open button: open=[About NITA] aria-expanded=true on [About NITA=true] focus=button "News"
+  pointer hover only: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+  click: open=[About NITA] aria-expanded=true on [About NITA=true] focus=button "About NITA"
+  click outside the panel: open=[] aria-expanded=true on [] focus=body "Careers Contact
+NITA
+Region
+Communities
+Riders
+Pub"
+
+## Click one menu, then the next
+  after clicking two buttons: open=[] aria-expanded=true on [Communities=true] focus=button "Communities"

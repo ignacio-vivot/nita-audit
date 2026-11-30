@@ -1,0 +1,59 @@
+NITA menu follow-up, 2026-11-30T17:17:41.820Z, Chrome 158.0.8127.88, 1280x800
+
+## Riders opened with Enter, then Tab x40
+  Tab 4: a "Discounted Fare and Ride Free Programs" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 7: a "Getting to the Obama Presidential Center" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 18: a "Learn more" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 20: a "312-913-3200" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 21: a "312-913-3110" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 22: a "NITA Travel Information
+312-836-7000" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 26: a "Region" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 27: a "Communities" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 28: a "Riders" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 29: a "Public Safety" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 30: a "Funding" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 31: a "News" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 32: a "About NITA" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 37: input "First Name" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 38: input "Last Name" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 39: input "Email" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 40: input "Home Phone" — 3/3 sample points covered by the open panel (panels open: 1)
+
+## About NITA opened with Enter, then Tab x40
+  Tab 6: a "Pension Committee and Board of Trustees" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 15: a "Learn more" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 17: a "312-913-3200" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 23: a "Region" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 24: a "Communities" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 25: a "Riders" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 26: a "Public Safety" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 27: a "Funding" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 34: input "First Name" — 3/3 sample points covered by the open panel (panels open: 1)
+  Tab 35: input "Last Name" — 3/3 sample points covered by the open panel (panels open: 1)
+
+## Region open, Tab to "Communities", Enter, wait 1.2 s
+  Region: aria-expanded=false opacity=0 display=none visibility=visible class=opacity-0,hidden
+  Communities: aria-expanded=true opacity=1 display=flex visibility=visible class=opacity-100,flex
+  Riders: aria-expanded=false opacity=0 display=none visibility=visible class=opacity-0,hidden
+  Public Safety: aria-expanded=false opacity=0 display=none visibility=visible class=opacity-0,hidden
+  Funding: aria-expanded=false opacity=0 display=none visibility=visible class=opacity-0,hidden
+  News: aria-expanded=false opacity=0 display=none visibility=visible class=opacity-0,hidden
+  About NITA: aria-expanded=false opacity=0 display=none visibility=visible class=opacity-0,hidden
+
+## Click Region, wait, click Communities, wait 1.2 s
+  Region: aria-expanded=false opacity=0 display=none
+  Communities: aria-expanded=true opacity=1 display=flex
+  Riders: aria-expanded=false opacity=0 display=none
+  Public Safety: aria-expanded=false opacity=0 display=none
+  Funding: aria-expanded=false opacity=0 display=none
+  News: aria-expanded=false opacity=0 display=none
+  About NITA: aria-expanded=false opacity=0 display=none
+
+## Accessible names of Riders panel links (sample)
+  "Riders — Overview Learn how to plan a trip on CTA, Metra, Pace, and ADA Paratransit."
+  "Access Program Learn more about how riders experiencing low incomes can apply for reduced Metra fares"
+  "Accessible transit Learn about ADA Paratransit Service and how the transit system is accessible for riders with disabilities."
+  "Paying for your ride Find out how much it costs to ride transit, how to pay, and how to apply for discounted and free rides."
+  "Travel Assistance Digital Library Download documents for NITA Rider programs such as Ride Free and Access."
+  "Discounted Fare and Ride Free Programs"

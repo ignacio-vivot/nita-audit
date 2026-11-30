@@ -18,6 +18,8 @@
 - part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
 - part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
+Step 3 part A (operation of interactive components) was completed on 2026-11-30 ([evidence](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
+
 Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
 
 The most serious barrier (Critical) is the tabbed-section component: on 9 core pages, including Access Program, Discounted Fare and Ride Free Programs, Accessible transit, and Contact, keyboard users cannot open any tab after the first. They therefore cannot reach how to apply for Access, how to renew or replace a Ride Free permit, or how to file a Title VI complaint.
@@ -30,6 +32,7 @@ The four High-priority issues are:
 
 Medium-priority issues:
 - the homepage carousel cannot be operated from the keyboard;
+- an open main-menu panel stays over the page and hides the focused element, the mobile menu's Back control cannot be reached by keyboard, and the video lightbox is not a keyboard-accessible dialog;
 - low contrast of the link color and of the Ride Safe App hero;
 - invisible text in the newsletter fields, and a contact-form checkbox announced only as “checkbox”;
 - tables without header cells, and 146 level-2 headings on Meeting Materials;
@@ -37,9 +40,9 @@ Medium-priority issues:
 - drop-down menus that open pages as soon as an option is chosen;
 - rider application PDFs with flat or missing tags and no fields that can be filled in on screen.
 
-Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, and the FOIA request form.
+Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, the FOIA request form, and the language switcher's ARIA.
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, and every checked document is real text rather than a scanned image. Component, form-error, and screen reader checks follow in Step 3, so this list is not yet complete.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. Form-error, content, and screen reader checks follow in Step 3 parts B to D, so this list is not yet complete.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -55,6 +58,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | The Spanish rider brochures are untagged and declare Arabic as their language | High | Low |
 | [`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks) | The proposed 2027 budget book is a 300-page PDF without usable tags, language, or bookmarks | High | Medium |
 | [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low |
+| [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | An open main-menu panel stays open over the page and hides the focused element | Medium | Low |
+| [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium |
+| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | Medium | Medium |
 | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
 | [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
 | [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
@@ -77,6 +83,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags) | The budget executive summaries have images without alternative text, and the Spanish version has no heading tags | Low | Low |
 | [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | The checked documents show a file name instead of a title | Low | Low |
 | [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low |
+| [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low |
 
 ## Findings
 
@@ -200,6 +207,63 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Make each indicator a `<button>` with an accessible name (“Show slide 2: Weigh in on NITA's draft regional budget”) and `aria-current` on the active one, or add Previous and Next buttons. Alternatively, replace the carousel with a static list of the current announcements.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A) and 4.1.2 Name, Role, Value (Level A).
+
+### An open main-menu panel stays open over the page and hides the focused element
+
+- **Finding ID:** A11Y-NITA-029
+- **Page or component:** Main navigation mega-menus (Region, Communities, Riders, Public Safety, Funding, News, About NITA) at desktop widths, on every page.
+- **Priority:** Medium
+- **Evidence:** Operated with the keyboard and the pointer on the homepage on 2026-11-30 (Chrome 158 through Playwright, 1280×800) ([`nita-menus.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-menus.txt), [`nita-menu-followup.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-menu-followup.txt)).
+  - Each menu button is a native `<button>` with `aria-expanded`. Enter and Space open the panel and `aria-expanded` changes to `true`. Enter on the button closes it, and opening another menu closes the first one. Hovering alone opens nothing.
+  - The page has no keyboard handler for these menus. Escape does nothing, either on the button or on a link in the panel.
+  - The panel stays open when focus leaves it. It sits in the sticky header, so it stays on screen while the user keeps pressing Tab.
+  - With the Riders panel open, Tab reached the carousel's “Learn more” link (Tab 18) and the footer form's First Name field (Tab 37), and both were completely covered by the panel ([screenshot, Tab 18](../../../evidence/accessibility/2026-11-30/step3a/menu-covers-focus--riders-tab18.png), [screenshot, Tab 37](../../../evidence/accessibility/2026-11-30/step3a/menu-covers-focus--riders-tab37.png), [`menu-cover-shots.txt`](../../../evidence/accessibility/2026-11-30/step3a/menu-cover-shots.txt)).
+  - In the run with the Riders panel open, 15 page and footer stops in the first 40 Tab presses were covered by it (the carousel link, the footer phone and navigation links, and the first four form fields).
+- **Impact:** A keyboard user who opens a menu and then continues with Tab instead of choosing a link loses sight of focus. They cannot see which link or field they are on, and the panel's height leaves little of the page visible. Escape, the key most users try first, does not close it.
+- **Recommendation:** Close the open panel when focus moves out of it, and when Escape is pressed (returning focus to its button). Keep the current button and `aria-expanded` behavior.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 2.4.7 Focus Visible (Level AA). WCAG 2.2 success criterion 2.4.11 Focus Not Obscured (Minimum) addresses the same problem directly (observation only; WCAG 2.2 is outside the Title II standard).
+
+### The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu
+
+- **Finding ID:** A11Y-NITA-030
+- **Page or component:** Mobile menu (`#mobilenav`), shown below 1024 px on every page, including when a desktop browser is zoomed in.
+- **Priority:** Medium
+- **Evidence:** Operated with the keyboard at 375×812 in a desktop browser on 2026-11-30 ([`nita-mobile-menu.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-menu.txt), [`nita-mobile-menu-2.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-menu-2.txt), [`nita-mobile-back.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-back.txt)).
+  - The “Open menu” button is named and exposes `aria-expanded`. Enter opens the menu, and Tab then moves through the menu in a logical order.
+  - **Section items:** the seven section items (Region to About NITA) are `<a href="#">` links that open a sub-panel. They have no expanded state. Their names start with the icon's file-name alternative text, for example “Icon region rv Region” and “Icon Bus Rapid Transit rv Riders”.
+  - **Back:** the sub-panel's visible “Back” control is a `<div>` with only a click listener (`tabindex=-1`). Tab and Shift+Tab skip it, so a keyboard user cannot return to the section list ([screenshot](../../../evidence/accessibility/2026-11-30/step3a/mobile-menu-region-enter.png)).
+  - **Covered focus:** after the last link of a sub-panel, Tab moves to the next section items (Communities, Riders, …), which are hidden under the sub-panel. After the menu's last link (“Contact”), Tab moves into the page, starting with the carousel “Learn more” link, which is covered by the open menu ([screenshot](../../../evidence/accessibility/2026-11-30/step3a/mobile-menu-covers-focus.png)).
+  - **Close and Escape:** “Close menu” closes the menu but leaves focus on the page body, at the top of the document. Escape does nothing.
+- **Impact:** On a phone or a zoomed-in desktop browser, the mobile menu is the only way to use the main navigation. A keyboard user can open one section, but cannot go back to choose another one without closing and reopening the whole menu. Meanwhile, Tab takes them to links they cannot see. After closing the menu they start again from the top of the page. Screen reader users hear section names prefixed with file-name text and are not told that the items open a sub-panel.
+- **Recommendation:**
+  - Make “Back” a `<button>`.
+  - Make the section items buttons with `aria-expanded`, and give the icons empty alternative text (`alt=""`).
+  - Move focus to the sub-panel's first item when it opens and back to its section item when it closes.
+  - Keep Tab inside the open menu, or close the menu when focus leaves it.
+  - Close the menu on Escape, and return focus to “Open menu” when it closes.
+- **Implementation complexity:** Medium
+- **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A), 2.4.3 Focus Order (Level A), 2.4.7 Focus Visible (Level AA), 4.1.2 Name, Role, Value (Level A), and 1.1.1 Non-text Content (Level A).
+
+### The video lightbox is not a keyboard-accessible dialog
+
+- **Finding ID:** A11Y-NITA-031
+- **Page or component:** The accessible-features video on [Accessible transit](https://nita.illinois.gov/riders/accessible-transit), which opens in a lightbox (fslightbox library) over the page.
+- **Priority:** Medium
+- **Evidence:** Operated with the keyboard on 2026-11-30 at 1280×800 ([`video-modal.txt`](../../../evidence/accessibility/2026-11-30/step3a/video-modal.txt), [`video-modal-reach.txt`](../../../evidence/accessibility/2026-11-30/step3a/video-modal-reach.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3a/video-modal-open.png)).
+  - **Trigger:** a link (`<a data-fslightbox href="//www.youtube.com/embed/439Aw3fSoBE">`) whose only name is the photo's alternative text, “Person in wheelchair about to board onto a handicap lift on a CTA bus.” Nothing tells the user that it plays a video.
+  - **Lightbox:** Enter opens a full-screen overlay (`position: fixed`, 1280×800) with no `role="dialog"`, name, or `aria-modal`. Its Close and Enter fullscreen controls are `<div>`s with a `title` and `tabindex=-1`, so they cannot be reached with Tab. The YouTube player inside has no `title`.
+  - **Focus:** focus stays on the trigger behind the overlay. The next Tab presses move through the page's links, all covered by the overlay. Focus reached the player only after 55 Tab presses (or 19 Shift+Tab presses).
+  - **Escape:** Escape closes the lightbox. If it is pressed immediately, focus is still on the trigger.
+- **Impact:** A keyboard user who opens the video sees it but cannot reach the play button without dozens of presses on hidden links. Screen reader users are not told that a dialog opened and do not hear the player's name. The video, “How to Use Accessibility Features”, is aimed at riders with disabilities. The video has captions (UX review) and can also be watched on YouTube.
+- **Recommendation:**
+  - When the lightbox opens, move focus into it and keep it there until it closes.
+  - Give the container `role="dialog"`, `aria-modal="true"`, and a name (the video title). Make Close a `<button>` named “Close video”, and give the player a `title`.
+  - Return focus to the trigger on close.
+  - Name the trigger as a video, for example “Play video: How to Use Accessibility Features”, the title shown in the player.
+  - If the library cannot be configured this way, replace it with an accessible modal or embed the video in the page.
+- **Implementation complexity:** Medium. The lightbox is a third-party library; the effort depends on whether it can be configured or must be replaced.
+- **Related standard:** WCAG 2.1 success criteria 2.4.3 Focus Order (Level A), 2.1.1 Keyboard (Level A), 4.1.2 Name, Role, Value (Level A), 2.4.4 Link Purpose (In Context) (Level A), and 2.4.7 Focus Visible (Level AA).
 
 ### Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections
 
@@ -450,11 +514,11 @@ Findings are listed in report order, by priority. IDs are stable references assi
 ### The search button and the back-to-top button show no focus indicator and have unclear names
 
 - **Finding ID:** A11Y-NITA-022
-- **Page or component:** Header search button (the arrow next to the “Search” field) on every page; back-to-top button (`#myBtn`) that appears at the bottom right of long pages after scrolling.
+- **Page or component:** Header search button (the arrow next to the “Search” field) on every page, and the search button in the mobile menu; back-to-top button (`#myBtn`) that appears at the bottom right of long pages after scrolling.
 - **Priority:** Low
-- **Evidence:** In the keyboard traversal on 2026-11-30, with CSS transitions disabled, both buttons gain only a transparent outline (`outline: 2px solid rgba(0, 0, 0, 0)`) when focused, with no change of border, background, or shadow ([`focus-indicator-missing.csv`](../../../evidence/accessibility/2026-11-30/step2d/focus-indicator-missing.csv)). The focused and unfocused screenshots of the search button are identical ([unfocused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--unfocused.png), [focused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--focused.png)). The search button is the 12th focus stop on all 24 NITA sample pages, and its accessible name is “Submit”. The back-to-top button (42×42 px) was reached on 4 long pages; it is an `<a href="#">` with no text or accessible name.
+- **Evidence:** In the keyboard traversal on 2026-11-30, with CSS transitions disabled, both buttons gain only a transparent outline (`outline: 2px solid rgba(0, 0, 0, 0)`) when focused, with no change of border, background, or shadow ([`focus-indicator-missing.csv`](../../../evidence/accessibility/2026-11-30/step2d/focus-indicator-missing.csv)). The focused and unfocused screenshots of the search button are identical ([unfocused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--unfocused.png), [focused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--focused.png)). The search button is the 12th focus stop on all 24 NITA sample pages, and its accessible name is “Submit”. The back-to-top button (42×42 px) was reached on 4 long pages; it is an `<a href="#">` with no text or accessible name. In the mobile menu (Step 3 part A, 2026-11-30), the search button has no accessible name at all: it contains only an arrow icon ([`nita-mobile-back.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-back.txt)).
 - **Impact:** A keyboard user who tabs from the search field cannot see that focus is on the search button. On long pages they reach an unnamed, invisible-on-focus control near the end of the page. Screen reader users hear “Submit” instead of “Search”, and nothing for the back-to-top link.
-- **Recommendation:** Give both buttons a visible focus style (for example the site's `focus:ring` style or a 2 px dark outline with offset), name the search button “Search” (`aria-label="Search"`), and give the back-to-top link a name such as “Back to top”.
+- **Recommendation:** Give both buttons a visible focus style (for example the site's `focus:ring` style or a 2 px dark outline with offset), name both search buttons “Search” (`aria-label="Search"`), and give the back-to-top link a name such as “Back to top”.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 2.4.7 Focus Visible (Level AA) and 4.1.2 Name, Role, Value (Level A).
 
@@ -500,6 +564,21 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
 
+### The language switcher's ARIA does not match how it works
+
+- **Finding ID:** A11Y-NITA-032
+- **Page or component:** Weglot language switcher, fixed at the bottom right of every page.
+- **Priority:** Low
+- **Evidence:** Operated with the keyboard on the homepage on 2026-11-30 ([`weglot.txt`](../../../evidence/accessibility/2026-11-30/step3a/weglot.txt), [`weglot-ids.txt`](../../../evidence/accessibility/2026-11-30/step3a/weglot-ids.txt)).
+  - The switcher works with Tab and Enter. It is the last focus stop on the homepage (51st). Enter opens the list, Tab moves through the languages, and Enter on Español translates the page and sets `<html lang="es">`.
+  - It is marked up as a `combobox` containing a second `combobox`. Both point with `aria-controls` to ids that do not exist on the page (`language-list`, `weglot-listbox`), open or closed. Axe-core flagged this attribute for review on every page (Step 2 part A).
+  - Arrow keys, which a combobox announces as the way to choose an option, do nothing.
+  - Escape closes the list but leaves focus on the page body.
+- **Impact:** Screen reader users are told to use a combobox and arrow keys, but have to use Tab instead. After Escape, they lose their place at the end of the page. Users who need a translated page can still reach and use the switcher.
+- **Recommendation:** Check whether the current Weglot version or switcher settings fix the roles, references, and keyboard behavior, and report the problem to Weglot if not. Otherwise, use a custom switcher built as a disclosure button with a list of links, each with its `lang`, through Weglot's JavaScript API.
+- **Implementation complexity:** Low. This depends on the third party: the switcher is Weglot's code.
+- **Related standard:** WCAG 2.1 success criteria 4.1.2 Name, Role, Value (Level A) and 2.4.3 Focus Order (Level A).
+
 ## Positive Observations
 
 - The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
@@ -510,6 +589,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - Form field boundaries reach at least 3:1 against their background (footer fields 15.24:1, trip planner 14.26:1), pages show no orientation lock, and the homepage carousel heading has strong contrast over its slide (14.26:1) ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
 - Apart from the capital program tables, the sample pages keep all their content at 200% zoom.
 - There are no keyboard traps: focus moves through and out of the Vimeo embeds and the trip planner's date and time fields. Hidden mega-menu and mobile-menu links are kept out of the tab order, and links and menu buttons show the browser's focus ring ([Step 2 part D](../../../evidence/accessibility/2026-11-30/step2d/README.md)).
+- The menu buttons on desktop and the mobile menu's open button expose their state with `aria-expanded`; desktop menus open only on click or Enter, not on hover. The accordions are native `<details>` elements that open with Enter and Space, the language switcher can be used with Tab and Enter, and the blog listing's pagination uses plain “Previous Page” and “Next Page” links ([Step 3 part A](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
 - Every checked document is real text rather than a scanned image (except three cover and divider pages of the budget book), and all fonts are embedded. The NITA Act summary and timeline has 39 heading tags, list tags, a table, 33 bookmarks, and a declared language. The English rider brochures and applications are tagged and declare English ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
 ## Limitations

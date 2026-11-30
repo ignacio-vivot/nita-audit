@@ -1,0 +1,60 @@
+NITA mobile menu, 2026-11-30T17:19:38.716Z, Chrome 158.0.8127.88, 375x812 desktop browser
+
+Tab stops from the top of the page (closed menu):
+  1: a "NITA" aria-expanded=null at y=24 size=120x40  container=-
+  2: a "Contact" aria-expanded=null at y=16 size=56x56  container=-
+  3: button "Open menu" aria-expanded=false at y=16 size=48x56  container=mobileopen
+  4: a "Learn more" aria-expanded=null at y=618 size=183x50  container=-
+  5: select "Select an option About NITA Careers How to ride Me" aria-expanded=null at y=384 size=343x44  container=-
+  6: a "312-913-3200" aria-expanded=null at y=754 size=101x19  container=-
+  7: a "312-913-3110" aria-expanded=null at y=396 size=93x19  container=-
+  8: a "NITA Travel Information 312-836-7000" aria-expanded=null at y=442 size=174x48  container=-
+
+First visible header button: {"html":"<button id=\"mobileopen\" type=\"button\" class=\"p-2\" aria-expanded=\"false\" data-probe=\"menu\"> <span class=\"sr-only\">Open menu</span> <!-- Heroicon name: outline/menu --> <svg class=\"h-8 w-8\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" aria-hidden=\"true\"> <path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1\" d=\"M4 6h16M4 12h16M4 18h16\"></path> </svg> </button>","controls":null}
+Accessibility tree of the menu button: button "Open menu" expanded=false
+After Enter: button "Open menu" expanded=true; focus=button "Open menu" aria-expanded=true at y=16 size=48x56  container=mobileopen
+Open panel: div id=mobilenav class=absolute z-50 top-0 inset-x-0 transition transform duration-500 ease-out opacity-100 scale-100 origin-top-center lg:hidden role=null aria-modal=null position=absolute; buttons inside: "Close menu" expanded=null; "(no text)" expanded=null
+
+Tab stops after opening:
+  1: a "NITA" aria-expanded=null at y=32 size=75x24  container=mobilenav [in panel]
+  2: button "Close menu" aria-expanded=null at y=20 size=48x48  container=mobileclose [in panel]
+  3: input "" aria-expanded=null at y=88 size=289x42  container=search-bar-mobile [in panel]
+  4: button "" aria-expanded=null at y=88 size=42x42  container=mobilenav [in panel]
+  5: a "Region" aria-expanded=null at y=171 size=335x28  container=flex flex-between mobilesubtrig [in panel]
+  6: a "Communities" aria-expanded=null at y=231 size=335x28  container=flex flex-between mobilesubtrig [in panel]
+  7: a "Riders" aria-expanded=null at y=291 size=335x28  container=flex flex-between mobilesubtrig [in panel]
+  8: a "Public Safety" aria-expanded=null at y=351 size=335x28  container=flex flex-between mobilesubtrig [in panel]
+  9: a "Funding" aria-expanded=null at y=411 size=335x28  container=flex flex-between mobilesubtrig [in panel]
+  10: a "News" aria-expanded=null at y=471 size=335x28  container=flex flex-between mobilesubtrig [in panel]
+  11: a "About NITA" aria-expanded=null at y=531 size=335x28  container=flex flex-between mobilesubtrig [in panel]
+  12: a "Careers" aria-expanded=null at y=627 size=164x24  container=mobilenav [in panel]
+  13: a "Contact" aria-expanded=null at y=627 size=164x24  container=mobilenav [in panel]
+  14: a "Learn more" aria-expanded=null at y=381 size=183x50  container=- [OUTSIDE panel]
+  15: select "Select an option About NITA Careers How to ride Me" aria-expanded=null at y=599 size=343x44  container=- [OUTSIDE panel]
+  16: a "312-913-3200" aria-expanded=null at y=396 size=101x19  container=- [OUTSIDE panel]
+  17: a "312-913-3110" aria-expanded=null at y=468 size=93x19  container=- [OUTSIDE panel]
+  18: a "NITA Travel Information 312-836-7000" aria-expanded=null at y=514 size=174x48  container=- [OUTSIDE panel]
+  19: a "NITA Transit Benefit Fare Program 1-888-782-1008" aria-expanded=null at y=578 size=250x48  container=- [OUTSIDE panel]
+  20: a "NITA Mobility Services Helpline 312-663-HELP (4357" aria-expanded=null at y=642 size=233x48  container=- [OUTSIDE panel]
+  21: a "Ride Free and Reduced Fare Programs 312-913-3110" aria-expanded=null at y=706 size=285x48  container=- [OUTSIDE panel]
+  22: a "Region" aria-expanded=null at y=396 size=52x19  container=- [OUTSIDE panel]
+  23: a "Communities" aria-expanded=null at y=436 size=100x19  container=- [OUTSIDE panel]
+  24: a "Riders" aria-expanded=null at y=476 size=47x19  container=- [OUTSIDE panel]
+  25: a "Public Safety" aria-expanded=null at y=516 size=97x19  container=- [OUTSIDE panel]
+  26: a "Funding" aria-expanded=null at y=556 size=61x19  container=- [OUTSIDE panel]
+  27: a "News" aria-expanded=null at y=596 size=41x19  container=- [OUTSIDE panel]
+  28: a "About NITA" aria-expanded=null at y=636 size=85x19  container=- [OUTSIDE panel]
+  29: a "Careers" aria-expanded=null at y=748 size=58x19  container=- [OUTSIDE panel]
+  30: a "Contact" aria-expanded=null at y=788 size=60x19  container=- [OUTSIDE panel]
+  31: a "Whistleblower Policy" aria-expanded=null at y=396 size=155x19  container=- [OUTSIDE panel]
+  32: a "Privacy Policy" aria-expanded=null at y=436 size=103x19  container=- [OUTSIDE panel]
+  33: input "First Name" aria-expanded=null at y=602 size=327x38  container=- [OUTSIDE panel]
+  34: input "Last Name" aria-expanded=null at y=688 size=327x38  container=- [OUTSIDE panel]
+  35: input "Email" aria-expanded=null at y=774 size=152x38  container=- [OUTSIDE panel]
+  36: input "Home Phone" aria-expanded=null at y=774 size=152x38  container=- [OUTSIDE panel]
+  37: textarea "Message" aria-expanded=null at y=387 size=327x86  container=- [OUTSIDE panel]
+  38: input "checkbox" aria-expanded=null at y=507 size=16x16  container=- [OUTSIDE panel]
+  39: a "Privacy Policy" aria-expanded=null at y=576 size=315x30  container=- [OUTSIDE panel]
+  40: a "Terms of Service" aria-expanded=null at y=593 size=87x13  container=- [OUTSIDE panel]
+
+Escape (focus on menu button): button "Open menu" expanded=true; panel visible=true

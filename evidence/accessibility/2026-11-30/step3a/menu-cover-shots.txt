@@ -1,0 +1,5 @@
+Open menu covering focus, 2026-11-30T17:18:40.358Z, Chrome 158.0.8127.88, 1280x800
+
+Tab 4: {"focused":"a. \"Discounted Fare and Ride Free Programs\"","rect":[96,346,292,52],"onTop":"p.font-heading text-xl text-white \"Discounted Fare and Ride Free Programs\"","insidePanel":true,"panelAncestorsPositioned":["div sticky","div sticky"],"scrollY":0}
+Tab 18: {"focused":"a.inline-flex items-center justify-center px-8 py-3 border border-transp \"Learn more\"","rect":[40,474,194,54],"onTop":"p.font-heading text-xl text-white \"Travel Assistance Digital Library\"","insidePanel":false,"panelAncestorsPositioned":["div sticky","div sticky"],"scrollY":0}
+Tab 37: {"focused":"input.form-control block\n        w-full\n        px-3\n        py-1.5\n         \"\"","rect":[867,316,389,38],"onTop":"div.ml-4 \"Paying for your ride\n\nFind out how much \"","insidePanel":false,"panelAncestorsPositioned":["div sticky","div sticky"],"scrollY":750}
