@@ -48,6 +48,7 @@ Each row states the control, the scope/method applied so far, the current status
 | 2 | Navigation structure and information architecture | Map/resource selector dropdowns are easy to scan | Desktop, 2026-11-24 (Neighborhood Maps); 2026-11-26 (Bus Connection Maps also checked) | **Finding recorded** | Both "Neighborhood Maps" and "Bus Connection Maps" dropdowns (20+ items each) have no discernible order | `UX-NITA-009` |
 | 3 | Mobile responsiveness and usability | Trip Planner and tabbed sections adapt to phone width | 375×812, 2026-11-24 | **Verified — no issue observed** | Fields and tabs stack cleanly, full-width, readable | — |
 | 4 | Consistency across pages and interface elements | Tabbed "How to ride" (CTA Buses/Trains, Metra, Pace) component matches the pattern seen on `/riders` | Desktop, 2026-11-24; tablet (768px) revisited 2026-11-26 | **Finding recorded** | Same tab pattern reused consistently in layout, but also shares `/riders`' tablet/mobile tab-scroll defect | `UX-NITA-010` |
+| 5 | Visual hierarchy and content presentation | "CTA Trains" (and other transit-mode) tab sections are internally consistent (no gap/misalignment between the photo row and text row below it) | Desktop, 1440px, 2026-11-30; flagged by the reviewer | **Finding recorded** | Confirms `UX-NITA-020` on a 2nd page: 188px empty gap, 64px column misalignment — same shared component defect first found on Accessible transit | `UX-NITA-020` |
 
 ### Discounted Fare and Ride Free Programs (`https://nita.illinois.gov/riders/free-and-reduced-fare-programs`)
 
@@ -241,7 +242,7 @@ Remaining pages: none — this was the last item in the original 17-page sample'
 
 ## mytransitbenefit.com
 
-First full heuristic pass completed 2026-11-29 (all 4 known pages); not yet cross-confirmed by a second reviewer the way nita.illinois.gov's pages were — see `docs/internal-ux-review-log.md`.
+First full heuristic pass completed 2026-11-29 (all 4 known pages); cross-confirmed by a second reviewer 2026-11-30 — see `docs/internal-ux-review-log.md`.
 
 ### Homepage (`https://www.mytransitbenefit.com/`)
 
@@ -282,6 +283,8 @@ First full heuristic pass completed 2026-11-29 (all 4 known pages); not yet cros
 | Date | Change |
 | --- | --- |
 | 2026-11-29 | First full heuristic pass of all 4 known MTB pages. Findings `UX-MTB-001` (map embed, Employers) and `UX-MTB-002` (hero caption, Home/Employers/Employees) started from the reviewer cross-checking earlier NITA screenshots; completing the pass added `UX-MTB-003` (Employee Savings Calculator tax-rate data error), `UX-MTB-004` (RTA/NITA mixed branding on the prepaid card), and `UX-MTB-005` (no language switcher anywhere on the site, High priority). Not yet cross-confirmed by a second reviewer. |
+| 2026-11-30 | Fernando independently reviewed all 4 mytransitbenefit.com pages and reported his own findings matched the 5 already recorded (`UX-MTB-001`–`005`). Closes the cross-confirmation gap for this site; internal review log updated. |
+| 2026-11-30 | During the screenshot evidence review, Fernando flagged that How to ride's "CTA Trains" tab shows the same oversized-gap/misaligned-columns pattern as `UX-NITA-020` (first found on Accessible transit's "Metra" tab). Confirmed live with DOM measurements (188px gap, 64px misalignment) and added as a 2nd confirmed page; `UX-NITA-020`'s scope updated from "Page (Accessible transit)" to "Component," since it's driven by the shared transit-mode tab component, not one page's content. |
 
 ## Change log
 
