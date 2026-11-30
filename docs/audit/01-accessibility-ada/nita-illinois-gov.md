@@ -2,25 +2,214 @@
 
 ## Assessment Scope
 
-- **Website:** nita.illinois.gov
-- **Review date:** _To be recorded_
-- **Pages, templates, or journeys reviewed:** _To be recorded_
+- **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
+- **Review date:** 2026-11-30 (in progress)
+- **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and about ten key rider and program documents ([page, component, journey, and document scope](accessibility-review-matrix.md#page-level-review-scope)).
+- **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites ([context](accessibility-audit-plan.md#ada-title-ii-context-and-how-the-audit-frames-it)).
+- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone. SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
+- **Control checklist:** [accessibility review matrix](accessibility-review-matrix.md#review-controls-and-current-status) and [WCAG 2.1 Level AA coverage](accessibility-review-matrix.md#wcag-21-level-aa-coverage)
+
+## Summary
+
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 part A (rule-based scan with axe-core, confirmed on live pages) and part B (structure and semantics from Chrome's accessibility tree) were completed on 2026-11-30 ([part A evidence](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md)). Most issues come from a few shared templates rather than individual pages:
+- the trip planner, map selectors, and year filters have visible labels that are not connected to the fields (High);
+- the link color falls just short of the contrast minimum on light-blue sections;
+- the newsletter checkbox in the contact forms is announced only as “checkbox”;
+- the Metra fare and project tables have no header cells;
+- Meeting Materials has 146 level-2 headings.
+
+Lower-priority structural issues follow: heading levels, landmark placement, empty links, the breadcrumb, field autofill, a button name, and video titles. The global navigation is consistent on every page, and the page language is set correctly, including after a language change. Keyboard, visual-adaptation, component, form-error, and screen reader checks follow in the next parts, so this list is not yet complete.
+
+This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
+
+### Findings at a glance
+
+Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created.
+
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low |
+| [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
+| [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
+| [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
+| [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Meeting Materials marks dates, meeting types, and link labels all as level-2 headings | Medium | Low |
+| [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low |
+| [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low |
+| [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low |
+| [`A11Y-NITA-006`](#embedded-vimeo-videos-have-no-title) | Embedded Vimeo videos have no title | Low | Low |
+| [`A11Y-NITA-010`](#heading-levels-on-several-pages-do-not-match-the-page-structure) | Heading levels on several pages do not match the page structure | Low | Low |
+| [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | The main landmark sits inside the header and wraps only the introduction, and there is no skip link | Low | Medium |
+| [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low |
 
 ## Findings
 
-_No findings documented yet._
+### Trip planner, map selectors, and year filters have visible labels that are not connected to the fields
 
-### Finding Template
+- **Finding ID:** A11Y-NITA-001
+- **Page or component:** Trip planner on [How to ride](https://nita.illinois.gov/riders/how-to-ride) and [Getting to the Obama Presidential Center](https://nita.illinois.gov/riders/how-to-ride/getting-to-the-obama-presidential-center); the four map selectors on How to ride (for example Neighborhood Maps and Bus Connection Maps); the year filter on the [On Track blog](https://nita.illinois.gov/blog), its category listings (`/blog/plan`, `/blog/move`, `/blog/invest`, `/blog/archive`, `/blog/uncategorized`), and the [press-release listing](https://nita.illinois.gov/news/press-releases).
+- **Priority:** High
+- **Evidence:** Axe-core 4.14.1 reported `label` and `select-name` violations on these pages on 2026-11-30 at desktop and mobile widths ([`rule-summary.csv`](../../../evidence/accessibility/2026-11-30/step2a/rule-summary.csv), [`nodes.csv`](../../../evidence/accessibility/2026-11-30/step2a/nodes.csv)). The live pages were then checked ([`context-check.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/context-check.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-trip-planner.png)):
+  - Trip planner: “Starting Location” is a `<label for="saddr">`, but `saddr` is the field's `name`; its `id` is `start`, so the label is not connected. “Destination”, “Date”, and “Time” are `<span>` elements with a `for` attribute, which has no effect on a `<span>`. None of the four fields has an accessible name.
+  - Map selectors: four `<select>` elements without `id`, label, or `aria-label`; the visible headings above them (for example “Neighborhood Maps”) are not connected ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-map-selects.png)).
+  - Year filter: “Filter news by year:” is a `<span>` next to `<select id="yearFilterNews">` (`yearFilterPR` on press releases) ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-year-filter.png)).
+- **Impact:** Screen reader users hear these fields only as “edit text” or “pop-up button” with no name, so in the trip planner they cannot tell the starting location from the destination, or the date from the time, without guessing from field order. Voice-control users cannot target the fields by their visible label (“click Destination”). Planning a trip and finding maps are core rider tasks.
+- **Recommendation:** Connect each visible label to its field: change the trip planner's `<span>` elements to `<label>` elements and point every `for` at the field's `id` (for example `for="start"`); add `<label>` elements (or `aria-labelledby` pointing at the visible heading) to the map selectors and the year filters. These are template changes, so each fix applies to every page that uses the component.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
 
-Use this template for each finding:
+### Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections
 
-```markdown
-### [Short finding title]
+- **Finding ID:** A11Y-NITA-002
+- **Page or component:** The link color `#0a7fae` (class `text-nitalinkblue-500`) used for breadcrumbs, links, and bold text inside light-blue page sections; 18 of the 24 sample pages and 59 of the 72 sweep pages, for example [Access Program](https://nita.illinois.gov/riders/access). Also: links on the dark-blue band of [Ride Safe App](https://nita.illinois.gov/safety/app), the “News” breadcrumb on the [CTA tag archive](https://nita.illinois.gov/blog/tags/cta), and one press release with a pasted inline color.
+- **Priority:** Medium
+- **Evidence:** Axe-core 4.14.1 `color-contrast` violations on 2026-11-30, confirmed by computed styles on the live pages ([`confirmation.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/confirmation.txt)):
 
-- **Page or component:**
-- **Priority:** Critical / High / Medium / Low
-- **Evidence:**
-- **Impact:**
-- **Recommendation:**
-- **Implementation complexity:** Low / Medium / High
-```
+  | Text | Background | Ratio | Example |
+  | --- | --- | --- | --- |
+  | `#0a7fae`, 18–20 px regular and 16–18 px bold | `#eff9fe` (light-blue section) | 4.22:1 | “Riders” breadcrumb and bold “GetAccess.org” on Access Program ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-bold-in-light-section.png)) |
+  | `#0a7fae`, 18 px bold | `#00293a` (dark-blue band) | 3.38:1 | “CTA” link on Ride Safe App ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-link-in-dark-section.png)) |
+  | `#6dcff6`, 18–20 px | `#ffffff` | 1.76:1 | “News” breadcrumb on the CTA tag archive ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-tag-archive-news-link.png)) |
+  | `#3397ff` (inline style), 16 px bold | `#fbfcfe` | 2.91:1 | Links in the press release [“With new funding from the Northern Illinois Transit Authority Act…”](https://nita.illinois.gov/about-rta/press-releases/with-new-funding-from-the-northern-illinois-transit-authority-act-transit-agencies-team-up-to-make-student-fare-policies-more-coordinated-and-affordable) |
+
+  The minimum for this text size is 4.5:1 (none of it reaches the large-text sizes of 24 px, or 18.66 px bold). The same `#0a7fae` reaches 4.51:1 on white, so it fails only on the light-blue background.
+- **Impact:** People with low vision or reduced contrast sensitivity, and anyone reading on a phone in bright light, find these links and highlighted terms harder to read. The main case is a small shortfall, but it appears on most pages, including the breadcrumb on every inner page with a light-blue header; the “News” breadcrumb at 1.76:1 is very hard to read.
+- **Recommendation:** Darken the link color used on light-blue sections slightly, for example to `#0979a7` (4.57:1 on `#eff9fe`, 4.88:1 on white), or define a separate link color for light-blue sections. On dark-blue bands, use the light brand blue `#6dcff6` (8.64:1 on `#00293a`). Change the tag archive breadcrumb to the standard link color, and remove the pasted inline color from the press release.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
+
+### The newsletter checkbox in the contact forms is announced only as “checkbox”
+
+- **Finding ID:** A11Y-NITA-007
+- **Page or component:** Footer contact form (21 of the 24 sample pages, every page that shows it) and the form on [Contact](https://nita.illinois.gov/contact).
+- **Priority:** Medium
+- **Evidence:** Raw HTML read with curl and Chrome's accessibility tree, 2026-11-30 ([Step 2 part B evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md), [`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)):
+  - The checkbox is `<input aria-label="checkbox" type="checkbox" id="formCheckbox" …>` (`aria-label="Checkbox"` on Contact), followed by `<label … for="exampleCheck87">I would like to receive the NITA Newsletter</label>`. No element has the id `exampleCheck87`, and the `aria-label` takes precedence, so the checkbox's computed name is “checkbox”.
+  - Every field label is written `<label>First Name<label>` without a closing tag (5 in the footer form, 9 on Contact), so each field sits inside two nested, unclosed labels; axe-core flagged “multiple labels” on 22 sample pages (Step 2 part A). The text fields still get a correct name from their `aria-label`.
+- **Impact:** Screen reader users hear “checkbox, not checked” with no indication of what they would agree to by checking it, on a form shown on almost every page. Voice-control users cannot select it by saying its visible text. The broken labels also mean that clicking a label does not reliably move focus to its field.
+- **Recommendation:** Remove the `aria-label` from the checkbox and point the visible label at it (`for="formCheckbox"`); close each `<label>` and connect it with `for` to its field's `id`, after which the `aria-label` attributes on the text fields can be removed. Apply the fix in the form template so the footer and Contact forms share it.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 4.1.2 Name, Role, Value (Level A), 1.3.1 Info and Relationships (Level A), and 2.5.3 Label in Name (Level A).
+
+### Fare and project tables mark their header row as ordinary cells
+
+- **Finding ID:** A11Y-NITA-008
+- **Page or component:** [Paying for your ride](https://nita.illinois.gov/riders/paying-for-your-ride): the three Metra fare tables (one-way, day passes, monthly) and the Regional Passes table, inside accordions; the project tables on [Access to Transit](https://nita.illinois.gov/communities/access-to-transit-program) (22 rows) and [Community Planning](https://nita.illinois.gov/communities/community-planning) (11 rows).
+- **Priority:** Medium
+- **Evidence:** With the accordions opened, the tables were read from the DOM and Chrome's accessibility tree on 2026-11-30 ([`accordion-tables.txt`](../../../evidence/accessibility/2026-11-30/step2b/accordion-tables.txt), [`aria-snapshots.txt`](../../../evidence/accessibility/2026-11-30/step2b/aria-snapshots.txt)). In these six tables the header row (“Zone, 1 – 2, 1 – 3, 1 – 4, 2 – 4”; “Applicant, County, Project Type, Project Description”) is made of `<td>` cells with bold text and is exposed as ordinary cells. The CTA and Pace, Children, and Students tables on the same page use `<th>` and are exposed with column headers, so the pattern depends on how each table was entered in the CMS. The AEO review recorded the same tables ([Step 3 part C](../../../evidence/aeo/2026-11-26/step3c/README.md)).
+- **Impact:** When a screen reader user moves through a fare cell, the zone it belongs to is not announced, so each fare amount has to be matched to its zone by memory. Metra fares are information riders act on, and the project tables are the main content of two community program pages.
+- **Recommendation:** Mark the header row of each table with `<th scope="col">` (and the first column with `<th scope="row">` where it names the row, such as “One-Way” or the applicant). If the CMS table field cannot produce header cells, enable the editor's header-row option or adjust the table template.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.3.1 Info and Relationships (Level A).
+
+### Meeting Materials marks dates, meeting types, and link labels all as level-2 headings
+
+- **Finding ID:** A11Y-NITA-009
+- **Page or component:** [Meeting Materials](https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials), meeting card template.
+- **Priority:** Medium
+- **Evidence:** Chrome's accessibility tree on 2026-11-30 ([`headings.csv`](../../../evidence/accessibility/2026-11-30/step2b/headings.csv), [`aria-snapshots-2.txt`](../../../evidence/accessibility/2026-11-30/step2b/aria-snapshots-2.txt)) lists 152 headings: 1 H1, 146 H2, and 5 H3. The H2s are 29 meeting dates, 29 meeting types, and 84 link labels placed as headings inside the links (“Agenda” 29 times, “Minutes” 20, “Slides” 19, “Watch” 16). For example, a card reads: H2 “November 12, 2026”, H2 “Board Meeting”, then links containing H2 “Agenda”, H2 “Watch”, H2 “Slides”. The AEO review found the same count on 2026-11-26.
+- **Impact:** Screen reader users often move through a page by headings. Here the heading list is 146 entries at one level, mostly repeated words such as “Agenda”, which do not say which meeting they belong to, so finding the materials for one meeting by headings is slow and confusing. This page is the main public source for board and committee meeting materials.
+- **Recommendation:** Keep one heading per meeting that combines the date and type (for example H2 “Board Meeting, November 12, 2026”) and turn the “Agenda”, “Minutes”, “Slides”, and “Watch” labels into plain link text, optionally with visually hidden context (“Agenda, Board Meeting, November 12, 2026”). Group meetings under H2 sections (“Upcoming meetings”, “Past meetings”) with each meeting as H3 if a further level is useful.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 2.4.6 Headings and Labels (Level AA).
+
+### Empty links receive keyboard focus on How to ride, Section 5310, and two other pages
+
+- **Finding ID:** A11Y-NITA-003
+- **Page or component:** [How to ride](https://nita.illinois.gov/riders/how-to-ride) (breadcrumb); [Section 5310](https://nita.illinois.gov/region/section-5310) (document cards); [Grant support letters](https://nita.illinois.gov/grant-support-letters) and the [2025 regional transit budget](https://nita.illinois.gov/transit-funding/2025-regional-transit-budget) (body text).
+- **Priority:** Low
+- **Evidence:** Axe-core `link-name` violations on 2026-11-30, confirmed on the live pages ([`context-check.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/context-check.txt)): How to ride has `<li><a href="#" class="text-xl text-nitalinkblue-500"></a></li>` at the end of the breadcrumb; Section 5310 has three `<a href="…pdf"><!-- Document Footer start --> </a>` elements, one per document card (Program Management Plan, HSTP, Subrecipient Guide); the other two pages contain `<a …><br></a>` links pasted into the text (to a congressional letter PDF and a Pace Zoom webinar). All are invisible (zero size) but in the tab order.
+- **Impact:** Keyboard users reach a focus stop with nothing visible on screen, and screen reader users hear “link” with no name or only a file address. On Section 5310 the same documents also have visible links, so no content is lost, but the extra stops are confusing.
+- **Recommendation:** Remove the empty `<a href="#">` from the breadcrumb template, remove or close the empty link that the document card template opens before its footer, and delete the two empty links from the page text in the CMS.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 2.4.4 Link Purpose (In Context) (Level A) and 4.1.2 Name, Role, Value (Level A).
+
+### Breadcrumb lists contain the current page name as loose text
+
+- **Finding ID:** A11Y-NITA-004
+- **Page or component:** Breadcrumb component on inner pages: 18 of 24 sample pages and 54 of 72 sweep pages, for example [Access Program](https://nita.illinois.gov/riders/access).
+- **Priority:** Low
+- **Evidence:** Axe-core `list` violation on 2026-11-30, confirmed on the live page: `<ul class="text-lg lg:text-xl p-6 pt-10"> <li class="inline text-nitalinkblue-500"><a href="https://nita.illinois.gov/riders">Riders</a></li> / Access Program </ul>`. The separator and the current page name sit directly inside the `<ul>` instead of a list item ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-breadcrumb.png)).
+- **Impact:** Screen readers announce the breadcrumb as a list of one item and may read or skip the loose text inconsistently, so the current page's position in the website is less clear. The breadcrumb is also not inside a `<nav>` element, so it is not identified as breadcrumb navigation (raw HTML checked with curl on 2026-11-30).
+- **Recommendation:** Put each breadcrumb entry, including the current page, in its own `<li>`, wrap the list in `<nav aria-label="Breadcrumb">`, mark the current page with `aria-current="page"`, and draw the separators with CSS so they are not read.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.3.1 Info and Relationships (Level A).
+
+### The newsletter button reads “Subscribe” but is named “Submit”
+
+- **Finding ID:** A11Y-NITA-005
+- **Page or component:** Newsletter sign-up in the blog article sidebar and on the news and press-release listings (14 of the scanned pages, for example [NITA expands the Access fare pilot](https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide)).
+- **Priority:** Low
+- **Evidence:** Axe-core `label-content-name-mismatch` violation on 2026-11-30, confirmed on the live page: `<button id="mc-embedded-subscribe" aria-label="Submit" …>Subscribe</button>` ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-newsletter-button.png)). The `aria-label` replaces the visible text as the button's name.
+- **Impact:** Voice-control users who say “click Subscribe” are not understood, because the button's name is “Submit”. Screen reader users hear a different word from the one on screen.
+- **Recommendation:** Remove the `aria-label`, or change it to “Subscribe”.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 2.5.3 Label in Name (Level A).
+
+### Embedded Vimeo videos have no title
+
+- **Finding ID:** A11Y-NITA-006
+- **Page or component:** Vimeo embeds on [Ride Safe App](https://nita.illinois.gov/safety/app) (two videos), [Save ADA](https://nita.illinois.gov/saveada), and [Take action](https://nita.illinois.gov/take-action).
+- **Priority:** Low
+- **Evidence:** Axe-core `frame-title` violations on 2026-11-30, confirmed on the live page: `<iframe src="https://player.vimeo.com/video/1248108371?…" … class="w-full h-auto aspect-video rounded-3xl"></iframe>` has no `title` ([`confirmation.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/confirmation.txt)). The YouTube embeds on other pages have titles (for example “About NITA Ride Safe”).
+- **Impact:** Screen reader users moving through the page hear an unnamed frame and cannot tell what the video is before entering it.
+- **Recommendation:** Add a `title` that names each video (for example `title="Video: How to use the Ride Safe app"`) in the Vimeo embed template or field.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A).
+
+### Heading levels on several pages do not match the page structure
+
+- **Finding ID:** A11Y-NITA-010
+- **Page or component:** Related-content and call-to-action blocks, intro text, and contact blocks on 10 of the 24 sample pages.
+- **Priority:** Low
+- **Evidence:** Chrome's accessibility tree on 2026-11-30 ([`headings.csv`](../../../evidence/accessibility/2026-11-30/step2b/headings.csv)):
+  - Secondary blocks are marked as a second or third H1 on 8 pages, for example “Recent Blog Posts” ([Accessible transit](https://nita.illinois.gov/riders/accessible-transit)), “Related Articles” ([Community Planning](https://nita.illinois.gov/communities/community-planning)), “Three ways to get involved today” ([2027 budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget)), and “Newsletter” and “Disclaimer” ([About NITA](https://nita.illinois.gov/about-nita)). The SEO review recorded the same H1s as an observation.
+  - Full sentences are marked as H3 headings on About NITA (“Stakeholders and news media can learn about recent work…”) and [Communities](https://nita.illinois.gov/communities) (“NITA has developed several toolkits and educational resources…”), and a 100-character list of topics is an H2 on [Contact](https://nita.illinois.gov/contact).
+  - Empty H2s on Community Planning (after the project table) and [How to ride](https://nita.illinois.gov/riders/how-to-ride) (the trip planner's error placeholder).
+  - Contact jumps from H2 to H5 (“NITA Administrative Offices”).
+- **Impact:** Screen reader users who list or jump between headings get a misleading outline: several top-level headings that are not the page topic, sentences in the heading list, and empty headings that are announced as “heading level 2” with nothing after them.
+- **Recommendation:** Reserve H1 for the page title in the templates; make the related-posts, newsletter, and call-to-action block titles H2; use paragraph styles for intro sentences instead of heading levels; remove the empty headings (render the trip planner's error heading only when there is an error); and change the Contact H5 to H3.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 2.4.6 Headings and Labels (Level AA).
+
+### The main landmark sits inside the header and wraps only the introduction, and there is no skip link
+
+- **Finding ID:** A11Y-NITA-011
+- **Page or component:** Page template on all 24 sample pages.
+- **Priority:** Low
+- **Evidence:** Raw HTML (curl) and Chrome's accessibility tree on 2026-11-30 ([`landmarks.csv`](../../../evidence/accessibility/2026-11-30/step2b/landmarks.csv)):
+  - On every page the first `<main>` is inside `<header>` and contains only the page title and introduction; the rest of the page content sits between `</header>` and `<footer>` outside any landmark.
+  - Six pages have more than one `<main>`: the homepage has four (one per carousel slide), [Discounted Fare and Ride Free Programs](https://nita.illinois.gov/riders/free-and-reduced-fare-programs) five, and Access Program, Accessible transit, How to ride, and Paying for your ride two each.
+  - No page has a skip link. The first focusable element is the “Careers” link, and 12 to 14 visible focus stops come before the page content.
+- **Impact:** Screen reader users who jump to the main landmark land on the introduction, but the landmark list shows several “main” regions and leaves most of the content unmarked, so landmark navigation does not reflect the page. Keyboard users without a screen reader must tab through the header on every page. Headings still let screen reader users reach the content, so this is not a blocking barrier.
+- **Recommendation:** Use one `<main>` per page that starts at the page title and ends before the footer, outside `<header>`; use `<section>` or `<div>` for carousel slides and content blocks; and add a “Skip to main content” link as the first focusable element, visible on focus.
+- **Implementation complexity:** Medium (changes the shared page layout template; assumes one template change covers all pages).
+- **Related standard:** WCAG 2.1 success criterion 1.3.1 Info and Relationships (Level A); the skip link supports 2.4.1 Bypass Blocks (Level A), which the headings already satisfy.
+
+### Personal-information fields do not identify their purpose for autofill
+
+- **Finding ID:** A11Y-NITA-012
+- **Page or component:** Footer contact form (first name, last name, email, home phone); [Contact](https://nita.illinois.gov/contact) form (also address, city, state, ZIP code); [2027 budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget) comment form (first name, last name, email, city); newsletter sign-up on blog articles (email, first name, last name).
+- **Priority:** Low
+- **Evidence:** None of these fields has an `autocomplete` attribute ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv), DOM read on 2026-11-30); the footer email field is also `type="text"` rather than `type="email"`.
+- **Impact:** People with cognitive or motor disabilities, and anyone on a phone, rely on the browser to fill in their name, email, and address reliably. Without `autocomplete`, browsers must guess, and assistive tools that add icons or familiar labels to fields cannot identify them.
+- **Recommendation:** Add the standard tokens to each field, for example `autocomplete="given-name"`, `"family-name"`, `"email"`, `"tel"`, `"street-address"`, `"address-level2"` (city), `"address-level1"` (state), and `"postal-code"`, and change the footer email field to `type="email"`.
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criterion 1.3.5 Identify Input Purpose (Level AA).
+
+## Positive Observations
+
+- The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
+- Every page declares `lang="en"`, and after a language change with the Weglot switcher the page's `lang` changes to the chosen language (checked for Spanish, Polish, and Arabic); each language option in the switcher is marked with its own `lang` ([`weglot-lang.txt`](../../../evidence/accessibility/2026-11-30/step2b/weglot-lang.txt)).
+- The CTA and Pace fares, passes, children's fares, and student fares tables use header cells that are exposed as column headers ([`accordion-tables.txt`](../../../evidence/accessibility/2026-11-30/step2b/accordion-tables.txt)).
+- The 2027 budget comment form and the newsletter sign-up label every field with a connected `<label>`, and the YouTube embeds have descriptive titles.
+- The accessible-features video on Accessible transit has captions (UX review, 2026-11-26).
+
+## Limitations
+
+- The review covers a representative sample of pages, components, journeys, and documents, not every page or interaction on the website.
+- Automated rules check only part of each WCAG criterion; no criterion is considered met on a clean automated result alone.
+- Forms are tested only with empty or invalid values; no form is submitted with valid data, so server-side errors and confirmation messages are not verified.
+- Mobile results come from Chromium device emulation, except the VoiceOver check on an iPhone. One screen reader (VoiceOver) is tested; others, such as JAWS, NVDA, and TalkBack, are not.
+- Documents are checked by machine only (`pdfinfo` and veraPDF); reading order, alternative-text quality, and whether tags match the content are not judged.
+- No testing with people with disabilities, and no access to the CMS, so authoring controls such as required alternative-text fields cannot be verified.
+- Which ADA Title II compliance date applies to NITA, and whether a rule exception applies to any content, are legal determinations outside this audit.

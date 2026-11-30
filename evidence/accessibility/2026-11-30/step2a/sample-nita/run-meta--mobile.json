@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30T13:38:51.756Z",
+  "chrome": "158.0.8127.88",
+  "playwright": "1.65.1",
+  "axe_core": "4.14.1",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa"
+  ],
+  "mode": "mobile",
+  "viewport": {
+    "viewport": {
+      "width": 375,
+      "height": 812
+    },
+    "isMobile": true,
+    "hasTouch": true,
+    "deviceScaleFactor": 2
+  }
+}

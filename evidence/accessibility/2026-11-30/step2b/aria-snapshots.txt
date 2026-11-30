@@ -1,0 +1,189 @@
+ariaSnapshot check, 2026-11-30T14:07:27.883Z, Chrome 158.0.8127.88, 1280x800
+
+## paying-tables (https://nita.illinois.gov/riders/paying-for-your-ride) selector table: 8 matches
+
+---
+
+---
+
+---
+
+## access-to-transit-table (https://nita.illinois.gov/communities/access-to-transit-program) selector table: 1 matches
+- table:
+  - rowgroup:
+    - row "Applicant County Project Type Project Description":
+      - cell "Applicant":
+        - strong: Applicant
+      - cell "County":
+        - strong: County
+      - cell "Project Type":
+        - strong: Project Type
+      - cell "Project Description":
+        - strong: Project Description
+    - row:
+      - cell "Bensenville"
+      - cell "DuPage"
+      - cell "Phase II and Construction Bike and Pedestrian Improvements"
+      - cell "The Village of Bensenville has received funding to construct critical pedestrian connectivity gaps along Roosevelt Avenue, Main Street, Grace Street, Rose Street, and May Street, where missing or noncompliant infrastructure currently limits safe access to transit. Improvements include approximately 16,000 square feet of new sidewalk by filling sidewalk gaps along Roosevelt Avenue and Main, Grace, Rose and May Streets. The project further includes the modernization of over two dozen sidewalk intersections throughout the residential area, retrofitting them with ADA-compliant curb ramps and detectable warning surfaces, and the installation of a new bike rack to expand parking capacity near the Metra station. Currently, the station is underserved by two small, two-bike racks; the new high-capacity facility will better accommodate existing demand and encourage \"last-mile\" bicycle trips."
+    - row "Berkeley Cook Construction Only - Bike and Pedestrian Improvements The Village of Berkeley has received funding to provide safe routes for pedestrians and cyclists along Taft Avenue from Maple Avenue to the Berkeley Metra Train Station. Planned improvements include new on-street bike lanes in both directions and bike route wayfinding signage as well as reconstructed and widened sidewalks to address slope corrections for accessibility standards. ADA-compliant crosswalks with detectable warnings will be installed at key intersections.":
+      - cell "Berkeley"
+      - cell "Cook"
+      - cell "Construction Only - Bike and Pedestrian Improvements"
+      - cell "The Village of Berkeley has received funding to provide safe routes for pedestrians and cyclists along Taft Avenue from Maple Avenue to the Berkeley Metra Train Station. Planned improvements include new on-street bike lanes in both directions and bike route wayfinding signage as well as reconstructed and widened sidewalks to address slope corrections for accessibility standards. ADA-compliant crosswalks with detectable warnings will be installed at key intersections."
+    - row:
+      - cell "Chicago Department of Transportation (CDOT)"
+      - cell "Cook"
+      - cell "Phase II and Construction Trail Improvements"
+      - cell
+    - row "Des Plaines Cook Phase II and Construction Pedestrian Improvements The City of Des Plaines has received funding to construct a new mid-block crossing on Northwest Highway with a flashing beacon directly in front of the Cumberland Metra station and connecting Pace bus route 208 and 221, and southeast of the existing crosswalk. Northwest Highway (US 14) has a total of four 10.5 foot lanes (2 lanes each direction) with a posted speed of 40 mph. The crossing distance is 52 feet, is a well-used crossing, and the City has expressed safety concerns for pedestrians using the crossing to access the Cumberland Metra station. The current pedestrian crossing is uncontrolled and serves the residential areas to the northeast and other arterial roadways feeding into the nearby Cumberland Circle.":
+      - cell "Des Plaines"
+      - cell "Cook"
+      - cell "Phase II and Construction Pedestrian Improvements"
+      - cell "The City of Des Plaines has received funding to construct a new mid-block crossing on Northwest Highway with a flashing beacon directly in front of the Cumberland Metra station and connecting Pace bus route 208 and 221, and southeast of the existing crosswalk. Northwest Highway (US 14) has a total of four 10.5 foot lanes (2 lanes each direction) with a posted speed of 40 mph. The crossing distance is 52 feet, is a well-used crossing, and the City has expressed safety concerns for pedestrians using the crossing to access the Cumberland Metra station. The current pedestrian crossing is uncontrolled and serves the residential areas to the northeast and other arterial roadways feeding into the nearby Cumberland Circle."
+    - row "Downers Grove DuPage Construction Only - Bike and Pedestrian Improvements The Village of Downers Grove has received funding to construct four curb extensions near the Downers Grove Belmont Metra train station, on the north side of Burlington Avenue/Warren Avenue near the Belmont Road ramps on the north side of the railroad tracks. This project will reduce pedestrian crossing distance and reclaim space for pedestrians and micromobility users accessing the station from the northside of the railroad tracks. The proposed curb extensions provide refuge for active transportation users and train commuters crossing Belmont Road ramps. The project will involve the concrete curb extensions, restoration of the parkway, repaving of the roadway, and thermoplastic pavement restriping for crosswalks, stop bars and lane markings in the project area.":
+      - cell "Downers Grove"
+      - cell "DuPage"
+      - cell "Construction Only - Bike and Pedestrian Improvements"
+      - cell "The Village of Downers Grove has received funding to construct four curb extensions near the Downers Grove Belmont Metra train station, on the north side of Burlington Avenue/Warren Avenue near the Belmont Road ramps on the north side of the railroad tracks. This project will reduce pedestrian crossing distance and reclaim space for pedestrians and micromobility users accessing the station from the northside of the railroad tracks. The proposed curb extensions provide refuge for active transportation users and train commuters crossing Belmont Road ramps. The project will involve the concrete curb extensions, restoration of the parkway, repaving of the roadway, and thermoplastic pavement restriping for crosswalks, stop bars and lane markings in the project area."
+    - row "Fox Lake II Lake Trail Supportive Development Infrastructure The Village of Fox Lake has received funding to construct a Shared Use Path that will connect the regional Chain O’ Lakes Trail directly to the Metra Milwaukee District–North (MD N) Fox Lake Station as well as Pace bus route 570 and 806. The Shared Use Path project includes a new 8 foot wide separated path along the Village alley between Rollins Road and Grand Avenue, with connections to adjacent sidewalks, new ADA curb ramps, and resurfaced alley segments to ensure a continuous, accessible travel way. This link provides trail users—from local residents to regional recreational visitors—a safe, low stress route to reach rail and bus transit.":
+      - cell "Fox Lake II"
+      - cell "Lake"
+      - cell "Trail Supportive Development Infrastructure"
+---
+
+## community-planning-table (https://nita.illinois.gov/communities/community-planning) selector table: 1 matches
+- table:
+  - rowgroup:
+    - row "Applicant Project Type Project Description":
+      - cell "Applicant":
+        - strong: Applicant
+      - cell "Project Type":
+        - strong: Project Type
+      - cell "Project Description":
+        - strong: Project Description
+    - row "Chicago DPD 130th Station ETOD Plan / Corridor Plan NITA will partner with the City of Chicago to complete an Equitable Transit Oriented Development Plan for the future 130th Street station area at the terminus of the Red Line extension. The plan will take existing broad land use recommendations for the area and refine them into a cohesive development framework with defined land uses, densities, infrastructure priorities, mobility improvements and an open space strategy. The final product will include a clear and implementable strategy for public agencies, community partners and private developers.":
+      - cell "Chicago DPD 130th Station"
+      - cell "ETOD Plan / Corridor Plan":
+        - paragraph: ETOD Plan / Corridor Plan
+        - paragraph
+      - cell "NITA will partner with the City of Chicago to complete an Equitable Transit Oriented Development Plan for the future 130th Street station area at the terminus of the Red Line extension. The plan will take existing broad land use recommendations for the area and refine them into a cohesive development framework with defined land uses, densities, infrastructure priorities, mobility improvements and an open space strategy. The final product will include a clear and implementable strategy for public agencies, community partners and private developers."
+    - row "Chicago DPD Western Ave ETOD Plan / Corridor Plan NITA will partner with the City of Chicago to complete a study of the Western Ave. corridor between W. 49th and W. 75th Streets, which is a Bus Priority Corridor for the CTA. The plan will identify ways to transform this auto-centric corridor to a more people-focused environment with different housing types, commercial uses and mobility options available for all travelers. The plan will guide future zoning changes and mobility improvements that will bring investment interest to the corridor and re-establish transit as a primary mode for Western Avenue.":
+      - cell "Chicago DPD Western Ave"
+      - cell "ETOD Plan / Corridor Plan"
+      - cell "NITA will partner with the City of Chicago to complete a study of the Western Ave. corridor between W. 49th and W. 75th Streets, which is a Bus Priority Corridor for the CTA. The plan will identify ways to transform this auto-centric corridor to a more people-focused environment with different housing types, commercial uses and mobility options available for all travelers. The plan will guide future zoning changes and mobility improvements that will bring investment interest to the corridor and re-establish transit as a primary mode for Western Avenue."
+    - row "Des Plaines Transit Area Parking and Zoning Regulation Updates The City of Des Plaines will receive assistance to update existing zoning and parking regulations to align with modern development realities and with the People Over Parking Act. Parking and zoning amendments will better allow the City to support transit-oriented, sustainable development patterns, reduce unnecessary parking and regulatory barriers for desired development types, and promote more walkable, transit‑supportive land use patterns.":
+      - cell "Des Plaines"
+      - cell "Transit Area Parking and Zoning Regulation Updates"
+      - cell "The City of Des Plaines will receive assistance to update existing zoning and parking regulations to align with modern development realities and with the People Over Parking Act. Parking and zoning amendments will better allow the City to support transit-oriented, sustainable development patterns, reduce unnecessary parking and regulatory barriers for desired development types, and promote more walkable, transit‑supportive land use patterns."
+    - row "Fox Lake Development Dialogue NITA will convene a panel of developers in Fox Lake to discuss two sites identified as high priority redevelopment sites in the Village's Downtown Master Plan. Both sites are located within walking distance of the Fox Lake Metra Station on the MD-North line. The Village's main goals for the developer dialogue session will be to gauge current market demand and interest in development; determine how site specifics and the new zoning code align with current development trends, and; determine how new developments align with the village's goal of revitalizing their downtown area.":
+      - cell "Fox Lake"
+      - cell "Development Dialogue"
+      - cell "NITA will convene a panel of developers in Fox Lake to discuss two sites identified as high priority redevelopment sites in the Village's Downtown Master Plan. Both sites are located within walking distance of the Fox Lake Metra Station on the MD-North line. The Village's main goals for the developer dialogue session will be to gauge current market demand and interest in development; determine how site specifics and the new zoning code align with current development trends, and; determine how new developments align with the village's goal of revitalizing their downtown area."
+    - row "Glenwood Development Dialogue The Village of Glenwood will receive assistance to solicit feedback from development experts regarding a Villageowned vacant parcel on the northeast corner of Halsted St and Streiff Lane. Pace Route 352 (Halsted) provides daily, 24-hour bus service operating between the CTA 95th/Dan Ryan Red Line station, the Pace Harvey Transportation Center, and the Pace Chicago Heights Terminal and is posed for future service enhancements. The Village has long struggled to attract development to this site, and the primary goal is to hear from experts and developers about the site's potential and what municipal incentives might be needed to attract a private developer.":
+      - cell "Glenwood"
+      - cell "Development Dialogue"
+      - cell "The Village of Glenwood will receive assistance to solicit feedback from development experts regarding a Villageowned vacant parcel on the northeast corner of Halsted St and Streiff Lane. Pace Route 352 (Halsted) provides daily, 24-hour bus service operating between the CTA 95th/Dan Ryan Red Line station, the Pace Harvey Transportation Center, and the Pace Chicago Heights Terminal and is posed for future service enhancements. The Village has long struggled to attract development to this site, and the primary goal is to hear from experts and developers about the site's potential and what municipal incentives might be needed to attract a private developer."
+    - row "Harvard Corridor Plan NITA will partner with the City of Harvard to develop a plan that will advance land use along South Division Street, improve pedestrian access to transit and the corridor’s overall economic vitality. By expanding the scope of work for the already underway Harvard Downtown TOD plan, the work will create a strategy to improve safety and accessibility for all road users and establish a strategic guide to implementing the plan recommendations.":
+      - cell "Harvard"
+      - cell "Corridor Plan"
+      - cell "NITA will partner with the City of Harvard to develop a plan that will advance land use along South Division Street, improve pedestrian access to transit and the corridor’s overall economic vitality. By expanding the scope of work for the already underway Harvard Downtown TOD plan, the work will create a strategy to improve safety and accessibility for all road users and establish a strategic guide to implementing the plan recommendations."
+    - row "Oak Park Development Dialogue NITA will convene a panel of developers in Oak Park to discuss development potential of a former industrial site near the CTA Harlem Blue Line station on the Forest Park branch. This is a key commercial site within the Village that is available for redevelopment, and the Village would like to better understand the interest developers may have in investing in this district for commercial or mixed use development that’s walkable to transit.":
+      - cell "Oak Park"
+      - cell "Development Dialogue"
+      - cell "NITA will convene a panel of developers in Oak Park to discuss development potential of a former industrial site near the CTA Harlem Blue Line station on the Forest Park branch. This is a key commercial site within the Village that is available for redevelopment, and the Village would like to better understand the interest developers may have in investing in this district for commercial or mixed use development that’s walkable to transit."
+    - row "Park Ridge Transit Area Parking and Zoning Regulation Updates The City of Park Ridge will receive NITA assistance to update the City's parking regulations in all transit-served areas of the City, and zoning regulations in the area surrounding the Dee Road Metra station. Current parking regulations will be revised to conform to the People Over Parking Act. The City envisions all their transit districts to be walkable, have a mix of land uses and easy access to transit services.":
+---
+
+## meeting-materials-first-meetings (https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials) selector main ~ *: 0 matches
+
+## mtb-home-learn-more (https://www.mytransitbenefit.com/) selector a:text-is("Learn More"): 4 matches
+- img "Transit benefit card"
+- paragraph: The NITA Transit Benefit Fare Program allows your employees to set aside pre-tax income, up to $340 each month.
+- link "Learn More":
+  - /url: /employers
+---
+- img "Transit benefit card"
+- paragraph: Set aside pre-tax money for transit and parking costs to make your travel to work easier and less expensive. If your employer doesn’t offer a transit benefit fare program, encourage them to enroll today.
+- link "Learn More":
+  - /url: /employees
+---
+- img "News Image"
+- text: Legislation expands Transit Benefit Program to workplaces across the Chicago region
+- paragraph: Legislative action in Springfield will expand the pre-tax transit benefit program to places of business across the Chicago region, offering both employees and employers tax savings...
+- link "Learn More":
+  - /url: https://www.rtachicago.org/blog/2023/07/25/legislation-expands-transit-benefit-program-to-workplaces-across-the-chicago-region
+---
+- img "News Image"
+- text: Transit Benefit Fare Program adds parking option to increase flexibility as riders return
+- paragraph: To adapt to the changing needs of riders, the NITA is announcing the addition of pre-tax parking benefits as a new product option in its Transit Benefit Fare Program....
+- link "Learn More":
+  - /url: https://www.rtachicago.org/blog/2021/07/23/transit-benefit-fare-program-adds-parking-option-to-increase-flexibility-as-riders-return
+---
+
+## budget-tables (https://nita.illinois.gov/transit-funding/2027-regional-transit-budget) selector table: 2 matches
+- table:
+  - rowgroup:
+    - row "Lake County – Wednesday, Nov. 4, 8:30 a.m. Public Works and Transportation Committee Lake County Board Office, 10th Floor 18 N. County Street, Waukegan, IL McHenry County – Thursday, Nov. 12, 9 a.m. Committee of the Whole McHenry County Administration Building 667 Ware Rd., Woodstock, IL":
+      - cell "Lake County – Wednesday, Nov. 4, 8:30 a.m. Public Works and Transportation Committee Lake County Board Office, 10th Floor 18 N. County Street, Waukegan, IL":
+        - strong: Lake County
+        - text: – Wednesday, Nov. 4, 8:30 a.m. Public Works and Transportation Committee Lake County Board Office, 10th Floor 18 N. County Street, Waukegan, IL
+      - cell "McHenry County – Thursday, Nov. 12, 9 a.m. Committee of the Whole McHenry County Administration Building 667 Ware Rd., Woodstock, IL":
+        - strong: McHenry County
+        - text: – Thursday, Nov. 12, 9 a.m. Committee of the Whole McHenry County Administration Building 667 Ware Rd., Woodstock, IL
+    - row "Cook County – Tuesday, Nov. 10, 10 a.m. Transportation Committee County Board Room 118 N. Clark St., Chicago, IL Will County – Thursday, Nov. 12, 10 a.m. Executive Committee Will County Board Office 302 N. Chicago St., Joliet, IL":
+      - cell "Cook County – Tuesday, Nov. 10, 10 a.m. Transportation Committee County Board Room 118 N. Clark St., Chicago, IL":
+        - strong: Cook County
+        - text: – Tuesday, Nov. 10, 10 a.m. Transportation Committee County Board Room 118 N. Clark St., Chicago, IL
+      - cell "Will County – Thursday, Nov. 12, 10 a.m. Executive Committee Will County Board Office 302 N. Chicago St., Joliet, IL":
+        - strong: Will County
+        - text: – Thursday, Nov. 12, 10 a.m. Executive Committee Will County Board Office 302 N. Chicago St., Joliet, IL
+    - row "Kane County – Tuesday, Nov. 10, 9:45 a.m. County Board Kane County Government Center, Building A 719 S. Batavia Ave., Geneva, IL DuPage County – Tuesday, Nov. 24, 10 a.m. County Board DuPage Center Administration Building, County Board Room, 3rd Floor 421 N. County Farm Rd., Wheaton, IL":
+      - cell "Kane County – Tuesday, Nov. 10, 9:45 a.m. County Board Kane County Government Center, Building A 719 S. Batavia Ave., Geneva, IL":
+        - strong: Kane County
+        - text: – Tuesday, Nov. 10, 9:45 a.m. County Board Kane County Government Center, Building A 719 S. Batavia Ave., Geneva, IL
+      - cell "DuPage County – Tuesday, Nov. 24, 10 a.m. County Board DuPage Center Administration Building, County Board Room, 3rd Floor 421 N. County Farm Rd., Wheaton, IL":
+        - strong: DuPage County
+        - text: – Tuesday, Nov. 24, 10 a.m. County Board DuPage Center Administration Building, County Board Room, 3rd Floor 421 N. County Farm Rd., Wheaton, IL
+---
+- table:
+  - rowgroup:
+    - row "Safer Trips Includes funding for additional regional safety initiatives including Transit Ambassadors Program (launching in summer 2027) and NITA Ride Safe app (launching in November 2026) Coordinated law-enforcement and social-service response NITA to establish Office of Transit Safety and Experience New fare gates pilot to mitigate fare evasion Safer Trips":
+      - cell "Safer Trips Includes funding for additional regional safety initiatives including Transit Ambassadors Program (launching in summer 2027) and NITA Ride Safe app (launching in November 2026) Coordinated law-enforcement and social-service response NITA to establish Office of Transit Safety and Experience New fare gates pilot to mitigate fare evasion":
+        - heading "Safer Trips" [level=3]
+        - list:
+          - listitem: Includes funding for additional regional safety initiatives including Transit Ambassadors Program (launching in summer 2027) and NITA Ride Safe app (launching in November 2026)
+          - listitem: Coordinated law-enforcement and social-service response
+          - listitem: NITA to establish Office of Transit Safety and Experience
+          - listitem: New fare gates pilot to mitigate fare evasion
+      - cell "Safer Trips":
+        - img "Safer Trips"
+    - row "More Frequent, Reliable Service More Frequent, Reliable Service Expanding the CTA Frequent Bus Network 6 CTA bus routes added to Owl 24/7 Service New Sunday service on select Pace routes Expanded service on Rock Island Line Improving rail slow zones across the system":
+      - cell "More Frequent, Reliable Service":
+        - img "More Frequent, Reliable Service"
+      - cell "More Frequent, Reliable Service Expanding the CTA Frequent Bus Network 6 CTA bus routes added to Owl 24/7 Service New Sunday service on select Pace routes Expanded service on Rock Island Line Improving rail slow zones across the system":
+        - heading "More Frequent, Reliable Service" [level=3]
+        - list:
+          - listitem: Expanding the CTA Frequent Bus Network
+          - listitem: 6 CTA bus routes added to Owl 24/7 Service
+          - listitem: New Sunday service on select Pace routes
+          - listitem: Expanded service on Rock Island Line
+          - listitem: Improving rail slow zones across the system
+    - row "Affordable, Connected Travel No fare increases in 2027 Expanded Access Program, Regional Passes, and student fares 10,000+ current Access Program permit holders Preparing for fare integration and more fare programs Affordable, Connected Travel":
+      - cell "Affordable, Connected Travel No fare increases in 2027 Expanded Access Program, Regional Passes, and student fares 10,000+ current Access Program permit holders Preparing for fare integration and more fare programs":
+        - heading "Affordable, Connected Travel" [level=3]
+        - list:
+          - listitem: No fare increases in 2027
+          - listitem: Expanded Access Program, Regional Passes, and student fares
+          - listitem: 10,000+ current Access Program permit holders
+          - listitem: Preparing for fare integration and more fare programs
+      - cell "Affordable, Connected Travel":
+        - img "Affordable, Connected Travel"
+    - row "Accessible Trips, Clearer Information Accessible Trips, Clearer Information Accessible stations and replacement paratransit vehicles Real-time arrival and elevator status signs and clearer wayfinding Multilingual information Regional study of Dial-A-Ride":
+      - cell "Accessible Trips, Clearer Information":
+        - img "Accessible Trips, Clearer Information"
+      - cell "Accessible Trips, Clearer Information Accessible stations and replacement paratransit vehicles Real-time arrival and elevator status signs and clearer wayfinding Multilingual information Regional study of Dial-A-Ride":
+        - heading "Accessible Trips, Clearer Information" [level=3]
+        - list:
+          - listitem: Accessible stations and replacement paratransit vehicles
+---
+

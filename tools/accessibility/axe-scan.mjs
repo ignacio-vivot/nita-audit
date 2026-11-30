@@ -28,7 +28,15 @@ const rows = [['url', 'mode', 'result_type', 'rule_id', 'impact', 'wcag_tags', '
 for (const url of urls) {
   const page = await context.newPage();
   try {
-    await page.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
+    try {
+      await page.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
+    } catch (e) {
+      // Pages that keep a connection open never reach network idle: fall back to the load event plus 5 s.
+      if (!/Timeout/.test(e.message)) throw e;
+      await page.goto(url, { waitUntil: 'load', timeout: 60000 });
+      await page.waitForTimeout(5000);
+      console.log(`${mode} ${url}: network idle not reached; scanned after load + 5 s`);
+    }
     const result = await new AxeBuilder({ page }).withTags(TAGS).analyze();
     fs.writeFileSync(path.join(outDir, `${slug(url)}--${mode}.json`), JSON.stringify(result, null, 2));
     for (const [type, list] of [['violation', result.violations], ['incomplete', result.incomplete]]) {

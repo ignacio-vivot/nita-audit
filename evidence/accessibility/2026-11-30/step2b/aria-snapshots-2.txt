@@ -1,0 +1,114 @@
+ariaSnapshot follow-up, 2026-11-30T14:08:14.750Z, Chrome 158.0.8127.88
+
+## Paying for your ride: table ancestors with aria-hidden / role / hidden
+[
+ {
+  "first": "",
+  "th": 5,
+  "anc": []
+ },
+ {
+  "first": "",
+  "th": 3,
+  "anc": []
+ },
+ {
+  "first": "",
+  "th": 0,
+  "anc": []
+ },
+ {
+  "first": "",
+  "th": 0,
+  "anc": []
+ },
+ {
+  "first": "",
+  "th": 0,
+  "anc": []
+ },
+ {
+  "first": "",
+  "th": 0,
+  "anc": []
+ },
+ {
+  "first": "",
+  "th": 3,
+  "anc": []
+ },
+ {
+  "first": "",
+  "th": 3,
+  "anc": []
+ }
+]
+Table section ariaSnapshot:
+- group: CTA and Pace
+- group: Metra
+- group: Regional Passes
+- group: Children
+- group: Students
+- group: NICTD (South Shore Line)
+
+## /riders "Learn more" links: 3
+- href=https://nita.illinois.gov/riders/free-and-reduced-fare-programs | parent=div | preceding heading: H2 Free and discounted fare programs | context: Free and discounted fare programs Riders with disabilities, low incomes, older adults, and other populations may be elig
+- href=https://nita.illinois.gov/riders/accessible-transit | parent=div | preceding heading: H2 Accessible Transit | context: Accessible Transit All CTA and Pace vehicles are fully ADA accessible, and every Metra train has at least one accessible
+- href=https://www.mytransitbenefit.com/ | parent=div | preceding heading: H2 Transit Benefit for Commuters | context: Transit Benefit for Commuters NITA offers commuters a Transit Benefit Fare Program that uses a pre-tax deduction from th
+
+## /communities "Learn more" links: 3
+- href=https://nita.illinois.gov/communities/community-planning | parent=div | preceding heading: H2 Community Planning | context: Community Planning The Community Planning program provides funding and technical assistance to applicants for planning p
+- href=https://nita.illinois.gov/communities/access-to-transit-program | parent=div | preceding heading: H2 Access to Transit | context: Access to Transit The Access to Transit program was launched in 2012 to support small-scale capital projects that improv
+- href=https://nita.illinois.gov/communities/toolkits-and-education | parent=div | preceding heading: H1 Tools and resources | context: Tools and resources NITA has developed several toolkits and educational resources to help foster sustainable and livable
+
+## /about-nita "Learn more" links: 2
+- href=https://nita.illinois.gov/careers | parent=div | preceding heading: H2 Doing business with NITA | context: NITA is hiring! Visit the Careers page to learn more about joining our team. Learn more
+- href=https://nita.illinois.gov/about-nita/investor-relations | parent=div | preceding heading: H1 Disclaimer | context: Disclaimer Please see a disclaimer and conditions of use notice about investor relations regarding the NITA website. Lea
+
+## / "Learn more" links: 4
+- href=https://nita.illinois.gov/safety/app | parent=div | preceding heading: H1 NITA Ride Safe App Launches | context: NITA Ride Safe App Launches See something unsafe? Report it discreetly. One free app and one text number for CTA, Metra,
+- href=https://nita.illinois.gov/transit-funding/2027-regional-transit-budget | parent=div | preceding heading: H1  | context: 
+- href=https://nita.illinois.gov/communities/people-over-parking-act | parent=div | preceding heading: H1  | context: 
+- href=https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-invites-the-region-to-ride-into-the-holidays-with-cta-metra-and-pace | parent=div | preceding heading: H1  | context: 
+
+## Meeting Materials: first meeting card
+- heading "November 20, 2026" [level=2]
+- img
+- heading "Pension Board of Trustees" [level=2]
+- link "Agenda":
+  - /url: https://nita.illinois.gov/uploads/files/meeting-materials/Pension-Board-of-Trustees-Meeting-November-20-2026-updated.pdf
+  - heading "Agenda" [level=2]
+  - img
+- heading "November 20, 2026" [level=2]
+- img
+- heading "Pension Committee" [level=2]
+- link "Agenda":
+  - /url: https://nita.illinois.gov/uploads/files/meeting-materials/Agenda-Pension-Committee-Meeting-November-20-2026.pdf
+  - heading "Agenda" [level=2]
+  - img
+- heading "November 12, 2026" [level=2]
+- img
+- heading "Board Meeting" [level=2]
+- link "Agenda":
+  - /url: https://nita.illinois.gov/uploads/files/meeting-materials/Board-Meetings/2026/November/1a_111226_Agenda.pdf
+  - heading "Agenda" [level=2]
+  - img
+- link "Watch":
+  - /url: https://www.youtube.com/watch?v=58MDsE16Cqs
+  - heading "Watch" [level=2]
+  - img
+- link "Slides":
+  - /url: https://nita.illinois.gov/uploads/files/meeting-materials/Board-Meetings/2026/November/November-12-2026-NITA-Board-Slide-Deck2.pdf
+  - heading "Slides" [level=2]
+  - img
+- heading "November 6, 2026" [level=2]
+- img
+- heading "Safety Committee" [level=2]
+- link "Agenda":
+  - /url: https://nita.illinois.gov/uploads/files/meeting-materials/Safety-Committee/110626-Safety-Agenda.pdf
+  - heading "Agenda" [level=2]
+  - img
+- link "Watch":
+  - /url: https://www.youtube.com/watch?v=QG82OxM8rww
+  - heading "Watch" [level=2]
+  - img

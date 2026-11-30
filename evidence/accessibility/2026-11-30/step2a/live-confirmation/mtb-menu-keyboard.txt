@@ -1,0 +1,29 @@
+MTB header keyboard check, 2026-11-30T13:56:02.461Z, Chrome 158.0.8127.88, 1280x800
+
+Accessibility tree of the header navigation (Playwright ariaSnapshot):
+- navigation:
+  - button "Behind the Benefits":
+    - link "Behind the Benefits":
+      - /url: https://www.mytransitbenefit.com/behind-the-benefits
+  - button "I'm an Employer":
+    - link "I'm an Employer":
+      - /url: https://www.mytransitbenefit.com/employers
+  - button "I'm an Employee":
+    - link "I'm an Employee":
+      - /url: https://www.mytransitbenefit.com/employees
+
+Tab sequence:
+1. a "RTA on Facebook"
+2. a "RTA on Instagram"
+3. a "RTA on Twitter"
+4. a "RTA on YouTube"
+5. a "Regional Transportation Authority"
+6. button "Behind the Benefits" [droptrigger, aria-expanded=false]
+7. a "Behind the Benefits" [inside droptrigger button]
+8. button "I'm an Employer" [droptrigger, aria-expanded=false]
+9. a "I'm an Employer" [inside droptrigger button]
+10. button "I'm an Employee" [droptrigger, aria-expanded=false]
+11. a "I'm an Employee" [inside droptrigger button]
+12. button "Login"
+
+Enter on first droptrigger button: now at https://www.mytransitbenefit.com/; aria-expanded=false
