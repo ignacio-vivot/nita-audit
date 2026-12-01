@@ -2,7 +2,8 @@
 """Check the accessibility site reports against the authoring guide's finding rules.
 
 Usage: python3 -I check_findings.py <repo root>
-Reads docs/audit/01-accessibility-ada/{nita-illinois-gov,mytransitbenefit-com}.md and
+Reads docs/audit/01-accessibility-ada/{nita-illinois-gov,mytransitbenefit-com}.md (and, once the
+"Findings at a glance" tables have a Timing column, docs/audit/06-recommendations-and-roadmap.md) and
 prints one line per check; problems are prefixed with "FAIL".
 """
 import re
@@ -15,9 +16,11 @@ REPORTS = {
     "NITA": ROOT / "docs/audit/01-accessibility-ada/nita-illinois-gov.md",
     "MTB": ROOT / "docs/audit/01-accessibility-ada/mytransitbenefit-com.md",
 }
+ROADMAP = ROOT / "docs/audit/06-recommendations-and-roadmap.md"
 FIELDS = ["Finding ID", "Page or component", "Priority", "Evidence", "Impact",
           "Recommendation", "Implementation complexity", "Related standard"]
 PRIORITIES = ["Critical", "High", "Medium", "Low"]
+TIMINGS = ("Immediate", "Short-term", "Long-term")
 LEVELS = ("Low", "Medium", "High")
 # Wording the guide rules out (section 1): legal conclusions about compliance.
 BANNED = [r"\bnon-?compliant\b", r"\bnoncompliance\b", r"\bis compliant\b", r"\bare compliant\b",
@@ -106,6 +109,21 @@ def main():
                 print(f"  FAIL table row {rid}: {(rid, rtitle, rprio, rcx, anchor)} vs {(fid, title, prio, cx, slug(title))}")
         print(f"  'Findings at a glance' matches the findings (order, title, priority, complexity, anchor): {'ok' if table_ok else 'FAIL'}")
         problems += not table_ok
+
+        # Timing column (added in Step 4 part D) must match the roadmap.
+        timing = dict(re.findall(r"^\| \[`([^`]+)`\]\(#[^)]+\) \| .+? \| \w+ \| \w+ \| ([\w-]+) \|$", text, re.M))
+        if timing:
+            road = ROADMAP.read_text() if ROADMAP.exists() else ""
+            planned = {m.group(1): m.groups()[1:] for m in re.finditer(
+                r"\(`(A11Y-[A-Z]+-\d{3})`\) \| [^|]+ \| (\w+) \| (\w+) \| ([\w-]+) \|$", road, re.M)}
+            timing_ok = len(timing) == len(findings)
+            for fid, _, prio, cx in findings:
+                want = (prio, cx, timing.get(fid))
+                if timing.get(fid) not in TIMINGS or planned.get(fid) != want:
+                    timing_ok = False
+                    print(f"  FAIL timing {fid}: report {want}, roadmap {planned.get(fid)}")
+            print(f"  Timing matches the roadmap (priority, complexity, timing): {'ok' if timing_ok else 'FAIL'}")
+            problems += not timing_ok
 
         counts = {p: sum(1 for f in findings if f[2] == p) for p in PRIORITIES}
         print("  by priority: " + ", ".join(f"{p} {n}" for p, n in counts.items()))

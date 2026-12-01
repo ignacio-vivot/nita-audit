@@ -18,7 +18,7 @@
 - part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
 - part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
-Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 23 criteria, 21 verified, 3 not applicable, 1 not verifiable in public scope, and 2 pending a viewing of the rider videos. Step 4 part B checked every finding against the authoring guide, removed two overlaps, and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). The VoiceOver session (Step 3 part D) is prepared and postponed. Forms were tested with empty and invalid values only, with every submission blocked in the browser.
+Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 23 criteria, 21 verified, 3 not applicable, 1 not verifiable in public scope, and 2 pending a viewing of the rider videos. Step 4 part B checked every finding against the authoring guide, removed two overlaps, and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). Step 4 parts C and D classified each recommendation by type and dependency, checked the status of the Title II rule again, and set the timing used in the [roadmap](../06-recommendations-and-roadmap.md). The VoiceOver session (Step 3 part D) is prepared and postponed. Forms were tested with empty and invalid values only, with every submission blocked in the browser.
 
 Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
 
@@ -51,49 +51,85 @@ Positive results: the global navigation is consistent, the page language is set 
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
+### ADA Title II risk summary
+
+This summary describes which barriers are most likely to matter under the Department of Justice's Title II rule. It is not a legal determination. Which compliance date applies to NITA, and whether a rule exception applies to any content, are for NITA's counsel.
+
+**Rule status, checked again on 2026-12-01** ([evidence](../../../evidence/accessibility/2026-12-01/step4d/README.md)):
+- The technical standard is still WCAG 2.1 Level A and AA.
+- The compliance dates are still those set by the interim final rule of 2026-04-20:
+  - 2027-04-26 for public entities with a total population of 50,000 or more;
+  - 2028-04-26 for smaller entities and special district governments.
+- The Federal Register shows no later rule, and the text of 28 CFR 35.200 has not changed since then.
+- If the earlier date applies, it is less than five months after this review.
+
+The rule covers the web content and mobile apps a public entity provides or makes available “directly or through contractual, licensing, or other arrangements”. On that basis, the barriers most likely to matter are these:
+
+1. **Rider program and civil-rights information in tabs (`A11Y-NITA-019`, Level A):** on 9 core pages, keyboard users cannot open the tabs that explain how to apply for Access, how to renew or replace a Ride Free permit, and how to file a Title VI complaint.
+2. **Documents used to apply for programs or take part in public processes:**
+   - The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a service, program, or activity (28 CFR 35.201(b)).
+   - The rider applications and brochures are linked as the way to apply (`A11Y-NITA-023`, `025`), and the FOIA form is the request form (`028`).
+   - The 2027 budget book is posted for public comment (`A11Y-NITA-024`).
+3. **Keyboard and form barriers in shared templates:**
+   - unlabeled trip planner, map, and filter fields (`A11Y-NITA-001`);
+   - menus and the video lightbox that hide focus or cannot be closed or left with the keyboard (`029`, `030`, `031`);
+   - forms that do not identify required fields (`033`), and a checkbox announced only as “checkbox” (`007`).
+4. **Content processes that keep producing barriers:**
+   - The CMS fills alternative text from file names (`A11Y-NITA-035`), and videos have only automatic captions (`036`).
+   - Every new image and video repeats these issues, so content published after the compliance date will carry them unless the CMS and the publishing checklist change.
+   - Future live-streamed meetings fall under 1.2.4 Captions (Live).
+5. **Text that sighted users cannot see:** the 78 tag archives (`A11Y-NITA-013`) and the newsletter fields (`014`).
+
+The facts that bear on the rule's exceptions are recorded in the [review matrix](accessibility-review-matrix.md#facts-relevant-to-title-ii-exceptions):
+- the blog archive and press releases from before NITA;
+- the third-party services used for NITA's own content (Weglot, YouTube, Vimeo, Mailchimp, reCAPTCHA, and Google services);
+- the password-protected portals that were not audited.
+
+The [roadmap](../06-recommendations-and-roadmap.md) schedules every Critical and High finding as Immediate. The other findings in points 2 to 5 are Immediate or Short-term, except the backlog of image descriptions (Long-term). The Low-priority findings are refinements, most of them small template changes. The positive observations below show that much of the website already works with a keyboard and assistive technology. Screen reader confirmation is still pending.
+
 ### Findings at a glance
 
-Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created.
+Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created. Timing uses the groups in the [roadmap](../06-recommendations-and-roadmap.md#timing-used-for-the-accessibility-inputs).
 
-| ID | Finding | Priority | Complexity |
-| --- | --- | --- | --- |
-| [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable) | Tabbed sections cannot be operated with a keyboard, so their hidden content is unreachable | Critical | Medium |
-| [`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks) | The proposed 2027 budget book is a 300-page PDF without usable tags, language, or bookmarks | High | Medium |
-| [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low |
-| [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low |
-| [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | The Spanish rider brochures are untagged and declare Arabic as their language | High | Low |
-| [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) | Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative | Medium | Medium |
-| [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium |
-| [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | An open main-menu panel stays open over the page and hides the focused element | Medium | Low |
-| [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | The contact and budget comment forms do not identify required fields or check entries before sending | Medium | Low |
-| [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
-| [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen) | Rider application PDFs have flat or missing tags and cannot be filled in on screen | Medium | Medium |
-| [`A11Y-NITA-037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) | The accommodation request instructions point to “the form to the right”, which is not there | Medium | Low |
-| [`A11Y-NITA-036`](#videos-have-only-auto-generated-captions) | Videos have only auto-generated captions | Medium | Medium |
-| [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium |
-| [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
-| [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
-| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | Medium | Medium |
-| [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low |
-| [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Meeting Materials marks dates, meeting types, and link labels all as level-2 headings | Medium | Low |
-| [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning | Medium | Low |
-| [`A11Y-NITA-014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field) | Text typed into the newsletter sign-up is white on a white field | Medium | Low |
-| [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | The intro banner hides more text when users increase text spacing | Medium | Low |
-| [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Ride Safe App hero text is hard to read over the lighter part of its gradient | Medium | Low |
-| [`A11Y-NITA-022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names) | The search button and the back-to-top button show no focus indicator and have unclear names | Low | Low |
-| [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | The main landmark sits inside the header and wraps only the introduction, and there is no skip link | Low | Medium |
-| [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | The footer's social-media icons make every page scroll sideways on narrow screens | Low | Low |
-| [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low |
-| [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low |
-| [`A11Y-NITA-010`](#heading-levels-on-several-pages-do-not-match-the-page-structure) | Heading levels on several pages do not match the page structure | Low | Low |
-| [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low |
-| [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields) | The trip planner's error message is not announced or linked to the fields | Low | Low |
-| [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | The checked documents show a file name instead of a title | Low | Low |
-| [`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags) | The budget executive summaries have images without alternative text, and the Spanish version has no heading tags | Low | Low |
-| [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low |
-| [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low |
-| [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low |
-| [`A11Y-NITA-006`](#embedded-vimeo-videos-have-no-title) | Embedded Vimeo videos have no title | Low | Low |
+| ID | Finding | Priority | Complexity | Timing |
+| --- | --- | --- | --- | --- |
+| [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable) | Tabbed sections cannot be operated with a keyboard, so their hidden content is unreachable | Critical | Medium | Immediate |
+| [`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks) | The proposed 2027 budget book is a 300-page PDF without usable tags, language, or bookmarks | High | Medium | Immediate |
+| [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low | Immediate |
+| [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low | Immediate |
+| [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | The Spanish rider brochures are untagged and declare Arabic as their language | High | Low | Immediate |
+| [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) | Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative | Medium | Medium | Long-term |
+| [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium | Short-term |
+| [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | An open main-menu panel stays open over the page and hides the focused element | Medium | Low | Immediate |
+| [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | The contact and budget comment forms do not identify required fields or check entries before sending | Medium | Low | Short-term |
+| [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low | Immediate |
+| [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen) | Rider application PDFs have flat or missing tags and cannot be filled in on screen | Medium | Medium | Short-term |
+| [`A11Y-NITA-037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) | The accommodation request instructions point to “the form to the right”, which is not there | Medium | Low | Short-term |
+| [`A11Y-NITA-036`](#videos-have-only-auto-generated-captions) | Videos have only auto-generated captions | Medium | Medium | Short-term |
+| [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium | Short-term |
+| [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low | Immediate |
+| [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low | Short-term |
+| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | Medium | Medium | Short-term |
+| [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low | Short-term |
+| [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Meeting Materials marks dates, meeting types, and link labels all as level-2 headings | Medium | Low | Immediate |
+| [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning | Medium | Low | Immediate |
+| [`A11Y-NITA-014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field) | Text typed into the newsletter sign-up is white on a white field | Medium | Low | Immediate |
+| [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | The intro banner hides more text when users increase text spacing | Medium | Low | Immediate |
+| [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Ride Safe App hero text is hard to read over the lighter part of its gradient | Medium | Low | Short-term |
+| [`A11Y-NITA-022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names) | The search button and the back-to-top button show no focus indicator and have unclear names | Low | Low | Short-term |
+| [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | The main landmark sits inside the header and wraps only the introduction, and there is no skip link | Low | Medium | Long-term |
+| [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | The footer's social-media icons make every page scroll sideways on narrow screens | Low | Low | Immediate |
+| [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low | Short-term |
+| [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low | Short-term |
+| [`A11Y-NITA-010`](#heading-levels-on-several-pages-do-not-match-the-page-structure) | Heading levels on several pages do not match the page structure | Low | Low | Short-term |
+| [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low | Short-term |
+| [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields) | The trip planner's error message is not announced or linked to the fields | Low | Low | Immediate |
+| [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | The checked documents show a file name instead of a title | Low | Low | Short-term |
+| [`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags) | The budget executive summaries have images without alternative text, and the Spanish version has no heading tags | Low | Low | Short-term |
+| [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low | Immediate |
+| [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low | Short-term |
+| [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low | Immediate |
+| [`A11Y-NITA-006`](#embedded-vimeo-videos-have-no-title) | Embedded Vimeo videos have no title | Low | Low | Short-term |
 
 ## Findings
 

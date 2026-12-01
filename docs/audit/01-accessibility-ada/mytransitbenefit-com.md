@@ -11,7 +11,7 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part D](../../../evidence/accessibility/2026-11-30/step2d/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 parts A (interactive components), B (forms and errors), and C (content) on the same day ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 12 criteria, 31 verified, and 7 not applicable. Step 4 part B checked every finding against the authoring guide and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). The VoiceOver session (Step 3 part D) is prepared and postponed.
+**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part D](../../../evidence/accessibility/2026-11-30/step2d/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 parts A (interactive components), B (forms and errors), and C (content) on the same day ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 12 criteria, 31 verified, and 7 not applicable. Step 4 part B checked every finding against the authoring guide and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). Step 4 parts C and D classified each recommendation by type and dependency, checked the status of the Title II rule again, and set the timing used in the [roadmap](../06-recommendations-and-roadmap.md). The VoiceOver session (Step 3 part D) is prepared and postponed.
 
 No issue blocks a task on this website, so there is no Critical or High finding. The five Medium-priority issues are:
 - the savings calculator's fields have no programmatic labels;
@@ -28,26 +28,42 @@ Positive results: the contact form is labeled correctly, the navigation and foot
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
+### ADA Title II risk summary
+
+This summary describes which barriers are most likely to matter under the Department of Justice's Title II rule. It is not a legal determination. Which compliance date applies, and whether a rule exception applies to any content, are for NITA's counsel.
+
+**Rule status:** checked again on 2026-12-01 and unchanged ([evidence](../../../evidence/accessibility/2026-12-01/step4d/README.md); details in the [nita.illinois.gov report](nita-illinois-gov.md#ada-title-ii-risk-summary)). The standard is WCAG 2.1 Level A and AA, and the compliance dates are 2027-04-26 or 2028-04-26, depending on the entity.
+
+No barrier on this website blocks a task, but four Medium-priority areas are the most likely to matter:
+1. **Savings calculator, the website's main interactive feature:**
+   - its fields have no programmatic labels (`A11Y-MTB-001`, Level A);
+   - its results are not announced (`010`).
+2. **Header menu on every page:** each link is wrapped in a button that does nothing (`A11Y-MTB-002`, Level A).
+3. **The employer set-up guide (`A11Y-MTB-008`):** it is linked as how employers set up the program. The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a program (28 CFR 35.201(b)).
+4. **The contact form's required fields (`A11Y-MTB-012`, Level A).**
+
+The transit benefit account portals reached through Login are password-protected services that were not audited. The ArcGIS map on Employers is a third-party embed with no accessibility finding. The [roadmap](../06-recommendations-and-roadmap.md) schedules the calculator, the set-up guide, and the contact form fixes as Immediate.
+
 ### Findings at a glance
 
-Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created.
+Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created. Timing uses the groups in the [roadmap](../06-recommendations-and-roadmap.md#timing-used-for-the-accessibility-inputs).
 
-| ID | Finding | Priority | Complexity |
-| --- | --- | --- | --- |
-| [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels) | Savings calculator fields have no programmatic labels | Medium | Low |
-| [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) | The savings calculator's results are not announced | Medium | Low |
-| [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Each header menu link is wrapped in a button that does nothing | Medium | Low |
-| [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | The transit benefit set-up guide is an untagged PDF | Medium | Low |
-| [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology) | Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology | Medium | Low |
-| [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | The mobile menu does not close with Escape, and focus moves under the open menu | Low | Low |
-| [`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency) | Images and icons use file names as their text alternative, and the logos name the former agency | Low | Low |
-| [`A11Y-MTB-006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) | Pages have no main landmark, and slogans and the Login label are marked as headings | Low | Low |
-| [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | The Login menu on Employees and Employers is marked up as an application menu but works like a list of links | Low | Low |
-| [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low |
-| [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings | Low | Low |
-| [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low |
-| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low |
-| [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low |
+| ID | Finding | Priority | Complexity | Timing |
+| --- | --- | --- | --- | --- |
+| [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels) | Savings calculator fields have no programmatic labels | Medium | Low | Immediate |
+| [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) | The savings calculator's results are not announced | Medium | Low | Immediate |
+| [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Each header menu link is wrapped in a button that does nothing | Medium | Low | Short-term |
+| [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | The transit benefit set-up guide is an untagged PDF | Medium | Low | Immediate |
+| [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology) | Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology | Medium | Low | Immediate |
+| [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | The mobile menu does not close with Escape, and focus moves under the open menu | Low | Low | Short-term |
+| [`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency) | Images and icons use file names as their text alternative, and the logos name the former agency | Low | Low | Short-term |
+| [`A11Y-MTB-006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) | Pages have no main landmark, and slogans and the Login label are marked as headings | Low | Low | Short-term |
+| [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | The Login menu on Employees and Employers is marked up as an application menu but works like a list of links | Low | Low | Short-term |
+| [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low | Short-term |
+| [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings | Low | Low | Immediate |
+| [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low | Short-term |
+| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low | Immediate |
+| [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low | Immediate |
 
 ## Findings
 
