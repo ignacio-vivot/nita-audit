@@ -10,9 +10,43 @@
 
 ## Summary
 
-**Draft.** Steps 1 and 2 of the [GEO work plan](geo-audit-plan.md) are complete, and Step 3 is in progress. The fact sheet lists 8 official facts about the program, four of which carry a conflict already recorded in SEO or AEO: the limit wording, the savings figures, the employer law, and the support phone number. Three of the program rules are stated only in the employer Account Setup Guide (PDF). The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `mytransitbenefit.com` is cited in 5 of 11 ChatGPT answers about the program, 5 Google AI Mode answers, and 3 Gemini answers; Gemini and AI Mode also cite the CTA transit benefit page with its $325 limit. In a second run of 3 program prompts, AI Mode stated $325 as the monthly limit, citing that page. Scored against the fact sheet, 30 of 42 program answers are correct; the $325 limits trace to the CTA page, and one of the two answers on employer fees traces to a 2021 RTA purchase-terms PDF on a benefit provider's website. Most program answers cite no program page. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently. Step 2 part B found the program named three ways by Metra, CTA, and Ventra, two of them with outdated monthly limits ([matrix](geo-review-matrix.md)). Step 3 part A found no barrier to AI systems reading the website or its employer guide PDF; the program rules that exist only in that PDF are already covered by `AEO-MTB-003`. Step 3 part B found no new structure or markup issue beyond SEO and AEO: answers that do not name NITA as the program operator reflect `AEO-MTB-002`, and the organization markup issues are `SEO-MTB-004`. Step 3 part C found an earlier RTA employer guide with the 2025 limit still served and cited by ChatGPT (`GEO-MTB-001`, Low); RTA-era posts about the program on `nita.illinois.gov` are covered by `GEO-NITA-008`.
+**Draft.** Steps 1 to 3 of the [GEO work plan](geo-audit-plan.md) are complete; Step 4 (closing controls and roadmap inputs) is next. The fact sheet lists 8 official facts about the program, four of which carry a conflict already recorded in SEO or AEO: the limit wording, the savings figures, the employer law, and the support phone number. Three of the program rules are stated only in the employer Account Setup Guide (PDF). The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `mytransitbenefit.com` is cited in 5 of 11 ChatGPT answers about the program, 5 Google AI Mode answers, and 3 Gemini answers; Gemini and AI Mode also cite the CTA transit benefit page with its $325 limit. In a second run of 3 program prompts, AI Mode stated $325 as the monthly limit, citing that page. Scored against the fact sheet, 30 of 42 program answers are correct; the $325 limits trace to the CTA page, and one of the two answers on employer fees traces to a 2021 RTA purchase-terms PDF on a benefit provider's website. Most program answers cite no program page. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently. Step 2 part B found the program named three ways by Metra, CTA, and Ventra, two of them with outdated monthly limits ([matrix](geo-review-matrix.md)). Step 3 part A found no barrier to AI systems reading the website or its employer guide PDF; the program rules that exist only in that PDF are already covered by `AEO-MTB-003`. Step 3 part B found no new structure or markup issue beyond SEO and AEO: answers that do not name NITA as the program operator reflect `AEO-MTB-002`, and the organization markup issues are `SEO-MTB-004`. Step 3 part C found an earlier RTA employer guide with the 2025 limit still served and cited by ChatGPT (`GEO-MTB-001`, Low); RTA-era posts about the program on `nita.illinois.gov` are covered by `GEO-NITA-008`. Step 3 part D found that only 15 of 42 program answers cite the program website. Platforms cite IRS, state law, benefit providers, and the CTA and Ventra pages, which give $325 and $270 limits and other program names (`GEO-MTB-002`, Medium). 11 of the 12 program answers not scored correct trace to rules that no program page states (`AEO-MTB-003`). Step 3 is complete.
 
 ## Findings
+
+### Partner pages that program answers cite give outdated limits and other names for the program
+
+- **Finding ID:** GEO-MTB-002
+- **Page or component:** The CTA's [pre-tax transit benefits page](https://www.transitchicago.com/transitbenefit/) and Ventra's [Transit Benefits page](https://www.ventrachicago.com/transitbenefits/). Also the program pages that do not answer the questions these partner pages are cited for: [Behind the Benefits](https://www.mytransitbenefit.com/behind-the-benefits), [Employees](https://www.mytransitbenefit.com/employees), and [Employers](https://www.mytransitbenefit.com/employers).
+- **Priority:** Medium
+- **Evidence:** 42 program answers were traced to their sources ([Step 3 part D](../../../evidence/geo/2026-12-01/step3d/README.md); [`prompt-citations.csv`](../../../evidence/geo/2026-12-01/step3d/prompt-citations.csv), [`cause-review.tsv`](../../../evidence/geo/2026-12-01/step3d/cause-review.tsv)). The partner pages were rechecked on 2026-12-01 ([`third-party-check.csv`](../../../evidence/geo/2026-12-01/step3d/third-party-check.csv), rows T01 and T05).
+  - **Program website rarely cited:** only 15 of the 42 program answers cite `mytransitbenefit.com`.
+    - None of the 9 answers on the employer law cites it, nor do the 6 answers on the 2026 limit.
+    - 2 of the 6 answers on unused funds and on using the card cite it. None of these 6 could be scored against the fact sheet, because no program page states those rules.
+  - **The CTA page:**
+    - It is cited in 10 program answers (Gemini 5, Google AI Mode 5), and 4 of them are not correct.
+    - It says employers can offer “up to $325 per month” and calls the program the “CTA / Ventra Transit Benefit Program”.
+    - Answers repeat both. For example, AI Mode said “up to $325 per month”, “managed via the Ventra Transit Benefit Program”, and Gemini said “the RTA / CTA / Ventra Transit Benefit Program”. Neither answer names NITA.
+  - **The Ventra page:** it is cited in 7 program answers. It says “up to $270 per month” and calls the program the “Ventra Transit Benefits Program”.
+  - **The current limit:** the 2026 limit on My Transit Benefit, and in the current employer guide, is $340.
+  - **Other answer errors:** the other errors in program answers trace to rules that appear on no program page: unused funds, card use, and employer fees (`AEO-MTB-003`). One also traces to a 2021 purchase-terms PDF, now removed.
+- **Impact:**
+  - **Wrong limit for employers and employees:** employers and employees who ask an AI assistant about the program get a limit that is $15 to $70 too low.
+  - **Wrong program name:** they get the program under a CTA or Ventra name, without NITA. That makes it harder to find the program's own website and support.
+  - **Why these pages are cited:** the CTA and Ventra pages are what platforms cite when the program website does not answer the question.
+- **Recommendation:**
+  - **Ask CTA and Ventra to update their pages:**
+    - Correct the limit to $340 for 2026, or link to the program's limit instead of stating a figure.
+    - Name the program as NITA's Transit Benefit Program (My Transit Benefit) and link `mytransitbenefit.com`.
+    - Agree on a yearly date for updating the limit.
+  - **Fix the program website first:** make it the clearest source for these questions:
+    - one limit statement (`AEO-MTB-001`);
+    - an opening passage that says what the program is and that NITA runs it (`AEO-MTB-002`);
+    - short answers on enrollment, card use, unused funds, and fees (`AEO-MTB-003`);
+    - the correct name and current status of the employer law (`SEO-MTB-008`).
+
+  These changes may make the program website more useful to platforms, but they do not guarantee that platforms will cite it.
+- **Implementation complexity:** Low for the partner pages, which are short text edits that depend on CTA and Ventra. The on-site changes are estimated in the AEO and SEO findings.
 
 ### An earlier RTA employer guide with the 2025 limit is still served and cited
 

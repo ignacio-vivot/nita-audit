@@ -4,7 +4,7 @@ This folder supports Step 3 part C of the [GEO work plan](../../../../docs/audit
 
 ## Conditions
 
-- **Date:** 2026-12-01, 17:15 to 17:29 UTC.
+- **Date:** 2026-12-01, 17:15 to 17:29 UTC. `doc-check.csv` was regenerated from 18:02 to 18:05 UTC so that all PDF dates are written in UTC; no other value changed.
 - **Connection:** a US connection with a Chicago, Illinois IP address (checked at 17:15 UTC; the same connection as [Step 2 part C](../step2c-repeat/connection.txt)).
 - **Tools:** curl 8.7.1, poppler `pdfinfo` and `pdftotext` 24.11.0, and Python 3 scripts that use only the standard library.
 - **Linked or not:** whether a document is linked comes from the page that links it, checked on 2026-12-01, or from the 2026-11-19 link discovery of `nita.illinois.gov` ([`links_resources.csv`](../../../crawls/link-discovery/2026-11-19/nita-illinois-gov/links_resources.csv)) and the 2026-11-19 crawl of `mytransitbenefit.com`. A file not found there may still be linked from a page those runs did not reach.

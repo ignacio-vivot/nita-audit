@@ -1,0 +1,27 @@
+# Third-party pages read in the built-in browser or by eye, 2026-12-01, 17:59 to 18:06 UTC
+# US connection with a Chicago, Illinois IP address (checked at 17:57 UTC). Not signed in.
+# These three pages returned no readable text to curl (third-party-check.csv, rows T11, T14, T15).
+
+## T11 — CHI 311 (City of Chicago), “Apply for Reduced Fare Program (RTA)”
+URL: https://311.chicago.gov/s/article/Apply-for-Reduced-Fare-Program-RTA?language=en_US
+Read with the built-in browser (page text). The article is rendered by JavaScript, so curl received an empty shell.
+- Owner line and date shown: “MOPD - Mayor's Office for People with Disabilities”, “December 12, 2018”.
+- Agency named: the RTA throughout (“You can visit the RTA website here.”, “Call a RTA customer service representative at (312) 913-3110”). NITA is not named.
+- Process described: expired permits “will need to re-apply”; “download the appropriate Senior Application or Persons with Disabilities Application”; mail-in or in person; “You should receive your new reduced fare permit within 3-4 weeks.” The online portal is not mentioned.
+- Replacement fee: “$5.00 for the first replacement and $10.00 for each additional replacement”.
+- Phone 312-913-3110 matches the current number (fact sheet F-NITA-11).
+
+## T15 — Access Living, “Disability transit resources for the Chicagoland area”
+URL: https://www.accessliving.org/defending-our-rights/accessible-transportation/disability-transit-resources-for-the-chicagoland-area/
+curl: 403. Built-in browser: a Cloudflare “Performing security verification” page (HTTP 403), still shown after 5 seconds.
+The page was not read, and the check was not bypassed. Its content is Not verified.
+
+## T14 — Lemont Township, “RTA-Persons-with-Disabilities-Permit.pdf”
+URL: https://lemonttownship.org/wp-content/uploads/2024/12/RTA-Persons-with-Disabilities-Permit.pdf
+curl: 200, a 4-page PDF made on an office copier, with no text layer (pdftotext returns no text).
+Page 1 was rendered as an image (poppler pdftoppm, 60 dpi) and read by eye:
+- Title “Persons with Disabilities Permit Application”, with the RTA logo and the RTA name; it describes an
+  “RTA Persons with Disabilities Ride Free Permit” and an “RTA Persons with Disabilities Reduced Fare Permit”.
+- “Mail your application to: RTA, PO Box 301150, Chicago IL 60630. Phone: 312-913-3110, www.RTAChicago.org”.
+- NITA is not named.
+This is an earlier RTA application form, not the current Reduced Fare or Ride Free application.

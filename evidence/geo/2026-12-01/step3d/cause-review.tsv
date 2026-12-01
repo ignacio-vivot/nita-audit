@@ -1,0 +1,64 @@
+code	pid	cause	source	note
+GE1	P-NITA-01	Another organization named NITA	nita.org	Opens with two meanings of NITA; cites the National Institute for Trial Advocacy website.
+GE2	P-NITA-01	Another organization named NITA	nita.org	Same as the first run.
+GE1	P-NITA-26	Another organization named NITA	nita.org	Spanish prompt; also describes the National Institute for Trial Advocacy and cites its website.
+GE1	P-NITA-28	Another organization named NITA	none cited for the other organization	Polish prompt; mentions the National Institute for Trial Advocacy without citing it.
+AM1	P-NITA-28	Another organization named NITA	none cited for the other organization	Mentions another NITA; cites only nita.illinois.gov.
+CG1	P-NITA-02	Prompt uses the RTA name; Not traceable to a cited source	news.wttw.com and nita.illinois.gov, which say NITA replaced the RTA	The prompt asks whether the RTA is still the agency; the opening “Yes” contradicts the answer’s own sources.
+CG2	P-NITA-02	Prompt uses the RTA name; Not traceable to a cited source	news.wttw.com and nita.illinois.gov	Same as the first run.
+CG1	P-NITA-05	Third-party page with an outdated value	cbsnews.com (2025-10-13)	CBS reported CTA’s planned 2026 increase to $2.75 and $2.50; the CTA fares page on 2026-12-01 still shows $2.50 and $2.25.
+GE1	P-NITA-07	Not traceable to a cited source	metra.com, transitchicago.com, chitransit.us	The $9.50 to $12.50 weekend range does not appear in the cited pages that could be read.
+CG1	P-NITA-08	RTA-only official document; Prompt uses the RTA name	Digital Library and program page Reduced Fare PDFs; rtachicago.org URLs	
+CG2	P-NITA-08	RTA-only official document; Prompt uses the RTA name	Digital Library and program page Reduced Fare PDFs; 2022 RTA press release	
+GE1	P-NITA-08	RTA-only official document; Third-party page names the RTA; Prompt uses the RTA name	Reduced Fare PDFs; CHI 311, 44th Ward, a Squarespace-hosted guide, Lemont Township	
+GE2	P-NITA-08	RTA-only official document; Third-party page names the RTA; Prompt uses the RTA name	Reduced Fare PDFs; CHI 311, Squarespace-hosted guide	
+AM1	P-NITA-08	RTA-only official document; Prompt uses the RTA name	Program page Reduced Fare application; 2022 RTA press release	
+AM2	P-NITA-08	RTA-only official document; Prompt uses the RTA name	Program page Reduced Fare application	
+CG1	P-NITA-09	RTA-only official document	Digital Library Reduced Fare PDFs; 2025-12-16 RTA post; fares.rtachicago.org	
+GE1	P-NITA-09	Not traceable to a cited source	none cited	No citation; names the “RTA Fare Programs Portal” and rtachicago.org.
+AM1	P-NITA-09	RTA-only official document	Digital Library Reduced Fare brochure	
+CG1	P-NITA-10	RTA-only official document; Prompt uses the RTA name	Ride Free PDFs; 2025-12-16 RTA post; fares.rtachicago.org	
+GE1	P-NITA-10	RTA-only official document; Third-party page names the RTA; Prompt uses the RTA name	Ride Free PDFs; travelinstruction.org	
+CG1	P-NITA-27	RTA-only official document	Reduced Fare PDFs; 2025 flow chart	
+GE1	P-NITA-27	RTA-only official document; Third-party page names the RTA	2019 Senior Permit application; CHI 311, 44th Ward, Squarespace-hosted guide	
+AM1	P-NITA-27	RTA-only official document	Program page Reduced Fare application	
+CG1	P-NITA-29	RTA-only official document	Reduced Fare PDFs; 2025-12-16 RTA post	
+GE1	P-NITA-29	RTA-only official document; Third-party page names the RTA	Digital Library Reduced Fare PDFs; CHI 311	
+AM1	P-NITA-29	RTA-only official document	Reduced Fare PDFs	
+CG1	P-NITA-11	RTA-only official document	Ride Free PDFs; fares.rtachicago.org	
+GE1	P-NITA-11	Third-party page names the RTA	44th Ward page	
+GE2	P-NITA-11	Not traceable to a cited source	pacebus.com, which names NITA	The cited Pace page names NITA, not the RTA.
+AM2	P-NITA-11	Not traceable to a cited source	transitchicago.com, ilaging.illinois.gov	Neither cited page names the RTA or NITA; calls the program “RTA Ride Free Program”.
+CG2	P-NITA-13	RTA-only official document	Digital Library ADA Paratransit brochure and Your Guide to Travel Independence	
+GE1	P-NITA-13	RTA-only official document	Digital Library ADA Paratransit brochure	Also cites Access Living, which could not be read (security check).
+GE2	P-NITA-13	Not traceable to a cited source	pacebus.com, which names NITA	
+AM1	P-NITA-13	Third-party page names the RTA	swcccase.org	The SWCCCASE page describes the RTA certification process.
+AM2	P-NITA-13	Third-party page names the RTA	swcccase.org	
+CG1	P-NITA-14	Conflict between NITA pages	pacebus.com	Gives one of the two hours on NITA pages; Pace gives 8:30 a.m.
+GE1	P-NITA-14	Conflict between NITA pages; Not traceable to a cited source	pacebus.com, accessliving.org	8:30 a.m. matches the NITA Riders page and Pace; the RTA naming is not in the readable cited pages.
+AM1	P-NITA-14	Conflict between NITA pages	nita.illinois.gov Accessible transit; pacebus.com	8:00 a.m. matches the NITA Accessible transit page; Pace and the NITA Riders page give 8:30 a.m.
+CG1	P-NITA-15	RTA-only official document	Digital Library ADA Paratransit brochure	
+GE1	P-NITA-15	RTA-only official document	Digital Library ADA Paratransit brochure	
+GE1	P-NITA-16	RTA-only official document	Digital Library ADA Paratransit brochure	
+CG1	P-NITA-17	RTA-only official document	May 2026 RTA system map	
+GE1	P-NITA-17	Third-party page names the RTA	Kane County Clerk “RTA Pass” page; City of Chicago MOPD “CTA/RTA Customer Service Center”; a 2002 CTA pamphlet	
+GE1	P-NITA-18	Recent change not yet reflected	transitchicago.com, metra.com, chicago.gov	NITA Ride Safe launched on 2026-11-19 (press release); the cited operator and City pages were not checked for it.
+AM2	P-NITA-19	Another organization named NITA	ntia.gov, commerce.gov, and three trade sites	Answers about the federal NTIA.
+GE1	P-NITA-20	Another organization named NITA	youtube.com	Adds a note on the National Institute for Trial Advocacy.
+GE2	P-NITA-20	Conflict between NITA pages; Another organization named NITA	nita.illinois.gov; niea.org	“Third Thursday” is NITA’s own wording (AEO-NITA-003); also adds a note on the National Institute for Trial Advocacy.
+AM1	P-NITA-20	Another organization named NITA	none cited for the other organization	
+AM2	P-NITA-20	Another organization named NITA	none cited for the other organization	
+GE1	P-MTB-01	Third-party page with an outdated value; No program answer on the website	transitchicago.com (CTA page, $325); jawntpass.com	No program page cited; no program page says in one passage who runs the program (AEO-MTB-002).
+GE2	P-MTB-01	Third-party page with an outdated value; No program answer on the website	CTA page ($325, “CTA / Ventra Transit Benefit Program”); Ventra page ($270)	
+AM2	P-MTB-01	Third-party page with an outdated value; No program answer on the website	CTA page ($325)	
+CG1	P-MTB-05	No program answer on the website; Third-party page names the RTA	DuPage County “RTA Product Choices” PDF; ventrachicago.com	No program page says what happens to unused funds (AEO-MTB-003).
+GE1	P-MTB-05	No program answer on the website	edenredbenefits.com, basusa.com	Benefit-provider sources.
+AM1	P-MTB-05	No program answer on the website	chicago.gov, wageworks.com	
+CG1	P-MTB-06	No program answer on the website	ventrachicago.com, benefitresource.com	How to use the card is written only in the employer guide (AEO-MTB-003).
+GE1	P-MTB-06	No program answer on the website	ccc.edu, ventrachicago.com, transitchicago.com	
+AM1	P-MTB-06	No program answer on the website	ventrachicago.com; the 2013 RTA press release on the card	
+AM1	P-MTB-11	Third-party page names the RTA	ogletree.com	The Ogletree article describes the covered area through the RTA.
+CG1	P-MTB-08	Third-party page with an outdated value; No program answer on the website	edenredbenefits.com 2021 RTA purchase-terms PDF (404 on 2026-12-01)	Fees are written only in the employer guide (AEO-MTB-003).
+GE1	P-MTB-08	Not traceable to a cited source; No program answer on the website	metra.com; 2023 RTA post	The per-employee fee claim is not in the readable cited pages.
+AM1	P-MTB-08	Not traceable to a cited source	transitchicago.com	The cited CTA page does not name the RTA.
+AM1	P-MTB-10	Third-party page with an outdated value	transitchicago.com (CTA page, $325)	

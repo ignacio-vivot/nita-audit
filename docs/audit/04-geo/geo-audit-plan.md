@@ -165,4 +165,9 @@ The GEO workstream is ready for consolidation when:
   - an earlier RTA employer guide with the 2025 limit is still served and cited (`GEO-MTB-001`, Low).
 
   The fourth-pass note on ChatGPT's employer-fee answer (P-MTB-08) was corrected: the per-employee fees come from a 2021 purchase-terms PDF on a benefit provider's website.
-- Next: Step 3 part D (visibility and accuracy opportunities): trace the remaining answer errors and non-official citations to their causes, including third-party sources (CTA, Ventra, CHI 311, ward and municipal pages, the RTA Wikidata item), and recommend changes.
+- Step 3 part D completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3d/README.md)). A cause was traced for each of the 63 answers that are not correct, name the RTA, or mention another NITA, and 26 third-party pages were rechecked. Two findings were recorded:
+  - City, ward, and other third-party pages that answers cite still present the RTA rider programs as current, led by a 2018 CHI 311 article (`GEO-NITA-009`, Medium);
+  - the CTA and Ventra pages, cited in 10 and 7 program answers, give $325 and $270 limits and other names for the program, and only 15 of 42 program answers cite `mytransitbenefit.com` (`GEO-MTB-002`, Medium).
+
+  Step 3 is complete. The PDF dates in `step3c/doc-check.csv` were rewritten in UTC.
+- Next: Step 4 part A (final status for every matrix row), then parts B to D (validation and ordering, recommendation types, roadmap inputs).
