@@ -183,4 +183,8 @@ The GEO workstream is ready for consolidation when:
     - Low findings are ordered by their observed effect on answers.
     - No priority changed. `GEO-NITA-007` stays Medium, because answers keep the correct facts and the RTA addresses still redirect.
   - **Reports:** the methods now list the Step 3 evidence, and the limitations note that Perplexity was tested signed in.
-- Next: Step 4 part C (classify each recommendation as technical, editorial, or requiring client confirmation, noting third-party dependencies), then part D (roadmap inputs).
+- Step 4 part C completed 2026-12-01: both site reports have a “Recommendation types and confirmations” table. For each finding it gives the type, the owner who makes the change, and what to confirm before acting.
+  - **NITA:** 6 technical and editorial, 2 technical, and 1 third-party outreach (`GEO-NITA-009`: City of Chicago, ward, county and municipal pages, and Wikidata).
+  - **My Transit Benefit:** 1 technical (`GEO-MTB-001`) and 1 third-party outreach with editorial work on the program website (`GEO-MTB-002`: CTA and Ventra).
+  - **Document changes:** every recommendation that removes or replaces a document keeps its URL working or redirects it.
+- Next: Step 4 part D: add GEO inputs to the [roadmap](../06-recommendations-and-roadmap.md), grouped with the related SEO and AEO actions, and check the completion criteria.
