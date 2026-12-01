@@ -129,7 +129,7 @@ The GEO workstream is ready for consolidation when:
 ## Open decisions for the team
 
 - Approved 2026-11-30: the fact sheet, the prompt set, and the use of the four platforms signed out.
-- Perplexity: decide whether a team member signs in so that the remaining 37 prompts can be run there; signed out, it required sign-in after three prompts.
+- Resolved 2026-12-01: a team member signed in to a free Perplexity account, and all 40 prompts were run there ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)).
 
 ## Current work status — 2026-12-01
 
@@ -170,5 +170,6 @@ The GEO workstream is ready for consolidation when:
   - the CTA and Ventra pages, cited in 10 and 7 program answers, give $325 and $270 limits and other names for the program, and only 15 of 42 program answers cite `mytransitbenefit.com` (`GEO-MTB-002`, Medium).
 
   Step 3 is complete. The PDF dates in `step3c/doc-check.csv` were rewritten in UTC.
-- Step 4 part A completed 2026-12-01: every control in the [matrix](geo-review-matrix.md#review-controls-and-current-status) has a final status for both websites. Rows whose issues are recorded in AEO or SEO now say “Finding recorded” with those IDs. A synthesis row lists the 11 GEO findings by priority and the three themes that link them: the transition from the RTA, machine access, and identity. The Perplexity coverage limit is recorded in the accurate-retrieval row.
+- Step 4 part A completed 2026-12-01: every control in the [matrix](geo-review-matrix.md#review-controls-and-current-status) has a final status for both websites. Rows whose issues are recorded in AEO or SEO now say “Finding recorded” with those IDs. A synthesis row lists the 11 GEO findings by priority and the three themes that link them: the transition from the RTA, machine access, and identity. The Perplexity coverage limit was recorded in the accurate-retrieval row; it was resolved the same day by the fifth pass.
+- Step 2 part C fifth pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)): a team member signed in to a free Perplexity account. All 40 prompts and the second run of the 11 marked prompts were run there (51 answers) and scored separately from the 157 signed-out answers. 32 of the 40 first-run answers are correct. The patterns match the other platforms: RTA-only official documents and RTA-era program posts behind most answers that present the RTA as current, and My Transit Benefit credited to the CTA. No new finding.
 - Next: Step 4 part B (validate the 11 findings against the authoring guide and order them by priority), then part C (recommendation types) and part D (roadmap inputs).

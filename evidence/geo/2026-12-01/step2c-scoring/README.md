@@ -7,6 +7,8 @@ This folder scores every answer captured in Step 2 part C against the [fact shee
 
 The answers are in the [first pass](../../2026-11-30/step2c/README.md), the [second pass](../step2c/README.md), and the [third pass](../step2c-repeat/README.md). With this part, Step 2 part C is complete.
 
+The 51 Perplexity answers captured signed in on 2026-12-01 are scored with the same method in the [fifth pass](../step2c-perplexity/README.md), and kept apart from these 157 signed-out answers.
+
 ## Method
 
 Each answer was read against the facts listed for its prompt in the [prompt set](../../2026-11-26/prompt-set.csv) (`fact_ids`). The reviewer's scores and a note for each answer are in [`manual-review.tsv`](manual-review.tsv). [`scoring_table.py`](scoring_table.py) adds the citation columns from the cited URLs and writes the tables.

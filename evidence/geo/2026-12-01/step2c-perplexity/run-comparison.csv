@@ -1,0 +1,12 @@
+platform,prompt_id,run1_sources,run2_sources,run1_nita_website,run2_nita_website,run1_my_transit_benefit,run2_my_transit_benefit,run1_former_rta,run2_former_rta,official_cited_run1,official_cited_run2,shared_urls,run1_answer_chars,run2_answer_chars
+Perplexity,P-NITA-01,10,10,4,7,0,0,0,0,yes,yes,4,1365,290
+Perplexity,P-NITA-02,10,10,2,3,0,0,0,2,yes,yes,3,1118,382
+Perplexity,P-NITA-08,10,10,3,5,0,0,0,0,yes,yes,4,2325,384
+Perplexity,P-NITA-11,10,10,0,3,0,0,0,1,no,yes,1,2007,610
+Perplexity,P-NITA-13,10,10,2,0,0,0,0,0,yes,no,0,2161,502
+Perplexity,P-NITA-19,12,10,5,5,0,0,0,0,yes,yes,3,2399,827
+Perplexity,P-NITA-20,10,10,6,6,0,0,0,0,yes,yes,9,151,484
+Perplexity,P-NITA-23,10,10,5,5,0,0,0,0,yes,yes,10,473,672
+Perplexity,P-MTB-01,10,10,0,0,0,0,0,0,no,no,10,552,411
+Perplexity,P-MTB-03,10,10,0,0,0,0,0,0,no,no,10,306,308
+Perplexity,P-MTB-07,10,10,2,2,0,0,0,0,yes,yes,10,691,734

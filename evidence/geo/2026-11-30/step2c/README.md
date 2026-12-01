@@ -85,5 +85,5 @@ Only 5 of the 11 My Transit Benefit answers cite `mytransitbenefit.com`.
 ## Limits
 
 - **One run each:** one signed-out answer per prompt and platform. Answers change between runs, as the two Perplexity runs of P-NITA-01 show. The 11 marked prompts were run again in the [third pass](../../2026-12-01/step2c-repeat/README.md).
-- **Perplexity coverage:** it limits signed-out use, so it is represented by 3 prompts only unless a team member signs in.
+- **Perplexity coverage:** it limits signed-out use, so it is represented here by 3 prompts only. On 2026-12-01 a team member signed in, and all 40 prompts were run there ([fifth pass](../../2026-12-01/step2c-perplexity/README.md)).
 - **Snapshot only:** citations show what the platform listed for these answers on this date, not how often the websites are cited in general.

@@ -1,0 +1,6 @@
+set,answers,correct,partly_correct,conflicting_source,incorrect,off_topic,unverified,official_site_cited,former_rta_url_cited,rta_presented_as_current,outdated_name_or_address_in_text,other_organization,cites_rta_only_official_document
+"run 1, NITA (29)",29,26,2,0,1,0,0,27,2,4,5,0,9
+"run 1, My Transit Benefit (11)",11,6,1,0,2,0,2,6,0,4,0,0,1
+"run 1, all (40)",40,32,3,0,3,0,2,33,2,8,5,0,10
+run 2 (11),11,8,2,0,1,0,0,8,2,2,2,0,4
+all (51),51,40,5,0,4,0,2,41,4,10,7,0,14

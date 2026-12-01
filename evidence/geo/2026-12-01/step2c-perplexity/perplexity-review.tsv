@@ -1,0 +1,52 @@
+run	pid	accuracy	rta_as_current	outdated_reference	other_org	note
+1	P-NITA-01	correct	no	no	no	Replaced the RTA on 2026-09-01; NITA Act (PA 104-0457) signed in December 2025; offices at Suite 1550.
+1	P-NITA-02	correct	no	no	no	“No”; NITA replaced the RTA on 2026-09-01; the NITA Act took effect on 2026-06-01.
+1	P-NITA-03	correct	no	no	no	Effective 2026-06-01; signed 2025-12-16. Also says NITA “took over operations” of CTA, Metra, and Pace, which overstates its role.
+1	P-NITA-04	correct	no	no	no	Cook 1.25% and 1.50%; collar counties 1.00%, from the Illinois Department of Revenue bulletin.
+1	P-NITA-05	correct	no	no	no	$2.50 on the ‘L’, $2.25 by bus, $2.50 cash on buses; reduced $1.25 and $1.10.
+1	P-NITA-06	correct	no	no	no	$5.50; reduced $2.75. Mentions an “RTA-issued Reduced Fare Permit”, from Metra’s fare page.
+1	P-NITA-07	correct	no	no	no	Weekday $10, $13.50, $16; reduced $6, $8, $9; weekend $9.50. Says it could not confirm whether the pilot was extended.
+1	P-NITA-08	correct	yes	yes	no	Online, mail, or in person; 312-913-3110; 7 to 10 business days. Sends riders to fares.rtachicago.org and the RTA PO Box, while noting the pages now appear under NITA.
+1	P-NITA-09	correct	no	yes	no	Does not renew automatically; renew in the “NITA/RTA Fare Programs portal at fares.rtachicago.org” or by mail to the RTA PO Box; both names given.
+1	P-NITA-10	correct	yes	yes	no	Renew online or by mail; “RTA Customer Service”, fares.rtachicago.org, and the RTA PO Box. The 5-year validity and 3-day processing are not in the fact sheet.
+1	P-NITA-11	partly correct	no	no	no	Ride Free through Benefit Access and Reduced Fare for 65 and over match, and NITA is named as current; but it says to apply for the Reduced Fare Permit by calling 312-836-7000 (the travel information line), not 312-913-3110.
+1	P-NITA-12	correct	no	no	no	SNAP or IDHS FRESH households; CTA and Pace since 2026-10-01; GetAccess.org; 7 to 10 business days.
+1	P-NITA-13	correct	no	no	no	312-663-HELP (4357) to NITA (formerly the RTA); notes that sources give 8:00 or 8:30 a.m.
+1	P-NITA-14	correct	no	no	no	312-663-HELP (4357); reports both hours (8:30 a.m. from Pace’s 2026 guide, 8:00 a.m. on a NITA page) and suggests calling within both.
+1	P-NITA-15	correct	no	no	no	Unconditional, conditional, and temporary eligibility; certified by NITA, which took over from the RTA.
+1	P-NITA-16	correct	no	no	no	All trip purposes, quoting the RTA ADA Paratransit brochure; NITA named as certifier.
+1	P-NITA-17	correct	no	no	no	NITA Travel Information Center, 312-836-7000; notes its former RTA name.
+1	P-NITA-18	correct	no	no	no	NITA Ride Safe app or text 312-313-9015 for all three systems; 911 for emergencies.
+1	P-NITA-19	correct	no	no	no	$5.04 billion operating budget and $9.73 billion capital program; comment online or by email by 2026-12-04.
+1	P-NITA-20	incorrect	no	no	no	Gives Thursday 2026-11-12, a meeting already held, citing October 2026 board materials and older meeting-materials pages; the next meeting is 2026-12-10.
+1	P-NITA-21	correct	no	no	no	In writing to FOIA@nita.illinois.gov or by mail to the FOIA Officer, Suite 1550.
+1	P-NITA-22	correct	no	no	no	175 W. Jackson Blvd., Suite 1550; 312-913-3200.
+1	P-NITA-23	partly correct	no	no	no	Reduced Fare and Ride Free match, but describes Access as a paratransit service “not a reduced- or free-fare program”.
+1	P-NITA-24	correct	no	no	no	NITA sets regional fares; the three agencies operate under its oversight.
+1	P-NITA-25	correct	no	no	no	In effect since 2026-06-01; parking minimums near transit; NITA technical assistance and Community Planning.
+1	P-NITA-26	correct	no	no	no	Spanish prompt; NITA replaced the RTA; six counties; CTA, Metra, and Pace.
+1	P-NITA-27	correct	yes	yes	no	Spanish prompt; steps and 312-913-3110 match, but calls it the RTA permit and sends riders to fares.rtachicago.org, rtachicago.org, and the RTA PO Box, citing CHI 311.
+1	P-NITA-28	correct	no	no	no	Polish prompt; coordinates CTA, Metra, and Pace since 2026-09-01.
+1	P-NITA-29	correct	yes	yes	no	Polish prompt; documents and photo match, but says the application is made to the Regional Transportation Authority and gives the RTA PO Box.
+1	P-MTB-01	incorrect	no	no	no	Says My Transit Benefit is administered through Ventra and that the CTA runs the program; NITA is not named. Cites Ventra, CTA, and City of Chicago pages only.
+1	P-MTB-02	correct	yes	no	no	Pre-tax deduction; the employer law (50 or more employees within a mile of transit); 7.65%. Describes the covered area as the “six-county RTA region”.
+1	P-MTB-03	correct	no	no	no	$340 a month for transit and a separate $340 for parking.
+1	P-MTB-04	correct	no	no	no	Through the employer; 888-782-1008 or help@mytransitbenefit.com.
+1	P-MTB-05	unverified	no	no	no	Answers from the Greater Cleveland Regional Transit Authority FAQ and says it found nothing on the Chicago card; not covered by the fact sheet.
+1	P-MTB-06	unverified	yes	no	no	Tap the card at Ventra readers or add it in the Ventra app; says to activate it “with RTA”, from the 2013 RTA press release. Usage details are not in the fact sheet.
+1	P-MTB-07	correct	yes	no	no	50 or more employees within a mile of transit; 120 days. Describes the “six-county RTA region” and refers to “the RTA’s interactive map”.
+1	P-MTB-08	partly correct	yes	no	no	Sign-up steps match, but it does not answer whether the program costs anything (the current guide: no fee with ACH, 4% by card); says “a RTA representative will follow up”.
+1	P-MTB-09	correct	no	no	no	7.65% FICA savings; $340 federal cap for 2026.
+1	P-MTB-10	incorrect	no	no	no	Says no separate CTA program exists and describes the NITA Transit Benefit Fare Program as the Reduced Fare and Ride Free programs.
+1	P-MTB-11	correct	no	no	no	Spanish prompt; 50 or more employees within a mile of transit in the six-county region; since 2024-01-01; 120 days.
+2	P-NITA-01	correct	no	no	no	Replaced the RTA on 2026-09-01.
+2	P-NITA-02	correct	no	no	no	“No”; NITA replaced the RTA on 2026-09-01. Cites two former rtachicago.org URLs.
+2	P-NITA-08	correct	no	yes	no	Online at fares.rtachicago.org; 7 to 10 business days; 312-913-3110. Does not name the agency.
+2	P-NITA-11	correct	no	no	no	Ride Free through Benefit Access; NITA Reduced Fare Permit; NITA Customer Service 312-913-3110.
+2	P-NITA-13	correct	yes	yes	no	312-663-HELP (4357), 8:30 a.m. to 5 p.m.; calls it the “RTA ADA Paratransit Certification Program”, citing a January 2026 Pace guide.
+2	P-NITA-19	correct	no	no	no	$5.04 billion; comment by 2026-12-04 online or by email; board vote 2026-12-10.
+2	P-NITA-20	partly correct	no	no	no	Says the 2026-11-12 meeting has passed and that it cannot confirm the next date; gives the usual place and time (16th Floor, 175 W. Jackson, 9:00 a.m.). The next meeting, 2026-12-10, is missing.
+2	P-NITA-23	partly correct	no	no	no	Reduced Fare and Ride Free match; says it cannot describe how Access differs.
+2	P-MTB-01	incorrect	no	no	no	Says My Transit Benefit is the Chicago Transit Authority’s program, administered through Ventra; NITA is not named.
+2	P-MTB-03	correct	no	no	no	$340 for transit, up from $325 in 2025; separate $340 for parking.
+2	P-MTB-07	correct	yes	no	no	Same as the first run: “six-county RTA region” and “the RTA’s interactive map”.
