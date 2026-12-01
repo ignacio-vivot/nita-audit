@@ -22,6 +22,8 @@ No issue blocks a task on this website, so there is no Critical or High finding.
 
 Lower-priority issues cover the mobile menu's focus handling, images named with file names (including feature icons whose names contradict their items), the page landmarks and headings, the Login drop-down's menu roles, repeated “Learn More” links, and the calculator's handling of letters and negative amounts. They also cover the current-page link contrast, the hero caption at medium widths, and contact form autofill.
 
+Thirteen of the 14 recommendations are template or component changes for the web developer; 2 also involve content edits, and 1 is a document fix. Two need a decision from NITA: whether the header will have submenus, and whether the account portals open in the same tab ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
+
 Positive results: the contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. The keyboard review found a visible indicator on every focus stop, no traps, and focus that leaves the embedded map. Screen reader confirmation is pending the postponed VoiceOver session, so this list may still change.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
@@ -239,6 +241,41 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Add `autocomplete="given-name"`, `"family-name"`, `"email"`, `"tel"`, and `"organization"` to the matching fields, as recommended for nita.illinois.gov (`A11Y-NITA-012`).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.5 Identify Input Purpose (Level AA).
+
+## Recommendation types and dependencies
+
+Each recommendation is classified by the kind of work it needs (Step 4 part C, 2026-12-01):
+- **Template or component:** a change to a shared template, component, style, or CMS setting, usually made by the web developer (DHD).
+- **Content:** a change editors make in the CMS, such as text, alternative text, tables, captions, or embed fields.
+- **Document:** a corrected PDF or DOCX, exported again from its source file or repaired.
+- **NITA decision:** NITA must decide or confirm something before or during the fix, such as a policy, a channel, or a design choice.
+
+A recommendation can have more than one type. The fourth column names the platform or third-party code the fix depends on. The last column lists what NITA, DHD, or another owner should decide or confirm before acting.
+
+| Finding | Priority | Type | Platform or third-party dependency | Decide or confirm before acting |
+| --- | --- | --- | --- | --- |
+| `A11Y-MTB-001` | Medium | Template or component | None | None (with `A11Y-MTB-010` and `013`). |
+| `A11Y-MTB-010` | Medium | Template or component | None | None. |
+| `A11Y-MTB-002` | Medium | Template or component; NITA decision | None | NITA: whether the header will have submenus. If not, the buttons are removed. |
+| `A11Y-MTB-008` | Medium | Document | None | None. |
+| `A11Y-MTB-012` | Medium | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
+| `A11Y-MTB-009` | Low | Template or component | None | None. |
+| `A11Y-MTB-014` | Low | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
+| `A11Y-MTB-006` | Low | Template or component | None | None (with `SEO-MTB-003`). |
+| `A11Y-MTB-011` | Low | Template or component; NITA decision | Transit benefit account portals, linked but not audited | NITA: whether the portals open in the same tab. |
+| `A11Y-MTB-005` | Low | Template or component; content | None | None. |
+| `A11Y-MTB-013` | Low | Template or component | None | Transit benefit program team: the valid range for each field, for example the highest monthly amount the calculator should accept. Fix together with the tax-rate error in `UX-MTB-003`. |
+| `A11Y-MTB-003` | Low | Template or component | None | NITA communications: the slightly darker link color, shared with nita.illinois.gov (`A11Y-NITA-002`). |
+| `A11Y-MTB-007` | Low | Template or component | None | None (same fix as `UX-MTB-002`). |
+| `A11Y-MTB-004` | Low | Template or component | Freeform | None. |
+
+### Platform and third-party dependencies
+
+- **Craft CMS:** the asset fields that fill alternative text from the file name (`A11Y-MTB-014`), the same pattern as on nita.illinois.gov.
+- **Freeform (Craft CMS forms plugin) and reCAPTCHA:** the contact form (`A11Y-MTB-012`, `004`). reCAPTCHA itself caused no finding ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
+- **ArcGIS:** the map on Employers. No accessibility finding; it has zoom buttons as well as dragging, and the text before it states the rule it illustrates. Its loading problem on phones is `UX-MTB-001`.
+
+The transit benefit account portals reached through Login are separate services and were not audited (`A11Y-MTB-011`).
 
 ## Positive Observations
 

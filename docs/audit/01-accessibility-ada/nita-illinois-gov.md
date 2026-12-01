@@ -45,6 +45,8 @@ Medium-priority issues, in report order:
 
 Lower-priority issues cover two buttons without a focus indicator, landmarks and the missing skip link, the footer's sideways scrolling, the breadcrumb, autofill, heading levels, empty links, and the trip planner's unannounced error message. They also cover document titles, images and headings in the budget executive summaries, the FOIA request form, the language switcher's ARIA, the newsletter button's name, and video titles.
 
+Most fixes are template or component changes for the web developer: 29 of the 37 recommendations, 18 of them with no other kind of work. Ten also involve content edits and 6 are document fixes. Nine need a decision from NITA, for example which channel handles accommodation requests, whether to caption meetings live, and whether to make the rider applications fillable. Twelve depend on platform or third-party code: Craft CMS, Freeform, Mailchimp, Weglot, fslightbox, YouTube, or Vimeo ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
+
 Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. Screen reader confirmation is pending the postponed VoiceOver session, so this list may still change.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
@@ -682,6 +684,72 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Recommendation:** Add a `title` that names each video (for example `title="Video: How to use the Ride Safe app"`) in the Vimeo embed template or field.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A).
+
+## Recommendation types and dependencies
+
+Each recommendation is classified by the kind of work it needs (Step 4 part C, 2026-12-01):
+- **Template or component:** a change to a shared template, component, style, or CMS setting, usually made by the web developer (DHD).
+- **Content:** a change editors make in the CMS, such as text, alternative text, tables, captions, or embed fields.
+- **Document:** a corrected PDF or DOCX, exported again from its source file or repaired.
+- **NITA decision:** NITA must decide or confirm something before or during the fix, such as a policy, a channel, or a design choice.
+
+A recommendation can have more than one type. The fourth column names the platform or third-party code the fix depends on. The last column lists what NITA, DHD, or another owner should decide or confirm before acting.
+
+| Finding | Priority | Type | Platform or third-party dependency | Decide or confirm before acting |
+| --- | --- | --- | --- | --- |
+| `A11Y-NITA-019` | Critical | Template or component; NITA decision | None | NITA and DHD: rebuild the tabs as an accessible tab pattern, or show the sections openly or as accordions. |
+| `A11Y-NITA-024` | High | Document; content | None | Finance team: whether the book's source files can be exported again with tags. NITA communications: the note on the budget page about requesting an accessible format. |
+| `A11Y-NITA-001` | High | Template or component | None | None. |
+| `A11Y-NITA-013` | High | Template or component | None | None. |
+| `A11Y-NITA-023` | High | Document | None | Fare programs team and NITA communications: the reissue with the NITA name (`AEO-NITA-002`). |
+| `A11Y-NITA-035` | Medium | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
+| `A11Y-NITA-030` | Medium | Template or component | None | None. |
+| `A11Y-NITA-029` | Medium | Template or component | None | None. |
+| `A11Y-NITA-033` | Medium | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | NITA: which fields are required on each form. DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
+| `A11Y-NITA-007` | Medium | Template or component | Freeform | None. |
+| `A11Y-NITA-025` | Medium | Document; NITA decision | Online permit application (fares.rtachicago.org), linked but not audited | NITA: make the applications fillable, or point to the online application and confirm that it is accessible. Fare programs team: the reissue (`AEO-NITA-002`). |
+| `A11Y-NITA-037` | Medium | Content; NITA decision | None | NITA: which channel handles accommodation requests (the contact form, a dedicated form, or an email address). |
+| `A11Y-NITA-036` | Medium | Content; NITA decision | YouTube and Vimeo (caption tracks); a live-captioning provider for future meetings | NITA: who corrects captions, and whether to caption meetings live (CART or reviewed automatic captions). |
+| `A11Y-NITA-015` | Medium | Template or component; content | None | None. |
+| `A11Y-NITA-008` | Medium | Content; template or component if the table field cannot output header cells | Craft CMS (table field) | None. |
+| `A11Y-NITA-002` | Medium | Template or component; content | None | NITA communications: the slightly darker link color, shared with My Transit Benefit (`A11Y-MTB-003`). |
+| `A11Y-NITA-031` | Medium | Template or component | fslightbox (lightbox library); YouTube player | DHD: whether fslightbox can be configured as an accessible dialog or must be replaced. |
+| `A11Y-NITA-020` | Medium | Template or component; NITA decision | None | NITA communications: keep the carousel with accessible controls, or replace it with a static list; the active indicator's color. |
+| `A11Y-NITA-009` | Medium | Template or component | None | None. |
+| `A11Y-NITA-021` | Medium | Template or component; NITA decision | None | None for a Go button. NITA: whether the Quick Links and map menus become lists of links. |
+| `A11Y-NITA-014` | Medium | Template or component | Mailchimp (embedded sign-up form; its styles are on the NITA page) | None. |
+| `A11Y-NITA-017` | Medium | Template or component | None | None (same fix as `UX-NITA-018`). |
+| `A11Y-NITA-018` | Medium | Template or component; NITA decision | None | NITA communications: the change to the hero design. |
+| `A11Y-NITA-022` | Low | Template or component | None | None. |
+| `A11Y-NITA-011` | Low | Template or component | None | None. |
+| `A11Y-NITA-016` | Low | Template or component | None | None (with `UX-NITA-017`). |
+| `A11Y-NITA-004` | Low | Template or component | None | None. |
+| `A11Y-NITA-012` | Low | Template or component | Freeform; Mailchimp | None. |
+| `A11Y-NITA-010` | Low | Template or component; content | None | None. |
+| `A11Y-NITA-003` | Low | Template or component; content | None | None. |
+| `A11Y-NITA-034` | Low | Template or component | None | None. |
+| `A11Y-NITA-027` | Low | Document; NITA decision | None | NITA communications: add the title and the other document checks to the publication checklist. |
+| `A11Y-NITA-026` | Low | Document | None | None. |
+| `A11Y-NITA-028` | Low | Document; NITA decision | None | FOIA officer: the contact details (`AEO-NITA-007`), and whether to offer a web form as well. |
+| `A11Y-NITA-032` | Low | Template or component | Weglot (language switcher) | DHD: whether a Weglot setting or version fixes it; if not, report it to Weglot or build a custom switcher with Weglot's API. |
+| `A11Y-NITA-005` | Low | Template or component | Mailchimp | None. |
+| `A11Y-NITA-006` | Low | Template or component; content | Vimeo (the `title` is set in the embed code on the NITA page) | None. |
+
+### Platform and third-party dependencies
+
+The fixes depend on code that DHD configures rather than writes in these cases:
+- **Craft CMS:** the asset fields that fill alternative text from the file name (`A11Y-NITA-035`), and the table field (`A11Y-NITA-008`).
+- **Freeform (Craft CMS forms plugin):** the footer, Contact, and budget comment forms (`A11Y-NITA-033`, `007`, `012`).
+- **reCAPTCHA:**
+  - No finding. Its key listeners were checked under 2.1.4, and none of the 13 keys tested changed anything ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
+  - In the Step 3 part B tests, the Freeform forms did not try to send until reCAPTCHA issued its token ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). New checks before sending must keep that step working.
+- **Mailchimp:** the newsletter sign-up embedded on blog and news pages (`A11Y-NITA-014`, `005`, `012`).
+- **Weglot:** the language switcher (`A11Y-NITA-032`). The page language after a change is set correctly.
+- **fslightbox:** the video lightbox (`A11Y-NITA-031`).
+- **YouTube and Vimeo:** the players, their titles, and caption tracks (`A11Y-NITA-031`, `006`, `036`). The players' own controls were not examined.
+- **Google Programmable Search:** no finding. The results page shows a result count and a named search field.
+
+Linked services that NITA does not host were not audited: Google Maps, which receives the trip planner's request; the online permit application (fares.rtachicago.org), named in `A11Y-NITA-025`; and Ventra. Where a recommendation points riders to one of them, NITA should confirm with the provider that it is accessible.
 
 ## Positive Observations
 

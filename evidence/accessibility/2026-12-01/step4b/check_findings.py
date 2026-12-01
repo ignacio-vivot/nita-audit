@@ -45,7 +45,7 @@ def main():
     for site, path in REPORTS.items():
         text = path.read_text()
         print(f"== {path.relative_to(ROOT)}")
-        body = text.split("\n## Findings\n", 1)[1].split("\n## Positive Observations", 1)[0]
+        body = text.split("\n## Findings\n", 1)[1].split("\n## ", 1)[0]  # up to the next section
         blocks = re.split(r"^### ", body, flags=re.M)[1:]
         findings = []
         for b in blocks:
