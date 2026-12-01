@@ -10,7 +10,7 @@
 
 ## Summary
 
-**Draft.** Steps 1 and 2 of the [GEO work plan](geo-audit-plan.md) are complete, and Step 3 is in progress. The fact sheet lists 25 official facts about NITA, four of which carry a conflict already recorded in SEO or AEO: the ADA Paratransit call hours, the collar-county sales tax rate, the board meeting details, and the FOIA contact details. The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `nita.illinois.gov` is cited in 27 of 29 ChatGPT answers about NITA, 23 Google AI Mode answers, and 19 Gemini answers; ChatGPT also cites former `rtachicago.org` URLs, and Gemini cites RTA-era municipal pages and confuses NITA with the National Institute for Trial Advocacy. A second run of 8 NITA prompts kept the same official-citation result in most cases. In that run, AI Mode answered the 2027 budget prompt about the federal NTIA. In both Gemini runs, most `nita.illinois.gov` citations are labeled “Regional Transportation Authority”. Scored against the fact sheet, 105 of 115 NITA answers are correct; 26 present the RTA as the current agency, mostly for the Reduced Fare, Ride Free, and ADA Paratransit programs, and 32 send riders to RTA-named portals or offices. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently on the website itself; the fare portal and the data hub refuse most non-browser requests, and the evidence on feeds and PDFs is recorded for Step 3. Step 2 part B found Wikipedia and the partner rider pages current, while the RTA Wikidata item and three municipal and ward pages still present the RTA as current ([matrix](geo-review-matrix.md)). Step 3 part A recorded three findings on access for AI systems: the fare portal is closed to crawlers and never linked by its own address (`GEO-NITA-001`), the data hub refuses most crawler user agents (`GEO-NITA-002`), and two linked PDFs are scans with no text (`GEO-NITA-003`). Step 3 part B found that page structure is not what limits accuracy, and recorded three machine-readable issues: the organization markup does not identify NITA or link its Wikidata and Wikipedia entries (`GEO-NITA-004`), PDF titles are missing or name the RTA (`GEO-NITA-005`), and the blog feed is titled “RTA” and undiscoverable (`GEO-NITA-006`).
+**Draft.** Steps 1 and 2 of the [GEO work plan](geo-audit-plan.md) are complete, and Step 3 is in progress. The fact sheet lists 25 official facts about NITA, four of which carry a conflict already recorded in SEO or AEO: the ADA Paratransit call hours, the collar-county sales tax rate, the board meeting details, and the FOIA contact details. The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `nita.illinois.gov` is cited in 27 of 29 ChatGPT answers about NITA, 23 Google AI Mode answers, and 19 Gemini answers; ChatGPT also cites former `rtachicago.org` URLs, and Gemini cites RTA-era municipal pages and confuses NITA with the National Institute for Trial Advocacy. A second run of 8 NITA prompts kept the same official-citation result in most cases. In that run, AI Mode answered the 2027 budget prompt about the federal NTIA. In both Gemini runs, most `nita.illinois.gov` citations are labeled “Regional Transportation Authority”. Scored against the fact sheet, 105 of 115 NITA answers are correct; 26 present the RTA as the current agency, mostly for the Reduced Fare, Ride Free, and ADA Paratransit programs, and 32 send riders to RTA-named portals or offices. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently on the website itself; the fare portal and the data hub refuse most non-browser requests, and the evidence on feeds and PDFs is recorded for Step 3. Step 2 part B found Wikipedia and the partner rider pages current, while the RTA Wikidata item and three municipal and ward pages still present the RTA as current ([matrix](geo-review-matrix.md)). Step 3 part A recorded three findings on access for AI systems: the fare portal is closed to crawlers and never linked by its own address (`GEO-NITA-001`), the data hub refuses most crawler user agents (`GEO-NITA-002`), and two linked PDFs are scans with no text (`GEO-NITA-003`). Step 3 part B found that page structure is not what limits accuracy, and recorded three machine-readable issues: the organization markup does not identify NITA or link its Wikidata and Wikipedia entries (`GEO-NITA-004`), PDF titles are missing or name the RTA (`GEO-NITA-005`), and the blog feed is titled “RTA” and undiscoverable (`GEO-NITA-006`). Step 3 part C traced most answers that present the RTA as current to NITA's own RTA-only documents: 20 of those 29 answers cite one. It recorded two findings. The Travel Assistance Digital Library offers 30 RTA-only PDFs, duplicates of the program forms, and an Access pilot that ended in 2025, under a note that calls them “still accurate” (`GEO-NITA-007`, Medium). RTA-era posts carry no note on the page that the RTA wrote them, and their markup names NITA as author (`GEO-NITA-008`, Low).
 
 ### Findings at a glance
 
@@ -18,8 +18,10 @@
 | --- | --- | --- | --- |
 | [`GEO-NITA-001`](#the-fare-portal-is-closed-to-crawlers-and-the-website-never-gives-its-current-address) | The fare portal is closed to crawlers and the website never gives its current address | Medium | Low |
 | [`GEO-NITA-002`](#most-crawler-user-agents-are-refused-by-the-nita-data-hub-which-hosts-reports-linked-from-the-website) | Most crawler user agents are refused by the NITA Data Hub, which hosts reports linked from the website | Medium | Medium |
+| [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance) | The Travel Assistance Digital Library offers RTA-only rider documents, including an expired Access pilot, that platforms cite for current guidance | Medium | Medium |
 | [`GEO-NITA-004`](#nitas-organization-markup-does-not-say-what-nita-is-or-link-to-its-wikidata-and-wikipedia-entries) | NITA's organization markup does not say what NITA is or link to its Wikidata and Wikipedia entries | Low | Low |
 | [`GEO-NITA-005`](#pdf-titles-stored-in-the-files-are-missing-or-name-the-rta-including-nita-board-decks-titled-as-a-2022-rta-meeting) | PDF titles stored in the files are missing or name the RTA, including NITA board decks titled as a 2022 RTA meeting | Low | Low |
+| [`GEO-NITA-008`](#rta-era-posts-and-press-releases-do-not-say-on-the-page-that-the-rta-wrote-them-and-their-markup-credits-nita) | RTA-era posts and press releases do not say on the page that the RTA wrote them, and their markup credits NITA | Low | Low |
 | [`GEO-NITA-003`](#the-board-by-laws-and-the-title-vi-complaint-form-are-scanned-images-with-no-text) | The board by-laws and the Title VI complaint form are scanned images with no text | Low | Low |
 | [`GEO-NITA-006`](#the-blog-feed-is-titled-rta-and-no-page-links-to-it) | The blog feed is titled “RTA” and no page links to it | Low | Low |
 
@@ -78,6 +80,53 @@
     - linking the reports by their `datahub.nita.illinois.gov` address instead of `rtams.org`.
 - **Implementation complexity:** Medium. It needs the data hub's hosting or security team, and confirmation of which crawlers are intended to be refused.
 
+### The Travel Assistance Digital Library offers RTA-only rider documents, including an expired Access pilot, that platforms cite for current guidance
+
+- **Finding ID:** GEO-NITA-007
+- **Page or component:** [Travel Assistance Digital Library](https://nita.illinois.gov/riders/travel-assistance-digital-library) and its 30 linked PDFs. Also three earlier versions still served at their own URLs:
+  - the [2025 fare programs flow chart](https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/RTA-Fare-Programs-Flow-Chart.pdf);
+  - the [2019 Senior Permit application](https://nita.illinois.gov/uploads/files/general/Drupal-Old/2019-02/RTA%20Senior%20Permit%20Application%20012119%20V5.pdf);
+  - the [May 2026 RTA system map](https://nita.illinois.gov/uploads/files/general/RTA-System-Map.pdf).
+- **Priority:** Medium
+- **Evidence:** The page and PDFs were checked with curl and poppler on 2026-12-01 ([Step 3 part C](../../../evidence/geo/2026-12-01/step3c/README.md); [`digital-library-check.txt`](../../../evidence/geo/2026-12-01/step3c/digital-library-check.txt), [`doc-check.csv`](../../../evidence/geo/2026-12-01/step3c/doc-check.csv)). They were linked to the scored answers in [`answer-sources.csv`](../../../evidence/geo/2026-12-01/step3c/answer-sources.csv).
+  - **RTA-only documents:**
+    - All 30 PDFs name the RTA and never name NITA.
+    - 28 give an `rtachicago.org` address, and 6 give the RTA mailing address, PO Box 301150.
+    - The page says “Please note that all documents below are still accurate and will be updated to reflect new NITA brand soon.” None of the documents carries that note. The page was last modified on 2026-09-02 (JSON-LD).
+  - **Not all still accurate:**
+    - The Access brochure, the Access application, and *Your Guide to Travel Independence* describe Access as a Metra-only pilot.
+    - The brochure says: “This is a pilot program that runs through July 31, 2025. All permits expire on that date regardless of when you applied.”
+    - The current [Access](https://nita.illinois.gov/riders/access) page offers reduced fares on CTA, Metra, and Pace to SNAP and IDHS FRESH households.
+  - **Two copies of the same forms:**
+    - The Reduced Fare and Ride Free applications and English brochures each exist at two URLs, with the same content. One copy is the Digital Library version; the other is linked from Discounted Fare and Ride Free Programs (`AEO-NITA-002`).
+    - Platforms cite both copies.
+  - **Earlier versions still served:**
+    - The 2025-02-13 flow chart is linked from a 2025 blog post and cited in 4 ChatGPT answers.
+    - The 2019 application, which describes an “RTA Senior Ride Free Permit”, is cited by Gemini for P-NITA-27.
+    - The May 2026 RTA system map is cited by ChatGPT for P-NITA-17. The October 2026 NITA map is at another URL.
+    - Neither the 2019 application nor the May 2026 map was found in the 2026-11-19 link discovery.
+  - **What the answers do:**
+    - 21 of the 157 scored answers cite a Digital Library document: ChatGPT 11, Gemini 6, and Google AI Mode 4.
+    - All 21 are correct on the facts, but 14 present the RTA as the agency that runs the program.
+    - Across the sample, 20 of the 29 answers that present the RTA as current cite an RTA-only official document. All 20 are answers about Reduced Fare, Ride Free, ADA Paratransit, or travel information.
+    - The most cited documents are the Digital Library Reduced Fare brochure (10 answers) and ADA Paratransit brochure (8).
+    - Google AI Mode labels the brochure “RTA Reduced Fare Brochure”, its stored title (`GEO-NITA-005`).
+    - No answer repeated the expired Access pilot dates.
+- **Impact:**
+  - **Wrong agency in answers:** the note is on the web page, not in the PDFs. A platform that reads a PDF takes the agency name, web address, and mailing address from the PDF itself. Answers on the rider programs then send older adults and people with disabilities to “the RTA”, its website, and its portal, although the facts are otherwise right.
+  - **Expired Access text:** the expired pilot could lead SNAP households to think that Access has ended or covers only Metra. The page calls these documents “still accurate”.
+  - **Older versions stay in circulation:** duplicate and superseded files divide citations and keep earlier versions in use.
+
+  This is a correlation in a sample, not proof of cause (see Limitations).
+- **Recommendation:**
+  - **Replace the expired Access documents first:** replace the three Access documents and the Access part of the flow chart. Until new versions exist, remove them and link the [Access](https://nita.illinois.gov/riders/access) page instead.
+  - **One URL per document:**
+    - Keep a single file for each Reduced Fare and Ride Free application and brochure, and redirect (301) the other URL to it.
+    - Do the same for the earlier versions: the 2025 flow chart to the current flow chart, the 2019 application to Discounted Fare and Ride Free Programs, and `RTA-System-Map.pdf` to the current NITA map.
+  - **Reissue with the NITA name:** follow the plan in `AEO-NITA-002`, starting with the most cited files: the Reduced Fare brochure, the ADA Paratransit brochure, and *Your Guide to Travel Independence*. Keep their URLs, or redirect them, so existing citations still resolve. Set the stored titles at the same time (`GEO-NITA-005`).
+  - **Until then, rewrite the page note:** say that NITA replaced the RTA on 2026-09-01 and that RTA names in these documents now refer to NITA, and give the current portal and phone number. Do not describe expired documents as accurate.
+- **Implementation complexity:** Medium overall, because the documents need redesign in two languages. Removing the expired Access documents and redirecting duplicate and earlier files is Low.
+
 ### NITA's organization markup does not say what NITA is or link to its Wikidata and Wikipedia entries
 
 - **Finding ID:** GEO-NITA-004
@@ -124,6 +173,39 @@
   - **Fix rider PDFs:** correct the title and author of current rider PDFs when they are next revised (the branding inside them is `AEO-NITA-002`).
 - **Implementation complexity:** Low for new files. Correcting existing files is Medium because it involves many documents.
 
+### RTA-era posts and press releases do not say on the page that the RTA wrote them, and their markup credits NITA
+
+- **Finding ID:** GEO-NITA-008
+- **Page or component:** Blog post and press release templates. Examples:
+  - [RTA launches Fare Programs Online 2.0](https://nita.illinois.gov/blog/2025/12/16/rta-launches-fare-programs-online-2-0-streamlining-rider-applications-for-reduced-fare-ride-free-access-pilot-programs) (2025-12-16);
+  - [Regional Transportation Authority launches online portal for Reduced Fare and Ride Free permits](https://nita.illinois.gov/about-rta/press-releases/regional-transportation-authority-launches-online-portal-for-reduced-fare-and-ride-free-permits) (2022-01-18);
+  - [Legislation expands Transit Benefit Program to workplaces across the Chicago region](https://nita.illinois.gov/blog/2023/07/25/legislation-expands-transit-benefit-program-to-workplaces-across-the-chicago-region) (2023-07-25).
+- **Priority:** Low
+- **Evidence:** The 18 posts and press releases cited in the answer sample were checked on 2026-12-01 ([`post-context.csv`](../../../evidence/geo/2026-12-01/step3c/post-context.csv); [Step 3 part C](../../../evidence/geo/2026-12-01/step3c/README.md#rta-era-posts-and-press-releases)).
+  - **Dates are shown:**
+    - Every page shows its publication date.
+    - 13 of the 18 were published before 2026-09-01, and 7 of those never name NITA.
+  - **The note is only on the index:**
+    - The [Blog](https://nita.illinois.gov/blog) index says “Blog posts published prior to September 1, 2026 were written by the RTA and are maintained here for historical purposes.” None of the 18 pages carries that note.
+    - The press releases index has no equivalent.
+    - The 2013 press release on the transit benefit card still ends with a press contact for the RTA.
+  - **Markup credits NITA:** the JSON-LD `author` of all 18 pages, RTA-era ones included, is NITA's organization node.
+  - **Former RTA links:** four bodies link `fares.rtachicago.org`. One of them tells riders: “Visit Fares.RTAChicago.org to see the Fare Programs Online 2.0 improvements.”
+  - **In the answers:**
+    - 15 answers cite one of the 7 RTA-only posts.
+    - 5 of them present the RTA as current, and all 5 also cite an RTA-only document (`GEO-NITA-007`).
+    - RTA-era posts on the transit benefit program from 2019, 2023, and 2024 are cited for My Transit Benefit prompts; the 2023 post on the employer law is cited in 5 answers.
+- **Impact:**
+  - **What a reader sees:** someone who reaches a post directly, from search or a citation, sees a date but no statement that another agency wrote it.
+  - **What machines read:** the markup tells machines that NITA wrote it.
+  - **Program posts:** posts that present RTA portals and program names as current can be read as current NITA guidance.
+  - **Scale:** the effect in the sample is smaller than that of the documents in `GEO-NITA-007`.
+- **Recommendation:**
+  - **Add the note in the template:** show a note automatically on every post and press release dated before 2026-09-01, for example: “Published by the Regional Transportation Authority (RTA). NITA replaced the RTA on September 1, 2026.” This keeps the archive as a record without rewriting it.
+  - **Fix the markup:** for those pages, name the RTA as author, or leave the author out, and keep `datePublished`. Article markup is covered in `SEO-NITA-016`.
+  - **Link current information from the most cited posts:** on the most cited rider and program posts, add a short dated line that links the current page: Discounted Fare and Ride Free Programs, Access, or My Transit Benefit. `AEO-MTB-003` recommends the same for the 2013 press release.
+- **Implementation complexity:** Low (a template change, and a line on a few posts).
+
 ### The board by-laws and the Title VI complaint form are scanned images with no text
 
 - **Finding ID:** GEO-NITA-003
@@ -161,9 +243,12 @@
 - **Website open to AI crawler user agents:** `nita.illinois.gov` serves the same content to all 12 AI and search crawler user agents tested as to a plain request, and its `robots.txt` has no AI crawler rules ([Step 2 part A](../../../evidence/geo/2026-11-30/step2a/README.md)).
 - **Content in the raw HTML:** pages do not depend on JavaScript for their text. This includes the text inside tabbed sections, which crawlers that do not run scripts can read.
 - **PDFs with text:** 89 of the 91 PDFs linked from the test pages have extractable text.
+- **Dated archive:** every blog post and press release shows its publication date, and the Blog index states that posts published before 2026-09-01 were written by the RTA ([Step 3 part C](../../../evidence/geo/2026-12-01/step3c/README.md#rta-era-posts-and-press-releases)).
+- **Correct facts from RTA documents:** the 21 answers that cite a Digital Library document are all correct on the facts; the issue is the agency name and addresses, not the program rules.
 
 ## Limitations
 
 - Generative answers change with the platform, model, mode, date, location, and signed-in state. Tests run signed out through a US connection with a Chicago, Illinois IP address, in a new conversation for each prompt; the sample shows what the platforms answered on the test dates and does not measure visibility, share of answers, or traffic.
 - Server logs and analytics are outside the agreed scope, so actual AI crawler visits and how often answers cite the website cannot be verified.
 - Crawler access was tested with borrowed user agents from a single connection, not from the crawlers' own IP addresses: a block shows a rule that matches the request, but a success does not prove the real crawler is allowed.
+- Links between answers and sources are correlations in a sample. An answer that cites an RTA-only document and names the RTA as current is consistent with the document being the source of that wording, but does not prove it; 9 of the 29 answers that present the RTA as current cite no such source, and two prompts use the RTA name themselves.

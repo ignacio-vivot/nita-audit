@@ -101,7 +101,7 @@ Work in parts and review each with the team before the next: (A) AI crawler acce
 
 ### Step 3 — Assess interpretation, authority, and opportunities
 
-Work in parts: (A) content accessibility for AI systems, item 1; (B) semantic structure and machine-readable information, items 2 and 3; (C) clarity, authority, and context, item 4; (D) visibility and accuracy opportunities, items 5 and 6.
+Work in parts: (A) content accessibility for AI systems, item 1; (B) semantic structure and machine-readable information, item 2; (C) clarity, authority, and context, item 3; (D) visibility and accuracy opportunities, item 4.
 
 1. Identify barriers to retrieval (blocked crawlers, content only in PDFs or images, translations only in the browser, hidden or email-wrapped links).
 2. Assess whether page structure, headings, and markup let platforms identify NITA's services, eligibility rules, and contacts as distinct facts.
@@ -159,4 +159,10 @@ The GEO workstream is ready for consolidation when:
   - the blog feed is titled “RTA” and is not linked (`GEO-NITA-006`).
 
   No new issue for My Transit Benefit beyond SEO and AEO.
-- Next: Step 3 part C (clarity, authority, and context), including the former RTA rider PDFs still served from `nita.illinois.gov` that platforms cite.
+- Step 3 part C completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3c/README.md)). 20 of the 29 answers that present the RTA as current cite one of NITA's own RTA-only documents. Three findings were recorded:
+  - the Travel Assistance Digital Library offers 30 RTA-only PDFs, duplicate copies of the program forms, and an expired Access pilot, under a note that calls them “still accurate” (`GEO-NITA-007`, Medium);
+  - RTA-era posts and press releases carry no note on the page that the RTA wrote them, and their markup names NITA as author (`GEO-NITA-008`, Low);
+  - an earlier RTA employer guide with the 2025 limit is still served and cited (`GEO-MTB-001`, Low).
+
+  The fourth-pass note on ChatGPT's employer-fee answer (P-MTB-08) was corrected: the per-employee fees come from a 2021 purchase-terms PDF on a benefit provider's website.
+- Next: Step 3 part D (visibility and accuracy opportunities): trace the remaining answer errors and non-official citations to their causes, including third-party sources (CTA, Ventra, CHI 311, ward and municipal pages, the RTA Wikidata item), and recommend changes.

@@ -49,7 +49,7 @@ Facts are scored as written in the fact sheet. Where the fact sheet records a co
 - **Conflicting source:**
   - P-NITA-14 (ADA Paratransit call hours): ChatGPT, Gemini, and AI Mode each give one of the two hours on NITA's own pages (8:00 or 8:30 a.m.).
   - Gemini, P-NITA-20, second run: adds a December 2 meeting and the “third Thursday” wording found on NITA's site.
-  - ChatGPT, P-MTB-08: monthly employer fees, from older set-up guides still served on `mytransitbenefit.com` and a 2021 RTA purchase-terms PDF.
+  - ChatGPT, P-MTB-08: monthly employer fees per employee, from a 2021 RTA purchase-terms PDF on `edenredbenefits.com`. The answer also cites two older set-up guides on `mytransitbenefit.com`; the one still served gives the same fees as the current guide ([Step 3 part C](../step3c/README.md)).
   - AI Mode, P-MTB-10: a $325 limit for the CTA program, from the CTA page.
 - **Partly correct:**
   - ChatGPT, P-NITA-02, both runs: opens “Yes. The Regional Transportation Authority (RTA) is still the regional transit oversight agency”, then says NITA replaced it on 2026-09-01.
