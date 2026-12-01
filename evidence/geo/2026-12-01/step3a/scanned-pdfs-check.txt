@@ -1,0 +1,13 @@
+Checked 2026-12-01 15:27 UTC with curl 8.7.1 and poppler pdftotext 24.11.0 (Chicago, Illinois connection)
+
+200 after 1 redirect(s) -> http://nita.illinois.gov/uploads/files/general/Drupal-Old/documents/aboutus/16-RTA%20Board%20By-Laws.pdf  (699240 bytes, application/pdf)
+  linked as: https://nita.illinois.gov/sites/default/files/documents/aboutus/16-RTA%20Board%20By-Laws.pdf
+  pages: 17; characters of extractable text: 0; producer: Xerox WorkCentre 5645
+
+200 after 1 redirect(s) -> http://nita.illinois.gov/uploads/files/general/Drupal-Old/documents/aboutus/Title%20VI%20Complaint%20Form.pdf  (421651 bytes, application/pdf)
+  linked as: https://nita.illinois.gov/sites/default/files/documents/aboutus/Title%20VI%20Complaint%20Form.pdf
+  pages: 2; characters of extractable text: 0; producer: KONICA MINOLTA bizhub C454e
+
+Links on the linking pages:
+  https://nita.illinois.gov/about-nita  href="https://nita.illinois.gov/sites/default/files/documents/aboutus/16-RTA%20Board%20By-Laws.pdf" target="_blank" rel="noreferrer noopener">
+  https://nita.illinois.gov/contact  href="https://nita.illinois.gov/sites/default/files/documents/aboutus/Title%20VI%20Complaint%20Form.pdf">NITA Title VI Complaint Form

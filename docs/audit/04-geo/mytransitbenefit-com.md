@@ -10,7 +10,7 @@
 
 ## Summary
 
-**Draft.** Step 1 of the [GEO work plan](geo-audit-plan.md) is in review. The fact sheet lists 8 official facts about the program, four of which carry a conflict already recorded in SEO or AEO: the limit wording, the savings figures, the employer law, and the support phone number. Three of the program rules are stated only in the employer Account Setup Guide (PDF). The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `mytransitbenefit.com` is cited in 5 of 11 ChatGPT answers about the program, 5 Google AI Mode answers, and 3 Gemini answers; Gemini and AI Mode also cite the CTA transit benefit page with its $325 limit. In a second run of 3 program prompts, AI Mode stated $325 as the monthly limit, citing that page. Scored against the fact sheet, 30 of 42 program answers are correct; the $325 limits trace to the CTA page, and one of the two answers on employer fees traces to older set-up guides still on `mytransitbenefit.com`. Most program answers cite no program page. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently. Step 2 part B found the program named three ways by Metra, CTA, and Ventra, two of them with outdated monthly limits ([matrix](geo-review-matrix.md)). No findings yet.
+**Draft.** Steps 1 and 2 of the [GEO work plan](geo-audit-plan.md) are complete, and Step 3 is in progress. The fact sheet lists 8 official facts about the program, four of which carry a conflict already recorded in SEO or AEO: the limit wording, the savings figures, the employer law, and the support phone number. Three of the program rules are stated only in the employer Account Setup Guide (PDF). The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `mytransitbenefit.com` is cited in 5 of 11 ChatGPT answers about the program, 5 Google AI Mode answers, and 3 Gemini answers; Gemini and AI Mode also cite the CTA transit benefit page with its $325 limit. In a second run of 3 program prompts, AI Mode stated $325 as the monthly limit, citing that page. Scored against the fact sheet, 30 of 42 program answers are correct; the $325 limits trace to the CTA page, and one of the two answers on employer fees traces to older set-up guides still on `mytransitbenefit.com`. Most program answers cite no program page. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently. Step 2 part B found the program named three ways by Metra, CTA, and Ventra, two of them with outdated monthly limits ([matrix](geo-review-matrix.md)). Step 3 part A found no barrier to AI systems reading the website or its employer guide PDF; the program rules that exist only in that PDF are already covered by `AEO-MTB-003`. No GEO findings yet.
 
 ## Findings
 
@@ -18,7 +18,9 @@ _No findings documented yet._
 
 ## Positive Observations
 
-_To be recorded._
+- **Website open to AI crawler user agents:** `mytransitbenefit.com` and the employer guide PDF are served the same way to all 12 AI and search crawler user agents tested as to a plain request, and its `robots.txt` has no AI crawler rules ([Step 2 part A](../../../evidence/geo/2026-11-30/step2a/README.md)).
+- **Account portals open:** the employer and employee account portals (`employer.mytransitbenefit.com`, `employee.mytransitbenefit.com`), which platform answers cite, return `200` to all 13 user agents tested on 2026-12-01 ([Step 3 part A](../../../evidence/geo/2026-12-01/step3a/README.md)).
+- **Readable employer guide:** the employer guide PDF has extractable text, so the program rules it holds can be read by machines (their placement only in a PDF is covered by `AEO-MTB-003`).
 
 ## Limitations
 

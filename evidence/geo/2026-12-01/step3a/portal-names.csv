@@ -1,0 +1,26 @@
+platform,run,prompt_id,former_rta_names,nita_names
+ChatGPT,1,P-NITA-08,Fares.RTAChicago.org; RTA Fare Programs Portal,
+ChatGPT,1,P-NITA-09,RTA Fare Programs Online; RTA renewal portal,
+ChatGPT,1,P-NITA-10,Fares.RTAChicago.org; RTA renewal website,
+ChatGPT,1,P-NITA-11,,NITA/RTA Fare Program
+ChatGPT,1,P-NITA-27,Fares.RTAChicago.org,
+ChatGPT,1,P-NITA-29,Fares.RTAChicago.org; portal RTA,
+Gemini,1,P-NITA-08,RTA Fare Programs Portal,
+Gemini,1,P-NITA-09,RTA Fare Programs Portal,
+Gemini,1,P-NITA-10,RTA Fare Programs portal; fares.rtachicago.org,
+Gemini,1,P-NITA-11,,NITA Fare Programs Portal
+Gemini,1,P-NITA-27,fares.rtachicago.org; portal de la RTA,
+Gemini,1,P-NITA-29,fares.rtachicago.org; portal RTA,
+Google AI Mode,1,P-NITA-08,RTA Fare Programs Online Portal,
+Google AI Mode,1,P-NITA-09,RTA Reduced Fare Portal,
+Google AI Mode,1,P-NITA-10,,NITA Fare Programs Portal
+Google AI Mode,1,P-NITA-11,,NITA Fare Programs Portal
+Google AI Mode,1,P-NITA-23,,NITA Fare Programs Portal
+Google AI Mode,1,P-NITA-27,fares.rtachicago.org; portal oficial de la RTA,
+Google AI Mode,1,P-NITA-29,RTA Reduced Fare Portal,
+ChatGPT,2,P-NITA-11,,NITA Fare Programs Portal
+Gemini,2,P-NITA-08,fares.rtachicago.org,
+Gemini,2,P-NITA-11,RTA Fare Programs Portal,NITA/RTA Fare Program
+Google AI Mode,2,P-NITA-08,RTA Reduced Fare Portal,
+Google AI Mode,2,P-NITA-11,,NITA Fare Programs Portal
+Google AI Mode,2,P-NITA-23,,NITA Fare Programs Portal
