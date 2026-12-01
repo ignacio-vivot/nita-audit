@@ -10,7 +10,18 @@
 
 ## Summary
 
-**Draft.** Steps 1 and 2 of the [GEO work plan](geo-audit-plan.md) are complete, and Step 3 is in progress. The fact sheet lists 25 official facts about NITA, four of which carry a conflict already recorded in SEO or AEO: the ADA Paratransit call hours, the collar-county sales tax rate, the board meeting details, and the FOIA contact details. The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `nita.illinois.gov` is cited in 27 of 29 ChatGPT answers about NITA, 23 Google AI Mode answers, and 19 Gemini answers; ChatGPT also cites former `rtachicago.org` URLs, and Gemini cites RTA-era municipal pages and confuses NITA with the National Institute for Trial Advocacy. A second run of 8 NITA prompts kept the same official-citation result in most cases. In that run, AI Mode answered the 2027 budget prompt about the federal NTIA. In both Gemini runs, most `nita.illinois.gov` citations are labeled “Regional Transportation Authority”. Scored against the fact sheet, 105 of 115 NITA answers are correct; 26 present the RTA as the current agency, mostly for the Reduced Fare, Ride Free, and ADA Paratransit programs, and 32 send riders to RTA-named portals or offices. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently on the website itself; the fare portal and the data hub refuse most non-browser requests, and the evidence on feeds and PDFs is recorded for Step 3. Step 2 part B found Wikipedia and the partner rider pages current, while the RTA Wikidata item and three municipal and ward pages still present the RTA as current ([matrix](geo-review-matrix.md)). Step 3 part A recorded three findings on access for AI systems: the fare portal is closed to crawlers and never linked by its own address (`GEO-NITA-001`), the data hub refuses most crawler user agents (`GEO-NITA-002`), and two linked PDFs are scans with no text (`GEO-NITA-003`).
+**Draft.** Steps 1 and 2 of the [GEO work plan](geo-audit-plan.md) are complete, and Step 3 is in progress. The fact sheet lists 25 official facts about NITA, four of which carry a conflict already recorded in SEO or AEO: the ADA Paratransit call hours, the collar-county sales tax rate, the board meeting details, and the FOIA contact details. The team approved the prompt set and the platform plan on 2026-11-30. In the answer sample, `nita.illinois.gov` is cited in 27 of 29 ChatGPT answers about NITA, 23 Google AI Mode answers, and 19 Gemini answers; ChatGPT also cites former `rtachicago.org` URLs, and Gemini cites RTA-era municipal pages and confuses NITA with the National Institute for Trial Advocacy. A second run of 8 NITA prompts kept the same official-citation result in most cases. In that run, AI Mode answered the 2027 budget prompt about the federal NTIA. In both Gemini runs, most `nita.illinois.gov` citations are labeled “Regional Transportation Authority”. Scored against the fact sheet, 105 of 115 NITA answers are correct; 26 present the RTA as the current agency, mostly for the Reduced Fare, Ride Free, and ADA Paratransit programs, and 32 send riders to RTA-named portals or offices. Step 2 part A found no `robots.txt` rule or server response that treats AI crawlers differently on the website itself; the fare portal and the data hub refuse most non-browser requests, and the evidence on feeds and PDFs is recorded for Step 3. Step 2 part B found Wikipedia and the partner rider pages current, while the RTA Wikidata item and three municipal and ward pages still present the RTA as current ([matrix](geo-review-matrix.md)). Step 3 part A recorded three findings on access for AI systems: the fare portal is closed to crawlers and never linked by its own address (`GEO-NITA-001`), the data hub refuses most crawler user agents (`GEO-NITA-002`), and two linked PDFs are scans with no text (`GEO-NITA-003`). Step 3 part B found that page structure is not what limits accuracy, and recorded three machine-readable issues: the organization markup does not identify NITA or link its Wikidata and Wikipedia entries (`GEO-NITA-004`), PDF titles are missing or name the RTA (`GEO-NITA-005`), and the blog feed is titled “RTA” and undiscoverable (`GEO-NITA-006`).
+
+### Findings at a glance
+
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`GEO-NITA-001`](#the-fare-portal-is-closed-to-crawlers-and-the-website-never-gives-its-current-address) | The fare portal is closed to crawlers and the website never gives its current address | Medium | Low |
+| [`GEO-NITA-002`](#most-crawler-user-agents-are-refused-by-the-nita-data-hub-which-hosts-reports-linked-from-the-website) | Most crawler user agents are refused by the NITA Data Hub, which hosts reports linked from the website | Medium | Medium |
+| [`GEO-NITA-004`](#nitas-organization-markup-does-not-say-what-nita-is-or-link-to-its-wikidata-and-wikipedia-entries) | NITA's organization markup does not say what NITA is or link to its Wikidata and Wikipedia entries | Low | Low |
+| [`GEO-NITA-005`](#pdf-titles-stored-in-the-files-are-missing-or-name-the-rta-including-nita-board-decks-titled-as-a-2022-rta-meeting) | PDF titles stored in the files are missing or name the RTA, including NITA board decks titled as a 2022 RTA meeting | Low | Low |
+| [`GEO-NITA-003`](#the-board-by-laws-and-the-title-vi-complaint-form-are-scanned-images-with-no-text) | The board by-laws and the Title VI complaint form are scanned images with no text | Low | Low |
+| [`GEO-NITA-006`](#the-blog-feed-is-titled-rta-and-no-page-links-to-it) | The blog feed is titled “RTA” and no page links to it | Low | Low |
 
 ## Findings
 
@@ -67,6 +78,52 @@
     - linking the reports by their `datahub.nita.illinois.gov` address instead of `rtams.org`.
 - **Implementation complexity:** Medium. It needs the data hub's hosting or security team, and confirmation of which crawlers are intended to be refused.
 
+### NITA's organization markup does not say what NITA is or link to its Wikidata and Wikipedia entries
+
+- **Finding ID:** GEO-NITA-004
+- **Page or component:** JSON-LD on every page (`WebSite` node and the `#identity` and `#creator` `GovernmentOrganization` nodes, set in the CMS SEO plugin).
+- **Priority:** Low
+- **Evidence:** Homepage JSON-LD read with curl on 2026-12-01 ([`machine-readable-check.txt`](../../../evidence/geo/2026-12-01/step3b/machine-readable-check.txt), [Step 3 part B evidence](../../../evidence/geo/2026-12-01/step3b/README.md#organization-markup-and-name-ambiguity)).
+  - **Name:** the markup names NITA correctly (“Northern Illinois Transit Authority”, `alternateName: "NITA"`).
+  - **Description:** all three nodes share the same `description`, “Committed to achieving a vision of safe, reliable, accessible public transportation that connects people to opportunity, advances equity, and combats climate change for the six counties of Northeastern Illinois.” It does not say that NITA is the regional transit authority, which services it oversees, or that it replaced the RTA on 2026-09-01.
+  - **Missing properties:** there is no `sameAs`, `areaServed`, or `foundingDate`.
+  - **Wikidata and Wikipedia:** NITA's Wikidata item ([Q139741961](https://www.wikidata.org/wiki/Q139741961), which records that NITA “replaces” the RTA) and its [English Wikipedia article](https://en.wikipedia.org/wiki/Northern_Illinois_Transit_Authority) exist but are not linked ([Step 2 part B](../../../evidence/geo/2026-11-30/step2b/README.md)).
+  - **Answer sample:** 10 of 157 scored answers describe or mention another organization called NITA ([scores](../../../evidence/geo/2026-12-01/step2c-scoring/README.md)).
+    - 9 Gemini and AI Mode answers mention the National Institute for Trial Advocacy. Gemini opens both of its answers to “What is NITA in Chicago?” with two meanings.
+    - One AI Mode answer to the 2027 budget prompt is about the federal NTIA.
+- **Impact:** “NITA” is a new name shared with other organizations, and its description in markup is a mission statement, not an identification.
+  - **Ambiguity:** platforms that combine sources can confuse the agency with other organizations, or treat the RTA as a separate, current agency.
+  - **Who is affected:** riders and the public who ask about NITA by its acronym may receive answers that mix in another organization.
+  - Better markup does not guarantee that platforms will change their answers.
+- **Recommendation:**
+  - **Description:** give the organization nodes a plain identifying `description`, for example: “The Northern Illinois Transit Authority (NITA) is the regional transit agency for Cook, DuPage, Kane, Lake, McHenry, and Will counties. It oversees CTA, Metra, and Pace, and replaced the Regional Transportation Authority (RTA) on September 1, 2026.” Keep the mission statement for the page text.
+  - **Links and properties:**
+    - add the Wikidata and Wikipedia URLs to `sameAs`, together with the six social profiles that `SEO-NITA-016` lists;
+    - add `areaServed` (the six counties) and `foundingDate` (2026-09-01).
+  - **Check the Wikidata item** at the same time; Step 3 part C covers the RTA item.
+- **Implementation complexity:** Low (SEO plugin configuration).
+- **Related standard:** [schema.org/GovernmentOrganization](https://schema.org/GovernmentOrganization) and [Google Search Central: Organization structured data](https://developers.google.com/search/docs/appearance/structured-data/organization).
+
+### PDF titles stored in the files are missing or name the RTA, including NITA board decks titled as a 2022 RTA meeting
+
+- **Finding ID:** GEO-NITA-005
+- **Page or component:** PDFs linked from the test pages, in particular the board and committee slide decks on [Meeting Materials](https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials) and the rider brochures under `/uploads/files/general/Riders/`.
+- **Priority:** Low
+- **Evidence:** Stored metadata read with poppler `pdfinfo` on 2026-11-30 for the 91 PDFs linked from the 27 test pages ([Step 2 part A](../../../evidence/geo/2026-11-30/step2a/README.md#pdf-documents-linked-from-the-test-pages)), and rechecked for four files on 2026-12-01 ([`machine-readable-check.txt`](../../../evidence/geo/2026-12-01/step3b/machine-readable-check.txt)).
+  - **Missing:** 63 of the 91 PDFs have no stored title.
+  - **RTA names:** 20 have a stored title or author that names the RTA.
+  - **Wrong meeting:** 10 slide decks linked as “Slides” are titled “Meeting of the RTA Board of Directors April 21, 2022”. Seven of them are NITA board or committee decks from 2026-09-10 to 2026-11-12, including the 2026-11-12 board deck. Six more decks carry another meeting's date.
+  - **Platforms show these titles:** Google AI Mode cites a rider brochure for P-NITA-09 and P-NITA-29 as “RTA Reduced Fare Brochure”, which is the title stored in the file (author “Regional Transportation Authority (RTA)”).
+- **Impact:** Search engines and AI systems often show a PDF's stored title as its name in results and citations.
+  - **Wrong labels:** missing titles leave them to guess a label, and RTA titles label current NITA documents as RTA documents.
+  - **Who is affected:** users who follow these citations, and anyone looking for a specific board meeting.
+  - **Board decks:** the wrong titles make the 2026 board materials harder to identify and can attach the wrong agency and date to them.
+- **Recommendation:**
+  - **Set titles at export:** set a descriptive title in the document properties before exporting each PDF, such as “NITA Board of Directors meeting, November 12, 2026 — slides”, and set the author to NITA.
+  - **Make it routine:** add this to the board-materials publishing checklist, starting with the 2026 decks.
+  - **Fix rider PDFs:** correct the title and author of current rider PDFs when they are next revised (the branding inside them is `AEO-NITA-002`).
+- **Implementation complexity:** Low for new files. Correcting existing files is Medium because it involves many documents.
+
 ### The board by-laws and the Title VI complaint form are scanned images with no text
 
 - **Finding ID:** GEO-NITA-003
@@ -82,6 +139,22 @@
   - **Check the by-laws document:** the file is named for the RTA. If NITA has adopted its own by-laws, publish them in its place; if not, say which document applies.
   - **Link the HTTPS address directly.**
 - **Implementation complexity:** Low.
+
+### The blog feed is titled “RTA” and no page links to it
+
+- **Finding ID:** GEO-NITA-006
+- **Page or component:** [Blog RSS feed](https://nita.illinois.gov/blog/rss); the homepage, [Blog](https://nita.illinois.gov/blog), and [News](https://nita.illinois.gov/news).
+- **Priority:** Low
+- **Evidence:** Read with curl on 2026-11-30 ([`nita-blog-rss.xml`](../../../evidence/geo/2026-11-30/step2a/nita-blog-rss.xml)) and 2026-12-01 ([`machine-readable-check.txt`](../../../evidence/geo/2026-12-01/step3b/machine-readable-check.txt)).
+  - **Title:** the feed's channel title is “RTA”.
+  - **Content:** it lists the 24 most recent blog posts with shortened excerpts. It does not include press releases.
+  - **Not discoverable:** no page tested links to the feed or declares it with an `<link rel="alternate" type="application/rss+xml">` tag. That covers the 27 test pages on 2026-11-30 and the homepage, Blog, and News on 2026-12-01.
+- **Impact:** Feed readers, aggregators, and systems that follow feeds label NITA's news as “RTA”. Because no page declares the feed, few of them will find it. The effect is limited, but it adds another place where the former name appears as current.
+- **Recommendation:**
+  - **Fix the channel:** rename the channel title to “Northern Illinois Transit Authority (NITA) — Blog”, and give it a description that says what the feed contains.
+  - **Make it discoverable:** declare it with an autodiscovery tag on the Blog and News pages.
+  - **Decide on press releases:** consider a feed for press releases as well. If the team does not want a feed, remove it instead.
+- **Implementation complexity:** Low (CMS template settings).
 
 ## Positive Observations
 

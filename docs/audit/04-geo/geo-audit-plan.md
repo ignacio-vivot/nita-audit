@@ -153,4 +153,10 @@ The GEO workstream is ready for consolidation when:
 - Step 2 part C third pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c-repeat/README.md)): the 11 marked prompts were run a second time on ChatGPT, Gemini, and Google AI Mode (33 answers) and compared with the first runs. Whether an official website is cited stayed the same in 30 of 33 pairs. In the second run, AI Mode gave a $325 limit for 2026, Gemini added a December 2 board meeting, and AI Mode answered the 2027 budget prompt about the federal NTIA instead of NITA.
 - Step 2 part C fourth pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c-scoring/README.md)): all 157 captured answers were scored against the fact sheet for accuracy, official citation, former RTA URLs, the RTA presented as current, and confusion with other organizations. 135 are correct. The main gap is naming, not numbers: 29 answers present the RTA as the current agency, mostly for the rider programs, and 33 send riders to RTA-named portals or offices. Step 2 is complete.
 - Step 3 part A completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3a/README.md)): three NITA findings. The fare portal is closed to crawlers and never linked by its own address (`GEO-NITA-001`, Medium). The data hub refuses most crawler user agents (`GEO-NITA-002`, Medium). Two linked PDFs are scans with no text (`GEO-NITA-003`, Low). No issue was observed for My Transit Benefit.
-- Next: Step 3 part B (semantic structure and machine-readable information).
+- Step 3 part B completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3b/README.md)). Page structure is not what limits accuracy, so no new structure finding was recorded. Three NITA machine-readable findings were recorded, all Low:
+  - the organization markup does not identify NITA or link its Wikidata and Wikipedia entries (`GEO-NITA-004`);
+  - PDF titles are missing or name the RTA (`GEO-NITA-005`);
+  - the blog feed is titled “RTA” and is not linked (`GEO-NITA-006`).
+
+  No new issue for My Transit Benefit beyond SEO and AEO.
+- Next: Step 3 part C (clarity, authority, and context), including the former RTA rider PDFs still served from `nita.illinois.gov` that platforms cite.
