@@ -5,7 +5,7 @@
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-26 to 2026-12-01 (in progress)
 - **Pages, templates, or journeys reviewed:** 25 official facts for riders, the public, and local governments ([fact sheet](../../../evidence/geo/2026-11-26/fact-sheet.csv)); 29 approved prompts, 4 of them in Spanish or Polish ([prompt set](../../../evidence/geo/2026-11-26/prompt-set.csv)).
-- **Methods and tools:** fact sheet built from evidence already checked in the SEO and AEO reviews; prompt set drafted from the AEO question inventory; platform availability check in the built-in browser ([Step 1 evidence](../../../evidence/geo/2026-11-26/README.md)); AI crawler access test with curl and 12 published crawler user agents, and a machine-readable inventory of `robots.txt`, sitemaps, feeds, JSON-LD, and linked PDFs ([Step 2 part A evidence](../../../evidence/geo/2026-11-30/step2a/README.md)); review of how 27 third-party sources, Wikipedia, and Wikidata describe NITA and the program ([Step 2 part B evidence](../../../evidence/geo/2026-11-30/step2b/README.md)); answers from ChatGPT (all prompts) and Perplexity (3 prompts) on 2026-11-30 and from Gemini and Google AI Mode (all prompts) on 2026-12-01, captured signed out in the built-in browser ([first pass](../../../evidence/geo/2026-11-30/step2c/README.md), [second pass](../../../evidence/geo/2026-12-01/step2c/README.md)), and a second run of 11 prompts on ChatGPT, Gemini, and Google AI Mode on 2026-12-01 ([third pass](../../../evidence/geo/2026-12-01/step2c-repeat/README.md)), scored against the fact sheet ([fourth pass](../../../evidence/geo/2026-12-01/step2c-scoring/README.md)); and all 40 prompts on Perplexity signed in to a free account on 2026-12-01, with a second run of the 11 marked prompts, scored separately ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)). SEO and AEO evidence is reused as listed in the [work plan](geo-audit-plan.md#what-seo-already-collected-and-how-geo-reuses-it). The review is AI-assisted: Claude collects and analyzes the evidence, and the team reviews each part.
+- **Methods and tools:** fact sheet built from evidence already checked in the SEO and AEO reviews; prompt set drafted from the AEO question inventory; platform availability check in the built-in browser ([Step 1 evidence](../../../evidence/geo/2026-11-26/README.md)); AI crawler access test with curl and 12 published crawler user agents, and a machine-readable inventory of `robots.txt`, sitemaps, feeds, JSON-LD, and linked PDFs ([Step 2 part A evidence](../../../evidence/geo/2026-11-30/step2a/README.md)); review of how 27 third-party sources, Wikipedia, and Wikidata describe NITA and the program ([Step 2 part B evidence](../../../evidence/geo/2026-11-30/step2b/README.md)); answers from ChatGPT (all prompts) and Perplexity (3 prompts) on 2026-11-30 and from Gemini and Google AI Mode (all prompts) on 2026-12-01, captured signed out in the built-in browser ([first pass](../../../evidence/geo/2026-11-30/step2c/README.md), [second pass](../../../evidence/geo/2026-12-01/step2c/README.md)), and a second run of 11 prompts on ChatGPT, Gemini, and Google AI Mode on 2026-12-01 ([third pass](../../../evidence/geo/2026-12-01/step2c-repeat/README.md)), scored against the fact sheet ([fourth pass](../../../evidence/geo/2026-12-01/step2c-scoring/README.md)); and all 40 prompts on Perplexity signed in to a free account on 2026-12-01, with a second run of the 11 marked prompts, scored separately ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)). Assessment in Step 3 on 2026-12-01: crawler access rechecks, the fare portal and scanned PDFs ([part A](../../../evidence/geo/2026-12-01/step3a/README.md)); markup, feed, and PDF titles ([part B](../../../evidence/geo/2026-12-01/step3b/README.md)); 50 official documents and 18 cited posts ([part C](../../../evidence/geo/2026-12-01/step3c/README.md)); and causes traced for 63 answers, with 26 third-party pages rechecked ([part D](../../../evidence/geo/2026-12-01/step3d/README.md)). SEO and AEO evidence is reused as listed in the [work plan](geo-audit-plan.md#what-seo-already-collected-and-how-geo-reuses-it). The review is AI-assisted: Claude collects and analyzes the evidence, and the team reviews each part.
 - **Control checklist:** [GEO review matrix](geo-review-matrix.md#review-controls-and-current-status)
 
 ## Summary
@@ -76,9 +76,8 @@
 - **Recommendation:**
   - **Review the CloudFront rule** with the data hub's hosting team. Confirm whether verified search engine crawlers and user-requested AI fetchers are meant to be refused.
   - **If the reports are meant to be public,** allow those crawlers and let `robots.txt` be fetched.
-  - **Also consider:**
-    - publishing the key reports, or a summary page with the main figures, on `nita.illinois.gov`;
-    - linking the reports by their `datahub.nita.illinois.gov` address instead of `rtams.org`.
+  - **Publish the key figures on the main website:** consider publishing the key reports, or a summary page with the main figures, on `nita.illinois.gov`.
+  - **Update the report links:** link the reports by their `datahub.nita.illinois.gov` address instead of `rtams.org`.
 - **Implementation complexity:** Medium. It needs the data hub's hosting or security team, and confirmation of which crawlers are intended to be refused.
 
 ### The Travel Assistance Digital Library offers RTA-only rider documents, including an expired Access pilot, that platforms cite for current guidance
@@ -156,7 +155,7 @@
     - Ask the City of Chicago (MOPD, which owns the CHI 311 article and the MOPD page), the 44th Ward, Kane County, SWCCCASE, and St. Charles to update their pages.
     - Give them a short, ready-to-use text: the NITA program names, the NITA Fare Programs portal, `nita.illinois.gov` links, and a line that NITA replaced the RTA on 2026-09-01.
     - Start with CHI 311, the most cited page.
-  - **Wikidata:** follow Wikidata's conflict-of-interest guidance. Update the RTA item, or ask an independent editor to do so: an end date of 2026-09-01, a past-tense description, and its former website marked as no longer current.
+  - **Update the RTA Wikidata item:** follow Wikidata's conflict-of-interest guidance. Update the RTA item, or ask an independent editor to do so: an end date of 2026-09-01, a past-tense description, and its former website marked as no longer current.
   - **Repeat the check:** once the NITA documents in `GEO-NITA-007` are fixed, check again which third-party pages answers cite.
 - **Implementation complexity:** Medium. Each change is small, but there are several page owners and each change depends on them.
 
@@ -178,11 +177,11 @@
   - **Who is affected:** riders and the public who ask about NITA by its acronym may receive answers that mix in another organization.
   - Better markup does not guarantee that platforms will change their answers.
 - **Recommendation:**
-  - **Description:** give the organization nodes a plain identifying `description`, for example: “The Northern Illinois Transit Authority (NITA) is the regional transit agency for Cook, DuPage, Kane, Lake, McHenry, and Will counties. It oversees CTA, Metra, and Pace, and replaced the Regional Transportation Authority (RTA) on September 1, 2026.” Keep the mission statement for the page text.
-  - **Links and properties:**
+  - **Rewrite the description:** give the organization nodes a plain identifying `description`, for example: “The Northern Illinois Transit Authority (NITA) is the regional transit agency for Cook, DuPage, Kane, Lake, McHenry, and Will counties. It oversees CTA, Metra, and Pace, and replaced the Regional Transportation Authority (RTA) on September 1, 2026.” Keep the mission statement for the page text.
+  - **Add links and properties:**
     - add the Wikidata and Wikipedia URLs to `sameAs`, together with the six social profiles that `SEO-NITA-016` lists;
     - add `areaServed` (the six counties) and `foundingDate` (2026-09-01).
-  - **Check the Wikidata item** at the same time; Step 3 part C covers the RTA item.
+  - **Check the Wikidata items** at the same time; the RTA item is covered in `GEO-NITA-009`.
 - **Implementation complexity:** Low (SEO plugin configuration).
 - **Related standard:** [schema.org/GovernmentOrganization](https://schema.org/GovernmentOrganization) and [Google Search Central: Organization structured data](https://developers.google.com/search/docs/appearance/structured-data/organization).
 
@@ -205,6 +204,7 @@
   - **Make it routine:** add this to the board-materials publishing checklist, starting with the 2026 decks.
   - **Fix rider PDFs:** correct the title and author of current rider PDFs when they are next revised (the branding inside them is `AEO-NITA-002`).
 - **Implementation complexity:** Low for new files. Correcting existing files is Medium because it involves many documents.
+- **Related standard:** [WCAG 2.1 success criterion 2.4.2 Page Titled](https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html), technique [PDF18: Specifying the document title](https://www.w3.org/WAI/WCAG21/Techniques/pdf/PDF18)
 
 ### RTA-era posts and press releases do not say on the page that the RTA wrote them, and their markup credits NITA
 
@@ -255,6 +255,7 @@
   - **Check the by-laws document:** the file is named for the RTA. If NITA has adopted its own by-laws, publish them in its place; if not, say which document applies.
   - **Link the HTTPS address directly.**
 - **Implementation complexity:** Low.
+- **Related standard:** [WCAG 2.1 success criterion 1.4.5 Images of Text](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html)
 
 ### The blog feed is titled “RTA” and no page links to it
 
@@ -271,6 +272,7 @@
   - **Make it discoverable:** declare it with an autodiscovery tag on the Blog and News pages.
   - **Decide on press releases:** consider a feed for press releases as well. If the team does not want a feed, remove it instead.
 - **Implementation complexity:** Low (CMS template settings).
+- **Related standard:** [RSS Advisory Board: RSS Autodiscovery](https://www.rssboard.org/rss-autodiscovery)
 
 ## Positive Observations
 
@@ -282,7 +284,8 @@
 
 ## Limitations
 
-- Generative answers change with the platform, model, mode, date, location, and signed-in state. Tests run signed out through a US connection with a Chicago, Illinois IP address, in a new conversation for each prompt; the sample shows what the platforms answered on the test dates and does not measure visibility, share of answers, or traffic.
+- Generative answers change with the platform, model, mode, date, location, and signed-in state. Tests on ChatGPT, Gemini, and Google AI Mode ran signed out through a US connection with a Chicago, Illinois IP address, in a new conversation for each prompt; the sample shows what the platforms answered on the test dates and does not measure visibility, share of answers, or traffic.
+- Perplexity was tested signed in to a free account on 2026-12-01, and the other platforms signed out. Its 51 answers are scored separately and are not added to the 157 signed-out answers.
 - Server logs and analytics are outside the agreed scope, so actual AI crawler visits and how often answers cite the website cannot be verified.
 - Crawler access was tested with borrowed user agents from a single connection, not from the crawlers' own IP addresses: a block shows a rule that matches the request, but a success does not prove the real crawler is allowed.
 - Links between answers and sources are correlations in a sample. An answer that cites an RTA-only document and names the RTA as current is consistent with the document being the source of that wording, but does not prove it; 9 of the 29 answers that present the RTA as current cite no such source, and two prompts use the RTA name themselves.

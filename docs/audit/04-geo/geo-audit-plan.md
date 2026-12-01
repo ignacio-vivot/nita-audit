@@ -172,4 +172,15 @@ The GEO workstream is ready for consolidation when:
   Step 3 is complete. The PDF dates in `step3c/doc-check.csv` were rewritten in UTC.
 - Step 4 part A completed 2026-12-01: every control in the [matrix](geo-review-matrix.md#review-controls-and-current-status) has a final status for both websites. Rows whose issues are recorded in AEO or SEO now say “Finding recorded” with those IDs. A synthesis row lists the 11 GEO findings by priority and the three themes that link them: the transition from the RTA, machine access, and identity. The Perplexity coverage limit was recorded in the accurate-retrieval row; it was resolved the same day by the fifth pass.
 - Step 2 part C fifth pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)): a team member signed in to a free Perplexity account. All 40 prompts and the second run of the 11 marked prompts were run there (51 answers) and scored separately from the 157 signed-out answers. 32 of the 40 first-run answers are correct. The patterns match the other platforms: RTA-only official documents and RTA-era program posts behind most answers that present the RTA as current, and My Transit Benefit credited to the CTA. No new finding.
-- Next: Step 4 part B (validate the 11 findings against the authoring guide and order them by priority), then part C (recommendation types) and part D (roadmap inputs).
+- Step 4 part B completed 2026-12-01: all 11 findings were checked against the authoring guide.
+  - **Format and wording:** every finding has all fields in order, a dated and reproducible evidence trail, and no compliance or citation claims.
+  - **Fixes:**
+    - Three recommendation labels were rewritten to start with a verb.
+    - A stale reference in `GEO-NITA-004` now points to `GEO-NITA-009`.
+    - Related standards were added where one applies (`GEO-NITA-003`, `005`, `006`).
+  - **Order and priorities:** the order is unchanged.
+    - Medium findings come first: the technical access issues (`001`, `002`), then content (`007`) and third-party sources (`009`).
+    - Low findings are ordered by their observed effect on answers.
+    - No priority changed. `GEO-NITA-007` stays Medium, because answers keep the correct facts and the RTA addresses still redirect.
+  - **Reports:** the methods now list the Step 3 evidence, and the limitations note that Perplexity was tested signed in.
+- Next: Step 4 part C (classify each recommendation as technical, editorial, or requiring client confirmation, noting third-party dependencies), then part D (roadmap inputs).
