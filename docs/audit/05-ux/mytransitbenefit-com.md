@@ -3,7 +3,7 @@
 ## Assessment Scope
 
 - **Website:** mytransitbenefit.com
-- **Review date:** 2026-11-29 (one incidental finding only; full review not started)
+- **Review date:** 2026-11-29 to 2026-11-30
 - **Pages, templates, or journeys reviewed:** All 4 known pages, full heuristic pass (desktop, 360×740 mobile; selected widths 500-1024px for the hero-caption defect) — Homepage (`/`), I'm an Employer (`/employers`), I'm an Employee (`/employees`), Behind the Benefits (`/behind-the-benefits`)
 - **Methods and tools:** Manual heuristic walkthrough (Nielsen's 10 usability heuristics) in a desktop browser and at 360×740 mobile (Chrome DevTools device emulation); DOM/network inspection for the hero-caption and map-embed defects; live interaction testing of both savings calculators
 
@@ -66,21 +66,6 @@ Ordered by priority, then by user or business impact.
 - **Impact:** A visitor reading about the one physical card product in the program sees it referred to by two different organization names in the same breath, which can read as confusing or untrustworthy for a real financial product (a prepaid Mastercard), even though a fix is already planned. "Card Redesign Coming Soon" gives no indication of timeframe, so a visitor (or an internal stakeholder checking progress) has no way to know whether to expect it this month or next year.
 - **Recommendation:** Since a redesign is already planned, use this as supporting documentation for that effort's scope (heading, card artwork, and body copy all need the name fixed, not just one of the three). Separately, consider whether "Coming Soon" should carry an approximate timeframe or be removed until the redesign is closer to shipping.
 - **Implementation complexity:** Low (content/copy fix); redesign itself already in progress per the page's own note
-
-Use this format for each new finding. Order findings by priority, then by user or business impact.
-
-```markdown
-### [Short finding title]
-
-- **Finding ID:** UX-MTB-[NUMBER]
-- **Page or component:** [Page name and URL, if available]
-- **Priority:** Critical / High / Medium / Low
-- **Evidence:** [What was observed, how it was checked, and a link or screenshot reference]
-- **Impact:** [Who is affected and what task, understanding, or outcome is hindered]
-- **Recommendation:** [A concrete action that addresses the observed issue]
-- **Implementation complexity:** Low / Medium / High
-- **Related standard:** [When applicable]
-```
 
 ## Positive Observations
 
