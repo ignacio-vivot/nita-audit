@@ -2,13 +2,14 @@
 
 > Consolidate and sequence recommendations from both websites after the audit findings are reviewed.
 
-**Status (2026-12-01):** Search Engine Optimization (SEO), Answer Engine Optimization (AEO), User Experience (UX), and accessibility inputs. The SEO, AEO, and UX reviews are complete; the accessibility review is complete except for its screen reader session, which the team postponed:
+**Status (2026-12-01):** Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), User Experience (UX), and accessibility inputs. The SEO, AEO, GEO, and UX reviews are complete; the accessibility review is complete except for its screen reader session, which the team postponed:
 - SEO: [NITA report](02-seo/nita-illinois-gov.md), [My Transit Benefit report](02-seo/mytransitbenefit-com.md), [review matrix](02-seo/seo-review-matrix.md);
 - AEO: [NITA report](03-aeo/nita-illinois-gov.md), [My Transit Benefit report](03-aeo/mytransitbenefit-com.md), [review matrix](03-aeo/aeo-review-matrix.md);
+- GEO: [NITA report](04-geo/nita-illinois-gov.md), [My Transit Benefit report](04-geo/mytransitbenefit-com.md), [review matrix](04-geo/geo-review-matrix.md);
 - UX: [NITA report](05-ux/nita-illinois-gov.md), [My Transit Benefit report](05-ux/mytransitbenefit-com.md), [review matrix](05-ux/ux-review-matrix.md);
 - Accessibility: [NITA report](01-accessibility-ada/nita-illinois-gov.md), [My Transit Benefit report](01-accessibility-ada/mytransitbenefit-com.md), [review matrix](01-accessibility-ada/accessibility-review-matrix.md).
 
-The Generative Engine Optimization (GEO) section will add its recommendations before this roadmap is consolidated and re-sequenced across sections.
+All five sections have now added their inputs. The roadmap is ready to be consolidated and re-sequenced across sections.
 
 The UX items were cross-checked against the accessibility findings on 2026-12-01. Where both sections recommend the same change, the accessibility row names the UX item (“with `UX-NITA-010`”), so that one change closes both. Each section keeps its own priority until the roadmap is consolidated:
 - the tabs (`UX-NITA-010`);
@@ -49,6 +50,15 @@ Each recommendation's type (template or component, content, document, or NITA de
 
 The ADA Title II rule's compliance dates were checked again on 2026-12-01. They are 2027-04-26 for public entities with a total population of 50,000 or more, and 2028-04-26 for smaller entities and special district governments. If the earlier date applies, it is less than five months away. Which date applies is a legal question for NITA's counsel ([Title II risk summary](01-accessibility-ada/nita-illinois-gov.md#ada-title-ii-risk-summary)).
 
+## Timing used for the GEO inputs
+
+The GEO inputs use the same three groups and rules as the SEO and AEO inputs (GEO Step 4 part D, 2026-12-01). In addition:
+
+- **Third-party changes:** a recommendation that only another owner can carry out is placed by when NITA should start the request. Its completion depends on that owner. This applies to the City of Chicago, ward, county, and municipal pages, to Wikidata (`GEO-NITA-009`), and to the CTA and Ventra pages (`GEO-MTB-002`).
+- **Shared changes:** where a GEO action is the same change as an SEO, AEO, or accessibility action, it is listed with that action and takes the earlier timing.
+- **Classification:** each recommendation's type, owner, and confirmation are listed in each GEO site report under “Recommendation types and confirmations”.
+- **No guaranteed outcome:** none of these changes guarantees that AI platforms will cite NITA or stop naming the RTA. The GEO reports describe the evidence and the risk.
+
 ## Immediate
 
 - **Server and redirects (nita.illinois.gov):** redirect HTTP to HTTPS on every URL (`SEO-NITA-003`, High).
@@ -65,6 +75,10 @@ The ADA Title II rule's compliance dates were checked again on 2026-12-01. They 
 - **Shared component fixes (nita.illinois.gov):** align the logo's breakpoint with the nav's (`UX-NITA-011`); fix the footer's tablet overflow (`UX-NITA-017`); fix footer icon sizing (`UX-NITA-014`) and field misalignment (`UX-NITA-016`); remove the intro-banner's silent text clipping (`UX-NITA-018`); fix tabbed sections losing their headers on scroll (`UX-NITA-010`); fix the transit-mode gap/misalignment (`UX-NITA-020`); add button hover feedback (`UX-NITA-013`); make the mobile nav menu cover the full screen (`UX-NITA-007`).
 - **Page-specific fixes (nita.illinois.gov):** warn before the Trip Planner redirect (`UX-NITA-008`); sort the map dropdowns (`UX-NITA-009`); fix the Ride Safe App's clipped heading (`UX-NITA-023`) and its "Text" button, which opens a phone call instead of a text (`UX-NITA-029`); fill the Contact page's blank gap (`UX-NITA-025`); fix blog tag-archive labeling (`UX-NITA-027`) and the empty newsletter sidebar (`UX-NITA-028`).
 - **My Transit Benefit:** fix the hero caption's invisible range (`UX-MTB-002`); correct the Savings Calculator's tax-rate error (`UX-MTB-003`).
+- **GEO — rider documents and the fare portal (nita.illinois.gov):**
+  - On the Travel Assistance Digital Library, replace or remove the Access documents that describe a pilot that ended on 2025-07-31, and rewrite the page note that calls every document “still accurate” (`GEO-NITA-007`).
+  - Link the NITA Fare Programs portal by its own address on the three rider pages and name it in the text (`GEO-NITA-001`). Do this together with the Safe Links replacement (`SEO-NITA-026`) and the single portal name (`AEO-NITA-008`).
+- **GEO — My Transit Benefit limits at partner websites:** once the program team confirms the wording, ask CTA and Ventra to correct the $325 and $270 limits and the program name on their transit benefit pages (`GEO-MTB-002`). Do this together with the on-site limit statement (`AEO-MTB-001`).
 - **Accessibility — essential rider and public information (nita.illinois.gov):**
   - Rebuild the tabbed-section component (`A11Y-NITA-019`, Critical; with `UX-NITA-010`).
   - Re-export the 2027 budget book, and say on the budget page how to request an accessible format (`A11Y-NITA-024`).
@@ -96,6 +110,18 @@ The ADA Title II rule's compliance dates were checked again on 2026-12-01. They 
 - **Public and community information (nita.illinois.gov):** a dated NITA Act and sales tax passage with the current rates (`AEO-NITA-005`), and “Who can apply and when” on the three community program pages (`AEO-NITA-006`).
 - **My Transit Benefit content:** an opening passage that names the program and NITA, the three product sections, and common questions for employees and employers (`AEO-MTB-002`, `AEO-MTB-003`). Do this together with the H1 rewrite (`SEO-MTB-003`) and the organization markup (`SEO-MTB-004`).
 - **Navigation and links (both websites):** parent-page links for menu-only pages and the advisory councils (`SEO-NITA-023`), wide fare tables on phones (`SEO-NITA-022`), a direct link from My Transit Benefit to NITA and removal of RTA labels (`SEO-MTB-007`, `SEO-MTB-005`), and the Employers law wording after legal review (`SEO-MTB-008`).
+- **GEO — RTA-era documents and third-party pages (nita.illinois.gov):**
+  - Keep one URL for each Reduced Fare and Ride Free form, and redirect the duplicate and earlier files (the 2025 flow chart, the 2019 Senior Permit application, and the May 2026 RTA system map).
+  - Reissue the most cited Digital Library documents with the NITA name, starting with the Reduced Fare brochure, the ADA Paratransit brochure, and *Your Guide to Travel Independence* (`GEO-NITA-007`). Do this together with the forms reissue (`AEO-NITA-002`, `A11Y-NITA-025`).
+  - Send the ready-to-use text to the City of Chicago (CHI 311 first), the 44th Ward, Kane County, SWCCCASE, and St. Charles, and update the RTA Wikidata item under Wikidata's conflict-of-interest guidance (`GEO-NITA-009`).
+- **GEO — machine-readable signals (nita.illinois.gov):**
+  - Rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate` (`GEO-NITA-004`, with `SEO-NITA-016`).
+  - Add the RTA archive note and markup to posts and press releases dated before 2026-09-01 (`GEO-NITA-008`).
+  - Set stored PDF titles when files are exported, starting with board materials (`GEO-NITA-005`, the same checklist as `A11Y-NITA-027`).
+  - Rename and declare the blog feed (`GEO-NITA-006`).
+  - Replace the two scanned PDFs with text versions and confirm which by-laws apply (`GEO-NITA-003`).
+- **GEO — data hub (nita.illinois.gov):** review the CloudFront rule with the data hub's owners and decide whether the reports are meant to be public (`GEO-NITA-002`, with the Data Hub redirects in `SEO-NITA-018`).
+- **GEO — My Transit Benefit:** redirect the earlier RTA employer guide to the current one (`GEO-MTB-001`).
 - **Translation and content gaps (nita.illinois.gov):** investigate why the homepage's first hero slide isn't translated (`UX-NITA-002`); add a homepage section with task-oriented entry points, reusing the existing `/riders` tabbed pattern (`UX-NITA-004`, partial).
 - **Meeting Materials filter (nita.illinois.gov):** update the Category/Year filters in place instead of a full page reload (`UX-NITA-026`).
 - **Low-priority polish (nita.illinois.gov):** add introductory copy to the Contact page form (`UX-NITA-024`); make the automatic browser-language translation less silent (`UX-NITA-012`); fix the stray duplicate comma in the Spanish footer text (`UX-NITA-015`).
@@ -133,6 +159,7 @@ The ADA Title II rule's compliance dates were checked again on 2026-12-01. They 
 - **Image alternative text (both websites):** a required alternative-text field and descriptions for content images, coordinated with the accessibility section (`SEO-NITA-017`, `SEO-MTB-005`).
 - **Meeting pages (nita.illinois.gov, optional):** if NITA decides to give each board meeting and public hearing its own page, add `Event` markup that matches the page (part of `AEO-NITA-009`); Google showed no events panel for board meeting searches on 2026-11-26.
 - **Content governance (nita.illinois.gov):** owners and review dates for time-sensitive content and a publishing check for email-copied links (process parts of `SEO-NITA-027` and `SEO-NITA-026`).
+- **GEO — existing PDF titles (nita.illinois.gov):** correct the stored titles and authors of existing PDFs as they are revised, after the export routine in `GEO-NITA-005` is in place.
 - **Homepage audience priority (nita.illinois.gov):** confirm with the client which audience the site should prioritize, then give Riders more visual prominence if confirmed (`UX-NITA-005`); if pursued, a guided step-by-step eligibility tool for complex rider programs is a larger, separate effort (`UX-NITA-004`, guided-tool option).
 - **My Transit Benefit translation:** confirm with the client whether a sitewide translation layer (matching nita.illinois.gov) is in scope, then evaluate adding one (`UX-MTB-005`).
 - **Accessibility — alternative text (nita.illinois.gov):** a CMS alternative-text field with a decorative option, then descriptions, shared components first (`A11Y-NITA-035`, with `SEO-NITA-017`). The logo's “RTA” name and the menu icons can be fixed at once.
@@ -154,6 +181,9 @@ The ADA Title II rule's compliance dates were checked again on 2026-12-01. They 
 | AEO — Correct the board meeting pattern, start times, comment email link, and calendar title. (`AEO-NITA-003`) | nita.illinois.gov | Medium | Low | Immediate |
 | AEO — Correct the agency name and email link on FOIA after confirming the contact details; reissue the request form. (`AEO-NITA-007`) | nita.illinois.gov | Medium | Low | Immediate |
 | AEO — State the 2026 limits the same way on every page and explain the savings figures. (`AEO-MTB-001`) | mytransitbenefit.com | Medium | Low | Immediate |
+| GEO — Replace or remove the expired Access documents on the Digital Library and rewrite its page note (reissue of the other documents is Short-term). (`GEO-NITA-007`) | nita.illinois.gov | Medium | Medium | Immediate |
+| GEO — Link the fare portal as `fares.nita.illinois.gov` and name it in the text (with `SEO-NITA-026` and `AEO-NITA-008`). (`GEO-NITA-001`) | nita.illinois.gov | Medium | Low | Immediate |
+| GEO — Ask CTA and Ventra to correct the limit and program name on their transit benefit pages (third-party; with `AEO-MTB-001`). (`GEO-MTB-002`) | mytransitbenefit.com | Medium | Low | Immediate |
 | UX — Rebuild the carousel slide layout so translated text doesn't overlap; test across languages. (`UX-NITA-001`) | nita.illinois.gov | High | Medium | Immediate |
 | UX — Set `dir="rtl"` for Arabic/Urdu so layout mirrors correctly. (`UX-NITA-006`) | nita.illinois.gov | High | Medium | Immediate |
 | UX — Add a manual Weglot override for "Riders" in Polish; spot-check other labels. (`UX-NITA-003`) | nita.illinois.gov | Medium | Low | Immediate |
@@ -231,6 +261,14 @@ The ADA Title II rule's compliance dates were checked again on 2026-12-01. They 
 | AEO — Add “Who can apply and when” to Access to Transit, Community Planning, and Section 5310. (`AEO-NITA-006`) | nita.illinois.gov | Low | Low | Short-term |
 | AEO — Use one name for each permit, the fare portal, and the Access Program; fix the Ride Free replacement text. (`AEO-NITA-008`) | nita.illinois.gov | Low | Low | Short-term |
 | AEO — Open the homepage and Employees with a short statement of what the program is and who runs it. (`AEO-MTB-002`) | mytransitbenefit.com | Low | Low | Short-term |
+| GEO — Send update requests to the City, ward, county, and municipal pages that present the RTA programs as current, and update the RTA Wikidata item (third-party). (`GEO-NITA-009`) | nita.illinois.gov | Medium | Medium | Short-term |
+| GEO — Review the data hub's CloudFront rule and decide whether the reports should be readable by crawlers (with `SEO-NITA-018`). (`GEO-NITA-002`) | nita.illinois.gov | Medium | Medium | Short-term |
+| GEO — Rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate` (with `SEO-NITA-016`). (`GEO-NITA-004`) | nita.illinois.gov | Low | Low | Short-term |
+| GEO — Set stored PDF titles at export and add them to the publication checklist (with `A11Y-NITA-027`); existing files Long-term. (`GEO-NITA-005`) | nita.illinois.gov | Low | Low | Short-term |
+| GEO — Show an RTA archive note on posts and press releases before 2026-09-01 and fix their author markup. (`GEO-NITA-008`) | nita.illinois.gov | Low | Low | Short-term |
+| GEO — Replace the scanned by-laws and Title VI form with text versions; link HTTPS directly. (`GEO-NITA-003`) | nita.illinois.gov | Low | Low | Short-term |
+| GEO — Rename the blog feed and declare it with an autodiscovery tag, or remove it. (`GEO-NITA-006`) | nita.illinois.gov | Low | Low | Short-term |
+| GEO — Redirect the earlier RTA employer guide to the current guide. (`GEO-MTB-001`) | mytransitbenefit.com | Low | Low | Short-term |
 | UX — Confirm why hero slide 1 is excluded from Weglot and fix it. (`UX-NITA-002`) | nita.illinois.gov | Medium | Medium | Short-term |
 | UX — Add a homepage section with task-oriented entry points, reusing the `/riders` tabbed pattern. (`UX-NITA-004`) | nita.illinois.gov | Medium | Low to Medium | Short-term |
 | UX — Update Meeting Materials filters in place instead of a full page reload. (`UX-NITA-026`) | nita.illinois.gov | Medium | Medium | Short-term |

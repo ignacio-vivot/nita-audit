@@ -187,4 +187,15 @@ The GEO workstream is ready for consolidation when:
   - **NITA:** 6 technical and editorial, 2 technical, and 1 third-party outreach (`GEO-NITA-009`: City of Chicago, ward, county and municipal pages, and Wikidata).
   - **My Transit Benefit:** 1 technical (`GEO-MTB-001`) and 1 third-party outreach with editorial work on the program website (`GEO-MTB-002`: CTA and Ventra).
   - **Document changes:** every recommendation that removes or replaces a document keeps its URL working or redirects it.
-- Next: Step 4 part D: add GEO inputs to the [roadmap](../06-recommendations-and-roadmap.md), grouped with the related SEO and AEO actions, and check the completion criteria.
+- Step 4 part D completed 2026-12-01: the 11 GEO findings were added to the [roadmap](../06-recommendations-and-roadmap.md), grouped with the related SEO, AEO, and accessibility actions.
+  - **Timing:** 3 Immediate and 8 Short-term. The Immediate items are the expired Access documents and the Digital Library note, the fare portal link, and the request to CTA and Ventra. Correcting existing PDF titles is Long-term.
+  - **Third-party changes:** they are placed by when NITA should start the request, and their completion depends on the owners.
+  - **Reports:** both summaries were rewritten as final. The NITA “Findings at a glance” table now has a timing column, and the review dates are closed.
+  - **Completion criteria, all met:**
+    - all six proposal areas are in the matrix with a final status for both websites;
+    - every scored answer can be traced to its prompt, platform, and cited URLs;
+    - crawler conclusions state their limits, and server logs are marked **Not verifiable in public scope**;
+    - no finding promises visibility or citation;
+    - every finding is linked from the matrix and the roadmap.
+
+  **Step 4 is complete, and the GEO section is ready for team review.**
