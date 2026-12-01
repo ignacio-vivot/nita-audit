@@ -4,7 +4,7 @@ This folder holds the second run of the 11 prompts marked for variability in the
 
 The 11 prompts are P-NITA-01, 02, 08, 11, 13, 19, 20, 23 and P-MTB-01, 03, 07.
 
-Still to do in Step 2 part C: scoring every answer for accuracy against the [fact sheet](../../2026-11-26/fact-sheet.csv).
+All answers were scored against the [fact sheet](../../2026-11-26/fact-sheet.csv) in the [fourth pass](../step2c-scoring/README.md).
 
 ## Conditions
 

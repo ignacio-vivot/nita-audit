@@ -7,7 +7,7 @@ The team approved the [prompt set](../../2026-11-26/prompt-set.csv) and the use 
 - the second run of the 11 prompts marked for variability;
 - scoring each answer for accuracy against the [fact sheet](../../2026-11-26/fact-sheet.csv).
 
-Citation data is already tabulated below. Gemini and Google AI Mode were run on 2026-12-01 ([second pass](../../2026-12-01/step2c/README.md)).
+Citation data is already tabulated below. The remaining work was done on 2026-12-01: Gemini and Google AI Mode in the [second pass](../../2026-12-01/step2c/README.md), the second run in the [third pass](../../2026-12-01/step2c-repeat/README.md), and accuracy scoring in the [fourth pass](../../2026-12-01/step2c-scoring/README.md).
 
 ## Conditions
 
@@ -84,6 +84,6 @@ Only 5 of the 11 My Transit Benefit answers cite `mytransitbenefit.com`.
 
 ## Limits
 
-- **One run each:** one signed-out answer per prompt and platform. Answers change between runs, as the two Perplexity runs of P-NITA-01 show. The 11 marked prompts will be run again.
+- **One run each:** one signed-out answer per prompt and platform. Answers change between runs, as the two Perplexity runs of P-NITA-01 show. The 11 marked prompts were run again in the [third pass](../../2026-12-01/step2c-repeat/README.md).
 - **Perplexity coverage:** it limits signed-out use, so it is represented by 3 prompts only unless a team member signs in.
 - **Snapshot only:** citations show what the platform listed for these answers on this date, not how often the websites are cited in general.

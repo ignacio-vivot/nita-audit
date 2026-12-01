@@ -1,6 +1,6 @@
 # GEO Step 2 part C — platform answer sample, second pass (2026-12-01)
 
-This folder continues the [first pass of 2026-11-30](../../2026-11-30/step2c/README.md) (ChatGPT, all 40 prompts; Perplexity, 3 prompts before it required sign-in). It covers Gemini and Google AI Mode, each with all 40 approved prompts ([prompt set](../../2026-11-26/prompt-set.csv)). Still to do in Step 2 part C: scoring every answer for accuracy against the [fact sheet](../../2026-11-26/fact-sheet.csv). The second run of the 11 prompts marked for variability was done later the same day ([third pass](../step2c-repeat/README.md)).
+This folder continues the [first pass of 2026-11-30](../../2026-11-30/step2c/README.md) (ChatGPT, all 40 prompts; Perplexity, 3 prompts before it required sign-in). It covers Gemini and Google AI Mode, each with all 40 approved prompts ([prompt set](../../2026-11-26/prompt-set.csv)). The answers were scored against the [fact sheet](../../2026-11-26/fact-sheet.csv) in the [fourth pass](../step2c-scoring/README.md). The second run of the 11 prompts marked for variability was done later the same day ([third pass](../step2c-repeat/README.md)).
 
 ## Conditions
 
