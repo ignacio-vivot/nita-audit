@@ -170,4 +170,5 @@ The GEO workstream is ready for consolidation when:
   - the CTA and Ventra pages, cited in 10 and 7 program answers, give $325 and $270 limits and other names for the program, and only 15 of 42 program answers cite `mytransitbenefit.com` (`GEO-MTB-002`, Medium).
 
   Step 3 is complete. The PDF dates in `step3c/doc-check.csv` were rewritten in UTC.
-- Next: Step 4 part A (final status for every matrix row), then parts B to D (validation and ordering, recommendation types, roadmap inputs).
+- Step 4 part A completed 2026-12-01: every control in the [matrix](geo-review-matrix.md#review-controls-and-current-status) has a final status for both websites. Rows whose issues are recorded in AEO or SEO now say “Finding recorded” with those IDs. A synthesis row lists the 11 GEO findings by priority and the three themes that link them: the transition from the RTA, machine access, and identity. The Perplexity coverage limit is recorded in the accurate-retrieval row.
+- Next: Step 4 part B (validate the 11 findings against the authoring guide and order them by priority), then part C (recommendation types) and part D (roadmap inputs).
