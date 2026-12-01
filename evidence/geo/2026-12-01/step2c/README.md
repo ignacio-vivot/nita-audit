@@ -1,8 +1,6 @@
 # GEO Step 2 part C — platform answer sample, second pass (2026-12-01)
 
-This folder continues the [first pass of 2026-11-30](../../2026-11-30/step2c/README.md) (ChatGPT, all 40 prompts; Perplexity, 3 prompts before it required sign-in). It covers Gemini and Google AI Mode, each with all 40 approved prompts ([prompt set](../../2026-11-26/prompt-set.csv)). Still to do in Step 2 part C:
-- the second run of the 11 prompts marked for variability;
-- scoring every answer for accuracy against the [fact sheet](../../2026-11-26/fact-sheet.csv).
+This folder continues the [first pass of 2026-11-30](../../2026-11-30/step2c/README.md) (ChatGPT, all 40 prompts; Perplexity, 3 prompts before it required sign-in). It covers Gemini and Google AI Mode, each with all 40 approved prompts ([prompt set](../../2026-11-26/prompt-set.csv)). Still to do in Step 2 part C: scoring every answer for accuracy against the [fact sheet](../../2026-11-26/fact-sheet.csv). The second run of the 11 prompts marked for variability was done later the same day ([third pass](../step2c-repeat/README.md)).
 
 ## Conditions
 
@@ -54,7 +52,7 @@ Combined with the first pass (ChatGPT: [`citation-summary.csv`](../../2026-11-30
 
 ## Limits
 
-- **One run each:** one signed-out answer per prompt and platform. The 11 marked prompts will be run again to show variability.
+- **One run each:** one signed-out answer per prompt and platform. The 11 marked prompts were run a second time in the [third pass](../step2c-repeat/README.md).
 - **Gemini:** answers without web results carry no citation chips, so their sources cannot be recorded.
 - **AI Mode:** the source panel lists only the sources shown without expanding “related results”.
 - **Snapshot only:** citations show what each platform listed for these answers on this date, not how often the websites are cited in general.

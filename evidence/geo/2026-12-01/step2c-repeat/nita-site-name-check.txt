@@ -1,0 +1,21 @@
+Site name signals on nita.illinois.gov, checked with curl 8.7.1 at 14:05 UTC on 2026-12-01 (Chicago, Illinois connection)
+
+== https://nita.illinois.gov/
+<meta name="application-name" content="NITA"/>
+<title>Home | Northern Illinois Transit Authority</title>
+<meta content="Northern Illinois Transit Authority" property="og:site_name">
+<meta content="Northern Illinois Transit Authority | Home" property="og:title">
+== https://nita.illinois.gov/riders/free-and-reduced-fare-programs
+<meta name="application-name" content="NITA"/>
+<title>Discounted Fares | Northern Illinois Transit Authority</title>
+<meta content="Northern Illinois Transit Authority" property="og:site_name">
+<meta content="Northern Illinois Transit Authority | Discounted Fares" property="og:title">
+
+Gemini citation chip labels for chips whose URLs are on nita.illinois.gov (first and second runs, 51 answers):
+  45  Regional Transportation Authority
+  33  Regional Transportation Authority - Illinois.gov
+   6  nita.illinois.gov
+   2  Illinois.gov
+   1  Northern Illinois Transit Authority - Illinois.gov
+   1  Northern Illinois Transit Authority
+Grouped chips (labels starting "View source details for citations from") are left out.
