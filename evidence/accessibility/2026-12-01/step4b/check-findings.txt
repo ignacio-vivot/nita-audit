@@ -1,0 +1,62 @@
+== docs/audit/01-accessibility-ada/nita-illinois-gov.md
+  A11Y-NITA-019  Critical Medium  ok
+  A11Y-NITA-024  High     Medium  ok
+  A11Y-NITA-001  High     Low     ok
+  A11Y-NITA-013  High     Low     ok
+  A11Y-NITA-023  High     Low     ok
+  A11Y-NITA-035  Medium   Medium  ok
+  A11Y-NITA-030  Medium   Medium  ok
+  A11Y-NITA-029  Medium   Low     ok
+  A11Y-NITA-033  Medium   Low     ok
+  A11Y-NITA-007  Medium   Low     ok
+  A11Y-NITA-025  Medium   Medium  ok
+  A11Y-NITA-037  Medium   Low     ok
+  A11Y-NITA-036  Medium   Medium  ok
+  A11Y-NITA-015  Medium   Medium  ok
+  A11Y-NITA-008  Medium   Low     ok
+  A11Y-NITA-002  Medium   Low     ok
+  A11Y-NITA-031  Medium   Medium  ok
+  A11Y-NITA-020  Medium   Low     ok
+  A11Y-NITA-009  Medium   Low     ok
+  A11Y-NITA-021  Medium   Low     ok
+  A11Y-NITA-014  Medium   Low     ok
+  A11Y-NITA-017  Medium   Low     ok
+  A11Y-NITA-018  Medium   Low     ok
+  A11Y-NITA-022  Low      Low     ok
+  A11Y-NITA-011  Low      Medium  ok
+  A11Y-NITA-016  Low      Low     ok
+  A11Y-NITA-004  Low      Low     ok
+  A11Y-NITA-012  Low      Low     ok
+  A11Y-NITA-010  Low      Low     ok
+  A11Y-NITA-003  Low      Low     ok
+  A11Y-NITA-034  Low      Low     ok
+  A11Y-NITA-027  Low      Low     ok
+  A11Y-NITA-026  Low      Low     ok
+  A11Y-NITA-028  Low      Low     ok
+  A11Y-NITA-032  Low      Low     ok
+  A11Y-NITA-005  Low      Low     ok
+  A11Y-NITA-006  Low      Low     ok
+  37 findings; duplicate IDs: none; missing numbers: none
+  findings ordered by priority: ok
+  'Findings at a glance' matches the findings (order, title, priority, complexity, anchor): ok
+  by priority: Critical 1, High 4, Medium 18, Low 14
+== docs/audit/01-accessibility-ada/mytransitbenefit-com.md
+  A11Y-MTB-001  Medium   Low     ok
+  A11Y-MTB-010  Medium   Low     ok
+  A11Y-MTB-002  Medium   Low     ok
+  A11Y-MTB-008  Medium   Low     ok
+  A11Y-MTB-012  Medium   Low     ok
+  A11Y-MTB-009  Low      Low     ok
+  A11Y-MTB-014  Low      Low     ok
+  A11Y-MTB-006  Low      Low     ok
+  A11Y-MTB-011  Low      Low     ok
+  A11Y-MTB-005  Low      Low     ok
+  A11Y-MTB-013  Low      Low     ok
+  A11Y-MTB-003  Low      Low     ok
+  A11Y-MTB-007  Low      Low     ok
+  A11Y-MTB-004  Low      Low     ok
+  14 findings; duplicate IDs: none; missing numbers: none
+  findings ordered by priority: ok
+  'Findings at a glance' matches the findings (order, title, priority, complexity, anchor): ok
+  by priority: Critical 0, High 0, Medium 5, Low 9
+problems: 0
