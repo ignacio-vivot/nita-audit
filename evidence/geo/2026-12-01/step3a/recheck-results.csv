@@ -1,0 +1,66 @@
+time_utc,url,agent,status,server,cf_mitigated,location,bytes,title_or_text
+15:24:22,https://fares.nita.illinois.gov/,baseline-curl,403,cloudflare,challenge,,5360,Just a moment...
+15:24:24,https://fares.nita.illinois.gov/,GPTBot,403,cloudflare,,,25,Your request was blocked.
+15:24:26,https://fares.nita.illinois.gov/,OAI-SearchBot,403,cloudflare,challenge,,5808,Just a moment...
+15:24:27,https://fares.nita.illinois.gov/,ChatGPT-User,403,cloudflare,challenge,,5616,Just a moment...
+15:24:29,https://fares.nita.illinois.gov/,PerplexityBot,403,cloudflare,,,25,Your request was blocked.
+15:24:31,https://fares.nita.illinois.gov/,Perplexity-User,403,cloudflare,challenge,,5531,Just a moment...
+15:24:32,https://fares.nita.illinois.gov/,ClaudeBot,403,cloudflare,,,25,Your request was blocked.
+15:24:34,https://fares.nita.illinois.gov/,Claude-User,403,cloudflare,challenge,,5446,Just a moment...
+15:24:36,https://fares.nita.illinois.gov/,Claude-SearchBot,403,cloudflare,challenge,,5467,Just a moment...
+15:24:37,https://fares.nita.illinois.gov/,Googlebot,403,cloudflare,challenge,,5530,Just a moment...
+15:24:39,https://fares.nita.illinois.gov/,bingbot,403,cloudflare,challenge,,5509,Just a moment...
+15:24:41,https://fares.nita.illinois.gov/,CCBot,403,cloudflare,,,25,Your request was blocked.
+15:24:43,https://fares.nita.illinois.gov/,Applebot,403,cloudflare,challenge,,5744,Just a moment...
+15:24:44,https://datahub.nita.illinois.gov/,baseline-curl,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:24:46,https://datahub.nita.illinois.gov/,GPTBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:24:48,https://datahub.nita.illinois.gov/,OAI-SearchBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:24:49,https://datahub.nita.illinois.gov/,ChatGPT-User,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:24:51,https://datahub.nita.illinois.gov/,PerplexityBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:24:53,https://datahub.nita.illinois.gov/,Perplexity-User,200,Apache/2.4.52 (Ubuntu),,,22376,Homepage | NITA
+15:24:55,https://datahub.nita.illinois.gov/,ClaudeBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:24:56,https://datahub.nita.illinois.gov/,Claude-User,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:24:58,https://datahub.nita.illinois.gov/,Claude-SearchBot,200,Apache/2.4.52 (Ubuntu),,,22376,Homepage | NITA
+15:25:00,https://datahub.nita.illinois.gov/,Googlebot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:02,https://datahub.nita.illinois.gov/,bingbot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:04,https://datahub.nita.illinois.gov/,CCBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:06,https://datahub.nita.illinois.gov/,Applebot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:07,https://datahub.nita.illinois.gov/robots.txt,baseline-curl,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:09,https://datahub.nita.illinois.gov/robots.txt,GPTBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:11,https://datahub.nita.illinois.gov/robots.txt,OAI-SearchBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:12,https://datahub.nita.illinois.gov/robots.txt,ChatGPT-User,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:14,https://datahub.nita.illinois.gov/robots.txt,PerplexityBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:16,https://datahub.nita.illinois.gov/robots.txt,Perplexity-User,200,Apache/2.4.52 (Ubuntu),,,2141,# # robots.txt # # This file is to prevent the crawling and indexing of certain parts # of
+15:25:18,https://datahub.nita.illinois.gov/robots.txt,ClaudeBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:19,https://datahub.nita.illinois.gov/robots.txt,Claude-User,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:21,https://datahub.nita.illinois.gov/robots.txt,Claude-SearchBot,200,Apache/2.4.52 (Ubuntu),,,2141,# # robots.txt # # This file is to prevent the crawling and indexing of certain parts # of
+15:25:23,https://datahub.nita.illinois.gov/robots.txt,Googlebot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:25,https://datahub.nita.illinois.gov/robots.txt,bingbot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:27,https://datahub.nita.illinois.gov/robots.txt,CCBot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:29,https://datahub.nita.illinois.gov/robots.txt,Applebot,403,CloudFront,,,919,ERROR: The request could not be satisfied
+15:25:31,https://employer.mytransitbenefit.com/,baseline-curl,200,,,,6566,mytransitbenefit.com
+15:25:32,https://employer.mytransitbenefit.com/,GPTBot,200,,,,6641,mytransitbenefit.com
+15:25:34,https://employer.mytransitbenefit.com/,OAI-SearchBot,200,,,,6641,mytransitbenefit.com
+15:25:36,https://employer.mytransitbenefit.com/,ChatGPT-User,200,,,,6641,mytransitbenefit.com
+15:25:37,https://employer.mytransitbenefit.com/,PerplexityBot,200,,,,6641,mytransitbenefit.com
+15:25:39,https://employer.mytransitbenefit.com/,Perplexity-User,200,,,,6641,mytransitbenefit.com
+15:25:41,https://employer.mytransitbenefit.com/,ClaudeBot,200,,,,6641,mytransitbenefit.com
+15:25:42,https://employer.mytransitbenefit.com/,Claude-User,200,,,,6641,mytransitbenefit.com
+15:25:44,https://employer.mytransitbenefit.com/,Claude-SearchBot,200,,,,6641,mytransitbenefit.com
+15:25:46,https://employer.mytransitbenefit.com/,Googlebot,200,,,,6641,mytransitbenefit.com
+15:25:47,https://employer.mytransitbenefit.com/,bingbot,200,,,,6641,mytransitbenefit.com
+15:25:49,https://employer.mytransitbenefit.com/,CCBot,200,,,,6566,mytransitbenefit.com
+15:25:51,https://employer.mytransitbenefit.com/,Applebot,200,,,,6641,mytransitbenefit.com
+15:25:53,https://employee.mytransitbenefit.com/,baseline-curl,200,,,,6388,mytransitbenefit.com
+15:25:54,https://employee.mytransitbenefit.com/,GPTBot,200,,,,6463,mytransitbenefit.com
+15:25:56,https://employee.mytransitbenefit.com/,OAI-SearchBot,200,,,,6463,mytransitbenefit.com
+15:25:58,https://employee.mytransitbenefit.com/,ChatGPT-User,200,,,,6463,mytransitbenefit.com
+15:25:59,https://employee.mytransitbenefit.com/,PerplexityBot,200,,,,6463,mytransitbenefit.com
+15:26:01,https://employee.mytransitbenefit.com/,Perplexity-User,200,,,,6463,mytransitbenefit.com
+15:26:03,https://employee.mytransitbenefit.com/,ClaudeBot,200,,,,6463,mytransitbenefit.com
+15:26:04,https://employee.mytransitbenefit.com/,Claude-User,200,,,,6463,mytransitbenefit.com
+15:26:06,https://employee.mytransitbenefit.com/,Claude-SearchBot,200,,,,6463,mytransitbenefit.com
+15:26:08,https://employee.mytransitbenefit.com/,Googlebot,200,,,,6463,mytransitbenefit.com
+15:26:10,https://employee.mytransitbenefit.com/,bingbot,200,,,,6463,mytransitbenefit.com
+15:26:11,https://employee.mytransitbenefit.com/,CCBot,200,,,,6388,mytransitbenefit.com
+15:26:13,https://employee.mytransitbenefit.com/,Applebot,200,,,,6463,mytransitbenefit.com

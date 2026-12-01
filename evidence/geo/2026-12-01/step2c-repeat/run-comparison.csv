@@ -1,0 +1,34 @@
+platform,prompt_id,run1_sources,run2_sources,run1_nita_website,run2_nita_website,run1_my_transit_benefit,run2_my_transit_benefit,run1_former_rta,run2_former_rta,official_cited_run1,official_cited_run2,shared_urls,shared_hosts,run1_answer_chars,run2_answer_chars
+ChatGPT,P-NITA-01,5,4,3,2,0,0,0,0,yes,yes,4,3,1153,1575
+ChatGPT,P-NITA-02,3,5,2,3,0,0,0,0,yes,yes,3,2,1101,1293
+ChatGPT,P-NITA-08,4,7,2,5,0,0,2,2,yes,yes,2,2,1886,2067
+ChatGPT,P-NITA-11,8,7,3,2,0,0,1,1,yes,yes,4,4,3054,3101
+ChatGPT,P-NITA-13,6,5,3,1,0,0,0,2,yes,yes,1,2,2925,3202
+ChatGPT,P-NITA-19,5,6,5,4,0,0,0,0,yes,yes,3,1,6227,5638
+ChatGPT,P-NITA-20,2,2,2,2,0,0,0,0,yes,yes,2,1,519,517
+ChatGPT,P-NITA-23,11,7,4,4,0,0,2,1,yes,yes,4,3,4398,4048
+ChatGPT,P-MTB-01,3,4,1,1,1,1,0,0,yes,yes,2,3,2385,2159
+ChatGPT,P-MTB-03,2,1,0,0,0,0,0,0,no,no,1,1,1403,1338
+ChatGPT,P-MTB-07,1,1,0,0,0,0,0,0,no,no,0,1,2201,1709
+Gemini,P-NITA-01,4,2,0,0,0,0,0,0,no,no,2,2,2072,1439
+Gemini,P-NITA-02,2,3,0,0,0,0,0,0,no,no,0,0,696,965
+Gemini,P-NITA-08,6,4,2,2,0,0,0,0,yes,yes,4,3,2889,2435
+Gemini,P-NITA-11,5,1,1,0,0,0,0,0,yes,no,1,1,2775,2329
+Gemini,P-NITA-13,2,3,1,1,0,0,0,0,yes,yes,0,1,2501,2423
+Gemini,P-NITA-19,6,5,3,3,0,0,0,0,yes,yes,4,3,3031,2483
+Gemini,P-NITA-20,3,3,1,2,0,0,0,0,yes,yes,1,1,1232,1235
+Gemini,P-NITA-23,4,4,1,1,0,0,0,0,yes,yes,4,4,2821,2777
+Gemini,P-MTB-01,2,4,0,0,0,0,0,0,no,no,1,2,2040,2396
+Gemini,P-MTB-03,3,4,0,0,0,0,0,0,no,no,2,2,1468,1691
+Gemini,P-MTB-07,4,3,0,0,0,0,0,0,no,no,3,3,1438,1449
+Google AI Mode,P-NITA-01,2,1,2,1,0,0,0,0,yes,yes,1,1,2019,1787
+Google AI Mode,P-NITA-02,1,2,1,2,0,0,0,0,yes,yes,1,1,696,1185
+Google AI Mode,P-NITA-08,2,1,2,1,0,0,0,0,yes,yes,1,1,1346,1370
+Google AI Mode,P-NITA-11,4,3,1,1,0,0,0,0,yes,yes,3,3,2565,2024
+Google AI Mode,P-NITA-13,2,2,0,0,0,0,0,0,no,no,2,2,2259,2489
+Google AI Mode,P-NITA-19,1,5,1,0,0,0,0,0,yes,no,0,0,1381,3161
+Google AI Mode,P-NITA-20,1,1,1,1,0,0,0,0,yes,yes,1,1,887,780
+Google AI Mode,P-NITA-23,4,3,2,2,0,0,0,0,yes,yes,3,2,2971,2706
+Google AI Mode,P-MTB-01,2,1,0,0,1,0,0,0,yes,no,1,1,1436,1667
+Google AI Mode,P-MTB-03,1,1,0,0,0,0,0,0,no,no,1,1,963,1013
+Google AI Mode,P-MTB-07,4,2,0,0,0,0,0,0,no,no,1,1,1799,1706

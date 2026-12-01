@@ -1,0 +1,98 @@
+## https://nita.illinois.gov/
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/riders
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/riders/how-to-ride
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/riders/paying-for-your-ride
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/riders/free-and-reduced-fare-programs
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/riders/access
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/riders/accessible-transit
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/communities
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/communities/community-planning
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/communities/access-to-transit-program
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/transit-funding/2027-regional-transit-budget
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/region/how-system-working
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/blog
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide
+  "15 percent of CTA riders and 20" color=rgb(10, 127, 174) weight=700 underline=none cursor=auto parent="Survey data suggests that about 15 percent of CTA riders and 20 percent of Pace riders participate in SNAP currently and"
+  "$650 a year" color=rgb(10, 127, 174) weight=700 underline=none cursor=auto parent="Survey data suggests that about 15 percent of CTA riders and 20 percent of Pace riders participate in SNAP currently and"
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/blog/tags/cta
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/about-nita
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/about-nita/transparency
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/safety/app
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/transit-funding/improving-the-system
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/contact
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+## https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee
+  "For the nearest customer service location,
+please call" color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."
+  "." color=rgb(255, 255, 255) weight=400 underline=none cursor=auto parent="For the nearest customer service location, please call 312-913-3110."

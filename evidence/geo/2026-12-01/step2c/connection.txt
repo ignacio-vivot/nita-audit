@@ -1,0 +1,9 @@
+Connection for GEO Step 2 part C, second pass (2026-12-01)
+
+ipinfo.io/json opened in the built-in browser immediately before the first prompt (about 11:43 UTC):
+Chicago, Illinois, US; AS11878 tzulo, inc.
+
+All prompts were sent from the built-in browser on the same connection, not signed in:
+- Gemini: 11:44 to 11:59 UTC.
+- Google AI Mode: 12:00 to 12:11 UTC; no verification page appeared.
+The AI Mode redirect links were resolved with curl 8.7.1 on the same connection at 12:13 UTC.

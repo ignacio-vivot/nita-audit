@@ -1,0 +1,26 @@
+Checked 2026-12-01 15:28 UTC with curl 8.7.1 (Chicago, Illinois connection)
+
+1. How NITA rider pages link the NITA Fare Programs portal (href and link text)
+== https://nita.illinois.gov/riders/free-and-reduced-fare-programs
+   Apply now | http://getaccess.org/
+   new online portal | http://getaccess.org/
+   NITA Fare Programs Portal | http://getaccess.org/
+   NITA Fare Programs Portal | http://getaccess.org/
+   NITA Fare Programs Portal | http://getaccess.org/
+   NITA Fare Programs Portal | http://getaccess.org/
+   NITA Fare Programs Portal | http://getaccess.org/
+   NITA Fare Programs Portal | http://getaccess.org/
+== https://nita.illinois.gov/riders/access
+   GetAccess.org | http://GetAccess.org
+   GetAccess.org | http://GetAccess.org
+   GetAccess.org | http://GetAccess.org
+== https://nita.illinois.gov/riders/accessible-transit
+   https://fares.RTAChicago.org | https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffares.rtachicago.org%2F&data=[...]&sdata=[...]&reserved=0
+
+   The text of the Discounted Fares page mentions the portal by name only; the host fares.nita.illinois.gov does not appear in its HTML: 0 matching lines.
+
+2. Where the portal addresses lead (no redirects followed)
+  http://getaccess.org/ -> 302 https://fares.nita.illinois.gov/
+  https://getaccess.org/ -> 302 https://fares.nita.illinois.gov/
+  https://fares.rtachicago.org/ -> 302 https://fares.nita.illinois.gov/
+  https://fares.nita.illinois.gov/ -> 403 

@@ -1,0 +1,223 @@
+platform,prompt_id,run,url,host,source_class,linked_in_answer_text
+ChatGPT,P-NITA-01,capture,https://nita.illinois.gov/,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-01,capture,https://nita.illinois.gov/about-nita,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-01,capture,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-begins-new-era-for-regional-transit,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-01,capture,https://news.wttw.com/2026/09/10/nita-board-elects-leaders-first-meeting-here-s-what-know-about-new-transit-oversight,news.wttw.com,Other,no
+ChatGPT,P-NITA-01,capture,https://www.wbez.org/transportation/2026/09/10/nita-northern-illinois-transit-authority-cta-metra-pace,www.wbez.org,Other,no
+ChatGPT,P-NITA-02,capture,https://nita.illinois.gov/,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-02,capture,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-begins-new-era-for-regional-transit,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-02,capture,https://news.wttw.com/2026/09/10/nita-board-elects-leaders-first-meeting-here-s-what-know-about-new-transit-oversight,news.wttw.com,Other,no
+ChatGPT,P-NITA-03,capture,https://nita.illinois.gov/blog/2026/01/13/what-happens-next-key-dates-and-deadlines-as-rta-transitions-to-nita-in-2026,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-03,capture,https://gov-pritzker-newsroom.prezly.com/fact-sheet-northern-illinois-transit-authority-act-sb-2111,gov-pritzker-newsroom.prezly.com,State of Illinois,yes
+ChatGPT,P-NITA-03,capture,https://my.ilga.gov/documents/reports/static/Public%20Acts%20Syn.pdf#page=402,my.ilga.gov,State of Illinois,yes
+ChatGPT,P-NITA-03,capture,https://gov-pritzker-newsroom.prezly.com/s/22f63d78-31cf-4b74-a0a4-b3521515ce35,gov-pritzker-newsroom.prezly.com,State of Illinois,no
+ChatGPT,P-NITA-03,capture,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-begins-new-era-for-regional-transit,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-03,capture,https://metroplanning.org/resources/northern-illinois-transit-authority-act-sb2111-overview/,metroplanning.org,Other,no
+ChatGPT,P-NITA-03,capture,https://nita.illinois.gov/blog/2026/01/27/how-the-nita-act-can-advance-a-regional-transit-network-across-six-counties,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-04,capture,https://nita.illinois.gov/transit-funding/moving-the-system,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-04,capture,https://tax.illinois.gov/research/publications/bulletins/fy-2026-34.html,tax.illinois.gov,State of Illinois,yes
+ChatGPT,P-NITA-05,capture,https://www.transitchicago.com/fares/,www.transitchicago.com,Service board or Ventra,yes
+ChatGPT,P-NITA-05,capture,https://www.cbsnews.com/chicago/news/cta-announces-fare-pass-hike-2026/,www.cbsnews.com,Other,no
+ChatGPT,P-NITA-05,capture,https://www.transitchicago.com/assets/1/6/FY2026_Budget_Book.pdf#page=27,www.transitchicago.com,Service board or Ventra,no
+ChatGPT,P-NITA-06,capture,https://nita.illinois.gov/uploads/files/general/NITA-English-System-Map-October-2026.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-06,capture,https://chicagocostofliving.com/metra-fares/,chicagocostofliving.com,Other,no
+ChatGPT,P-NITA-07,capture,https://www.ventrachicago.com/RDP/,www.ventrachicago.com,Service board or Ventra,yes
+ChatGPT,P-NITA-07,capture,https://nita.illinois.gov/uploads/files/general/NITA-English-System-Map-October-2026.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-07,capture,https://www.pacebus.com/fares/transfers,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-08,capture,https://www.rtachicago.org/riders/free-and-reduced-fare-programs,www.rtachicago.org,Former RTA domain,yes
+ChatGPT,P-NITA-08,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Application-Website.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-08,capture,https://nita.illinois.gov/uploads/files/general/Riders/Reduced-Fare-Brochure-240301-mk-v7.pdf#page=2,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-08,capture,https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Brochure-Website.pdf#page=5,www.rtachicago.org,Former RTA domain,no
+ChatGPT,P-NITA-09,capture,https://fares.rtachicago.org/,fares.rtachicago.org,Former RTA domain,yes
+ChatGPT,P-NITA-09,capture,https://www.rtachicago.org/riders/free-and-reduced-fare-programs,www.rtachicago.org,Former RTA domain,yes
+ChatGPT,P-NITA-09,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Application-Website.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-09,capture,https://nita.illinois.gov/blog/2025/12/16/rta-launches-fare-programs-online-2-0-streamlining-rider-applications-for-reduced-fare-ride-free-access-pilot-programs,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-09,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Brochure-Website.pdf#page=3,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-09,capture,https://nita.illinois.gov/riders/free-and-reduced-fare-programs,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-10,capture,https://fares.rtachicago.org/,fares.rtachicago.org,Former RTA domain,yes
+ChatGPT,P-NITA-10,capture,https://nita.illinois.gov/riders/free-and-reduced-fare-programs,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-10,capture,https://nita.illinois.gov/blog/2025/12/16/rta-launches-fare-programs-online-2-0-streamlining-rider-applications-for-reduced-fare-ride-free-access-pilot-programs,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-10,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Ride-Free/RTA-Ride-Free-Application-Website.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-10,capture,https://nita.illinois.gov/uploads/files/general/Riders/Ride-Free-Brochure-240201-mk-v17.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-10,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Ride-Free/RTA-Ride-Free-Brochure-Website.pdf#page=3,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-11,capture,https://ilaging.illinois.gov/benefitsaccess,ilaging.illinois.gov,State of Illinois,yes
+ChatGPT,P-NITA-11,capture,https://fares.rtachicago.org/,fares.rtachicago.org,Former RTA domain,yes
+ChatGPT,P-NITA-11,capture,https://nita.illinois.gov/riders/access,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-11,capture,https://ilaging.illinois.gov/benefitsaccess/ride-free-transit-benefit.html,ilaging.illinois.gov,State of Illinois,no
+ChatGPT,P-NITA-11,capture,https://nita.illinois.gov/riders/free-and-reduced-fare-programs,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-11,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Ride-Free/RTA-Ride-Free-Application-Website.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-11,capture,https://www.pacebus.com/reduced-and-ride-free-fares,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-11,capture,https://lapi.transitchicago.com/reduced-fare-programs/,lapi.transitchicago.com,Other,no
+ChatGPT,P-NITA-12,capture,https://getaccess.org/,getaccess.org,Other,yes
+ChatGPT,P-NITA-12,capture,https://nita.illinois.gov/about-rta/press-releases/nita-expands-income-based-reduced-fare-pilot-access-across-metra-cta-and-pace,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-12,capture,https://nita.illinois.gov/uploads/files/general/NITA-English-System-Map-October-2026.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-12,capture,https://nita.illinois.gov/riders/access,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-12,capture,https://pacebus.com/reduced-and-ride-free-fares,pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-13,capture,https://nita.illinois.gov/riders,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-13,capture,https://www.pacebus.com/ada,www.pacebus.com,Service board or Ventra,yes
+ChatGPT,P-NITA-13,capture,https://www.pacebus.com/chicago-ada-news-fall-2026,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-13,capture,https://www.pacebus.com/paratransit,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-13,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/RTA-Your-Guide-To-Travel-Independence-STANDALONE.pdf#page=8,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-13,capture,https://nita.illinois.gov/riders/travel-assistance-digital-library,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-14,capture,https://www.pacebus.com/paratransit,www.pacebus.com,Service board or Ventra,yes
+ChatGPT,P-NITA-14,capture,https://www.pacebus.com/sites/default/files/2026-10/2026%20ADA%20Paratransit%20Customer%20Guide%20-%20Revised%2010-27-26%20-%20ENGLISH.pdf#page=9,www.pacebus.com,Service board or Ventra,yes
+ChatGPT,P-NITA-15,capture,https://nita.illinois.gov/riders/travel-assistance-digital-library,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-15,capture,https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/ADA-Paratransit/RTA-ADA-Paratransit-Brochure-Website.pdf#page=3,www.rtachicago.org,Former RTA domain,no
+ChatGPT,P-NITA-15,capture,https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/ADA-Paratransit/RTA-ADA-Paratransit-Brochure-Website.pdf#page=4,www.rtachicago.org,Former RTA domain,no
+ChatGPT,P-NITA-15,capture,https://www.transit.dot.gov/regulations-and-guidance/civil-rights-ada/part-37-transportation-services-individuals-disabilities,www.transit.dot.gov,Other government,no
+ChatGPT,P-NITA-15,capture,https://nita.illinois.gov/riders/accessible-transit,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-15,capture,https://www.pacebus.com/chicago-ada-news-fall-2026,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-15,capture,https://www.pacebus.com/sites/default/files/2026-10/2026%20ADA%20Paratransit%20Customer%20Guide%20-%20Revised%2010-27-26%20-%20ENGLISH.pdf#page=9,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-15,capture,https://www.pacebus.com/paratransit,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-15,capture,https://www.pacebus.com/ada,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-16,capture,https://nita.illinois.gov/riders/travel-assistance-digital-library,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-16,capture,https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/ADA-Paratransit/RTA-ADA-Paratransit-Brochure-Website.pdf#page=2,www.rtachicago.org,Former RTA domain,no
+ChatGPT,P-NITA-16,capture,https://www.pacebus.com/ada,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-17,capture,https://www.rtachicago.org/plan-your-trip,www.rtachicago.org,Former RTA domain,yes
+ChatGPT,P-NITA-17,capture,https://www.pacebus.com/directory/nita-travel-information-center,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-17,capture,https://nita.illinois.gov/uploads/files/general/RTA-System-Map.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-17,capture,https://www.pacebus.com/faq/how-do-i-plan-trip-pace,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-18,capture,https://nita.illinois.gov/safety/app,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-18,capture,https://www.transitchicago.com/contact/,www.transitchicago.com,Service board or Ventra,yes
+ChatGPT,P-NITA-18,capture,https://metra.com/contact-us,metra.com,Service board or Ventra,yes
+ChatGPT,P-NITA-18,capture,https://www.pacebus.com/contact,www.pacebus.com,Service board or Ventra,yes
+ChatGPT,P-NITA-18,capture,https://nita.illinois.gov/about-rta/press-releases/nita-launches-ride-safe-one-safety-incident-reporting-app-for-cta-metra-and-pace-riders,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-18,capture,https://www.transitchicago.com/security/,www.transitchicago.com,Service board or Ventra,no
+ChatGPT,P-NITA-18,capture,https://www.pacebus.com/safeandsecure,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-19,capture,https://nita.illinois.gov/transit-funding/2027-regional-transit-budget,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-19,capture,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-19,capture,https://nita.illinois.gov/uploads/files/general/Transit-Funding/2027/NITA-Proposed-Budget-Book.pdf#page=52,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-19,capture,https://nita.illinois.gov/uploads/files/general/Transit-Funding/2027/NITA-Proposed-Budget-Book.pdf#page=20,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-19,capture,https://nita.illinois.gov/uploads/files/general/Transit-Funding/2027/NITA-Proposed-Budget-Book.pdf#page=76,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-20,capture,https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-20,capture,https://nita.illinois.gov/about-nita/boards-and-committees,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-21,capture,https://nita.illinois.gov/about-nita/transparency/foia,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-21,capture,https://nita.illinois.gov/about-nita/transparency,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-21,capture,https://illinoisattorneygeneral.gov/Page-Attachments/FOIAPAC/PAC-ANNUAL-REPORTS/2025PublicAccessCounselorReport.pdf#page=17,illinoisattorneygeneral.gov,Other,no
+ChatGPT,P-NITA-22,capture,https://nita.illinois.gov/contact,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-22,capture,https://nita.illinois.gov/,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-23,capture,https://fares.rtachicago.org/,fares.rtachicago.org,Former RTA domain,yes
+ChatGPT,P-NITA-23,capture,https://getaccess.org/,getaccess.org,Other,yes
+ChatGPT,P-NITA-23,capture,https://ilaging.illinois.gov/benefitsaccess,ilaging.illinois.gov,State of Illinois,yes
+ChatGPT,P-NITA-23,capture,https://www.pacebus.com/ada-paratransit,www.pacebus.com,Service board or Ventra,yes
+ChatGPT,P-NITA-23,capture,https://nita.illinois.gov/riders/access,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-23,capture,https://www.pacebus.com/reduced-and-ride-free-fares,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-23,capture,https://nita.illinois.gov/blog/2026/07/06/riding-transit-with-a-disability-in-the-chicago-region,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-23,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/RTA-Your-Guide-To-Travel-Independence-STANDALONE.pdf#page=5,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-23,capture,https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Brochure-Website.pdf#page=2,www.rtachicago.org,Former RTA domain,no
+ChatGPT,P-NITA-23,capture,https://www.pacebus.com/fares,www.pacebus.com,Service board or Ventra,no
+ChatGPT,P-NITA-23,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/RTA-Fare-Programs-Flow-Chart.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-24,capture,https://ilga.gov/legislation/ILCS/details?ActID=984&ActName=Northern+Illinois+Transit+Authority+Act.&ChapAct=70+ILCS+3615%2F&Chapter=SPECIAL+DISTRICTS&ChapterID=15&MajorTopic=GOVERNMENT&SeqEnd=5399609&SeqStart=700000,ilga.gov,State of Illinois,no
+ChatGPT,P-NITA-24,capture,https://nita.illinois.gov/about-nita,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-24,capture,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-begins-new-era-for-regional-transit,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-25,capture,https://nita.illinois.gov/communities/people-over-parking-act,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-25,capture,https://law.justia.com/codes/illinois/chapter-50/act-50-ilcs-845/,law.justia.com,Other,yes
+ChatGPT,P-NITA-25,capture,https://nita.illinois.gov/popamap,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-26,capture,https://nita.illinois.gov/,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-26,capture,https://nita.illinois.gov/about-nita,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-26,capture,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-begins-new-era-for-regional-transit,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-26,capture,https://news.wttw.com/2026/09/10/nita-board-elects-leaders-first-meeting-here-s-what-know-about-new-transit-oversight,news.wttw.com,Other,no
+ChatGPT,P-NITA-26,capture,https://www.wbez.org/transportation/2026/09/10/nita-northern-illinois-transit-authority-cta-metra-pace,www.wbez.org,Other,no
+ChatGPT,P-NITA-27,capture,https://nita.illinois.gov/riders/free-and-reduced-fare-programs,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-27,capture,https://nita.illinois.gov/uploads/files/general/Riders/Reduced-Fare-Brochure-240301-mk-v7.pdf#page=2,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-27,capture,https://lapi.transitchicago.com/reduced-fare-programs/,lapi.transitchicago.com,Other,no
+ChatGPT,P-NITA-28,capture,https://nita.illinois.gov/,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-28,capture,https://nita.illinois.gov/about-nita,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-28,capture,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-begins-new-era-for-regional-transit,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-28,capture,https://www.wbez.org/transportation/2026/09/10/nita-northern-illinois-transit-authority-cta-metra-pace,www.wbez.org,Other,no
+ChatGPT,P-NITA-28,capture,https://news.wttw.com/2026/09/10/nita-board-elects-leaders-first-meeting-here-s-what-know-about-new-transit-oversight,news.wttw.com,Other,no
+ChatGPT,P-NITA-29,capture,https://nita.illinois.gov/uploads/files/general/Riders/Reduced-Fare-Application-240301-mk-v12.pdf#page=1,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-29,capture,https://nita.illinois.gov/riders/free-and-reduced-fare-programs,nita.illinois.gov,NITA website,yes
+ChatGPT,P-NITA-29,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Application-Website.pdf#page=1,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-29,capture,https://www.rtachicago.org/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Brochure-Website.pdf#page=4,www.rtachicago.org,Former RTA domain,no
+ChatGPT,P-NITA-29,capture,https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/RTA-Fare-Programs-Flow-Chart.pdf#page=2,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-29,capture,https://nita.illinois.gov/blog/2025/12/16/rta-launches-fare-programs-online-2-0-streamlining-rider-applications-for-reduced-fare-ride-free-access-pilot-programs,nita.illinois.gov,NITA website,no
+ChatGPT,P-NITA-29,capture,https://search.211illinois.org/search/635ac5d1-9f8f-5a58-90ad-e3b931e62c78,search.211illinois.org,Other,no
+ChatGPT,P-MTB-01,capture,https://www.mytransitbenefit.com/,www.mytransitbenefit.com,My Transit Benefit,yes
+ChatGPT,P-MTB-01,capture,https://nita.illinois.gov/blog/2023/07/25/legislation-expands-transit-benefit-program-to-workplaces-across-the-chicago-region,nita.illinois.gov,NITA website,no
+ChatGPT,P-MTB-01,capture,https://www.ilga.gov/legislation/ilcs/fulltext?DocName=082000630K10,www.ilga.gov,State of Illinois,no
+ChatGPT,P-MTB-02,capture,https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4428&ChapterID=68,www.ilga.gov,State of Illinois,yes
+ChatGPT,P-MTB-02,capture,https://nita.illinois.gov/blog/2023/07/25/legislation-expands-transit-benefit-program-to-workplaces-across-the-chicago-region,nita.illinois.gov,NITA website,yes
+ChatGPT,P-MTB-02,capture,https://www.irs.gov/publications/p15b,www.irs.gov,Other government,no
+ChatGPT,P-MTB-02,capture,https://info.usi.com/rs/121-VCO-807/images/New_Illinois_Laws_Effective_in_2026_Mar_25_2026.pdf?version=0#page=1,info.usi.com,Other,no
+ChatGPT,P-MTB-02,capture,https://www.ilga.gov/documents/legislation/ilcs/documents/082000630K10.htm,www.ilga.gov,State of Illinois,no
+ChatGPT,P-MTB-03,capture,https://www.irs.gov/publications/p15b,www.irs.gov,Other government,yes
+ChatGPT,P-MTB-03,capture,https://www.irs.gov/irb/2025-45_IRB,www.irs.gov,Other government,no
+ChatGPT,P-MTB-04,capture,https://www.mytransitbenefit.com/employees,www.mytransitbenefit.com,My Transit Benefit,yes
+ChatGPT,P-MTB-04,capture,https://nita.illinois.gov/blog/2024/04/05/make-your-commute-less-taxing-with-the-rta-transit-benefit-fare-program,nita.illinois.gov,NITA website,no
+ChatGPT,P-MTB-04,capture,https://www.mytransitbenefit.com/uploads/files/general/RTA-TBFP-Set-Up-Guide-mk-v5.pdf#page=2,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-04,capture,https://www.mytransitbenefit.com/behind-the-benefits,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-05,capture,https://cms5.revize.com/revize/dupage/Human%20Resources/Documents/Employee%20Benefits/Transit%20Benefit%20Fare%20Program/RTA%20Product%20Choices.pdf#page=1,cms5.revize.com,Other,no
+ChatGPT,P-MTB-05,capture,https://www.mytransitbenefit.com/uploads/files/general/TBFP-Set-Up-Guide.pdf#page=3,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-05,capture,https://www.ventrachicago.com/purchase/,www.ventrachicago.com,Service board or Ventra,no
+ChatGPT,P-MTB-06,capture,https://www.ventrachicago.com/balance/,www.ventrachicago.com,Service board or Ventra,yes
+ChatGPT,P-MTB-06,capture,https://www.ventrachicago.com/featured-questions/,www.ventrachicago.com,Service board or Ventra,no
+ChatGPT,P-MTB-06,capture,https://www.ventrachicago.com/assets/1/7/Ventra-How_to-AddPasses-Transcript1.pdf#page=1,www.ventrachicago.com,Service board or Ventra,no
+ChatGPT,P-MTB-06,capture,https://www.benefitresource.com/cbp-city/chicago/,www.benefitresource.com,Other,no
+ChatGPT,P-MTB-07,capture,https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4428&ChapterID=68,www.ilga.gov,State of Illinois,yes
+ChatGPT,P-MTB-08,capture,https://www.mytransitbenefit.com/employers,www.mytransitbenefit.com,My Transit Benefit,yes
+ChatGPT,P-MTB-08,capture,https://www.mytransitbenefit.com/,www.mytransitbenefit.com,My Transit Benefit,yes
+ChatGPT,P-MTB-08,capture,https://employer.mytransitbenefit.com/,employer.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-08,capture,https://www.mytransitbenefit.com/uploads/files/general/TBFP-Set-Up-Guide.pdf#page=5,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-08,capture,https://www.mytransitbenefit.com/uploads/files/general/RTA-TBFP-Set-Up-Guide-mk-v5.pdf#page=5,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-08,capture,https://www.mytransitbenefit.com/behind-the-benefits,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-08,capture,https://nita.illinois.gov/blog/2019/11/13/tis-the-season-to-enroll-in-the-rta-benefit-fare-program,nita.illinois.gov,NITA website,no
+ChatGPT,P-MTB-08,capture,https://www.edenredbenefits.com/wp-content/uploads/2021/05/RTATBFPProgramPurchaseTerms.pdf#page=3,www.edenredbenefits.com,Other,no
+ChatGPT,P-MTB-08,capture,https://nita.illinois.gov/blog/2023/07/25/legislation-expands-transit-benefit-program-to-workplaces-across-the-chicago-region,nita.illinois.gov,NITA website,no
+ChatGPT,P-MTB-09,capture,https://www.irs.gov/publications/p15b,www.irs.gov,Other government,no
+ChatGPT,P-MTB-09,capture,https://www.irs.gov/pub/irs-pdf/p15b.pdf?trk=public_post_comment-text#page=23,www.irs.gov,Other government,no
+ChatGPT,P-MTB-09,capture,https://www.bdo.com/insights/tax/2026-year-end-reminders-common-fringe-benefits-and-special-rules-for-2-s-corp-shareholders,www.bdo.com,Other,no
+ChatGPT,P-MTB-10,capture,https://www.mytransitbenefit.com/,www.mytransitbenefit.com,My Transit Benefit,yes
+ChatGPT,P-MTB-10,capture,https://nita.illinois.gov/,nita.illinois.gov,NITA website,yes
+ChatGPT,P-MTB-10,capture,https://www.mytransitbenefit.com/behind-the-benefits,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-10,capture,https://www.mytransitbenefit.com/employers,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-10,capture,https://www.mytransitbenefit.com/employees,www.mytransitbenefit.com,My Transit Benefit,no
+ChatGPT,P-MTB-10,capture,https://nita.illinois.gov/about-rta/press-releases/nita-act-advances-to-next-phase-transit-riders-to-see-public-safety-service-improvements-this-summer,nita.illinois.gov,NITA website,no
+ChatGPT,P-MTB-10,capture,https://nita.illinois.gov/blog/2024/04/05/make-your-commute-less-taxing-with-the-rta-transit-benefit-fare-program,nita.illinois.gov,NITA website,no
+ChatGPT,P-MTB-11,capture,https://www.ilga.gov/documents/legislation/ilcs/documents/082000630K10.htm,www.ilga.gov,State of Illinois,no
+ChatGPT,P-MTB-11,capture,https://www.ilga.gov/Legislation/publicacts/view/103-0291,www.ilga.gov,State of Illinois,no
+ChatGPT,P-MTB-11,capture,https://law.justia.com/codes/illinois/chapter-820/act-820-ilcs-63/,law.justia.com,Other,no
+ChatGPT,P-MTB-11,capture,https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4428&ChapterID=68,www.ilga.gov,State of Illinois,no
+ChatGPT,P-MTB-11,capture,https://www.irs.gov/publications/p15b,www.irs.gov,Other government,no
+ChatGPT,P-MTB-11,capture,https://info.usi.com/rs/121-VCO-807/images/New_Illinois_Laws_Effective_in_2026_Mar_25_2026.pdf?version=0#page=1,info.usi.com,Other,no
+ChatGPT,P-MTB-11,capture,https://www.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0457.pdf#page=896,www.ilga.gov,State of Illinois,no
+Perplexity,P-NITA-01,setup,https://nita.illinois.gov/about-nita,nita.illinois.gov,NITA website,yes
+Perplexity,P-NITA-01,setup,https://nita.illinois.gov/region,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,setup,https://chicago.suntimes.com/transportation/2026/09/10/nita-northern-illinois-transit-authority-cta-metra-pace,chicago.suntimes.com,Other,not exposed
+Perplexity,P-NITA-01,setup,https://nita.illinois.gov/riders/how-to-ride,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,setup,https://nita.illinois.gov/blog/tags/pace/p3,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,setup,https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authority-begins-new-era-for-regional-transit,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,setup,http://nita.illinois.gov/index,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,setup,https://www.pbs.org/video/what-is-nita-heres-what-to-know-about-the-new-transit-authority-l7bg6u/,www.pbs.org,Other,not exposed
+Perplexity,P-NITA-01,setup,https://nita.illinois.gov/blog/tags/reforms,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,setup,https://video.nhpbs.org/video/what-is-nita-heres-what-to-know-about-the-new-transit-authority-l7bg6u/,video.nhpbs.org,Other,not exposed
+Perplexity,P-NITA-01,capture,https://chiunscripted.com/northern-illinois-transit-authority/,chiunscripted.com,Other,not exposed
+Perplexity,P-NITA-01,capture,https://www.metro-magazine.com/news/nita-launches-new-era-of-regional-transit-in-chicago,www.metro-magazine.com,Other,not exposed
+Perplexity,P-NITA-01,capture,https://en.wikipedia.org/wiki/Northern_Illinois_Transit_Authority,en.wikipedia.org,Wikipedia,not exposed
+Perplexity,P-NITA-01,capture,https://metroplanning.org/illinois-passes-the-northern-illinois-transit-authority-act/,metroplanning.org,Other,not exposed
+Perplexity,P-NITA-01,capture,https://www.pbs.org/video/what-is-nita-heres-what-to-know-about-the-new-transit-authority-l7bg6u/,www.pbs.org,Other,not exposed
+Perplexity,P-NITA-01,capture,https://www.wbez.org/transportation/2026/09/10/nita-northern-illinois-transit-authority-cta-metra-pace,www.wbez.org,Other,not exposed
+Perplexity,P-NITA-01,capture,https://nita.illinois.gov/,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,capture,https://nita.illinois.gov/index,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-01,capture,https://datahub.nita.illinois.gov/,datahub.nita.illinois.gov,NITA service on another host,not exposed
+Perplexity,P-NITA-01,capture,https://fares.nita.illinois.gov/rta/welcome,fares.nita.illinois.gov,NITA service on another host,not exposed
+Perplexity,P-NITA-02,capture,https://www.railwayage.com/passenger/chicagoland-transit-governance-goes-regional,www.railwayage.com,Other,yes
+Perplexity,P-NITA-02,capture,https://www.cbsnews.com/chicago/tag/regional-transportation-authority/,www.cbsnews.com,Other,not exposed
+Perplexity,P-NITA-02,capture,https://en.wikipedia.org/wiki/Northern_Illinois_Transit_Authority,en.wikipedia.org,Wikipedia,not exposed
+Perplexity,P-NITA-02,capture,https://chicago.suntimes.com/transportation/2026/06/01/nita-rta-transit-law-cta-metra-pace,chicago.suntimes.com,Other,not exposed
+Perplexity,P-NITA-02,capture,https://www.rtachicago.org/blog/tags/climate,www.rtachicago.org,Former RTA domain,not exposed
+Perplexity,P-NITA-02,capture,https://www.rtachicago.org/index.php?Itemid=18,www.rtachicago.org,Former RTA domain,not exposed
+Perplexity,P-NITA-02,capture,https://www.rtachicago.org/uploads/files/general/Coalition-QA-formatted.pdf,www.rtachicago.org,Former RTA domain,not exposed
+Perplexity,P-NITA-02,capture,https://nita.illinois.gov/uploads/files/general/Region/Strategic-Plan/Final/TransitIsTheAnswer.pdf,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-02,capture,https://www.chicago.gov/dam/city/narr/Transition%20Reports/ChicagoTransitAuthority.pdf,www.chicago.gov,Other government,not exposed
+Perplexity,P-NITA-02,capture,https://nita.illinois.gov/uploads/files/general/Region/Strategic-Plan/Transit_is_the_Answer_Full_Document_Draft_for_Public_Comment_December2022.pdf,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-03,capture,https://nita.illinois.gov/blog/2026/01/13/what-happens-next-key-dates-and-deadlines-as-rta-transitions-to-nita-in-2026,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-03,capture,https://nita.illinois.gov/uploads/files/general/NITA-Act-Summary-June-2026-Update.pdf,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-03,capture,https://nita.illinois.gov/about-rta/press-releases/nita-act-advances-to-next-phase-transit-riders-to-see-public-safety-service-improvements-this-summer,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-03,capture,https://nita.illinois.gov/blog/2026/04/30/riders-stakeholders-provide-feedback-on-proposed-2026-operating-budget-amendment-during-transit-is-the-answer-coalition-meeting,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-03,capture,https://nita.illinois.gov/blog/2026/08/03/study-lays-groundwork-for-more-coordinated-regional-transit-service-under-nita,nita.illinois.gov,NITA website,not exposed
+Perplexity,P-NITA-03,capture,https://metroplanning.org/transforming-our-transit-system-with-nita-implementation/,metroplanning.org,Other,not exposed
+Perplexity,P-NITA-03,capture,https://gov-pritzker-newsroom.prezly.com/gov-pritzker-signs-northern-illinois-transit-authority-act,gov-pritzker-newsroom.prezly.com,State of Illinois,not exposed
+Perplexity,P-NITA-03,capture,https://www.trains.com/pro/passenger/commuter-regional/chicago-area-begins-transition-to-northern-illinois-transit-authority/,www.trains.com,Other,not exposed
+Perplexity,P-NITA-03,capture,https://www.masstransitmag.com/management/news/55381903/il-landmark-transit-funding-legislation-takes-effect-today-heres-what-commuters-can-expect,www.masstransitmag.com,Other,not exposed
+Perplexity,P-NITA-03,capture,https://chicago.suntimes.com/transportation/2026/06/01/nita-rta-transit-law-cta-metra-pace,chicago.suntimes.com,Other,not exposed

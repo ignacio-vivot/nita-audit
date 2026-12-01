@@ -1,0 +1,28 @@
+Checked 2026-12-01 15:51 UTC with curl 8.7.1 and poppler pdfinfo 24.11.0 (Chicago, Illinois connection)
+
+1. NITA blog feed
+  channel title: RTA
+  channel description: Committed to achieving a vision of safe, reliable, accessible public transportation that connects people to opportunity, advances equity, and combats climate ch
+  channel link: https://nita.illinois.gov/
+  items: 24
+  https://nita.illinois.gov/: 0 lines with a feed link or autodiscovery tag
+  https://nita.illinois.gov/blog: 0 lines with a feed link or autodiscovery tag
+  https://nita.illinois.gov/news: 0 lines with a feed link or autodiscovery tag
+
+2. Organization markup on the NITA homepage (JSON-LD)
+   WebSite | name: Northern Illinois Transit Authority | alternateName: None | sameAs: None | areaServed: None | foundingDate: None
+     description: Committed to achieving a vision of safe, reliable, accessible public transportation that connects people to opportunity, advances equity, and combats climate change for the six counties of Northeastern Illinois.
+   https://nita.illinois.gov#identity | name: Northern Illinois Transit Authority | alternateName: NITA | sameAs: None | areaServed: None | foundingDate: None
+     description: Committed to achieving a vision of safe, reliable, accessible public transportation that connects people to opportunity, advances equity, and combats climate change for the six counties of Northeastern Illinois.
+   https://nita.illinois.gov#creator | name: Northern Illinois Transit Authority | alternateName: NITA | sameAs: None | areaServed: None | foundingDate: None
+     description: Committed to achieving a vision of safe, reliable, accessible public transportation that connects people to opportunity, advances equity, and combats climate change for the six counties of Northeastern Illinois.
+
+3. Stored titles of PDFs cited by platforms or sampled
+  https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/Reduced-Fare/RTA-Reduced-Fare-Brochure-Website.pdf
+     Title: RTA Reduced Fare Brochure  | Author: Regional Transportation Authority (RTA)
+  https://nita.illinois.gov/uploads/files/general/Riders/Digital-Library/ADA-Paratransit/RTA-ADA-Paratransit-Brochure-Website.pdf
+     Title: ADA Paratransit  | Author: Regional Transportation Authority (RTA)
+  https://nita.illinois.gov/uploads/files/meeting-materials/Board-Meetings/2026/November/November-12-2026-NITA-Board-Slide-Deck2.pdf
+     Title: Meeting of the RTA Board of Directors April 21, 2022  | Author: Valeria Bernal
+  https://www.mytransitbenefit.com/uploads/files/general/NITA-TBP-Set-Up-Guide-mk-v2.pdf
+     Title:   | Author: 

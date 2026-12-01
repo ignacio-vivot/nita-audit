@@ -40,6 +40,7 @@ Organize the audit **by section, with a separate subsection or file for each web
 │       ├── 01-accessibility-ada/
 │       │   ├── accessibility-audit-plan.md
 │       │   ├── accessibility-review-matrix.md
+│       │   ├── voiceover-session-script.md
 │       │   ├── nita-illinois-gov.md
 │       │   └── mytransitbenefit-com.md
 │       ├── 02-seo/

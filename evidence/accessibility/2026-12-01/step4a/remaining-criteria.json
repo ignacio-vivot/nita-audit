@@ -1,0 +1,526 @@
+[
+ {
+  "url": "https://nita.illinois.gov/",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.w-full.lg:w-1/2.flex-1 order=2 flex-direction=row text=\"\"",
+   "div.w-full.lg:w-1/2.flex-1 order=2 flex-direction=row text=\"\"",
+   "div.w-full.lg:w-1/2.flex-1 order=2 flex-direction=row text=\"\"",
+   "div.w-full.lg:w-1/2.flex-1 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/riders",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\"",
+   "div.w-full.px-6.lg:w-1/2 order=-9999 flex-direction=row text=\"Transit Benefit for Commuters NITA offers commuter\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/riders/how-to-ride",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/riders/paying-for-your-ride",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/riders/free-and-reduced-fare-programs",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/riders/access",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/riders/accessible-transit",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/communities",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\"",
+   "div.w-full.px-6.lg:w-1/2 order=-9999 flex-direction=row text=\"Community Planning The Community Planning program \""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/communities/community-planning",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/communities/access-to-transit-program",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/transit-funding/2027-regional-transit-budget",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/region/how-system-working",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\"",
+   "div.w-full.px-6.lg:w-1/2 order=-9999 flex-direction=row text=\"Chicago has one of the largest public transit netw\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/blog",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [],
+  "globalKeys": [],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/blog/tags/cta",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [],
+  "globalKeys": [],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/about-nita",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/about-nita/transparency",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/safety/app",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.w-full.px-6.lg:w-1/2 order=-9999 flex-direction=row text=\"What is NITA Ride Safe? NITA Ride Safe lets you re\"",
+   "div.w-full.px-6.lg:w-1/2 order=-9999 flex-direction=row text=\"What you can report You don’t need to know how ser\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/transit-funding/improving-the-system",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\"",
+   "div.w-full.px-6.lg:w-1/2 order=-9999 flex-direction=row text=\"Project Management Oversight (PMO) NITA is respons\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/contact",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.w-full.px-6.lg:w-1/2 order=-9999 flex-direction=row text=\"Questions/Complaints/Recommendations about the NIT\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.lg:w-1/2.lg:order-2 order=2 flex-direction=row text=\"\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://www.mytransitbenefit.com/",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://www.mytransitbenefit.com/behind-the-benefits",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.prose-lg.w-full.px-6 order=-9999 flex-direction=row text=\"About Transit Benefits Section 132(f) of federal t\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://www.mytransitbenefit.com/employees",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.prose-lg.w-full.px-6 order=-9999 flex-direction=row text=\"Employees Participating in the NITA Transit Fare B\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ },
+ {
+  "url": "https://www.mytransitbenefit.com/employers",
+  "media": [],
+  "autoIframes": [],
+  "gifs": [],
+  "anims": [],
+  "refresh": [],
+  "reorder": [
+   "div.prose-lg.w-full.px-6 order=-9999 flex-direction=row text=\"Employers Want to offer your employees a benefit t\""
+  ],
+  "globalKeys": [
+   "keydown",
+   "keyup"
+  ],
+  "motion": [],
+  "down": [],
+  "move": [],
+  "urlChangedWithin15s": false
+ }
+]

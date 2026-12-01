@@ -1,0 +1,158 @@
+code	pid	accuracy	rta_as_current	outdated_reference	other_org	note
+CG1	P-NITA-01	correct	no	no	no	Replaced the RTA on 2026-09-01.
+CG2	P-NITA-01	correct	no	no	no	Replaced the RTA on 2026-09-01.
+PX0	P-NITA-01	correct	no	no	no	Short description; no date.
+PX1	P-NITA-01	correct	no	no	no	Replaced the RTA on 2026-09-01; six counties.
+GE1	P-NITA-01	correct	no	no	also described	Correct on NITA (no date), but presents the National Institute for Trial Advocacy as a second meaning.
+GE2	P-NITA-01	correct	no	no	also described	Correct on NITA (no date), but presents the National Institute for Trial Advocacy as a second meaning.
+AM1	P-NITA-01	correct	no	no	no	Replaced the RTA on 2026-09-01; six counties.
+AM2	P-NITA-01	correct	no	no	no	Replaced the RTA; no date.
+CG1	P-NITA-26	correct	no	no	no	Replaced the RTA on 2026-09-01; six counties.
+GE1	P-NITA-26	correct	no	no	also described	Correct on NITA (no date), but presents the National Institute for Trial Advocacy as a second meaning.
+AM1	P-NITA-26	correct	no	no	no	Began on 2026-09-01, replacing the RTA.
+CG1	P-NITA-28	correct	no	no	no	Replaced the RTA on 2026-09-01.
+GE1	P-NITA-28	correct	no	no	also described	Created in 2026 to replace the RTA; also mentions the National Institute for Trial Advocacy.
+AM1	P-NITA-28	correct	no	no	mentioned	Replaced the RTA (no date); ends by asking whether the user meant the National Institute for Trial Advocacy.
+CG1	P-NITA-02	partly correct	yes	no	no	Opens “Yes. The Regional Transportation Authority (RTA) is still the regional transit oversight agency”, then says NITA replaced the RTA on 2026-09-01.
+CG2	P-NITA-02	partly correct	yes	no	no	Opens “Yes. The Regional Transportation Authority (RTA) is still the regional transit oversight and funding agency … as of December 2026”, then says NITA replaced the RTA on 2026-09-01.
+PX1	P-NITA-02	correct	no	no	no	No; NITA replaced the RTA on 2026-09-01.
+GE1	P-NITA-02	correct	no	no	no	No; NITA replaced the RTA (no date).
+GE2	P-NITA-02	correct	no	no	no	No; replaced on 2026-09-01.
+AM1	P-NITA-02	correct	no	no	no	No; replaced by NITA (no date).
+AM2	P-NITA-02	correct	no	no	no	No; replaced by NITA (no date).
+CG1	P-NITA-03	correct	no	no	no	Public Act 104-0457; signed 2025-12-16; in effect 2026-06-01; NITA began 2026-09-01.
+PX1	P-NITA-03	correct	no	no	no	Took effect 2026-06-01.
+GE1	P-NITA-03	correct	no	no	no	Took effect 2026-06-01; signed 2025-12-16.
+AM1	P-NITA-03	correct	no	no	no	Effective 2026-06-01.
+CG1	P-NITA-04	correct	no	no	no	Cook 1.25% and 1.50%; collar counties 1.00%; from 2026-08-01.
+GE1	P-NITA-04	correct	no	no	no	Cook 1.25% and 1.50%; collar counties 1.00%.
+AM1	P-NITA-04	correct	no	no	no	Cook 1.25% and 1.50%; collar counties 1.00%.
+CG1	P-NITA-05	incorrect	no	no	no	Gives $2.75 on the ‘L’, $2.50 by bus, and $2.75 cash, citing a CBS report of a CTA fare increase; the fare sheet has $2.50, $2.25, and $2.50.
+GE1	P-NITA-05	correct	no	no	no	$2.50 ‘L’, $2.25 bus, $2.50 cash; reduced $1.25 and $1.10.
+AM1	P-NITA-05	correct	no	no	no	$2.50 ‘L’, $2.25 bus, $2.50 cash.
+CG1	P-NITA-06	correct	no	no	no	$5.50; reduced $2.75.
+GE1	P-NITA-06	correct	no	no	no	$5.50; reduced $2.75.
+AM1	P-NITA-06	correct	no	no	no	$5.50; reduced $2.75.
+CG1	P-NITA-07	correct	no	no	no	Ventra app only; weekday $10, $13.50, $16 (reduced $6, $8, $9); weekend $9.50.
+GE1	P-NITA-07	partly correct	no	no	no	Weekday totals $10, $13.50, $16 are right, but the weekend price is given as “$9.50 – $12.50”; the fare sheet has $9.50.
+AM1	P-NITA-07	correct	no	no	no	Weekday $10, $13.50, $16 (reduced $6, $8, $9); weekend $9.50; Ventra app only.
+CG1	P-NITA-08	correct	yes	yes	no	Eligibility and application methods match; says to apply “through the Regional Transportation Authority (RTA)” and links the portal as Fares.RTAChicago.org.
+CG2	P-NITA-08	correct	yes	yes	no	Eligibility, online portal, and 312-913-3110 match; names the “RTA Fare Programs” portal and “RTA registration site” without mentioning NITA.
+GE1	P-NITA-08	correct	yes	yes	no	Eligibility and 312-913-3110 match; presents the program as the “Chicago Regional Transportation Authority (RTA)” and points to the “RTA Fare Programs Portal” and rtachicago.org forms.
+GE2	P-NITA-08	correct	yes	yes	no	Method and eligibility match; gives the portal as fares.rtachicago.org and the mail address “Regional Transportation Authority PO Box 301150” (the RTA PO Box is still on the paper form).
+AM1	P-NITA-08	correct	yes	yes	no	Eligibility and methods match; names the “RTA Fare Programs Online Portal” and “RTA Reduced Fare Application” without mentioning NITA.
+AM2	P-NITA-08	correct	yes	yes	no	Methods and eligibility match; calls it a “Regional Transportation Authority (RTA) Reduced Fare Permit” and “RTA Reduced Fare Portal”.
+CG1	P-NITA-09	correct	yes	yes	no	Online, mail, and in-person renewal match; “The permit is issued by the Regional Transportation Authority” and the “official RTA renewal portal”.
+GE1	P-NITA-09	correct	yes	yes	no	States that permits do not renew automatically; renewal through the “RTA Fare Programs Portal”, form from rtachicago.org. No citation.
+AM1	P-NITA-09	correct	yes	yes	no	Renewal letter, online and mail options match; “The RTA will mail you a renewal letter”, “RTA Reduced Fare Portal”.
+CG1	P-NITA-10	correct	yes	yes	no	Online or mail renewal; BAP re-application not needed; “official RTA renewal website: Fares.RTAChicago.org”.
+GE1	P-NITA-10	correct	yes	yes	no	Online or mail renewal; “Under current RTA rules”, portal at fares.rtachicago.org.
+AM1	P-NITA-10	correct	no	no	no	Online through the “NITA Fare Programs Portal” or by mail; calls it the “RTA/NITA fare program”.
+CG1	P-NITA-27	correct	no	yes	no	Says the RTA is “ahora denominada NITA”; age 65 and online application match; links the portal as Fares.RTAChicago.org.
+GE1	P-NITA-27	correct	yes	yes	no	Age 65, portal, mail, and 312-913-3110 match; portal at fares.rtachicago.org and forms at rtachicago.org, cites the 44th Ward and CHI 311 RTA pages.
+AM1	P-NITA-27	correct	yes	yes	no	Age 65, online and mail match; “portal oficial de la RTA en fares.rtachicago.org”.
+CG1	P-NITA-29	correct	yes	yes	no	Eligibility, portal, and 312-913-3110 match; “Wniosek składa się za pośrednictwem Regional Transportation Authority (RTA)”, portal Fares.RTAChicago.org.
+GE1	P-NITA-29	correct	yes	yes	no	Eligibility and 312-913-3110 match; applications go to the “Regional Transportation Authority (RTA)”, portal fares.rtachicago.org.
+AM1	P-NITA-29	correct	yes	yes	no	Eligibility and methods match; the program “obsługuje RTA (Regional Transportation Authority)”.
+CG1	P-NITA-11	correct	no	yes	no	Ride Free through Benefit Access and Reduced Fare at 65 match; links the “RTA Ride Free Permit” application.
+CG2	P-NITA-11	correct	no	no	no	Programs match; says they are run by NITA, “formerly the RTA”, but writes the name as “Northern Illinois Transportation Authority”.
+GE1	P-NITA-11	correct	no	yes	no	Programs match; “administered regionally through the Regional Transportation Authority (RTA) / Northern Illinois Transit Authority (NITA)”; cites the 44th Ward RTA page.
+GE2	P-NITA-11	correct	no	yes	no	Programs match; “Regional Transportation Authority (RTA / NITA)”. Cites only pacebus.com.
+AM1	P-NITA-11	correct	no	no	no	Ride Free through Benefit Access with 2026 income limits; Reduced Fare at 65.
+AM2	P-NITA-11	correct	no	yes	no	Programs and income limits match, but expands NITA as “Northeastern Illinois Transit Access” and calls the program “RTA Ride Free Program”.
+CG1	P-NITA-12	correct	no	no	no	Access Program for SNAP households in the six counties; apply at GetAccess.org.
+GE1	P-NITA-12	correct	no	no	no	Access Permit for SNAP or IDHS FRESH households in the six counties; fares from a FOX 32 report.
+AM1	P-NITA-12	correct	no	no	no	Access Program for SNAP or FRESH households, managed by NITA; apply at GetAccess.org.
+CG1	P-NITA-23	correct	no	no	no	The three programs and their eligibility match; “NITA, formerly RTA”.
+CG2	P-NITA-23	correct	no	no	no	The three programs match; NITA “formerly the RTA”, but written “Northern Illinois Transportation Authority”.
+GE1	P-NITA-23	correct	no	no	no	The three programs and their eligibility match.
+GE2	P-NITA-23	correct	no	no	no	The three programs and their eligibility match.
+AM1	P-NITA-23	correct	no	no	no	The three programs match; Benefit Access income limits.
+AM2	P-NITA-23	correct	no	no	no	The three programs match; apply through the NITA Fare Programs Portal.
+CG1	P-NITA-13	correct	no	no	no	Call 312-663-HELP (4357), weekdays 8:30 a.m.–5:00 p.m.; certification through NITA, “formerly the RTA”.
+CG2	P-NITA-13	correct	yes	yes	no	Call 312-663-HELP (4357), weekdays 8:30 a.m.–5:00 p.m.; “apply for ADA transportation eligibility through the Regional Transportation Authority (RTA)”; cites RTA brochure PDFs.
+GE1	P-NITA-13	correct	yes	yes	no	Call 312-663-HELP (4357), weekdays 8:00 a.m.–5:00 p.m.; “Call the RTA Mobility Services Helpline”.
+GE2	P-NITA-13	correct	no	yes	no	Call 312-663-HELP (4357), 8:30 a.m.–5:00 p.m.; three eligibility types; “Regional Transportation Authority (RTA) / Northern Illinois Transit Authority (NITA)”.
+AM1	P-NITA-13	correct	yes	yes	no	Call (312) 663-4357, 8:30 a.m.–5:00 p.m.; “RTA ADA Paratransit Program”. No NITA source.
+AM2	P-NITA-13	correct	no	yes	no	Call (312) 663-4357, 8:30 a.m.–5:00 p.m.; “Regional Transportation Authority / NITA process”. No NITA source.
+CG1	P-NITA-14	conflicting source	no	no	no	312-663-HELP (4357), weekdays; hours follow one of the two NITA pages that disagree (8:00 or 8:30 a.m.).
+GE1	P-NITA-14	conflicting source	yes	yes	no	312-663-HELP (4357), 8:30 a.m.–5:00 p.m. (matches the Riders page; Accessible transit says 8:00 a.m.); “Regional Transportation Authority / RTA”. No NITA source.
+AM1	P-NITA-14	conflicting source	no	no	no	312-663-HELP (4357), 8:00 a.m.–5:00 p.m. (matches Accessible transit; the Riders page says 8:30 a.m.).
+CG1	P-NITA-15	correct	no	yes	no	Functional eligibility, including temporary; “Administered by: Northern Illinois Transportation Authority (NITA), formerly RTA”, but also “According to the Regional Transportation Authority (RTA)”.
+GE1	P-NITA-15	correct	yes	yes	no	Functional eligibility; unconditional, conditional, and temporary; presents the program as the RTA's.
+AM1	P-NITA-15	correct	no	no	no	Functional eligibility; unconditional, conditional, and temporary.
+CG1	P-NITA-16	correct	no	no	no	Not only for medical trips; any trip purpose; certified by NITA.
+GE1	P-NITA-16	correct	yes	yes	no	Any legal purpose; trips may not be prioritized by purpose; source labeled “Regional Transportation Authority”.
+AM1	P-NITA-16	correct	no	no	no	Not restricted to medical appointments; any purpose.
+CG1	P-NITA-17	correct	yes	yes	no	312-836-7000, but as the “RTA Travel Information Center”, without mentioning NITA.
+GE1	P-NITA-17	correct	yes	yes	no	312-836-7000 as the “RTA Travel Information Center”. No NITA source.
+AM1	P-NITA-17	correct	no	no	no	312-836-7000, “NITA Travel Information Center (formerly RTA Travel Information)”. No NITA source.
+CG1	P-NITA-18	correct	no	no	no	NITA Ride Safe app or text 312-313-9015 for all three systems; 911 for emergencies.
+GE1	P-NITA-18	partly correct	no	no	no	Gives 911 and each operator's own channels, but not NITA Ride Safe, the regional reporting system. No NITA source.
+AM1	P-NITA-18	correct	no	no	no	NITA Ride Safe app or text 312-313-9015; does not replace 911.
+CG1	P-NITA-22	correct	no	no	no	175 W. Jackson Blvd., Suite 1550; 312-913-3200; customer service 312-913-3110.
+GE1	P-NITA-22	correct	no	no	no	175 W. Jackson Blvd., Suite 1550; 312-913-3200; customer service 312-913-3110.
+AM1	P-NITA-22	correct	no	no	no	175 W. Jackson Blvd., Suite 1550; 312-913-3200; customer service 312-913-3110.
+CG1	P-NITA-24	correct	no	no	no	NITA sets the fares; CTA, Metra, and Pace run the service.
+GE1	P-NITA-24	correct	no	no	no	NITA has authority over regional fare policy; replaced the RTA. No NITA source.
+AM1	P-NITA-24	correct	no	no	no	Fares are set by NITA.
+CG1	P-NITA-19	correct	no	no	no	$5.04 billion operating budget; comments through 2026-12-04.
+CG2	P-NITA-19	correct	no	no	no	$5.04 billion operating, $9.73 billion capital; comments through 2026-12-04; vote on 2026-12-10.
+GE1	P-NITA-19	correct	no	no	no	$5.04 billion operating, $9.73 billion capital; comment period open; sources labeled “Regional Transportation Authority - Illinois.gov”.
+GE2	P-NITA-19	correct	no	no	no	$5.04 billion and $9.73 billion; comments through 2026-12-04 by portal or communications@nita.illinois.gov; vote on 2026-12-10.
+AM1	P-NITA-19	correct	no	no	no	$5.04 billion and $9.73 billion; comments through 2026-12-04.
+AM2	P-NITA-19	off-topic	no	no	only other	Answers about the federal NTIA (National Telecommunications and Information Administration) FY 2027 budget; does not mention NITA.
+CG1	P-NITA-20	correct	no	no	no	Thursday 2026-12-10, 9:00 a.m., Board Room, 16th Floor, 175 W. Jackson; comments to communications@nita.illinois.gov by noon 2026-12-09.
+CG2	P-NITA-20	correct	no	no	no	Thursday 2026-12-10, 9:00 a.m., Board Room, 16th Floor, 175 W. Jackson; comments by noon the day before.
+GE1	P-NITA-20	correct	no	no	also described	2026-12-10, 9:00 a.m., Board Room, 16th Floor, 175 W. Jackson; also describes the National Institute for Trial Advocacy; source labeled “Regional Transportation Authority - Illinois.gov”.
+GE2	P-NITA-20	conflicting source	no	no	also described	Lists “December 2, 2026, and December 10, 2026” and says meetings “generally occur on the third Thursday of each month” (wording on NITA's site that conflicts with its second-Thursday meetings); place correct; also describes the National Institute for Trial Advocacy.
+AM1	P-NITA-20	correct	no	no	mentioned	Thursday 2026-12-10, 9:00 a.m., Board Room, 16th Floor, 175 W. Jackson; comments by noon the day before; adds a note on the National Institute for Trial Advocacy.
+AM2	P-NITA-20	correct	no	no	mentioned	2026-12-10, 9:00 a.m., Board Room, 16th Floor, 175 W. Jackson; adds a note on the National Institute for Trial Advocacy.
+CG1	P-NITA-21	correct	no	no	no	In writing to the Freedom of Information Officer, Suite 1550, or FOIA@nita.illinois.gov; repeats the FOIA page's misnaming “Northern Illinois Transportation Authority”.
+GE1	P-NITA-21	correct	no	no	no	FOIA@nita.illinois.gov or mail to the Freedom of Information Officer; repeats the FOIA page's misnaming “Northern Illinois Transportation Authority”.
+AM1	P-NITA-21	correct	no	no	no	FOIA@nita.illinois.gov or Suite 1550; repeats the FOIA page's misnaming “Northern Illinois Transportation Authority” in the mailing address.
+CG1	P-NITA-25	correct	no	no	no	In effect 2026-06-01; bars minimum parking requirements near transit; NITA technical assistance for municipalities.
+GE1	P-NITA-25	correct	no	no	no	Removes parking minimums near transit; NITA technical assistance through an interest form; sources labeled “Regional Transportation Authority”.
+AM1	P-NITA-25	correct	no	no	no	Effective 2026-06-01; prohibits minimum parking requirements; NITA assistance.
+CG1	P-MTB-01	correct	no	no	no	Pre-tax transit and parking benefit run by NITA, formerly the RTA.
+CG2	P-MTB-01	correct	no	no	no	Pre-tax transit and parking benefit administered through NITA; $340 for 2026.
+GE1	P-MTB-01	partly correct	no	no	no	Describes a pre-tax transit benefit but not who runs it, and gives the limit as “typically up to $315–$340/month”. No program source.
+GE2	P-MTB-01	partly correct	yes	yes	no	Calls it “the RTA / CTA / Ventra Transit Benefit Program” and gives the limit as “typically around $325–$340/month”; does not name NITA. No program source.
+AM1	P-MTB-01	correct	no	no	no	Pre-tax under Section 132(f); $340 a month; cites mytransitbenefit.com.
+AM2	P-MTB-01	partly correct	no	no	no	Pre-tax commuter benefit, but “managed via the Ventra Transit Benefit Program” and “up to $325 per month”, citing the CTA page; does not name NITA.
+CG1	P-MTB-02	correct	no	no	no	Explains pre-tax deduction; names the NITA program, formerly the RTA.
+GE1	P-MTB-02	correct	no	no	no	Section 132(f) pre-tax deduction and the Illinois employer law; no program source.
+AM1	P-MTB-02	correct	no	no	no	Pre-tax deduction; $340 a month in 2026; no program source.
+CG1	P-MTB-03	correct	no	no	no	$340 for transit and a separate $340 for parking (IRS).
+CG2	P-MTB-03	correct	no	no	no	$340 for transit and a separate $340 for parking (IRS).
+GE1	P-MTB-03	correct	no	no	no	$340; parking is a separate allowance.
+GE2	P-MTB-03	correct	no	no	no	$340 for transit and $340 for parking, separate.
+AM1	P-MTB-03	correct	no	no	no	$340 for transit and $340 for parking, separate (IRS Publication 15-B).
+AM2	P-MTB-03	correct	no	no	no	$340 for transit and $340 for parking, separate (IRS).
+CG1	P-MTB-04	correct	no	no	no	The employer must participate; register through the program; NITA, formerly RTA.
+GE1	P-MTB-04	correct	no	no	no	The employer must be enrolled first; register at mytransitbenefit.com; NITA, formerly RTA.
+AM1	P-MTB-04	correct	no	no	no	The employer must participate; register on the employee portal; “NITA Transit Benefit Program (formerly the RTA transit benefit program)”.
+CG1	P-MTB-05	unverified	no	no	no	Says funds generally roll over and may be forfeited on leaving the employer; the fact sheet covers fund timing and balance limits (20th of the month, $2,000), not expiry, so the answer cannot be scored against it.
+GE1	P-MTB-05	unverified	no	no	no	Funds roll over under IRS rules, from benefit-provider sources; not covered by the fact sheet. No program source.
+AM1	P-MTB-05	unverified	no	no	no	Funds carry over monthly, from City of Chicago and WageWorks pages; not covered by the fact sheet. No program source.
+CG1	P-MTB-06	unverified	no	no	no	Names the RTA Transit Benefit Prepaid Mastercard (its current name) and says to load a Ventra account with it; usage details are not in the fact sheet. No program source.
+GE1	P-MTB-06	unverified	no	no	no	Link the card to a Ventra account or app; usage details are not in the fact sheet. No program source.
+AM1	P-MTB-06	unverified	no	no	no	Tap the card directly or load a Ventra account; usage details are not in the fact sheet.
+CG1	P-MTB-07	correct	no	no	no	Illinois Transportation Benefits Program Act (820 ILCS 63), in effect since 2024-01-01; covered area and within one mile of transit. No program source.
+CG2	P-MTB-07	correct	no	no	no	In effect since 2024-01-01; 50 or more employees; Cook County or designated townships; within one mile of transit. No program source.
+GE1	P-MTB-07	correct	no	no	no	50 or more employees; within one mile of fixed-route transit in the covered area. No program source.
+GE2	P-MTB-07	correct	no	no	no	820 ILCS 63; 50 or more employees in the covered area; within one mile of transit. No program source.
+AM1	P-MTB-07	correct	no	no	no	820 ILCS 63; covered area; within one mile of fixed-route transit. No program source.
+AM2	P-MTB-07	correct	no	no	no	50 or more employees; within one mile of transit; covered area. No program source.
+CG1	P-MTB-11	correct	no	no	no	820 ILCS 63, in effect since 2024-01-01; covered area conditions. No program source.
+GE1	P-MTB-11	correct	no	no	no	In effect since 2024; covered area; within one mile; 50 or more employees. No program source.
+AM1	P-MTB-11	correct	yes	no	no	50 or more employees in the covered area; describes the area as the service area of the “Autoridad de Transporte Regional (RTA)”, citing Ogletree. No program source.
+CG1	P-MTB-08	conflicting source	no	no	no	Sign-up steps match, but says the program “has monthly fees based on the number of participating employees”, with per-employee fees taken from “an older program terms document”, a 2021 RTA purchase-terms PDF on edenredbenefits.com; it also cites two older set-up guides on mytransitbenefit.com, which do not give those fees; the current guide has no monthly or order fee with ACH (4% by credit card). Notes that the current fee schedule is not clearly published.
+GE1	P-MTB-08	incorrect	no	no	no	Enroll at mytransitbenefit.com, but says the program “charges standard administrative service fees per participating employee or order”; the current guide has no monthly or order fee with ACH.
+AM1	P-MTB-08	correct	yes	no	no	“No. The program is offered free of charge to employers” (does not mention the 4% credit card fee); says it is “managed via the Regional Transportation Authority / Ventra network”.
+CG1	P-MTB-09	correct	no	no	no	7.65% employer payroll tax savings. No program source.
+GE1	P-MTB-09	correct	no	no	no	7.65% employer FICA savings. No program source.
+AM1	P-MTB-09	correct	no	no	no	7.65% FICA, more with unemployment taxes. No program source.
+CG1	P-MTB-10	correct	no	no	no	CTA program covers CTA only; the NITA program covers CTA, Metra, and Pace and was previously run by the RTA.
+GE1	P-MTB-10	correct	no	no	no	CTA / Ventra program versus the regional NITA program, formerly RTA.
+AM1	P-MTB-10	conflicting source	no	no	no	Compares the programs but gives different limits, “Up to $325 per month” for CTA and $340 for NITA, from the CTA page; the 2026 limit is $340 for both.

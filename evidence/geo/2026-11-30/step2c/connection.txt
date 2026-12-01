@@ -1,0 +1,8 @@
+Connection for GEO Step 2 part C (2026-11-30)
+
+ipinfo.io/json opened in the built-in browser immediately before the first prompt (about 20:00 UTC):
+Chicago, Illinois, US; AS11878 tzulo, inc.
+
+All prompts were sent from the built-in browser on the same connection, not signed in:
+- Perplexity: 20:00 to 20:03 UTC; optional cookies declined.
+- ChatGPT: 20:06 to 20:30 UTC.

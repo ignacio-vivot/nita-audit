@@ -1,0 +1,10 @@
+# Connection and account conditions for the Perplexity fifth pass, 2026-12-01
+# Checked with curl https://ipinfo.io/json from the machine running the built-in browser.
+2026-12-01T18:37:36Z  68.235.46.43  Chicago, Illinois, US  AS11878 tzulo, inc.  timezone America/Chicago
+2026-12-01T18:57:57Z  68.235.46.43  Chicago, Illinois, US  AS11878 tzulo, inc.  (after the last capture)
+
+Account: a free Perplexity account, signed in by a team member in the built-in browser on 2026-12-01 at the team's
+request. The reviewer did not enter credentials. Every model in the model menu was locked, so answers use Perplexity's
+default model, which the page does not name. Search mode (default). One new thread per prompt; incognito not used.
+Notice: the first 4 answers (P-NITA-01 to 04) showed "Free preview of advanced search enabled."; from P-NITA-05 on the
+notice no longer appeared. Recorded per answer as pro_preview_notice.

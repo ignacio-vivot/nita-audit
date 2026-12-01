@@ -1,0 +1,39 @@
+# Travel Assistance Digital Library and the rider program documents, checked 2026-12-01
+# Page fetched with curl 8.7.1 at 17:15 UTC through a US connection with a Chicago, Illinois IP address;
+# PDF text extracted with poppler pdftotext 24.11.0 (see doc-check.csv for the run times).
+
+## https://nita.illinois.gov/riders/travel-assistance-digital-library
+H1: Travel Assistance Digital Library
+Intro text: NITA provides travel assistance to riders across the Chicago region. Read the Your Guide to Travel Independence (also available in Spanish ) or documents below. Please note that all documents below are still accurate and will be updated to reflect new NITA brand soon.
+JSON-LD datePublished: 2024-05-08T10:54:00-05:00
+JSON-LD dateModified: 2026-09-02T11:58:40-05:00
+Linked PDFs: 30 (listed in doc-check.csv, set = "Digital Library page")
+  name the RTA and never NITA: 30
+  give an rtachicago.org address: 28
+  give the RTA PO Box 301150: 6
+
+## Two versions of the same Reduced Fare and Ride Free documents
+# Words differing: words that occur in one file but not the other (counted with multiplicity), in the pdftotext output; layout and word order are ignored.
+Reduced Fare Application: Digital Library RTA-Reduced-Fare-Application-Website.pdf (803 words) vs program page Reduced-Fare-Application-240301-mk-v12.pdf (803 words); words differing: 0
+Ride Free Application: Digital Library RTA-Ride-Free-Application-Website.pdf (507 words) vs program page RTA-Ride-Free-Application-240117-v11.pdf (507 words); words differing: 0
+Reduced Fare Brochure (English): Digital Library RTA-Reduced-Fare-Brochure-Website.pdf (435 words) vs program page Reduced-Fare-Brochure-240301-mk-v7.pdf (436 words); words differing: 1
+Ride Free Brochure (English): Digital Library RTA-Ride-Free-Brochure-Website.pdf (482 words) vs program page Ride-Free-Brochure-240201-mk-v17.pdf (484 words); words differing: 8
+Reduced Fare Brochure (Spanish): Digital Library RTA-Reduced-Fare-Brochure-Spanish-Website.pdf (484 words) vs program page Reduced-Fare-Brochure-Spanish_v1.pdf (495 words); words differing: 79
+Ride Free Brochure (Spanish): Digital Library RTA-Ride-Free-Brochure-Spanish-Website.pdf (547 words) vs program page Ride-Free-Brochure-Spanish_v1.pdf (553 words); words differing: 80
+
+## Access Pilot Program text in Digital Library documents
+RTA-Access-Brochure-Website.pdf:
+     Access is a pilot program running through July 31, 2025, that provides a reduced fare on all Metra lines and zones for individuals enrolled in the Illinois Supplemental Nutrition Assistance Program (SNAP) who live within the Regional Transportation Authority’s (RTA) six-county region (Cook, DuPage, 
+     This is a pilot program that runs through July 31, 2025. All permits expire on that date regardless of when you applied.
+    2 x Access Pilot Program
+RTA-Access-Application-Website.pdf:
+      program is an 18-month pilot supported by the Regional Transportation Authority, Metra, and Cook County.
+    1 x Access Pilot Program
+RTA-Your-Guide-To-Travel-Independence-STANDALONE.pdf:
+     Access is a pilot program running through July 31, 2025, that provides a reduced fare on all Metra lines and zones for individuals enrolled in the Illinois Supplemental Nutrition Assistance Program (SNAP) who live within the RTA region (Cook, DuPage, Kane, Lake, McHenry, and Will County).
+    9 x Access Pilot Program
+RTA-Fare-Programs-Flow-Chart-ENG.pdf:
+    1 x Access Pilot
+
+## Current Access Program (fact sheet F-NITA-14, from https://nita.illinois.gov/riders/access)
+Households in the six counties that receive SNAP or IDHS FRESH benefits can get an Access Permit for reduced fares on CTA, Metra, and Pace (CTA and Pace since 2026-10-01); apply at GetAccess.org, and the permit arrives in 7 to 10 business days.

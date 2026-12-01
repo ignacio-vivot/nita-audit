@@ -1,0 +1,31 @@
+Alt text summary (Step 3 part C, 2026-11-30)
+
+NITA: 174 unique images on 24 pages; by class: text 75, filename 54, icon-filename 32, library-caption 7, logo-link 4, brand 1, url 1
+  pages with at least one file-name, code, URL, brand, or library-caption alternative: 24 of 24
+  images marked decorative (alt=""): 0
+MTB: 30 unique images on 4 pages; by class: icon-filename 10, filename 9, text 6, logo-link 4, brand 1
+  pages with at least one file-name, code, URL, brand, or library-caption alternative: 4 of 4
+  images marked decorative (alt=""): 0
+
+Image-only links named by a file name, code, or caption (link has no other text): 21 unique
+  MTB alt='Home' ->  (pages: 1; e.g. https://www.mytransitbenefit.com/)
+  MTB alt='Employees' ->  (pages: 1; e.g. https://www.mytransitbenefit.com/employees)
+  MTB alt='Employer' ->  (pages: 1; e.g. https://www.mytransitbenefit.com/employers)
+  NITA alt='22 RTA 1526' -> https://nita.illinois.gov/blog/2026/01/27/how-to-use-transit-to-celebrate-black-history-month-in-the-chicago-region-2 (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='22 RTA 1186 Convert to PNG' -> https://nita.illinois.gov/blog/2026/02/25/how-to-use-public-transit-to-celebrate-womens-history-month-in-the-chicago-region-2 (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='22 RTASAMPLES 068' -> https://nita.illinois.gov/blog/2026/03/25/how-to-use-transit-to-enjoy-sports-in-the-chicago-area (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='22 RTA1135' -> https://nita.illinois.gov/blog/2026/04/15/how-to-use-transit-to-enjoy-spring-in-the-chicago-region (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='22 RTA 0679' -> https://nita.illinois.gov/blog/2026/04/29/how-to-use-transit-to-celebrate-asian-american-and-pacific-islander-heritage-month (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='20210604 173925' -> https://nita.illinois.gov/blog/2026/05/20/how-to-use-transit-to-celebrate-pride-month-in-the-chicago-region-2 (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='22 RTA 0327' -> https://nita.illinois.gov/blog/2026/06/24/how-to-take-transit-to-summer-fun-in-the-chicago-region (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='22 RTA 1349' -> https://nita.illinois.gov/blog/2026/07/06/riding-transit-with-a-disability-in-the-chicago-region (pages: 1; e.g. https://nita.illinois.gov/blog/tags/cta)
+  NITA alt='22 RTA 1153' -> https://nita.illinois.gov/blog/2026/08/07/how-to-use-transit-to-get-to-chicago-area-concert-venues (pages: 1; e.g. https://nita.illinois.gov/blog)
+  NITA alt='Metra aerial blueline' -> https://nita.illinois.gov/blog/2026/09/01/northern-illinois-transit-authority-begins-new-era-for-regional-transit (pages: 1; e.g. https://nita.illinois.gov/blog)
+  NITA alt='22 RTA 0666' -> https://nita.illinois.gov/blog/2026/09/17/how-to-use-transit-to-enjoy-hispanic-heritage-month-in-the-chicago-region (pages: 3; e.g. https://nita.illinois.gov/blog)
+  NITA alt='Museum bus' -> https://nita.illinois.gov/blog/2026/09/17/how-to-use-transit-to-explore-museums-in-the-chicago-region (pages: 3; e.g. https://nita.illinois.gov/blog)
+  NITA alt='SUMMER 2026 NITA IMAGE LIBRARY JEFFREY JUMP + DOWNTOWN BUSES' -> https://nita.illinois.gov/blog/2026/09/18/ad-hoc-committee-on-the-transition-to-nita-issues-final-report (pages: 1; e.g. https://nita.illinois.gov/blog)
+  NITA alt='AURORA METRA STATION + PACE' -> https://nita.illinois.gov/blog/2026/09/25/nita-launches-rider-advisory-councils-now-accepting-applications (pages: 1; e.g. https://nita.illinois.gov/blog)
+  NITA alt='221107 RTA 1589' -> https://nita.illinois.gov/blog/2026/09/30/how-to-use-transit-to-enjoy-fall-in-the-chicago-region-2 (pages: 3; e.g. https://nita.illinois.gov/blog)
+  NITA alt='NITA Open House Early Release 8' -> https://nita.illinois.gov/blog/2026/11/02/what-moves-you-thousands-weigh-in-on-their-regional-transit-priorities-via-online-survey-at-union-station-event (pages: 1; e.g. https://nita.illinois.gov/blog)
+  NITA alt='E Mlz Yh5 XYAAAB9 K' -> https://nita.illinois.gov/blog/2026/11/18/how-to-use-transit-to-celebrate-the-holidays-in-the-chicago-region-2 (pages: 3; e.g. https://nita.illinois.gov/blog)
+  NITA alt='Ride safe app graphic smaller' -> https://nita.illinois.gov/blog/2026/11/19/nita-launches-ride-safe-one-safety-incident-reporting-app-and-text-number-for-cta-metra-and-pace-riders (pages: 2; e.g. https://nita.illinois.gov/blog)

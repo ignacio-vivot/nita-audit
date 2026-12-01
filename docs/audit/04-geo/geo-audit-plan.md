@@ -101,7 +101,7 @@ Work in parts and review each with the team before the next: (A) AI crawler acce
 
 ### Step 3 — Assess interpretation, authority, and opportunities
 
-Work in parts: (A) content accessibility for AI systems, item 1; (B) semantic structure and machine-readable information, items 2 and 3; (C) clarity, authority, and context, item 4; (D) visibility and accuracy opportunities, items 5 and 6.
+Work in parts: (A) content accessibility for AI systems, item 1; (B) semantic structure and machine-readable information, item 2; (C) clarity, authority, and context, item 3; (D) visibility and accuracy opportunities, item 4.
 
 1. Identify barriers to retrieval (blocked crawlers, content only in PDFs or images, translations only in the browser, hidden or email-wrapped links).
 2. Assess whether page structure, headings, and markup let platforms identify NITA's services, eligibility rules, and contacts as distinct facts.
@@ -128,10 +128,10 @@ The GEO workstream is ready for consolidation when:
 
 ## Open decisions for the team
 
-- Approve the fact sheet and prompt set (Step 1).
-- Confirm the platforms and modes to test. On 2026-11-26 all four could be used signed out, so no sign-in is needed; using them means accepting their terms of use.
+- Approved 2026-11-30: the fact sheet, the prompt set, and the use of the four platforms signed out.
+- Resolved 2026-12-01: a team member signed in to a free Perplexity account, and all 40 prompts were run there ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)).
 
-## Current work status — 2026-11-30
+## Current work status — 2026-12-01
 
 - Plan drafted 2026-11-24. The AEO section, whose question inventory and answer map GEO reuses, was completed on 2026-11-26.
 - Step 1 drafted 2026-11-26 ([evidence](../../../evidence/geo/2026-11-26/README.md); summary in the [matrix](geo-review-matrix.md)). Work done:
@@ -147,4 +147,55 @@ The GEO workstream is ready for consolidation when:
   - the fare portal and the data hub, two NITA services on other hosts, were tested with the same user agents; both refuse most non-browser requests;
   - well-known files, feeds, sitemaps, and JSON-LD were inventoried on 27 pages, and the 91 PDFs linked from them were checked for extractable text and stored titles.
 - Step 2 part B completed 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2b/README.md)): 27 third-party sources reviewed for the name used, whether the RTA is presented as current, official links, and differences from the fact sheet, including Wikipedia and the NITA and RTA Wikidata items. Google's knowledge panel was not captured because Google limited searches.
-- Next: Step 2 part C (platform answer sample), which awaits approval of the prompt set and the platform plan. Step 3 parts A and B, which use only Step 2 parts A and B, can start before it.
+- 2026-11-30: the team approved the prompt set and the use of ChatGPT, Perplexity, Gemini, and Google AI Mode signed out.
+- Step 2 part C first pass, 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2c/README.md)): all 40 prompts were sent to ChatGPT with web search, and the answers and cited sources were captured. Perplexity answered 3 prompts and then required sign-in, so testing there stopped. 222 cited URLs were classified by source.
+- Step 2 part C second pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c/README.md)): all 40 prompts were sent to Gemini and to Google AI Mode signed out, and the answers and cited sources were captured. 123 answers are now captured across four platforms.
+- Step 2 part C third pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c-repeat/README.md)): the 11 marked prompts were run a second time on ChatGPT, Gemini, and Google AI Mode (33 answers) and compared with the first runs. Whether an official website is cited stayed the same in 30 of 33 pairs. In the second run, AI Mode gave a $325 limit for 2026, Gemini added a December 2 board meeting, and AI Mode answered the 2027 budget prompt about the federal NTIA instead of NITA.
+- Step 2 part C fourth pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c-scoring/README.md)): all 157 captured answers were scored against the fact sheet for accuracy, official citation, former RTA URLs, the RTA presented as current, and confusion with other organizations. 135 are correct. The main gap is naming, not numbers: 29 answers present the RTA as the current agency, mostly for the rider programs, and 33 send riders to RTA-named portals or offices. Step 2 is complete.
+- Step 3 part A completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3a/README.md)): three NITA findings. The fare portal is closed to crawlers and never linked by its own address (`GEO-NITA-001`, Medium). The data hub refuses most crawler user agents (`GEO-NITA-002`, Medium). Two linked PDFs are scans with no text (`GEO-NITA-003`, Low). No issue was observed for My Transit Benefit.
+- Step 3 part B completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3b/README.md)). Page structure is not what limits accuracy, so no new structure finding was recorded. Three NITA machine-readable findings were recorded, all Low:
+  - the organization markup does not identify NITA or link its Wikidata and Wikipedia entries (`GEO-NITA-004`);
+  - PDF titles are missing or name the RTA (`GEO-NITA-005`);
+  - the blog feed is titled “RTA” and is not linked (`GEO-NITA-006`).
+
+  No new issue for My Transit Benefit beyond SEO and AEO.
+- Step 3 part C completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3c/README.md)). 20 of the 29 answers that present the RTA as current cite one of NITA's own RTA-only documents. Three findings were recorded:
+  - the Travel Assistance Digital Library offers 30 RTA-only PDFs, duplicate copies of the program forms, and an expired Access pilot, under a note that calls them “still accurate” (`GEO-NITA-007`, Medium);
+  - RTA-era posts and press releases carry no note on the page that the RTA wrote them, and their markup names NITA as author (`GEO-NITA-008`, Low);
+  - an earlier RTA employer guide with the 2025 limit is still served and cited (`GEO-MTB-001`, Low).
+
+  The fourth-pass note on ChatGPT's employer-fee answer (P-MTB-08) was corrected: the per-employee fees come from a 2021 purchase-terms PDF on a benefit provider's website.
+- Step 3 part D completed 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step3d/README.md)). A cause was traced for each of the 63 answers that are not correct, name the RTA, or mention another NITA, and 26 third-party pages were rechecked. Two findings were recorded:
+  - City, ward, and other third-party pages that answers cite still present the RTA rider programs as current, led by a 2018 CHI 311 article (`GEO-NITA-009`, Medium);
+  - the CTA and Ventra pages, cited in 10 and 7 program answers, give $325 and $270 limits and other names for the program, and only 15 of 42 program answers cite `mytransitbenefit.com` (`GEO-MTB-002`, Medium).
+
+  Step 3 is complete. The PDF dates in `step3c/doc-check.csv` were rewritten in UTC.
+- Step 4 part A completed 2026-12-01: every control in the [matrix](geo-review-matrix.md#review-controls-and-current-status) has a final status for both websites. Rows whose issues are recorded in AEO or SEO now say “Finding recorded” with those IDs. A synthesis row lists the 11 GEO findings by priority and the three themes that link them: the transition from the RTA, machine access, and identity. The Perplexity coverage limit was recorded in the accurate-retrieval row; it was resolved the same day by the fifth pass.
+- Step 2 part C fifth pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)): a team member signed in to a free Perplexity account. All 40 prompts and the second run of the 11 marked prompts were run there (51 answers) and scored separately from the 157 signed-out answers. 32 of the 40 first-run answers are correct. The patterns match the other platforms: RTA-only official documents and RTA-era program posts behind most answers that present the RTA as current, and My Transit Benefit credited to the CTA. No new finding.
+- Step 4 part B completed 2026-12-01: all 11 findings were checked against the authoring guide.
+  - **Format and wording:** every finding has all fields in order, a dated and reproducible evidence trail, and no compliance or citation claims.
+  - **Fixes:**
+    - Three recommendation labels were rewritten to start with a verb.
+    - A stale reference in `GEO-NITA-004` now points to `GEO-NITA-009`.
+    - Related standards were added where one applies (`GEO-NITA-003`, `005`, `006`).
+  - **Order and priorities:** the order is unchanged.
+    - Medium findings come first: the technical access issues (`001`, `002`), then content (`007`) and third-party sources (`009`).
+    - Low findings are ordered by their observed effect on answers.
+    - No priority changed. `GEO-NITA-007` stays Medium, because answers keep the correct facts and the RTA addresses still redirect.
+  - **Reports:** the methods now list the Step 3 evidence, and the limitations note that Perplexity was tested signed in.
+- Step 4 part C completed 2026-12-01: both site reports have a “Recommendation types and confirmations” table. For each finding it gives the type, the owner who makes the change, and what to confirm before acting.
+  - **NITA:** 6 technical and editorial, 2 technical, and 1 third-party outreach (`GEO-NITA-009`: City of Chicago, ward, county and municipal pages, and Wikidata).
+  - **My Transit Benefit:** 1 technical (`GEO-MTB-001`) and 1 third-party outreach with editorial work on the program website (`GEO-MTB-002`: CTA and Ventra).
+  - **Document changes:** every recommendation that removes or replaces a document keeps its URL working or redirects it.
+- Step 4 part D completed 2026-12-01: the 11 GEO findings were added to the [roadmap](../06-recommendations-and-roadmap.md), grouped with the related SEO, AEO, and accessibility actions.
+  - **Timing:** 3 Immediate and 8 Short-term. The Immediate items are the expired Access documents and the Digital Library note, the fare portal link, and the request to CTA and Ventra. Correcting existing PDF titles is Long-term.
+  - **Third-party changes:** they are placed by when NITA should start the request, and their completion depends on the owners.
+  - **Reports:** both summaries were rewritten as final. The NITA “Findings at a glance” table now has a timing column, and the review dates are closed.
+  - **Completion criteria, all met:**
+    - all six proposal areas are in the matrix with a final status for both websites;
+    - every scored answer can be traced to its prompt, platform, and cited URLs;
+    - crawler conclusions state their limits, and server logs are marked **Not verifiable in public scope**;
+    - no finding promises visibility or citation;
+    - every finding is linked from the matrix and the roadmap.
+
+  **Step 4 is complete, and the GEO section is ready for team review.**

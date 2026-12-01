@@ -1,0 +1,12 @@
+Contact page positional instructions, 2026-11-30T20:12:56.389Z, Chrome 158.0.8127.88
+
+## 1280 px
+  "Complete the form above and an NITA employee will contact you shortly. You can also call (312) 663-4357 and speak with a Mobility Services H" — in panel #contact, hidden=false, text box x=24 y=2457; form x=360 y=470 w=560
+  "NITA will provide reasonable auxiliary aids or services necessary to afford an individual with a disability an equal opportunity to use the " — in panel #panel1 (tab “Individuals Needing Reasonable Accommodation”), hidden=false, text box x=720 y=3215; form x=360 y=470 w=560
+  "Complete the form above and include reference to the NITA Data Portal as well as the data source and category that you would like to offer f" — in panel #panel5 (tab “Data Feedback”), hidden=true, text box x=0 y=0; form x=360 y=470 w=560
+
+## 375 px
+  "Complete the form above and an NITA employee will contact you shortly. You can also call (312) 663-4357 and speak with a Mobility Services H" — in panel #contact, hidden=false, text box x=24 y=2898; form x=40 y=474 w=295
+  "NITA will provide reasonable auxiliary aids or services necessary to afford an individual with a disability an equal opportunity to use the " — in panel #panel1 (tab “Individuals Needing Reasonable Accommodation”), hidden=false, text box x=48 y=4100; form x=40 y=474 w=295
+  "Complete the form above and include reference to the NITA Data Portal as well as the data source and category that you would like to offer f" — in panel #panel5 (tab “Data Feedback”), hidden=true, text box x=0 y=0; form x=40 y=474 w=295
+

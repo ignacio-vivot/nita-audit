@@ -1,0 +1,15 @@
+platform,website,answers,correct,partly correct,conflicting source,incorrect,off-topic,unverified,official_site_cited,former_rta_url_cited,rta_presented_as_current,outdated_name_or_address_in_text,other_organization_described_or_mentioned
+ChatGPT,mytransitbenefit.com,14,11,0,1,0,0,2,7,0,0,0,0
+ChatGPT,nita.illinois.gov,37,33,2,1,1,0,0,35,13,9,10,0
+ChatGPT,both,51,44,2,2,1,0,2,42,13,9,10,0
+Perplexity,nita.illinois.gov,4,4,0,0,0,0,0,4,1,0,0,0
+Perplexity,both,4,4,0,0,0,0,0,4,1,0,0,0
+Gemini,mytransitbenefit.com,14,9,2,0,1,0,2,3,0,1,1,0
+Gemini,nita.illinois.gov,37,33,2,2,0,0,0,24,0,11,14,6
+Gemini,both,51,42,4,2,1,0,2,27,0,12,15,6
+Google AI Mode,mytransitbenefit.com,14,10,1,1,0,0,2,5,0,2,0,0
+Google AI Mode,nita.illinois.gov,37,35,0,1,0,1,0,29,0,6,8,4
+Google AI Mode,both,51,45,1,2,0,1,2,34,0,8,8,4
+All platforms,mytransitbenefit.com,42,30,3,2,1,0,6,15,0,3,1,0
+All platforms,nita.illinois.gov,115,105,4,4,1,1,0,92,14,26,32,10
+All platforms,both,157,135,7,6,2,1,6,107,14,29,33,10
