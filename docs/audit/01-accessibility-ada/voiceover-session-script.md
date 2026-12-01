@@ -1,10 +1,10 @@
 # VoiceOver session script — Step 3 part D
 
-Script for the screen reader session of the [accessibility work plan](accessibility-audit-plan.md#step-3--manual-and-assistive-technology-review). Fernando runs the session (team decision, 2026-11-30) on macOS Safari and on an iPhone. Claude prepared this script on 2026-11-30 and records the results afterwards.
+Script for the screen reader session of the [accessibility work plan](accessibility-audit-plan.md#step-3--manual-and-assistive-technology-review). Fernando runs the session (team decision, 2026-11-30) on macOS Safari and on an iPhone. Claude prepared this script on 2026-11-30 (section Q added on 2026-12-01) and records the results afterwards. The team postponed the session on 2026-12-01.
 
 The session confirms with a real screen reader what the scripts found in Steps 2 and 3, and checks what scripts cannot judge: what VoiceOver announces, and whether a task can be completed by listening. It covers the key journeys and the findings where screen reader behavior could change the conclusion or the priority. One assistive technology on one date does not represent every user; the reports will say so.
 
-**Estimated time:** about 2 hours on the Mac and 1 hour on the iPhone. The two parts can be done on different days.
+**Estimated time:** about 2 hours on the Mac, 1 hour on the iPhone, and 15 minutes to watch three videos (section Q, added 2026-12-01). The parts can be done on different days.
 
 ## Ground rules
 
@@ -182,6 +182,16 @@ Send the file (and the recording, if any) to Claude, who will update the finding
 | --- | --- | --- | --- | --- |
 | P10 | Any page | Note anything that surprised you, was hard to find, or worked better than expected on either device. | Anything. | — |
 
+### Q. Rider videos with sound
+
+About 15 minutes, on either device. These steps do not need VoiceOver. They check whether the three rider videos show information only visually, which decides WCAG 1.2.3 and 1.2.5 (audio description).
+
+| ID | Video | Steps | Listen for | Related |
+| --- | --- | --- | --- | --- |
+| V01 | “How to Use Accessibility Features” (9 min) on [Accessible transit](https://nita.illinois.gov/riders/accessible-transit) | Watch with sound. Then listen to a 2-minute stretch with your eyes closed. | Is anything important shown but not said: on-screen text, steps, button locations, phone numbers, sign wording? Note examples with their time. Also note obvious errors in the automatic captions. | `A11Y-NITA-036` |
+| V02 | “NITA Ride Safe General” (35 s) on [Ride Safe App](https://nita.illinois.gov/safety/app) | As V01. | Same. | `A11Y-NITA-036` |
+| V03 | “NITA Ride Safe Tutorial” (55 s) on the same page | As V01. | Same; a tutorial is likely to show app screens. | `A11Y-NITA-036` |
+
 ## Results table
 
 Copy this table into the results file and fill in one row per step.
@@ -236,6 +246,9 @@ Copy this table into the results file and fill in one row per step.
 | P08 | | | |
 | P09 | | | |
 | P10 | | | |
+| V01 | | | |
+| V02 | | | |
+| V03 | | | |
 
 ## What happens with the results
 

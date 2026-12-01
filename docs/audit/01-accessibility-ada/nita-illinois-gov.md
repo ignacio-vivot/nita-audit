@@ -6,7 +6,7 @@
 - **Review date:** 2026-11-30 (in progress)
 - **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and 12 key documents (11 rider, program, and budget PDFs and the FOIA request form) ([page, component, journey, and document scope](accessibility-review-matrix.md#page-level-review-scope)).
 - **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites ([context](accessibility-audit-plan.md#ada-title-ii-context-and-how-the-audit-frames-it)).
-- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone. SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
+- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
 - **Control checklist:** [accessibility review matrix](accessibility-review-matrix.md#review-controls-and-current-status) and [WCAG 2.1 Level AA coverage](accessibility-review-matrix.md#wcag-21-level-aa-coverage)
 
 ## Summary
@@ -18,7 +18,7 @@
 - part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
 - part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
-Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). Forms were tested with empty and invalid values only, with every submission blocked in the browser.
+Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 23 criteria, 21 verified, 3 not applicable, 1 not verifiable in public scope, and 2 pending a viewing of the rider videos. The VoiceOver session (Step 3 part D) is prepared and postponed. Forms were tested with empty and invalid values only, with every submission blocked in the browser.
 
 Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
 
@@ -45,7 +45,7 @@ Medium-priority issues:
 
 Lower-priority issues cover headings, landmarks, empty links, the breadcrumb, autofill, button names, video titles, the footer's sideways scrolling, and two buttons without a focus indicator, plus images and headings in the budget executive summaries, document titles, the FOIA request form, the language switcher's ARIA, the trip planner's unannounced error message, and accommodation instructions that point to a form “to the right” that is not there.
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. The screen reader session follows in Step 3 part D, so this list is not yet complete.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. Screen reader confirmation is pending the postponed VoiceOver session, so this list may still change.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -211,10 +211,12 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - slide 4: “Ride into the holidays with CTA, Metra, and Pace”.
 
   The keyboard traversal of the homepage reached slide 1's “Learn more” link but no indicator and no link on slides 2–4. The carousel does not advance on its own (UX review), so keyboard users only ever see slide 1.
+
+  For pointer users, the indicator of the current slide is the hardest to see. It is light blue (`#6dcff6`) on the near-white banner (`#eff9fe`), 1.65:1, while the other three are dark blue (14.26:1) (measured 2026-12-01, [`states-ways.txt`](../../../evidence/accessibility/2026-12-01/step4a/states-ways.txt), [screenshot](../../../evidence/accessibility/2026-12-01/step4a/carousel-dots.png)).
 - **Impact:** Keyboard and screen reader users miss three of the four homepage announcements, including the invitation to comment on the budget. The pages behind them are also in the main menu, so the information can be found another way, which limits the impact.
-- **Recommendation:** Make each indicator a `<button>` with an accessible name (“Show slide 2: Weigh in on NITA's draft regional budget”) and `aria-current` on the active one, or add Previous and Next buttons. Alternatively, replace the carousel with a static list of the current announcements.
+- **Recommendation:** Make each indicator a `<button>` with an accessible name (“Show slide 2: Weigh in on NITA's draft regional budget”) and `aria-current` on the active one, or add Previous and Next buttons. Give the active indicator at least 3:1 against the banner (for example dark blue with a light-blue outline). Alternatively, replace the carousel with a static list of the current announcements.
 - **Implementation complexity:** Low
-- **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A) and 4.1.2 Name, Role, Value (Level A).
+- **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A), 4.1.2 Name, Role, Value (Level A), and 1.4.11 Non-text Contrast (Level AA).
 
 ### An open main-menu panel stays open over the page and hides the focused element
 
@@ -694,6 +696,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - The menu buttons on desktop and the mobile menu's open button expose their state with `aria-expanded`; desktop menus open only on click or Enter, not on hover. The accordions are native `<details>` elements that open with Enter and Space, the language switcher can be used with Tab and Enter, and the blog listing's pagination uses plain “Previous Page” and “Next Page” links ([Step 3 part A](../../../evidence/accessibility/2026-11-30/step3a/README.md)).
 - Where a field is `type="email"` or `required` (the budget comment form's email field and the Mailchimp newsletter), the browser rejects an empty or invalid value with its own message and moves focus to the field. The trip planner shows a readable text message (14.26:1) when a location is missing, and the search results page (Google Programmable Search) shows a result count and a named search field ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)).
 - 75 of the 174 unique images on the sample pages have written descriptions, most of them good (for example “Person in wheelchair boarding CTA L train.”), and the agency logos linking to CTA, Metra, and Pace are named correctly. Every video offers captions, even if automatic. Generic link texts (“Learn more”, “here”) are preceded by a heading or sentence that gives their purpose, and position words such as “the table below” also name what they point to ([Step 3 part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)).
+- Nothing moves, plays, or flashes on its own: no autoplaying media, no running animations, and no carousel rotation. There are no time limits or automatic redirects, no single-key shortcuts, and no actions that need gestures, device motion, or a press without release. Content can be reached by the menus, search, the footer, and breadcrumbs, and reordering with CSS never changes the order of text ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
 - Every checked document is real text rather than a scanned image (except three cover and divider pages of the budget book), and all fonts are embedded. The NITA Act summary and timeline has 39 heading tags, list tags, a table, 33 bookmarks, and a declared language. The English rider brochures and applications are tagged and declare English ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
 ## Limitations
@@ -701,7 +704,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - The review covers a representative sample of pages, components, journeys, and documents, not every page or interaction on the website.
 - Automated rules check only part of each WCAG criterion; no criterion is considered met on a clean automated result alone.
 - Forms are tested only with empty or invalid values; no form is submitted with valid data, so server-side errors and confirmation messages are not verified.
-- Mobile results come from Chromium device emulation, except the VoiceOver check on an iPhone. One screen reader (VoiceOver) is tested; others, such as JAWS, NVDA, and TalkBack, are not.
+- Mobile results come from Chromium device emulation. The planned VoiceOver session on macOS Safari and an iPhone ([script](voiceover-session-script.md)) was postponed by the team on 2026-12-01, so no screen reader has confirmed these results yet; names, roles, and states were read from Chrome's accessibility tree. When the session runs, it will test one screen reader (VoiceOver); others, such as JAWS, NVDA, and TalkBack, are not tested.
 - Documents are checked by machine only (`pdfinfo` and veraPDF for 11 PDFs, a script for the FOIA DOCX form); reading order, alternative-text quality, and whether tags match the content are not judged. About 836 other linked PDFs and 16 DOCX files were not checked.
 - No testing with people with disabilities, and no access to the CMS, so authoring controls such as required alternative-text fields cannot be verified.
 - Which ADA Title II compliance date applies to NITA, and whether a rule exception applies to any content, are legal determinations outside this audit.

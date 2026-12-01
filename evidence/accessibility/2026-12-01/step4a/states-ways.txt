@@ -1,0 +1,28 @@
+States (1.4.11) and ways (2.4.5), 2026-12-01T10:14:27.400Z, Chrome 158.0.8127.88, 1280x800
+
+## 1.4.11 (a) footer field focus
+  unfocused: border rgb(255, 255, 255) 1px, shadow none, field rgb(255, 255, 255), footer rgb(0, 41, 58)
+  focused:   border rgb(109, 207, 246) 1px, shadow rgb(255, 255, 255) 0px 0px 0px 0px, rgb(109, 207, 246) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, outline solid rgba(0, 0, 0, 0) 2px
+  focused border vs field background 1.76:1; vs unfocused border 1.76:1; unfocused border vs footer 15.24:1
+
+## 1.4.11 (b) carousel indicators
+  active   rgb(109, 207, 246) opacity 1 95x12 on rgb(239, 249, 254) = 1.65:1
+  inactive rgb(0, 41, 58) opacity 1 95x12 on rgb(239, 249, 254) = 14.26:1
+  inactive rgb(0, 41, 58) opacity 1 95x12 on rgb(239, 249, 254) = 14.26:1
+  inactive rgb(0, 41, 58) opacity 1 95x12 on rgb(239, 249, 254) = 14.26:1
+  active vs inactive: 8.64:1
+
+## 1.4.11 (c) tab labels on Riders (first tab is selected on load)
+  "Plan your trip" class="py-4 text-center cursor-pointer font-heading text-xl hover:text-nitalinkblue-500 w-full tab border-t-2 hover:border-nitalinkblue-500 text-nitalinkblue-500 text-2xl border-nitalinkblue-500" color rgb(10, 127, 174) bg rgb(255, 255, 255) border-bottom 0px solid rgb(10, 127, 174) weight 400
+  "Pay for your ride" class="py-4 text-center cursor-pointer font-heading text-xl  hover:text-nitalinkblue-500 w-full tab border-t-2 hover:border-nitalinkblue-500" color rgb(0, 41, 58) bg rgb(255, 255, 255) border-bottom 0px solid rgb(229, 231, 235) weight 400
+  "Free and discounted fare programs" class="py-4 text-center cursor-pointer font-heading text-xl  hover:text-nitalinkblue-500 w-full tab border-t-2 hover:border-nitalinkblue-500" color rgb(0, 41, 58) bg rgb(255, 255, 255) border-bottom 0px solid rgb(229, 231, 235) weight 400
+  selected vs unselected background: 1.00:1; selected bg vs surrounding rgb(255, 255, 255): 1.00:1; selected border vs unselected bg rgb(10, 127, 174)
+
+## 2.4.5 My Transit Benefit (links on the homepage to each page)
+  /: header false, footer true, anywhere on the homepage true
+  /behind-the-benefits: header false, footer true, anywhere on the homepage true
+  /employers: header false, footer true, anywhere on the homepage true
+  /employees: header false, footer true, anywhere on the homepage true
+
+## 2.4.5 NITA (Access Program)
+  search form: true; header menu links: 53; footer links: 33; breadcrumb: Riders / Access Program

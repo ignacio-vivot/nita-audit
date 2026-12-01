@@ -1,0 +1,16 @@
+Character key shortcuts, 2026-12-01T10:12:56.213Z, Chrome 158.0.8127.88, 1280x800
+
+## https://nita.illinois.gov/riders
+  document.body keydown from https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js line 1665
+  document.body keyup from https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js line 1665
+  keys pressed with focus on the page: s f m h j k n p / ? 1 g c Space
+  changes: 
+    Space: https://nita.illinois.gov/riders|BODY|0|0|3300 -> https://nita.illinois.gov/riders|BODY|760|0|3300
+
+## https://www.mytransitbenefit.com/employers
+  document.body keydown from https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js line 1665
+  document.body keyup from https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js line 1665
+  keys pressed with focus on the page: s f m h j k n p / ? 1 g c Space
+  changes: 
+    Space: https://www.mytransitbenefit.com/employers|BODY|0|0|2888 -> https://www.mytransitbenefit.com/employers|BODY|760|0|2888
+
