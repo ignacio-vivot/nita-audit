@@ -7,7 +7,7 @@ The team approved the [prompt set](../../2026-11-26/prompt-set.csv) and the use 
 - the second run of the 11 prompts marked for variability;
 - scoring each answer for accuracy against the [fact sheet](../../2026-11-26/fact-sheet.csv).
 
-Citation data is already tabulated below.
+Citation data is already tabulated below. Gemini and Google AI Mode were run on 2026-12-01 ([second pass](../../2026-12-01/step2c/README.md)).
 
 ## Conditions
 

@@ -131,7 +131,7 @@ The GEO workstream is ready for consolidation when:
 - Approved 2026-11-30: the fact sheet, the prompt set, and the use of the four platforms signed out.
 - Perplexity: decide whether a team member signs in so that the remaining 37 prompts can be run there; signed out, it required sign-in after three prompts.
 
-## Current work status — 2026-11-30
+## Current work status — 2026-12-01
 
 - Plan drafted 2026-11-24. The AEO section, whose question inventory and answer map GEO reuses, was completed on 2026-11-26.
 - Step 1 drafted 2026-11-26 ([evidence](../../../evidence/geo/2026-11-26/README.md); summary in the [matrix](geo-review-matrix.md)). Work done:
@@ -149,4 +149,5 @@ The GEO workstream is ready for consolidation when:
 - Step 2 part B completed 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2b/README.md)): 27 third-party sources reviewed for the name used, whether the RTA is presented as current, official links, and differences from the fact sheet, including Wikipedia and the NITA and RTA Wikidata items. Google's knowledge panel was not captured because Google limited searches.
 - 2026-11-30: the team approved the prompt set and the use of ChatGPT, Perplexity, Gemini, and Google AI Mode signed out.
 - Step 2 part C first pass, 2026-11-30 ([evidence](../../../evidence/geo/2026-11-30/step2c/README.md)): all 40 prompts were sent to ChatGPT with web search, and the answers and cited sources were captured. Perplexity answered 3 prompts and then required sign-in, so testing there stopped. 222 cited URLs were classified by source.
-- Next: Step 2 part C second pass (Gemini, Google AI Mode, the second run of the 11 marked prompts, and accuracy scoring against the fact sheet).
+- Step 2 part C second pass, 2026-12-01 ([evidence](../../../evidence/geo/2026-12-01/step2c/README.md)): all 40 prompts were sent to Gemini and to Google AI Mode signed out, and the answers and cited sources were captured. 123 answers are now captured across four platforms.
+- Next: Step 2 part C third pass (the second run of the 11 marked prompts and accuracy scoring of all answers against the fact sheet).

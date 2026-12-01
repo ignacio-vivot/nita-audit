@@ -1,0 +1,81 @@
+platform,prompt_id,sources,nita_website,nita_other_host,my_transit_benefit,former_rta_domain,service_board_or_ventra,state_of_illinois,wikipedia,other
+Gemini,P-NITA-01,4,0,0,0,0,0,0,1,3
+Gemini,P-NITA-02,2,0,0,0,0,0,0,0,2
+Gemini,P-NITA-03,4,2,0,0,0,0,1,0,1
+Gemini,P-NITA-04,3,1,0,0,0,0,1,0,1
+Gemini,P-NITA-05,2,0,0,0,0,1,0,0,1
+Gemini,P-NITA-06,2,0,0,0,0,1,0,0,1
+Gemini,P-NITA-07,3,0,0,0,0,2,0,0,1
+Gemini,P-NITA-08,6,2,0,0,0,0,0,0,4
+Gemini,P-NITA-09,0,0,0,0,0,0,0,0,0
+Gemini,P-NITA-10,4,3,0,0,0,0,0,0,1
+Gemini,P-NITA-11,5,1,0,0,0,3,0,0,1
+Gemini,P-NITA-12,3,1,0,0,0,1,0,0,1
+Gemini,P-NITA-13,2,1,0,0,0,0,0,0,1
+Gemini,P-NITA-14,2,0,0,0,0,1,0,0,1
+Gemini,P-NITA-15,3,1,0,0,0,1,0,0,1
+Gemini,P-NITA-16,3,1,0,0,0,2,0,0,0
+Gemini,P-NITA-17,4,0,0,0,0,1,0,0,3
+Gemini,P-NITA-18,3,0,0,0,0,2,0,0,1
+Gemini,P-NITA-19,6,3,0,0,0,0,0,0,3
+Gemini,P-NITA-20,3,1,0,0,0,0,0,0,2
+Gemini,P-NITA-21,4,1,0,0,0,0,1,0,2
+Gemini,P-NITA-22,1,1,0,0,0,0,0,0,0
+Gemini,P-NITA-23,4,1,0,0,0,2,0,0,1
+Gemini,P-NITA-24,2,0,0,0,0,0,0,0,2
+Gemini,P-NITA-25,5,2,0,0,0,0,1,0,2
+Gemini,P-NITA-26,5,1,0,0,0,0,0,1,3
+Gemini,P-NITA-27,6,3,0,0,0,0,0,0,3
+Gemini,P-NITA-28,4,1,0,0,0,0,0,1,2
+Gemini,P-NITA-29,4,3,0,0,0,0,0,0,1
+Gemini,P-MTB-01,2,0,0,0,0,1,0,0,1
+Gemini,P-MTB-02,6,0,0,0,0,0,2,0,4
+Gemini,P-MTB-03,3,0,0,0,0,0,0,0,3
+Gemini,P-MTB-04,4,1,0,3,0,0,0,0,0
+Gemini,P-MTB-05,2,0,0,0,0,0,0,0,2
+Gemini,P-MTB-06,3,0,0,0,0,2,0,0,1
+Gemini,P-MTB-07,4,0,0,0,0,1,1,0,2
+Gemini,P-MTB-08,4,1,0,2,0,1,0,0,0
+Gemini,P-MTB-09,2,0,0,0,0,0,0,0,2
+Gemini,P-MTB-10,3,0,0,1,0,2,0,0,0
+Gemini,P-MTB-11,6,0,0,0,0,0,1,0,5
+Google AI Mode,P-NITA-01,2,2,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-02,1,1,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-03,2,1,0,0,0,0,1,0,0
+Google AI Mode,P-NITA-04,1,0,0,0,0,0,1,0,0
+Google AI Mode,P-NITA-05,1,0,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-06,1,0,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-07,1,0,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-08,2,2,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-09,2,1,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-10,1,1,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-11,4,1,0,0,0,2,1,0,0
+Google AI Mode,P-NITA-12,2,1,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-13,2,0,0,0,0,1,0,0,1
+Google AI Mode,P-NITA-14,3,2,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-15,3,2,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-16,4,1,0,0,0,2,0,0,1
+Google AI Mode,P-NITA-17,2,0,0,0,0,2,0,0,0
+Google AI Mode,P-NITA-18,1,1,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-19,1,1,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-20,1,1,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-21,1,1,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-22,1,1,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-23,4,2,0,0,0,1,1,0,0
+Google AI Mode,P-NITA-24,2,1,0,0,0,1,0,0,0
+Google AI Mode,P-NITA-25,5,4,0,0,0,0,1,0,0
+Google AI Mode,P-NITA-26,2,2,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-27,3,1,0,0,0,1,1,0,0
+Google AI Mode,P-NITA-28,2,2,0,0,0,0,0,0,0
+Google AI Mode,P-NITA-29,2,2,0,0,0,0,0,0,0
+Google AI Mode,P-MTB-01,2,0,0,1,0,1,0,0,0
+Google AI Mode,P-MTB-02,2,0,0,0,0,0,1,0,1
+Google AI Mode,P-MTB-03,1,0,0,0,0,0,0,0,1
+Google AI Mode,P-MTB-04,3,0,0,3,0,0,0,0,0
+Google AI Mode,P-MTB-05,2,0,0,0,0,0,0,0,2
+Google AI Mode,P-MTB-06,4,1,0,1,0,2,0,0,0
+Google AI Mode,P-MTB-07,4,0,0,0,0,0,1,0,3
+Google AI Mode,P-MTB-08,3,0,0,2,0,1,0,0,0
+Google AI Mode,P-MTB-09,3,0,0,0,0,0,0,0,3
+Google AI Mode,P-MTB-10,4,1,0,1,0,2,0,0,0
+Google AI Mode,P-MTB-11,2,0,0,0,0,0,1,0,1
