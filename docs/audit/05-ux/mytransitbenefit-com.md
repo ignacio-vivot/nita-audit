@@ -76,6 +76,6 @@ Ordered by priority, then by user or business impact.
 
 ## Limitations
 
-- This is a first pass across all 4 known pages of the site, not an exhaustive review — it follows the same heuristic walkthrough method used for nita.illinois.gov. Cross-checked by a second reviewer (2026-11-30): the second reviewer's own independent findings matched the 5 recorded here.
+- This is a first pass across all 4 known pages of the site, not an exhaustive review — it follows the same heuristic walkthrough method used for nita.illinois.gov. Cross-checked by a second reviewer: the second reviewer's own independent findings matched the 5 recorded here.
 - Two stale `sr-only` (screen-reader-only) accessibility labels were noticed in passing — the site logo's accessible name reads "Regional Transportation Authority" and the footer social icons' accessible names read "RTA on Facebook" etc. — but these are not visible to sighted users and sit closer to the Accessibility section's scope (accurate accessible names) than a UX finding; not logged as a separate UX finding here.
 - The Employer/Employee login flows (behind authentication) were not assessed — out of this audit's public-access scope. Language switching was assessed and is covered by `UX-MTB-005` (no switcher exists site-wide).
