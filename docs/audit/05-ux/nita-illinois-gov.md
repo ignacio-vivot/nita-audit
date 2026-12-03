@@ -11,7 +11,7 @@
 
 All 23 pages in the confirmed NITA scope have been closed with a full heuristic, mobile, and tablet walkthrough, cross-confirmed with the reviewer. The review surfaced two main groups of issues. First, a set of localization defects: the hero carousel overlaps itself once translated into Spanish or Polish, its first slide is not translated at all, a core navigation term is mistranslated into Polish, and Arabic/Urdu are translated but the layout is never mirrored to right-to-left. Second, a larger set of structural/navigation and layout issues found across the scope: the homepage body offers no visible path to key tasks beyond a single dropdown, the primary navigation is organized by internal department rather than user task, the mobile menu panel does not cover the full screen, a shared intro-banner component silently clips page text on multiple pages, several tables overflow or clip at mobile width with no scroll cue, and mega-menu sub-page links give no visible affordance. Header, typography, and button styling are consistent across the pages reviewed, and `/riders` already contains a task-oriented tabbed section that could be reused elsewhere (see `UX-NITA-004`). See [`weglot-check.txt`](../../../evidence/public-technical/2026-11-24/rendered-review/weglot-check.txt) (SEO section) for the underlying translation mechanism (Weglot, client-side, no per-language URLs or hreflang).
 
-## Findings
+### Findings at a glance
 
 Ordered by priority, then by user or business impact. **Scope** marks whether a finding is **Site-wide** (a shared component — header, navigation, footer, translation, language switcher — observed on one page but applying everywhere it appears), **Component** (shared by some, not all, pages — e.g., a tabbed section reused on two pages), or **Page** (unique to the content/component of one specific page). Before filing a new finding on a newly-reviewed page, check whether a Site-wide finding below already covers it; if so, add that page as supporting evidence to the existing ID rather than creating a new one.
 
@@ -46,6 +46,8 @@ Ordered by priority, then by user or business impact. **Scope** marks whether a 
 | [`UX-NITA-005`](#riders-the-largest-and-most-frequent-audience-has-no-more-visual-weight-than-smaller-institutional-audiences) | Riders — assumed to be the priority audience, to confirm with client — has no more visual weight than other sections | Low | Site-wide |
 | [`UX-NITA-012`](#site-auto-translates-based-on-browser-language-without-the-visitor-choosing-it) | Site auto-translates based on browser language without the visitor choosing it | Low | Site-wide |
 | [`UX-NITA-015`](#footer-nearest-customer-service-location-sentence-renders-a-stray-duplicate-comma-in-spanish) | Footer "nearest customer service location" sentence renders a stray duplicate comma in Spanish | Low | Site-wide |
+
+## Findings
 
 ### Hero carousel text overlaps itself and on-page controls in translated languages
 
