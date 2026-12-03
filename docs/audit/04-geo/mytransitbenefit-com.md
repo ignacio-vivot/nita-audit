@@ -5,18 +5,11 @@
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-26 to 2026-12-01
 - **Pages, templates, or journeys reviewed:** 8 official facts for employees and employers ([fact sheet](../../../evidence/geo/2026-11-26/fact-sheet.csv)); 11 approved prompts, 1 of them in Spanish ([prompt set](../../../evidence/geo/2026-11-26/prompt-set.csv)).
-- **Methods and tools:** fact sheet built from evidence already checked in the SEO and AEO reviews; prompt set drafted from the AEO question inventory; platform availability check in the built-in browser ([Step 1 evidence](../../../evidence/geo/2026-11-26/README.md)); AI crawler access test with curl and 12 published crawler user agents, and a machine-readable inventory of `robots.txt`, sitemaps, feeds, JSON-LD, and linked PDFs ([Step 2 part A evidence](../../../evidence/geo/2026-11-30/step2a/README.md)); review of how 27 third-party sources, Wikipedia, and Wikidata describe NITA and the program ([Step 2 part B evidence](../../../evidence/geo/2026-11-30/step2b/README.md)); answers from ChatGPT (all prompts) and Perplexity (3 prompts) on 2026-11-30 and from Gemini and Google AI Mode (all prompts) on 2026-12-01, captured signed out in the built-in browser ([first pass](../../../evidence/geo/2026-11-30/step2c/README.md), [second pass](../../../evidence/geo/2026-12-01/step2c/README.md)), and a second run of 11 prompts on ChatGPT, Gemini, and Google AI Mode on 2026-12-01 ([third pass](../../../evidence/geo/2026-12-01/step2c-repeat/README.md)), scored against the fact sheet ([fourth pass](../../../evidence/geo/2026-12-01/step2c-scoring/README.md)); and all 40 prompts on Perplexity signed in to a free account on 2026-12-01, with a second run of the 11 marked prompts, scored separately ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)). Assessment in Step 3 on 2026-12-01: crawler access rechecks, the fare portal and scanned PDFs ([part A](../../../evidence/geo/2026-12-01/step3a/README.md)); markup, feed, and PDF titles ([part B](../../../evidence/geo/2026-12-01/step3b/README.md)); 50 official documents and 18 cited posts ([part C](../../../evidence/geo/2026-12-01/step3c/README.md)); and causes traced for 63 answers, with 26 third-party pages rechecked ([part D](../../../evidence/geo/2026-12-01/step3d/README.md)). SEO and AEO evidence is reused as listed in the [work plan](geo-audit-plan.md#what-seo-already-collected-and-how-geo-reuses-it). The review is AI-assisted: Claude collects and analyzes the evidence, and the team reviews each part.
-- **Control checklist:** [GEO review matrix](geo-review-matrix.md#review-controls-and-current-status)
+- **Methods and tools:** fact sheet built from evidence already checked in the SEO and AEO reviews; prompt set drafted from the AEO question inventory; platform availability check in a browser ([Step 1 evidence](../../../evidence/geo/2026-11-26/README.md)); AI crawler access test with curl and 12 published crawler user agents, and a machine-readable inventory of `robots.txt`, sitemaps, feeds, JSON-LD, and linked PDFs ([Step 2 part A evidence](../../../evidence/geo/2026-11-30/step2a/README.md)); review of how 27 third-party sources, Wikipedia, and Wikidata describe NITA and the program ([Step 2 part B evidence](../../../evidence/geo/2026-11-30/step2b/README.md)); answers from ChatGPT (all prompts) and Perplexity (3 prompts) on 2026-11-30 and from Gemini and Google AI Mode (all prompts) on 2026-12-01, captured signed out in a browser ([first pass](../../../evidence/geo/2026-11-30/step2c/README.md), [second pass](../../../evidence/geo/2026-12-01/step2c/README.md)), and a second run of 11 prompts on ChatGPT, Gemini, and Google AI Mode on 2026-12-01 ([third pass](../../../evidence/geo/2026-12-01/step2c-repeat/README.md)), scored against the fact sheet ([fourth pass](../../../evidence/geo/2026-12-01/step2c-scoring/README.md)); and all 40 prompts on Perplexity signed in to a free account on 2026-12-01, with a second run of the 11 marked prompts, scored separately ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)). Follow-up checks on 2026-12-01: crawler access rechecks, the fare portal and scanned PDFs ([part A](../../../evidence/geo/2026-12-01/step3a/README.md)); markup, feed, and PDF titles ([part B](../../../evidence/geo/2026-12-01/step3b/README.md)); 50 official documents and 18 cited posts ([part C](../../../evidence/geo/2026-12-01/step3c/README.md)); and causes traced for 63 answers, with 26 third-party pages rechecked ([part D](../../../evidence/geo/2026-12-01/step3d/README.md)). Evidence already collected in the SEO and AEO reviews (`robots.txt`, rendered HTML, structured data, sitemaps, the fact and content checks, and the AEO question inventory) was reused where it applied ([reuse list](geo-audit-plan.md#what-seo-already-collected-and-how-geo-reuses-it)). Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
-**Review complete; ready for team review** (2026-12-01).
-- **How the answers were collected:**
-  - ChatGPT, Gemini, and Google AI Mode answered the 11 program prompts signed out. Perplexity answered them signed in, and its scores are kept separate.
-  - All tests ran through a US connection with a Chicago, Illinois IP address.
-- **Findings:** two, one Medium and one Low; none is High.
-
-There is no access barrier: the website, the employer guide PDF, and the account portals are served to every AI crawler user agent tested. The gap is that platforms rarely use the program website:
+The review found two issues, one Medium and one Low; none is High. There is no access barrier: the website, the employer guide PDF, and the account portals are served to every AI crawler user agent tested. The gap is that platforms rarely use the program website:
 - **Citations:** 30 of the 42 signed-out program answers are correct, but only 15 cite `mytransitbenefit.com`. The others rely on IRS, state law, benefit providers, and the CTA and Ventra pages.
 - **Partner pages (`GEO-MTB-002`):**
   - The CTA page, cited in 10 answers, gives a $325 limit and calls the program the “CTA / Ventra Transit Benefit Program”.
@@ -27,11 +20,30 @@ There is no access barrier: the website, the employer guide PDF, and the account
 
 The structure and markup issues are already recorded in AEO and SEO (`AEO-MTB-002`, `SEO-MTB-004`).
 
-**Recommendations:**
-- **Types:** redirecting the earlier guide is technical. Correcting the partner pages depends on CTA and Ventra, and the on-site fixes are editorial and follow `AEO-MTB-001` to `AEO-MTB-003` (see “Recommendation types and confirmations” below).
-- **Timing ([roadmap](../06-recommendations-and-roadmap.md)):**
-  - **Immediate:** the request to CTA and Ventra, together with the on-site limit statement.
-  - **Short-term:** the redirect.
+Redirecting the earlier guide is technical; correcting the partner pages depends on CTA and Ventra. The request to CTA and Ventra is immediate, together with the on-site limit statement; the redirect is short-term.
+
+## Coverage
+
+**Facts, prompts, and sources reviewed.**
+
+- **Official facts:** 8 facts for employees and employers, taken from the program website and the current employer guide: what the program is, the limits and savings, the products, unused funds, fees, the employer law, and the support contact.
+- **Prompts:** 11 questions worded as people ask AI assistants, built from the questions reviewed in the AEO section: 1 about the program itself, 8 about employee and employer tasks, 1 comparison, and 1 in Spanish.
+- **Answers:** ChatGPT (with web search), Gemini, and Google AI Mode answered every prompt signed out, and some prompts were run twice to show variability: 42 program answers, each scored against the facts and traced to its cited sources. Perplexity answered every prompt signed in, and its answers are scored separately.
+- **Technical checks:** access for 12 published AI and search crawler user agents to the four pages, the employer guide PDF, `robots.txt`, the sitemap, and the employer and employee account portals; organization markup; the current and earlier employer guides.
+- **Third-party sources:** the CTA and Ventra pages and the other partner and provider pages that answers cite.
+
+**Areas checked.** All six GEO areas in the agreed scope were checked:
+
+| Area | Result |
+| --- | --- |
+| Content accessibility for AI-powered search systems | No issue observed |
+| Semantic structure and content organization | No issue observed |
+| Structured data and machine-readable information | No issue observed |
+| Content clarity, authority, and contextual relevance | `GEO-MTB-001`, `002` |
+| Opportunities to improve content visibility in AI-generated answers | `GEO-MTB-002` |
+| Accurate retrieval, summary, and reference by generative platforms | `GEO-MTB-001`, `002` |
+
+**Not verifiable with public access.** Which AI crawlers actually visit the website, what they receive, and how often answers cite it over time require server logs and analytics, which are outside the agreed scope. The crawler tests and answers show what one connection received on the test dates.
 
 ## Findings
 
@@ -81,8 +93,8 @@ The structure and markup issues are already recorded in AEO and SEO (`AEO-MTB-00
     - the 2025 limit, “$325” a month for transit and for parking, instead of $340;
     - the RTA name (19 times) and `rtachicago.org`, instead of NITA and `mytransitbenefit.com`;
     - a payment date of the 15th instead of the 17th.
-  - **Cited:** ChatGPT cites it for P-MTB-04 and P-MTB-08 (2026-11-30). Neither answer repeats its limit or dates. The $325 limits in other answers come from the CTA page.
-  - **Another earlier guide:** `TBFP-Set-Up-Guide.pdf`, also cited by ChatGPT for P-MTB-05 and P-MTB-08, returned `404` on 2026-12-01.
+  - **Cited:** ChatGPT cites it for questions on how employees enroll and how employers sign up (2026-11-30). Neither answer repeats its limit or dates. The $325 limits in other answers come from the CTA page.
+  - **Another earlier guide:** `TBFP-Set-Up-Guide.pdf`, also cited by ChatGPT for questions on unused funds and on employer sign-up, returned `404` on 2026-12-01.
 - **Impact:** The employer guide is the only place where several program rules are written (`AEO-MTB-003`). That makes it a likely source for answers. A second, earlier version under the RTA name, with last year's limit and another payment date, gives platforms a conflicting source for the same rules. The effect in the sample is small, but the risk grows each year if earlier guides stay online.
 - **Recommendation:**
   - **Redirect the old guide:** redirect (301) `RTA-TBFP-Set-Up-Guide-mk-v5.pdf` to the current guide.
@@ -92,7 +104,7 @@ The structure and markup issues are already recorded in AEO and SEO (`AEO-MTB-00
 
 ## Recommendation types and confirmations
 
-Each recommendation is classified as **technical** (CMS, template, server, or document-property changes), **editorial** (content and wording changes made by editors), both, or **third-party outreach** (changes that only the owner of another website or record can make). The “Owner” column names who makes the change. The last column lists what NITA or another owner should confirm before acting. Wording that states a rule, fee, date, address, or contact detail needs the program owner's approval before it is published. Recommendations that remove or replace a document keep its URL working or redirect it (301). Changes to third-party pages and records depend on their owners and cannot be scheduled by NITA alone (Step 4 part C, 2026-12-01).
+Each recommendation is classified as **technical** (CMS, template, server, or document-property changes), **editorial** (content and wording changes made by editors), both, or **third-party outreach** (changes that only the owner of another website or record can make). The “Owner” column names who makes the change. The last column lists what NITA or another owner should confirm before acting. Wording that states a rule, fee, date, address, or contact detail needs the program owner's approval before it is published. Recommendations that remove or replace a document keep its URL working or redirect it (301). Changes to third-party pages and records depend on their owners and cannot be scheduled by NITA alone.
 
 | Finding | Priority | Type | Owner | Confirm before acting |
 | --- | --- | --- | --- | --- |

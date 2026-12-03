@@ -131,7 +131,28 @@ The GEO workstream is ready for consolidation when:
 - Approved 2026-11-30: the fact sheet, the prompt set, and the use of the four platforms signed out.
 - Resolved 2026-12-01: a team member signed in to a free Perplexity account, and all 40 prompts were run there ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)).
 
-## Current work status — 2026-12-01
+## Current work status — 2026-12-03
+
+- **Section complete (2026-12-03).** The team's close-out review of both GEO site reports is finished; the GEO section is final and ready for the PDF. NITA has eight GEO findings (4 Medium, 4 Low) and My Transit Benefit two (1 Medium, 1 Low). No priority or complexity changed; `GEO-NITA-003` moved to the accessibility section (`A11Y-NITA-038`) and `GEO-NITA-004` was retitled.
+- Close-out review (2026-12-03). Both GEO site reports were adjusted to the structure of the client PDF, with the same criteria applied to SEO and AEO:
+  - **Coverage:** a new section in each report lists the facts, prompts, platforms, technical checks, and third-party sources reviewed; the six GEO areas with their result; and what cannot be verified with public access. Only GEO IDs are listed: areas whose issues are recorded only in SEO or AEO show “No issue observed” for GEO (NITA semantic structure; My Transit Benefit semantic structure and structured data).
+  - **Removed from the text that stays in the PDF:** the link to this matrix (“Control checklist”), the status line “Review complete; ready for team review”, the model name, “(Step 4 part C, 2026-12-01)”, and “Assessment in Step 3” in Methods (now “Follow-up checks”). The work-plan link in Methods is now a reuse list in parentheses, which the PDF export removes.
+  - **AI wording:** “Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.” “Built-in browser” became “a browser”.
+  - **Prompt IDs:** `P-NITA-…` and `P-MTB-…` codes were replaced with a short description of the question, because the prompt set stays internal.
+  - **Summaries:** the NITA summary was rewritten as three themes (the transition from the RTA, machine access, identity) without repeating the “Findings at a glance” table. The test-connection bullet moved out of both summaries; it stays in Limitations. The accessibility cross-reference in `GEO-NITA-003` now names the accessibility section.
+  - **My Transit Benefit summary:** the recommendations block (type and timing bullets) was cut to two sentences, because the same content is in each finding, in “Recommendation types and confirmations”, and in the roadmap.
+  - **NITA summary:** the “Recommendations” paragraph was cut to two sentences without a label, and the Perplexity sentence was removed (Perplexity is described in Coverage and Limitations).
+  - **NITA findings trimmed (team review, 2026-12-03):** content that belongs to other findings or adds no new evidence was removed; no finding, priority, complexity, or title changed:
+    - Perplexity bullets removed from `GEO-NITA-007`, `008`, and `009` (Perplexity is described in Coverage and Limitations; the evidence stays in the fifth-pass files).
+    - Recommendations that repeat other findings removed: the Safe Links URL (`SEO-NITA-026`) and the “Related” line in `001`; the `rtams.org` links in `002`; the social profiles in `004` (`SEO-NITA-016`); the HTTPS link in `003` (`SEO-NITA-004`); the 2013 press release in `008` (`AEO-MTB-003`). The confirmation table and the roadmap row for `003` were aligned.
+    - Evidence trimmed: the transition-date bullet in `001` (`AEO-NITA-005`); the data hub `robots.txt` path in `002`; the former portal links and the 2013 press contact in `008`; the HTTP redirect in `003`. `GEO-NITA-007` evidence regrouped into five bullets (documents, page note, expired Access text, copies in circulation, answers).
+    - `GEO-NITA-005` now leads with RTA titles and the wrong meeting titles; missing titles point to `A11Y-NITA-027`, and the WCAG related standard was removed.
+    - “Partner pages are current” moved from `GEO-NITA-009` to Positive Observations. `GEO-NITA-006`: the press-release feed option was dropped.
+    - Two moves were first deferred and then made the same day (see “Two moves” below).
+  - **Two moves (team decision, 2026-12-03):**
+    - The RTA Wikidata item moved from `GEO-NITA-009` to `GEO-NITA-004`, because no answer in the sample cites Wikidata and `004` covers identity signals. `004` was retitled “NITA's organization markup and the RTA's Wikidata item do not make clear what NITA is or that it replaced the RTA”; the confirmation table and the roadmap rows of both findings were updated. Priorities unchanged.
+    - `GEO-NITA-003` (scanned by-laws and Title VI complaint form) moved to the accessibility section as `A11Y-NITA-038`, because no prompt depended on the files and the barrier for screen reader users is concrete. The ID is retired and not reused. NITA now has eight GEO findings, four Medium and four Low.
+  - **Final check:** 8 NITA findings (4 Medium, 4 Low) and 2 My Transit Benefit findings (1 Medium, 1 Low) match the summaries, “Findings at a glance” (order, titles, anchors, priorities, complexity, timing), Coverage, “Recommendation types and confirmations”, and the roadmap rows; no deliverable refers to `GEO-NITA-003`; internal links and evidence links resolve; the text that stays in the PDF has no Step references, model name, matrix or plan references, internal status, or prompt IDs.
 
 - Plan drafted 2026-11-24. The AEO section, whose question inventory and answer map GEO reuses, was completed on 2026-11-26.
 - Step 1 drafted 2026-11-26 ([evidence](../../../evidence/geo/2026-11-26/README.md); summary in the [matrix](geo-review-matrix.md)). Work done:

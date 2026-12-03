@@ -54,7 +54,7 @@ The ADA Title II rule's compliance dates were checked again on 2026-12-01. They 
 
 The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In addition:
 
-- **Third-party changes:** a recommendation that only another owner can carry out is placed by when NITA should start the request. Its completion depends on that owner. This applies to the City of Chicago, ward, county, and municipal pages, to Wikidata (`GEO-NITA-009`), and to the CTA and Ventra pages (`GEO-MTB-002`).
+- **Third-party changes:** a recommendation that only another owner can carry out is placed by when NITA should start the request. Its completion depends on that owner. This applies to the City of Chicago, ward, county, and municipal pages, to Wikidata (`GEO-NITA-004`), and to the CTA and Ventra pages (`GEO-MTB-002`).
 - **Shared changes:** where a GEO action is the same change as an SEO, AEO, or accessibility action, it is listed with that action and takes the earlier timing.
 - **Classification:** each recommendation's type, owner, and confirmation are listed in each GEO site report under “Recommendation types and confirmations”.
 - **No guaranteed outcome:** none of these changes guarantees that AI platforms will cite NITA or stop naming the RTA. The GEO reports describe the evidence and the risk.
@@ -113,13 +113,12 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 - **GEO — RTA-era documents and third-party pages (nita.illinois.gov):**
   - Keep one URL for each Reduced Fare and Ride Free form, and redirect the duplicate and earlier files (the 2025 flow chart, the 2019 Senior Permit application, and the May 2026 RTA system map).
   - Reissue the most cited Digital Library documents with the NITA name, starting with the Reduced Fare brochure, the ADA Paratransit brochure, and *Your Guide to Travel Independence* (`GEO-NITA-007`). Do this together with the forms reissue (`AEO-NITA-002`, `A11Y-NITA-025`).
-  - Send the ready-to-use text to the City of Chicago (CHI 311 first), the 44th Ward, Kane County, SWCCCASE, and St. Charles, and update the RTA Wikidata item under Wikidata's conflict-of-interest guidance (`GEO-NITA-009`).
+  - Send the ready-to-use text to the City of Chicago (CHI 311 first), the 44th Ward, Kane County, SWCCCASE, and St. Charles (`GEO-NITA-009`).
 - **GEO — machine-readable signals (nita.illinois.gov):**
-  - Rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate` (`GEO-NITA-004`, with `SEO-NITA-016`).
+  - Rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate`, and update the RTA Wikidata item under Wikidata's conflict-of-interest guidance (`GEO-NITA-004`, with `SEO-NITA-016`).
   - Add the RTA archive note and markup to posts and press releases dated before 2026-09-01 (`GEO-NITA-008`).
   - Set stored PDF titles when files are exported, starting with board materials (`GEO-NITA-005`, the same checklist as `A11Y-NITA-027`).
   - Rename and declare the blog feed (`GEO-NITA-006`).
-  - Replace the two scanned PDFs with text versions and confirm which by-laws apply (`GEO-NITA-003`).
 - **GEO — data hub (nita.illinois.gov):** review the CloudFront rule with the data hub's owners and decide whether the reports are meant to be public (`GEO-NITA-002`, with the Data Hub redirects in `SEO-NITA-018`).
 - **GEO — My Transit Benefit:** redirect the earlier RTA employer guide to the current one (`GEO-MTB-001`).
 - **Translation and content gaps (nita.illinois.gov):** investigate why the homepage's first hero slide isn't translated (`UX-NITA-002`); add a homepage section with task-oriented entry points, reusing the existing `/riders` tabbed pattern (`UX-NITA-004`, partial).
@@ -260,12 +259,11 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 | AEO — Add “Who can apply and when” to Access to Transit, Community Planning, and Section 5310. (`AEO-NITA-006`) | nita.illinois.gov | Low | Low | Short-term |
 | AEO — Use one name for each permit, the fare portal, and the Access Program; fix the Ride Free replacement text. (`AEO-NITA-008`) | nita.illinois.gov | Low | Low | Short-term |
 | AEO — Open the homepage and Employees with a short statement of what the program is and who runs it. (`AEO-MTB-002`) | mytransitbenefit.com | Low | Low | Short-term |
-| GEO — Send update requests to the City, ward, county, and municipal pages that present the RTA programs as current, and update the RTA Wikidata item (third-party). (`GEO-NITA-009`) | nita.illinois.gov | Medium | Medium | Short-term |
+| GEO — Send update requests to the City, ward, county, and municipal pages that present the RTA programs as current (third-party). (`GEO-NITA-009`) | nita.illinois.gov | Medium | Medium | Short-term |
 | GEO — Review the data hub's CloudFront rule and decide whether the reports should be readable by crawlers (with `SEO-NITA-018`). (`GEO-NITA-002`) | nita.illinois.gov | Medium | Medium | Short-term |
-| GEO — Rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate` (with `SEO-NITA-016`). (`GEO-NITA-004`) | nita.illinois.gov | Low | Low | Short-term |
+| GEO — Rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate` (with `SEO-NITA-016`); update the RTA Wikidata item. (`GEO-NITA-004`) | nita.illinois.gov | Low | Low | Short-term |
 | GEO — Set stored PDF titles at export and add them to the publication checklist (with `A11Y-NITA-027`); existing files Long-term. (`GEO-NITA-005`) | nita.illinois.gov | Low | Low | Short-term |
 | GEO — Show an RTA archive note on posts and press releases before 2026-09-01 and fix their author markup. (`GEO-NITA-008`) | nita.illinois.gov | Low | Low | Short-term |
-| GEO — Replace the scanned by-laws and Title VI form with text versions; link HTTPS directly. (`GEO-NITA-003`) | nita.illinois.gov | Low | Low | Short-term |
 | GEO — Rename the blog feed and declare it with an autodiscovery tag, or remove it. (`GEO-NITA-006`) | nita.illinois.gov | Low | Low | Short-term |
 | GEO — Redirect the earlier RTA employer guide to the current guide. (`GEO-MTB-001`) | mytransitbenefit.com | Low | Low | Short-term |
 | UX — Confirm why hero slide 1 is excluded from Weglot and fix it. (`UX-NITA-002`) | nita.illinois.gov | Medium | Medium | Short-term |
@@ -277,9 +275,9 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 | UX — Confirm with the ArcGIS provider why the Employers map embed fails on mobile, then fix. (`UX-MTB-001`) | mytransitbenefit.com | Medium | Medium | Short-term |
 | UX — Fix the mixed "RTA"/"NITA" branding as part of the planned card redesign. (`UX-MTB-004`) | mytransitbenefit.com | Low | Low | Short-term |
 | Accessibility — Make the mobile menu's Back control and section items buttons, and keep focus inside the open menu (with `UX-NITA-007`). (`A11Y-NITA-030`) | nita.illinois.gov | Medium | Medium | Short-term |
-| Accessibility — Replace the scanned by-laws and Title VI complaint form with tagged text versions or web pages; name another way to file a complaint until then. (`A11Y-NITA-038`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Mark required fields, use email and phone field types, and check entries before sending on the Freeform forms. (`A11Y-NITA-033`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Re-export the rider applications and English brochures with headings and alternative text; make the applications fillable or point to the online application (with `AEO-NITA-002`). (`A11Y-NITA-025`) | nita.illinois.gov | Medium | Medium | Short-term |
+| Accessibility — Replace the scanned by-laws and Title VI complaint form with tagged text versions or web pages; name another way to file a complaint until then. (`A11Y-NITA-038`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Name the channel for accommodation requests instead of “the form to the right”. (`A11Y-NITA-037`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Correct the rider videos' captions, publish corrected captions or transcripts for meetings, and plan live captions. (`A11Y-NITA-036`) | nita.illinois.gov | Medium | Medium | Short-term |
 | Accessibility — Let data tables scroll in their own container and remove the clipping section wrapper (with `UX-NITA-019`, `UX-NITA-021`, and `UX-NITA-023`). (`A11Y-NITA-015`) | nita.illinois.gov | Medium | Medium | Short-term |
