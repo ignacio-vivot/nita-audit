@@ -4,27 +4,22 @@
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-30 to 2026-12-01 (screen reader session pending)
-- **Pages, templates, or journeys reviewed:** all four pages of the website (Homepage, Behind the benefits, Employees, Employers), two key journeys (reach Login as an employee; estimate savings as an employer), and the transit benefit set-up guide ([scope](accessibility-review-matrix.md#page-level-review-scope)).
-- **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites ([context](accessibility-audit-plan.md#ada-title-ii-context-and-how-the-audit-frames-it)).
-- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for the set-up guide; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
-- **Control checklist:** [accessibility review matrix](accessibility-review-matrix.md#review-controls-and-current-status) and [WCAG 2.1 Level AA coverage](accessibility-review-matrix.md#wcag-21-level-aa-coverage)
+- **Pages, templates, or journeys reviewed:** all four pages of the website (Homepage, Behind the benefits, Employees, Employers), two key journeys (reach Login as an employee; estimate savings as an employer), and the transit benefit set-up guide (listed under Coverage).
+- **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites.
+- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for the set-up guide; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). Evidence already collected in the SEO, AEO, and UX reviews was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 parts A (rule-based scan), B (structure and semantics), C (visual adaptation and contrast), D (keyboard), and E (documents) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step2a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step2b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step2c/README.md), [part D](../../../evidence/accessibility/2026-11-30/step2d/README.md), [part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)), and Step 3 parts A (interactive components), B (forms and errors), and C (content) on the same day ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 12 criteria, 31 verified, and 7 not applicable. Step 4 part B checked every finding against the authoring guide and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). Step 4 parts C and D classified each recommendation by type and dependency, checked the status of the Title II rule again, and set the timing used in the [roadmap](../06-recommendations-and-roadmap.md). The VoiceOver session (Step 3 part D) is prepared and postponed.
+The review found 14 issues: 5 Medium and 9 Low. No issue blocks a task on this website, so none is Critical or High. The issues fall into four themes:
 
-No issue blocks a task on this website, so there is no Critical or High finding. The five Medium-priority issues are:
-- the savings calculator's fields have no programmatic labels;
-- the calculator's results are not announced;
-- the header menu wraps each link in a button that does nothing;
-- the employer set-up guide is an untagged PDF;
-- the contact form's required fields are marked only with a low-contrast asterisk that assistive technology does not receive.
-
-Lower-priority issues cover the mobile menu's focus handling, images named with file names (including feature icons whose names contradict their items), the page landmarks and headings, the Login drop-down's menu roles, repeated “Learn More” links, and the calculator's handling of letters and negative amounts. They also cover the current-page link contrast, the hero caption at medium widths, and contact form autofill.
+- **The savings calculator, the website's main interactive feature:** its fields have no programmatic labels, its results are not announced, and it accepts letters and negative amounts, showing “$NaN” or negative savings.
+- **Header and navigation:** each header menu link is wrapped in a button that does nothing, the mobile menu does not close with Escape and lets focus move under it, the Login drop-down is marked up as an application menu, and pages have no main landmark.
+- **The contact form and the employer set-up guide:** the form's required fields are marked only with a low-contrast asterisk that assistive technology does not receive, and its personal-information fields do not support autofill; the set-up guide that employers use to join the program is an untagged PDF.
+- **Images, links, and contrast:** images and icons are named with file names and the logos with the former agency's name, four “Learn More” links lead to different pages, the current-page link falls just below the contrast minimum, and the hero caption loses its dark background at medium widths.
 
 Thirteen of the 14 recommendations are template or component changes for the web developer; 2 also involve content edits, and 1 is a document fix. Two need a decision from NITA: whether the header will have submenus, and whether the account portals open in the same tab ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
 
-Positive results: the contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. The keyboard review found a visible indicator on every focus stop, no traps, and focus that leaves the embedded map. Screen reader confirmation is pending the postponed VoiceOver session, so this list may still change.
+Positive results: the contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. The keyboard review found a visible indicator on every focus stop, no traps, and focus that leaves the embedded map. No screen reader has yet confirmed these results, so this list may still change.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -64,6 +59,31 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low | Short-term |
 | [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low | Immediate |
 | [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low | Immediate |
+
+## Coverage
+
+**Pages, journeys, and documents reviewed.** All four pages of the website (Homepage, Behind the benefits, Employees, and Employers) received the automated, scripted, and manual checks at desktop (1280×800) and mobile (375×812) widths. Two key journeys were followed end to end with the keyboard: understand the benefit and reach Login as an employee, and estimate savings as an employer. The transit benefit set-up guide (PDF) was checked by machine.
+
+**Areas checked.** All areas of the agreed accessibility scope were checked:
+
+| Area | Result |
+| --- | --- |
+| Evaluation against WCAG 2.1 Level AA | Every Level A and AA criterion has a result: findings under 12 criteria, no issue under 31, and 7 not applicable |
+| Navigation and keyboard accessibility | `A11Y-MTB-002`, `009` |
+| Screen reader compatibility | Names, roles, and states checked in the browser's accessibility tree (`A11Y-MTB-001`, `010`, `011`); screen reader session not yet run (see below) |
+| Color contrast, typography, and visual accessibility | `A11Y-MTB-003`, `007` |
+| Images and text alternatives | `A11Y-MTB-014` |
+| Links | `A11Y-MTB-005` |
+| Forms and instructions | `A11Y-MTB-001`, `004`, `012`, `013` |
+| Interactive elements | `A11Y-MTB-002`, `009`, `010`, `011` |
+| Semantic HTML and accessibility attributes | `A11Y-MTB-001`, `002`, `004`, `006` |
+| Desktop and mobile experiences | `A11Y-MTB-007`, `009` |
+| Documents (PDF) | `A11Y-MTB-008` |
+| Potential ADA Title II compliance risks | See the ADA Title II risk summary above |
+
+**Not assessed.** The screen reader session with VoiceOver on macOS Safari and an iPhone has not been run, so no screen reader has yet confirmed the results; names, roles, and states were read from the browser's accessibility tree. The reading order, alternative-text quality, and tag accuracy of the set-up guide were not judged.
+
+**Not verifiable with public access.** Testing with people with disabilities, the CMS's authoring controls, the server's response to a valid contact form submission, and the password-protected transit benefit account portals reached through Login.
 
 ## Findings
 
@@ -260,7 +280,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 
 ## Recommendation types and dependencies
 
-Each recommendation is classified by the kind of work it needs (Step 4 part C, 2026-12-01):
+Each recommendation is classified by the kind of work it needs:
 - **Template or component:** a change to a shared template, component, style, or CMS setting, usually made by the web developer (DHD).
 - **Content:** a change editors make in the CMS, such as text, alternative text, tables, captions, or embed fields.
 - **Document:** a corrected PDF or DOCX, exported again from its source file or repaired.

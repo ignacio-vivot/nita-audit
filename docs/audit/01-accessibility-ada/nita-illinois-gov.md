@@ -4,51 +4,23 @@
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-30 to 2026-12-03 (screen reader session pending)
-- **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and 14 key documents (11 rider, program, and budget PDFs, the FOIA request form, and, checked on 2026-12-03, the two scanned PDFs linked from About NITA and Contact) ([page, component, journey, and document scope](accessibility-review-matrix.md#page-level-review-scope)).
-- **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites ([context](accessibility-audit-plan.md#ada-title-ii-context-and-how-the-audit-frames-it)).
-- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
-- **Control checklist:** [accessibility review matrix](accessibility-review-matrix.md#review-controls-and-current-status) and [WCAG 2.1 Level AA coverage](accessibility-review-matrix.md#wcag-21-level-aa-coverage)
+- **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and 14 key documents (11 rider, program, and budget PDFs, the FOIA request form, and, checked on 2026-12-03, the two scanned PDFs linked from About NITA and Contact) (listed under Coverage).
+- **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites.
+- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). Evidence already collected in the SEO, AEO, and UX reviews was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
-**Draft.** Step 1 of the [accessibility work plan](accessibility-audit-plan.md) is complete. Step 2 (automated and scripted checks) was completed on 2026-11-30 in five parts:
-- part A, rule-based scan ([evidence](../../../evidence/accessibility/2026-11-30/step2a/README.md));
-- part B, structure and semantics ([evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md));
-- part C, visual adaptation and contrast ([evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md));
-- part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
-- part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
+The review found 38 issues: 1 Critical, 4 High, 19 Medium, and 14 Low. Most issues on the web pages come from a few shared templates rather than individual pages, and most document issues come from how the PDFs are exported. The issues fall into five themes:
 
-Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 23 criteria, 21 verified, 3 not applicable, 1 not verifiable in public scope, and 2 pending a viewing of the rider videos. On 2026-12-03, 1.4.5 Images of Text moved from verified to a finding (`A11Y-NITA-038`). Step 4 part B checked every finding against the authoring guide, removed two overlaps, and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). Step 4 parts C and D classified each recommendation by type and dependency, checked the status of the Title II rule again, and set the timing used in the [roadmap](../06-recommendations-and-roadmap.md). The VoiceOver session (Step 3 part D) is prepared and postponed. Forms were tested with empty and invalid values only, with every submission blocked in the browser.
-
-Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
-
-The most serious barrier (Critical) is the tabbed-section component: on 9 core pages, including Access Program, Discounted Fare and Ride Free Programs, Accessible transit, and Contact, keyboard users cannot open any tab after the first. They therefore cannot reach how to apply for Access, how to renew or replace a Ride Free permit, or how to file a Title VI complaint.
-
-The four High-priority issues are:
-- the 300-page proposed 2027 budget book has no usable tags, language, or bookmarks, during its public comment period;
-- the trip planner, map selectors, and year filters have visible labels that are not connected to the fields;
-- the 78 blog tag archives show their text in white on white;
-- the Spanish Reduced Fare and Ride Free brochures are untagged and declare Arabic as their language.
-
-Medium-priority issues, in report order:
-- images use file names, photo codes, or the wrong brand as their text alternative, and no image is marked decorative;
-- the menus: the mobile menu's Back control cannot be reached by keyboard, and an open desktop menu panel hides the focused element;
-- the contact and budget comment forms do not identify required fields or check entries before sending, and their newsletter checkbox is announced only as “checkbox”;
-- rider application PDFs with flat or missing tags and no fields that can be filled in on screen;
-- the board by-laws and the English Title VI complaint form, which are scanned images with no text;
-- accommodation instructions that point to a form “to the right” that is not there;
-- every video has only auto-generated captions;
-- content cut off at 320 px and 200% zoom, and fare and project tables without header cells;
-- low contrast of the link color on light-blue sections;
-- the video lightbox is not a keyboard-accessible dialog, and the homepage carousel cannot be operated from the keyboard;
-- 146 level-2 headings on Meeting Materials, and drop-down menus that open pages as soon as an option is chosen;
-- invisible text in the newsletter fields, the intro banner hiding text with increased text spacing, and low contrast in the Ride Safe App hero.
-
-Lower-priority issues cover two buttons without a focus indicator, landmarks and the missing skip link, the footer's sideways scrolling, the breadcrumb, autofill, heading levels, empty links, and the trip planner's unannounced error message. They also cover document titles, images and headings in the budget executive summaries, the FOIA request form, the language switcher's ARIA, the newsletter button's name, and video titles.
+- **Components that do not work with a keyboard:** the most serious barrier (Critical) is the tabbed-section component. On 9 core pages, including Access Program, Discounted Fare and Ride Free Programs, Accessible transit, and Contact, keyboard users cannot open any tab after the first, so they cannot reach how to apply for Access, how to renew or replace a Ride Free permit, or how to file a Title VI complaint. The desktop and mobile menus, the video lightbox, the homepage carousel, and several drop-down menus also hide focus or cannot be fully operated from the keyboard.
+- **Documents used to apply for programs or take part in public processes:** the 300-page proposed 2027 budget book has no usable tags, language, or bookmarks during its public comment period, and the Spanish Reduced Fare and Ride Free brochures are untagged and declare Arabic as their language (both High). The rider applications cannot be filled in on screen, the English Title VI complaint form and the board by-laws are scanned images with no text, and the FOIA form and other documents lack structure or a title.
+- **Forms:** the trip planner, map selectors, and year filters have visible labels that are not connected to the fields (High). The contact and budget comment forms do not identify required fields or check entries before sending, their newsletter checkbox is announced only as “checkbox”, and the trip planner's error message is not announced.
+- **Text that people cannot see or read:** the 78 blog tag archives show their text in white on white (High), and so does text typed into the newsletter sign-up. Link text on light-blue sections and the Ride Safe App hero fall below the contrast minimum, and content is cut off at 320 px, at 200% zoom, or with increased text spacing.
+- **Content processes:** the CMS fills alternative text from file names, every video has only automatic captions, the accommodation instructions point to a form that is not there, and headings, landmarks, and breadcrumbs do not match the page structure.
 
 Most fixes are template or component changes for the web developer: 29 of the 38 recommendations, 18 of them with no other kind of work. Ten also involve content edits and 7 are document fixes. Ten need a decision from NITA, for example which channel handles accommodation requests, whether to caption meetings live, and whether to make the rider applications fillable. Twelve depend on platform or third-party code: Craft CMS, Freeform, Mailchimp, Weglot, fslightbox, YouTube, or Vimeo ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and the 12 key documents checked on 2026-11-30 are real text rather than scanned images. Screen reader confirmation is pending the postponed VoiceOver session, so this list may still change.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and the 12 key documents checked on 2026-11-30 are real text rather than scanned images. No screen reader has yet confirmed these results, so this list may still change.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -81,7 +53,7 @@ The rule covers the web content and mobile apps a public entity provides or make
    - Future live-streamed meetings fall under 1.2.4 Captions (Live).
 5. **Text that sighted users cannot see:** the 78 tag archives (`A11Y-NITA-013`) and the newsletter fields (`014`).
 
-The facts that bear on the rule's exceptions are recorded in the [review matrix](accessibility-review-matrix.md#facts-relevant-to-title-ii-exceptions):
+The review also recorded, for NITA's counsel, the facts that bear on the rule's exceptions:
 - the blog archive and press releases from before NITA;
 - the third-party services used for NITA's own content (Weglot, YouTube, Vimeo, Mailchimp, reCAPTCHA, and Google services);
 - the password-protected portals that were not audited.
@@ -132,6 +104,38 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low | Short-term |
 | [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low | Immediate |
 | [`A11Y-NITA-006`](#embedded-vimeo-videos-have-no-title) | Embedded Vimeo videos have no title | Low | Low | Short-term |
+
+## Coverage
+
+**Pages, journeys, and documents reviewed.**
+- **24 pages** received the automated, scripted, and manual checks at desktop (1280×800) and mobile (375×812) widths: the homepage; Riders, How to ride, Paying for your ride, Discounted Fare and Ride Free Programs, Access Program, and Accessible transit; Communities, Community Planning, and Access to Transit; the 2027 NITA Regional Budget, How the system is working, and Maintaining and improving the system; the On Track blog, one blog article, the CTA blog tag archive, and one press release; About NITA, Transparency, Contact, Meeting Materials, Board of Directors, and Pension Committee; and the Ride Safe App page. Each shared component was operated once and spot-checked on the other pages.
+- **An automated sweep** of the 75 core pages in the 2026-11-19 crawl and about 20 posts and press releases from different years.
+- **Six key journeys,** followed end to end with the keyboard: find the fare for a trip; learn about Reduced Fare and Ride Free and open the application; find ADA Paratransit eligibility; plan a trip (up to the handoff to Google Maps); prepare a public comment on the 2027 budget (empty and invalid values only); and change the language and navigate on a phone.
+- **14 key documents,** checked by machine: the Ride Free, Reduced Fare, and permit replacement applications; the English and Spanish Reduced Fare and Ride Free brochures; the NITA Act summary and timeline; the proposed 2027 budget book and its English and Spanish executive summaries; the FOIA request form (DOCX); and the board by-laws and the English Title VI complaint form.
+
+**Areas checked.** All areas of the agreed accessibility scope were checked:
+
+| Area | Result |
+| --- | --- |
+| Evaluation against WCAG 2.1 Level AA | Every Level A and AA criterion has a result: findings under 24 criteria, no issue under 20, 3 not applicable, 1 not verifiable, and 2 not assessed (see below) |
+| Navigation and keyboard accessibility | `A11Y-NITA-019`, `020`, `021`, `022`, `029`, `030`, `031`, `032`, `003` |
+| Screen reader compatibility | Names, roles, and states checked in the browser's accessibility tree (`A11Y-NITA-005`, `007`, `032`); screen reader session not yet run (see below) |
+| Color contrast, typography, and visual accessibility | `A11Y-NITA-002`, `013`, `014`, `015`, `016`, `017`, `018` |
+| Images, video, and text alternatives | `A11Y-NITA-035`, `036`, `030`, `025`, `026`, `006` |
+| Links | `A11Y-NITA-003`, `022`, `031`, `035` |
+| Forms and instructions | `A11Y-NITA-001`, `005`, `007`, `012`, `033`, `034`, `037` |
+| Interactive elements | `A11Y-NITA-019`, `020`, `021`, `029`, `030`, `031`, `032` |
+| Semantic HTML and accessibility attributes | `A11Y-NITA-004`, `005`, `006`, `007`, `008`, `009`, `010`, `011`, `012` |
+| Desktop and mobile experiences | `A11Y-NITA-015`, `016`, `030` |
+| Documents (PDF and DOCX) | `A11Y-NITA-023`, `024`, `025`, `026`, `027`, `028`, `038` |
+| Potential ADA Title II compliance risks | See the ADA Title II risk summary above |
+
+**Not assessed.**
+- The screen reader session with VoiceOver on macOS Safari and an iPhone has not been run, so no screen reader has yet confirmed the results; names, roles, and states were read from the browser's accessibility tree.
+- Whether the three rider videos show information only visually (WCAG 1.2.3 and 1.2.5) needs someone to watch them with sound.
+- The other 836 PDFs and 16 DOCX files linked from the website, and the reading order, alternative-text quality, and tag accuracy of the 14 documents checked.
+
+**Not verifiable with public access.** Testing with people with disabilities, the CMS's authoring controls (such as required alternative-text fields), the server's response to valid form submissions, captions during past live streams (WCAG 1.2.4), and the password-protected and third-party services linked from the website (Google Maps, the online permit application, and Ventra).
 
 ## Findings
 
@@ -245,7 +249,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-NITA-035
 - **Page or component:** Image alternative text on all 24 sample pages. It affects shared components (the logo, header menu news cards, mobile-menu and section icons, blog cards) and content images. The pattern comes from the CMS, which fills `alt` from the asset title, itself derived from the file name.
 - **Priority:** Medium
-- **Evidence:** All images on the 24 pages were inventoried on 2026-11-30 with their `alt`, the name Chrome computes, and their link context, then classified and reviewed on the Step 2 part C contact sheets ([`alt-review.csv`](../../../evidence/accessibility/2026-11-30/step3c/alt-review.csv), [`alt-summary.txt`](../../../evidence/accessibility/2026-11-30/step3c/alt-summary.txt), [`alt-inventory.csv`](../../../evidence/accessibility/2026-11-30/step3c/alt-inventory.csv)). Of 174 unique images:
+- **Evidence:** All images on the 24 pages were inventoried on 2026-11-30 with their `alt`, the name Chrome computes, and their link context, then classified and reviewed on contact sheets ([`alt-review.csv`](../../../evidence/accessibility/2026-11-30/step3c/alt-review.csv), [`alt-summary.txt`](../../../evidence/accessibility/2026-11-30/step3c/alt-summary.txt), [`alt-inventory.csv`](../../../evidence/accessibility/2026-11-30/step3c/alt-inventory.csv)). Of 174 unique images:
   - **No `alt=""`:** none is marked as decorative. Every image has some `alt`, so screen readers announce all of them.
   - **File names and codes:** 54 content images have a file name or camera code as their alternative, for example “People2”, “22 RTA 1234”, “Holiday graphic cropped”, “NITA Ride Safe App Graphic 4 3 v2”, “E Mlz Yh5 XYAAAB9 K”, and “Image”. One has a URL (“https://nita.illinois.gov/uploads/images/general/people3.png”).
   - **Board of Directors portraits:** surnames or file names (“Atkins 2”, “Williams preferred”, “Management Dennis Mondero edited edited”).
@@ -328,7 +332,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Priority:** Medium
 - **Evidence:** Raw HTML read with curl and Chrome's accessibility tree, 2026-11-30 ([Step 2 part B evidence](../../../evidence/accessibility/2026-11-30/step2b/README.md), [`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)):
   - The checkbox is `<input aria-label="checkbox" type="checkbox" id="formCheckbox" …>` (`aria-label="Checkbox"` on Contact), followed by `<label … for="exampleCheck87">I would like to receive the NITA Newsletter</label>`. No element has the id `exampleCheck87`, and the `aria-label` takes precedence, so the checkbox's computed name is “checkbox”.
-  - Every field label is written `<label>First Name<label>` without a closing tag (5 in the footer form, 9 on Contact), so each field sits inside two nested, unclosed labels; axe-core flagged “multiple labels” on 22 sample pages (Step 2 part A). The text fields still get a correct name from their `aria-label`.
+  - Every field label is written `<label>First Name<label>` without a closing tag (5 in the footer form, 9 on Contact), so each field sits inside two nested, unclosed labels; axe-core flagged “multiple labels” on 22 sample pages. The text fields still get a correct name from their `aria-label`.
 - **Impact:** Screen reader users hear “checkbox, not checked” with no indication of what they would agree to by checking it, on a form shown on almost every page. Voice-control users cannot select it by saying its visible text. The broken labels also mean that clicking a label does not reliably move focus to its field.
 - **Recommendation:** Remove the `aria-label` from the checkbox and point the visible label at it (`for="formCheckbox"`); close each `<label>` and connect it with `for` to its field's `id`, after which the `aria-label` attributes on the text fields can be removed. Apply the fix in the form template so the footer and Contact forms share it.
 - **Implementation complexity:** Low
@@ -383,7 +387,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - At 1280 px the text sits in the right-hand column, about 2,700 px below the only form on the page, which is the general contact form at the top. At 375 px the form is also far above it.
   - Nothing to the right of the text is a form, and the sentence names no form or heading.
   - Other position words on the sample pages also name the item they point to (for example “the comment box below”, “the table below”), and “the form above” elsewhere on Contact matches the reading order.
-- **Impact:** People who need a disability accommodation are sent to a form that is not where the text says. Screen reader users cannot use “to the right” at all. The text also does not say whether the general contact form at the top is the right channel for accommodation requests. The priority was raised from Low to Medium in Step 4 part B: the WCAG issue is narrow, but the task is how people with disabilities ask NITA for an accommodation, and the text leaves the channel unclear. Keyboard users also cannot open this tab (`A11Y-NITA-019`).
+- **Impact:** People who need a disability accommodation are sent to a form that is not where the text says. Screen reader users cannot use “to the right” at all. The text also does not say whether the general contact form at the top is the right channel for accommodation requests. The priority is Medium rather than Low: the WCAG issue is narrow, but the task is how people with disabilities ask NITA for an accommodation, and the text leaves the channel unclear. Keyboard users also cannot open this tab (`A11Y-NITA-019`).
 - **Recommendation:** Name the channel instead of its position, for example “use the contact form at the top of this page” linked to it, or a dedicated accommodation request form or email address. Confirm with NITA which channel handles accommodation requests.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.3 Sensory Characteristics (Level A).
@@ -527,7 +531,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-NITA-014
 - **Page or component:** Newsletter sign-up (Mailchimp form) in the blog article sidebar and on the news and press-release listings, for example [NITA expands the Access fare pilot](https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide).
 - **Priority:** Medium
-- **Evidence:** On 2026-11-30 sample text was typed into the email, first-name, and last-name fields without submitting. Each field's computed text color is `rgb(255, 255, 255)` on a `rgb(255, 255, 255)` field (1:1), and the typed text does not appear ([`input-text-check.txt`](../../../evidence/accessibility/2026-11-30/step2c/input-text-check.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/newsletter-typed.png)). Axe-core flagged the same fields for review in Step 2 part A.
+- **Evidence:** On 2026-11-30 sample text was typed into the email, first-name, and last-name fields without submitting. Each field's computed text color is `rgb(255, 255, 255)` on a `rgb(255, 255, 255)` field (1:1), and the typed text does not appear ([`input-text-check.txt`](../../../evidence/accessibility/2026-11-30/step2c/input-text-check.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/newsletter-typed.png)). Axe-core flagged the same fields for review.
 - **Impact:** Anyone signing up cannot see or check what they type, so typing mistakes in the email address go unnoticed and the sign-up may fail silently. People with cognitive or motor disabilities, who are more likely to need to review their input, are most affected.
 - **Recommendation:** Set the field text color to the site's dark text color (for example `#00293a`, 15.24:1 on white) in the newsletter form's styles, and check the placeholder and focus styles at the same time. Fix the button name in the same embed (`A11Y-NITA-005`).
 - **Implementation complexity:** Low
@@ -569,7 +573,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-NITA-022
 - **Page or component:** Header search button (the arrow next to the “Search” field) on every page, and the search button in the mobile menu; back-to-top button (`#myBtn`) that appears at the bottom right of long pages after scrolling.
 - **Priority:** Low
-- **Evidence:** In the keyboard traversal on 2026-11-30, with CSS transitions disabled, both buttons gain only a transparent outline (`outline: 2px solid rgba(0, 0, 0, 0)`) when focused, with no change of border, background, or shadow ([`focus-indicator-missing.csv`](../../../evidence/accessibility/2026-11-30/step2d/focus-indicator-missing.csv)). The focused and unfocused screenshots of the search button are identical ([unfocused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--unfocused.png), [focused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--focused.png)). The search button is the 12th focus stop on all 24 NITA sample pages, and its accessible name is “Submit”. The back-to-top button (42×42 px) was reached on 4 long pages; it is an `<a href="#">` with no text or accessible name. In the mobile menu (Step 3 part A, 2026-11-30), the search button has no accessible name at all: it contains only an arrow icon ([`nita-mobile-back.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-back.txt)).
+- **Evidence:** In the keyboard traversal on 2026-11-30, with CSS transitions disabled, both buttons gain only a transparent outline (`outline: 2px solid rgba(0, 0, 0, 0)`) when focused, with no change of border, background, or shadow ([`focus-indicator-missing.csv`](../../../evidence/accessibility/2026-11-30/step2d/focus-indicator-missing.csv)). The focused and unfocused screenshots of the search button are identical ([unfocused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--unfocused.png), [focused](../../../evidence/accessibility/2026-11-30/step2d/focus-shot-search-button--focused.png)). The search button is the 12th focus stop on all 24 NITA sample pages, and its accessible name is “Submit”. The back-to-top button (42×42 px) was reached on 4 long pages; it is an `<a href="#">` with no text or accessible name. In the mobile menu (2026-11-30), the search button has no accessible name at all: it contains only an arrow icon ([`nita-mobile-back.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-back.txt)).
 - **Impact:** A keyboard user who tabs from the search field cannot see that focus is on the search button. On long pages they reach an unnamed, invisible-on-focus control near the end of the page. Screen reader users hear “Submit” instead of “Search”, and nothing for the back-to-top link.
 - **Recommendation:** Give both buttons a visible focus style (for example the site's `focus:ring` style or a 2 px dark outline with offset), name both search buttons “Search” (`aria-label="Search"`), and give the back-to-top link a name such as “Back to top”.
 - **Implementation complexity:** Low
@@ -666,7 +670,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 ### The checked documents show a file name instead of a title
 
 - **Finding ID:** A11Y-NITA-027
-- **Page or component:** The 11 NITA PDFs checked in Step 2 part E and the FOIA request form (DOCX); the pattern probably applies to other documents on the website.
+- **Page or component:** The 11 NITA PDFs checked by machine on 2026-11-30 and the FOIA request form (DOCX); the pattern probably applies to other documents on the website.
 - **Priority:** Low
 - **Evidence:** veraPDF (PDF/UA-1 profile, 2026-11-30) reports that none of the 11 PDFs sets `DisplayDocTitle`, so viewers show the file name, for example `Ride-Free-Brochure-Spanish_v1.pdf` or `6a_NITA_Act_Summary_and_Timeline.pdf`, rather than a title. Nine of the 11 have no `dc:title` in their metadata; the NITA Act summary's is empty, and the permit replacement application's is its file code, “RTA-FP-0056 Permit Replacement Application Pad 24_v4”. The FOIA form has no title in its document properties ([`documents-summary.csv`](../../../evidence/accessibility/2026-11-30/step2e/documents-summary.csv), [`docx-check.txt`](../../../evidence/accessibility/2026-11-30/step2e/docx-check.txt)).
 - **Impact:** Screen reader users hear the file name when a document opens or when they switch between windows, which makes it harder to confirm they have the right document, especially when several are open.
@@ -712,7 +716,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Priority:** Low
 - **Evidence:** Operated with the keyboard on the homepage on 2026-11-30 ([`weglot.txt`](../../../evidence/accessibility/2026-11-30/step3a/weglot.txt), [`weglot-ids.txt`](../../../evidence/accessibility/2026-11-30/step3a/weglot-ids.txt)).
   - The switcher works with Tab and Enter. It is the last focus stop on the homepage (51st). Enter opens the list, Tab moves through the languages, and Enter on Español translates the page and sets `<html lang="es">`.
-  - It is marked up as a `combobox` containing a second `combobox`. Both point with `aria-controls` to ids that do not exist on the page (`language-list`, `weglot-listbox`), open or closed. Axe-core flagged this attribute for review on every page (Step 2 part A).
+  - It is marked up as a `combobox` containing a second `combobox`. Both point with `aria-controls` to ids that do not exist on the page (`language-list`, `weglot-listbox`), open or closed. Axe-core flagged this attribute for review on every page.
   - Arrow keys, which a combobox announces as the way to choose an option, do nothing.
   - Escape closes the list but leaves focus on the page body.
 - **Impact:** Screen reader users are told to use a combobox and arrow keys, but have to use Tab instead. After Escape, they lose their place at the end of the page. Users who need a translated page can still reach and use the switcher.
@@ -744,7 +748,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 
 ## Recommendation types and dependencies
 
-Each recommendation is classified by the kind of work it needs (Step 4 part C, 2026-12-01):
+Each recommendation is classified by the kind of work it needs:
 - **Template or component:** a change to a shared template, component, style, or CMS setting, usually made by the web developer (DHD).
 - **Content:** a change editors make in the CMS, such as text, alternative text, tables, captions, or embed fields.
 - **Document:** a corrected PDF or DOCX, exported again from its source file or repaired.
@@ -800,7 +804,7 @@ The fixes depend on code that DHD configures rather than writes in these cases:
 - **Freeform (Craft CMS forms plugin):** the footer, Contact, and budget comment forms (`A11Y-NITA-033`, `007`, `012`).
 - **reCAPTCHA:**
   - No finding. Its key listeners were checked under 2.1.4, and none of the 13 keys tested changed anything ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
-  - In the Step 3 part B tests, the Freeform forms did not try to send until reCAPTCHA issued its token ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). New checks before sending must keep that step working.
+  - In the form tests, the Freeform forms did not try to send until reCAPTCHA issued its token ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). New checks before sending must keep that step working.
 - **Mailchimp:** the newsletter sign-up embedded on blog and news pages (`A11Y-NITA-014`, `005`, `012`).
 - **Weglot:** the language switcher (`A11Y-NITA-032`). The page language after a change is set correctly.
 - **fslightbox:** the video lightbox (`A11Y-NITA-031`).

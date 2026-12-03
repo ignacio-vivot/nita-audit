@@ -182,7 +182,18 @@ The accessibility workstream is ready for consolidation when:
 
 All Step 1 decisions are closed.
 
-## Current work status — 2026-12-01
+## Current work status — 2026-12-03
+
+- **Close-out review in progress (2026-12-03).** Both accessibility site reports were adjusted to the structure of the client PDF, with the same criteria applied to SEO, AEO, GEO, and UX ([final deliverable contents](../../../README.md#final-deliverable-contents)); no finding, priority, complexity, or status changed:
+  - **Coverage:** a new section in each report states the pages, journeys, and documents reviewed; the proposal's accessibility areas with their findings (each finding listed under every area it belongs to); the WCAG 2.1 result counts; what was not assessed (the VoiceOver session, the rider videos with sound, the documents not in scope); and what cannot be verified publicly.
+  - **Summaries:** the “Draft.” label and the paragraphs on Steps 1 to 4 were removed. NITA now opens with the priority counts and five themes (components that do not work with a keyboard, documents used to apply or take part, forms, text people cannot see or read, content processes); My Transit Benefit with the counts and four themes. The paragraphs on recommendation types, positive results, and the legal disclaimer, and the Title II risk summaries, were kept.
+  - **Removed from the text that stays in the PDF:** the Control checklist line, the links to the matrix and the work plan in the scope lines and the Title II summary, and the Step references inside sentences (in the NITA findings and in the recommendation sections of both reports). Step labels remain only as link text inside evidence parentheses that the PDF export removes.
+  - **AI wording:** “Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.” replaced the sentence that named the AI application.
+  - **Left for the VoiceOver session:** the review dates, the VoiceOver mention in Methods, the Limitations line on the session, and the two findings that say a VoiceOver result is still to be confirmed (`A11Y-NITA-023`, `A11Y-MTB-002`). These change with the session's results.
+  - **VoiceOver session, short version (2026-12-03):** the team will run the session with a [short script](voiceover-session-script-short.md) (17 steps, about 1 hour 25 minutes) instead of the full one. It keeps the steps that can change a conclusion or priority (the tabs, the Spanish brochures, the carousel, the video lightbox, the trip planner, the My Transit Benefit header, calculator, and contact form, the mobile menu) and the three rider videos for 1.2.3 and 1.2.5, and adds `M39` for the scanned Title VI complaint form (`A11Y-NITA-038`). The full script stays as a reference; steps left out stay unconfirmed by a screen reader.
+  - **Check:** 38 NITA findings (1 Critical, 4 High, 19 Medium, 14 Low) and 14 My Transit Benefit findings (5 Medium, 9 Low) match the summaries, “Findings at a glance” (order, titles, anchors, priorities, complexity, timing), the recommendation types tables, Coverage, and the roadmap.
+
+## Status as of 2026-12-01
 
 - Step 1 closed 2026-11-30: all open decisions taken (see above), tools installed (axe-core 4.14.1, Playwright 1.65.1, veraPDF), and both site reports updated to the authoring guide structure. The page sample now matches the 23-page UX scope plus the SEO press release.
 - Step 2 part A completed 2026-11-30: axe-core scan of the 28 sample pages at desktop and mobile widths and 72 sweep pages at desktop width; every violation group confirmed on a live page ([evidence](../../../evidence/accessibility/2026-11-30/step2a/README.md)). Approved by the team on 2026-11-30.

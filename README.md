@@ -41,6 +41,7 @@ Organize the audit **by section, with a separate subsection or file for each web
 │       │   ├── accessibility-audit-plan.md
 │       │   ├── accessibility-review-matrix.md
 │       │   ├── voiceover-session-script.md
+│       │   ├── voiceover-session-script-short.md
 │       │   ├── nita-illinois-gov.md
 │       │   └── mytransitbenefit-com.md
 │       ├── 02-seo/
@@ -102,7 +103,7 @@ Team decision (2026-12-03): the PDF delivered to the client contains only the fo
 
 Screenshots referenced in the reports are embedded in the PDF.
 
-The following stay internal and are shared only if the client asks: the section work plans (`*-audit-plan.md`), the review matrices (`*-review-matrix.md`), the VoiceOver session script, `authoring-guide.md`, the `docs/internal-*` files, and everything under `evidence/` (crawls, CSVs, scripts, READMEs).
+The following stay internal and are shared only if the client asks: the section work plans (`*-audit-plan.md`), the review matrices (`*-review-matrix.md`), the VoiceOver session scripts (full and short), `authoring-guide.md`, the `docs/internal-*` files, and everything under `evidence/` (crawls, CSVs, scripts, READMEs).
 
 Because of this, the site reports must stand on their own:
 
