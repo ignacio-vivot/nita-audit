@@ -5,23 +5,45 @@
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-25 to 2026-11-26
 - **Pages, templates, or journeys reviewed:** 15 inventoried questions for employees and employers ([inventory](../../../evidence/aeo/2026-11-25/question-inventory.csv)); all four pages ([homepage](https://www.mytransitbenefit.com/), [Behind the Benefits](https://www.mytransitbenefit.com/behind-the-benefits), [Employees](https://www.mytransitbenefit.com/employees), [Employers](https://www.mytransitbenefit.com/employers)); the employer Account Setup Guide (PDF); Google result pages for 6 priority questions and 3 questions with missing answers.
-- **Methods and tools:** Google autocomplete and “People also ask” captures ([Step 1 evidence](../../../evidence/aeo/2026-11-25/README.md)); answer map, structure inventory, and program-name counts built from the page HTML ([Step 2 parts A and B](../../../evidence/aeo/2026-11-25/README.md#step-2-part-a--answer-map)); Google answer-feature capture ([Step 2 part C](../../../evidence/aeo/2026-11-26/answer-features/README.md)); structured data check against Google's documentation ([Step 2 part D](../../../evidence/aeo/2026-11-26/structured-data/README.md)); priority answer assessment ([Step 3 part A](../../../evidence/aeo/2026-11-26/step3a/README.md)); assessment of missing answers with three further Google captures ([Step 3 part B](../../../evidence/aeo/2026-11-26/step3b/README.md)); structure assessment ([Step 3 part C](../../../evidence/aeo/2026-11-26/step3c/README.md)); structured data assessment ([Step 3 part D](../../../evidence/aeo/2026-11-26/step3d/README.md)). SEO evidence is reused as listed in the [work plan](aeo-audit-plan.md#what-seo-already-collected-and-how-aeo-reuses-it). The review is AI-assisted: Claude collects and analyzes the evidence, and the team reviews each part.
-- **Control checklist:** [AEO review matrix](aeo-review-matrix.md#review-controls-and-current-status)
+- **Methods and tools:** Google autocomplete and “People also ask” captures ([Step 1 evidence](../../../evidence/aeo/2026-11-25/README.md)); answer map, structure inventory, and program-name counts built from the page HTML ([Step 2 parts A and B](../../../evidence/aeo/2026-11-25/README.md#step-2-part-a--answer-map)); Google answer-feature capture ([Step 2 part C](../../../evidence/aeo/2026-11-26/answer-features/README.md)); structured data check against Google's documentation ([Step 2 part D](../../../evidence/aeo/2026-11-26/structured-data/README.md)); priority answer assessment ([Step 3 part A](../../../evidence/aeo/2026-11-26/step3a/README.md)); assessment of missing answers with three further Google captures ([Step 3 part B](../../../evidence/aeo/2026-11-26/step3b/README.md)); structure assessment ([Step 3 part C](../../../evidence/aeo/2026-11-26/step3c/README.md)); structured data assessment ([Step 3 part D](../../../evidence/aeo/2026-11-26/step3d/README.md)). Evidence already collected in the SEO review (page HTML and text, crawl exports, and the search sample) was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
-**Review complete; ready for team review** (2026-11-26). Google result pages were captured through a US connection with a Chicago, Illinois IP address. The review produced three findings: two Medium and one Low, none High. The website has a direct answer passage for three of the six priority questions (the 2026 limits, parking, and whether employers must offer the benefit, although the last is outdated, `SEO-MTB-008`). The gaps are:
-- it states the monthly limit and the savings figures differently from page to page (`AEO-MTB-001`);
+The review produced three findings: two Medium and one Low, none High. The website has a direct answer passage for three of the six priority questions: the 2026 limits, parking, and whether employers must offer the benefit (the last one outdated, see `SEO-MTB-008`). The gaps are:
+
+- the monthly limit and the savings figures are stated differently from page to page (`AEO-MTB-001`);
 - practical questions about enrolling, the card and Ventra loads, unused funds, and fees are answered only in an employer PDF or not at all, and the three product sections are empty (`AEO-MTB-003`);
 - no page opens with a short statement of what the program is and who runs it (`AEO-MTB-002`).
 
-In Google on 2026-11-26, My Transit Benefit appeared for enrollment, the employer law, and the “rta transit benefit card” search, and was a listed source in three of nine AI Overviews checked; national benefit providers and federal sources answered the general benefit questions. The outdated description of the employer law is recorded in SEO (`SEO-MTB-008`).
+In Google on 2026-11-26, My Transit Benefit appeared for enrollment, the employer law, and the “rta transit benefit card” search, and was a listed source in three of the nine AI Overviews checked; national benefit providers and federal sources answered the general benefit questions.
 
-The structure review found no further issue. The pages have no accordions, hidden text, tables, or lists. Their structural gaps are already recorded: the missing opening passage and the varying program names (`AEO-MTB-002`), the empty product sections (`AEO-MTB-003`), and the slogan H1s (`SEO-MTB-003`).
+All three recommendations are editorial. The limit wording is immediate (`AEO-MTB-001`); the new content is short-term.
 
-The structured data review found no answer-oriented markup to recommend. The pages have no events, and Google no longer shows FAQ or HowTo results. The errors in the existing `LocalBusiness` markup are recorded in `SEO-MTB-004`.
+## Coverage
 
-All three recommendations are editorial. What NITA should confirm first is listed in “Recommendation types and confirmations” below, and their timing in the [roadmap](../06-recommendations-and-roadmap.md): the limit wording is immediate (`AEO-MTB-001`), the new content short-term.
+**Questions and pages reviewed.** The review starts from 15 questions that employees and employers ask, built from Google autocomplete, “People also ask”, question-style headings on the website, and the SEO search sample. Answers were traced on all four pages of the website ([homepage](https://www.mytransitbenefit.com/), [Behind the Benefits](https://www.mytransitbenefit.com/behind-the-benefits), [Employees](https://www.mytransitbenefit.com/employees), and [Employers](https://www.mytransitbenefit.com/employers)) and in the employer Account Setup Guide (PDF).
+
+**Priority questions.** For 6 of the questions, covering how the benefit works, the 2026 limits, enrollment, and the employer law, the Google results were also captured:
+
+- How does a pre-tax transit benefit work?
+- What is the 2026 monthly pre-tax limit for transit and parking?
+- Can I use my transit benefit for parking?
+- How do I enroll in the transit benefit?
+- Do Illinois employers have to offer transit benefits?
+- Which employers are covered by the Transportation Benefits Program Act?
+
+**Areas checked.** All six AEO areas in the agreed scope were checked:
+
+| Area | Result |
+| --- | --- |
+| Content structure and information hierarchy | `AEO-MTB-002`, `003` |
+| Featured snippet and direct-answer opportunities | `AEO-MTB-002` |
+| Question-based content and FAQ opportunities | `AEO-MTB-003` |
+| Semantic content organization | `AEO-MTB-002` |
+| Structured data opportunities | No issue observed |
+| Content clarity and relevance for answer-oriented queries | `AEO-MTB-001` |
+
+**Not verifiable with public access.** Actual queries, impressions, clicks, and how often My Transit Benefit appears in featured snippets or AI Overviews over time require Search Console and analytics, which are outside the agreed scope. The Google captures show what one signed-out session saw on the capture dates.
 
 ## Findings
 
@@ -30,7 +52,7 @@ All three recommendations are editorial. What NITA should confirm first is liste
 - **Finding ID:** AEO-MTB-001
 - **Page or component:** Benefit figures on the [homepage](https://www.mytransitbenefit.com/), [Behind the Benefits](https://www.mytransitbenefit.com/behind-the-benefits), [Employees](https://www.mytransitbenefit.com/employees), and [Employers](https://www.mytransitbenefit.com/employers).
 - **Priority:** Medium
-- **Evidence:** Page text of 2026-11-25 ([page text](../../../evidence/aeo/2026-11-25/answer-map/page-text/); [answer map](../../../evidence/aeo/2026-11-25/answer-map/answer-map.csv), `Q-MTB-03`, `Q-MTB-04`, `Q-MTB-14`):
+- **Evidence:** Page text of 2026-11-25 ([page text](../../../evidence/aeo/2026-11-25/answer-map/page-text/); [answer map](../../../evidence/aeo/2026-11-25/answer-map/answer-map.csv)):
 
   | Figure | Behind the Benefits and Employees | Homepage and Employers |
   | --- | --- | --- |
@@ -65,10 +87,10 @@ All three recommendations are editorial. What NITA should confirm first is liste
 
   | Question | Google result page, 2026-11-26 |
   | --- | --- |
-  | Do pre-tax transit benefit funds expire? (`Q-MTB-09`, “do pre-tax transit benefits expire”) | No My Transit Benefit page in the first nine results. The AI Overview answers from HealthEquity, ADP, NYC.gov, and a Reddit thread, and says unused funds generally roll over but may be forfeited after leaving a job, depending on the plan |
-  | Which transit services can I use it on? (`Q-MTB-08`, “what can you use transit benefits for”) | No My Transit Benefit page in the first seven results; sources are Optum, TRI-AD, Wikipedia, and Reddit |
-  | How do I use the card? (`Q-MTB-10`, “rta transit benefit card”) | The homepage ranks first and is cited. The overview's statement on where the card works (“such as CTA, Pace, Metra, South Shore, and Amtrak where supported”) is attributed to NITA. The NITA result is the RTA press release [“RTA to Offer Regional RTA Transit Benefit Prepaid MasterCard®”](https://nita.illinois.gov/about-rta/press-releases/rta-to-offer-regional-rta-transit-benefit-prepaid-mastercard) of 2013-11-14 (rank 4), which lists “CTA, Pace, Metra, South Shore, Amtrak, and Chicago Water Taxi” ([page text](../../../evidence/aeo/2026-11-26/step3b/page-text/press-rta-transit-benefit-prepaid-mastercard.md)) |
-  | How do I enroll? (`Q-MTB-06`, “how to enroll in transit benefits chicago”, Step 2 part C) | The homepage ranks fifth and is cited; the overview explains enrollment from CTA, City of Chicago, and Loyola University Chicago sources |
+  | Do pre-tax transit benefit funds expire? (“do pre-tax transit benefits expire”) | No My Transit Benefit page in the first nine results. The AI Overview answers from HealthEquity, ADP, NYC.gov, and a Reddit thread, and says unused funds generally roll over but may be forfeited after leaving a job, depending on the plan |
+  | Which transit services can I use it on? (“what can you use transit benefits for”) | No My Transit Benefit page in the first seven results; sources are Optum, TRI-AD, Wikipedia, and Reddit |
+  | How do I use the card? (“rta transit benefit card”) | The homepage ranks first and is cited. The overview's statement on where the card works (“such as CTA, Pace, Metra, South Shore, and Amtrak where supported”) is attributed to NITA. The NITA result is the RTA press release [“RTA to Offer Regional RTA Transit Benefit Prepaid MasterCard®”](https://nita.illinois.gov/about-rta/press-releases/rta-to-offer-regional-rta-transit-benefit-prepaid-mastercard) of 2013-11-14 (rank 4), which lists “CTA, Pace, Metra, South Shore, Amtrak, and Chicago Water Taxi” ([page text](../../../evidence/aeo/2026-11-26/step3b/page-text/press-rta-transit-benefit-prepaid-mastercard.md)) |
+  | How do I enroll? (“how to enroll in transit benefits chicago”) | The homepage ranks fifth and is cited; the overview explains enrollment from CTA, City of Chicago, and Loyola University Chicago sources |
 - **Impact:** Employees deciding whether to enroll, and participants with a card or balance question, find empty sections and a login button. The answers they get from search come from national benefit providers, whose rules vary by plan, and from a 2013 press release whose list of agencies may no longer be current. The program's own rules, which are already written in the guide, are not on any web page. Two different support numbers add doubt about whom to call.
 - **Recommendation:** Fill the three product sections on Behind the Benefits with short descriptions based on the guide. Add a short block of common questions in plain text:
   - on Employees: how to enroll (check whether your employer participates, then order through the employer or the Employee Login), where the card and Ventra loads work, when funds are available each month, what happens to unused funds and when leaving a job, and how to get help;
@@ -96,7 +118,7 @@ All three recommendations are editorial. What NITA should confirm first is liste
 
 ## Recommendation types and confirmations
 
-Each recommendation is classified as **technical** (CMS configuration or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting. New answer passages, question-and-answer content, and any wording that states a rule, fee, date, or contact detail need the approval of the program owner before they are published. (Step 4 part C, 2026-11-26.)
+Each recommendation is classified as **technical** (CMS configuration or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting. New answer passages, question-and-answer content, and any wording that states a rule, fee, date, or contact detail need the approval of the program owner before they are published.
 
 | Finding | Priority | Type | Confirm before acting |
 | --- | --- | --- | --- |
@@ -114,4 +136,4 @@ Each recommendation is classified as **technical** (CMS configuration or templat
 - Search features (“People also ask”, AI Overviews, autocomplete, result pages) were captured through a US connection with a Chicago, Illinois IP address; Google returned US results that were not localized to Chicago, and results vary by date, device, and personalization. The captures are qualitative, from single sessions, and carry no search volume.
 - Search Console and analytics are outside the agreed scope, so actual queries, featured-snippet ownership over time, and clicks cannot be measured.
 - The savings calculators run in JavaScript; only their labels and default values in the HTML were reviewed.
-- Heading markup was assessed only for answer extraction. The H3 subtitles under each H1 and the calculator field labels marked as H3s are left to the accessibility review.
+- Heading markup was assessed only for answer extraction. The H3 subtitles under each H1 and the calculator field labels marked as H3s are covered in the accessibility section.

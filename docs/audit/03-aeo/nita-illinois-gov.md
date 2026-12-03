@@ -4,31 +4,20 @@
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-25 to 2026-11-26
-- **Pages, templates, or journeys reviewed:** 42 inventoried questions for riders, the public, and local governments ([inventory](../../../evidence/aeo/2026-11-25/question-inventory.csv)); the approved sample of 28 pages and the rider application PDFs (see the [matrix](aeo-review-matrix.md#page-level-review-scope)), plus Moving the system and three older posts and press releases found while tracing missing answers, and the FOIA request form; Google result pages for 14 priority questions, 6 questions with missing or scattered answers, 3 FOIA searches, and 2 board meeting searches.
-- **Methods and tools:** Google autocomplete and “People also ask” captures ([Step 1 evidence](../../../evidence/aeo/2026-11-25/README.md)); answer map, structure inventory, and program-name counts built from the page HTML ([Step 2 parts A and B](../../../evidence/aeo/2026-11-25/README.md#step-2-part-a--answer-map)); Google answer-feature capture ([Step 2 part C](../../../evidence/aeo/2026-11-26/answer-features/README.md)); structured data check against Google's documentation ([Step 2 part D](../../../evidence/aeo/2026-11-26/structured-data/README.md)); priority answer assessment ([Step 3 part A](../../../evidence/aeo/2026-11-26/step3a/README.md)); assessment of missing and scattered answers with nine further Google captures ([Step 3 part B](../../../evidence/aeo/2026-11-26/step3b/README.md)); structure and naming assessment with three FOIA captures ([Step 3 part C](../../../evidence/aeo/2026-11-26/step3c/README.md)); structured data assessment with two board meeting captures and one comparison ([Step 3 part D](../../../evidence/aeo/2026-11-26/step3d/README.md)). SEO evidence is reused as listed in the [work plan](aeo-audit-plan.md#what-seo-already-collected-and-how-aeo-reuses-it). The review is AI-assisted: Claude collects and analyzes the evidence, and the team reviews each part.
-- **Control checklist:** [AEO review matrix](aeo-review-matrix.md#review-controls-and-current-status)
+- **Pages, templates, or journeys reviewed:** 42 inventoried questions for riders, the public, and local governments ([inventory](../../../evidence/aeo/2026-11-25/question-inventory.csv)); the approved sample of 28 pages and the rider application PDFs (listed under Coverage), plus Moving the system and three older posts and press releases found while tracing missing answers, and the FOIA request form; Google result pages for 14 priority questions, 6 questions with missing or scattered answers, 3 FOIA searches, and 2 board meeting searches.
+- **Methods and tools:** Google autocomplete and “People also ask” captures ([Step 1 evidence](../../../evidence/aeo/2026-11-25/README.md)); answer map, structure inventory, and program-name counts built from the page HTML ([Step 2 parts A and B](../../../evidence/aeo/2026-11-25/README.md#step-2-part-a--answer-map)); Google answer-feature capture ([Step 2 part C](../../../evidence/aeo/2026-11-26/answer-features/README.md)); structured data check against Google's documentation ([Step 2 part D](../../../evidence/aeo/2026-11-26/structured-data/README.md)); priority answer assessment ([Step 3 part A](../../../evidence/aeo/2026-11-26/step3a/README.md)); assessment of missing and scattered answers with nine further Google captures ([Step 3 part B](../../../evidence/aeo/2026-11-26/step3b/README.md)); structure and naming assessment with three FOIA captures ([Step 3 part C](../../../evidence/aeo/2026-11-26/step3c/README.md)); structured data assessment with two board meeting captures and one comparison ([Step 3 part D](../../../evidence/aeo/2026-11-26/step3d/README.md)). Evidence already collected in the SEO review (page HTML and text, crawl exports, and the search sample) was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
-**Review complete; ready for team review** (2026-11-26). Google result pages were captured through a US connection with a Chicago, Illinois IP address. The review produced nine findings: seven Medium and two Low, none High. Of the 14 priority questions, 6 have a direct, visible answer passage on the expected page. Pages built that way, such as Ride Safe, the Access Program, and People Over Parking Act, rank in the first results for their questions and are cited in the AI Overviews. NITA appears in the first results for 13 of the 14 priority searches and is a listed source in 12 AI Overviews.
+The review produced nine findings: seven Medium and two Low, none High. Of the 14 priority questions, 6 have a direct, visible answer passage on the expected page. Pages built that way, such as Ride Safe, the Access Program, and People Over Parking Act, rank in the first results for their questions and are cited in the AI Overviews. NITA appears in the first results for 13 of the 14 priority searches and is a listed source in 12 AI Overviews.
 
-The main gaps are:
-- answers that sit in closed accordions or tables without a visible answer sentence (fares and ADA Paratransit applications, `AEO-NITA-001`);
-- common rider questions about seniors, paratransit eligibility and trip purposes, and phone trip planning that no page answers in one place (`AEO-NITA-004`);
-- rider forms that still carry the RTA name and mailing address (`AEO-NITA-002`);
-- board meeting details that differ between pages (`AEO-NITA-003`), and an image label on Meeting Materials that leads Google's AI Overview to place the next board meeting in Oak Park (`AEO-NITA-009`);
-- the NITA Act and the new transit sales tax, which are explained only in scattered passages, some written before the act took effect and one with a collar-county rate that differs from the Illinois Department of Revenue (`AEO-NITA-005`);
-- FOIA instructions that misname the agency and point to RTA contact details, which Google's AI Overview repeats (`AEO-NITA-007`);
-- community program pages that do not say who can apply or when (`AEO-NITA-006`);
-- permit, program, and fare portal names that vary between rider pages (`AEO-NITA-008`).
+The main themes are:
 
-Past events and conflicting call hours recorded in SEO (`SEO-NITA-027`) also reach the AI Overviews.
+- **Answers that are hidden or scattered.** Fare and ADA Paratransit answers sit in closed accordions or tables without a visible answer sentence, and common rider questions about seniors, paratransit eligibility, and phone trip planning are not answered in one place. The NITA Act and the new transit sales tax are explained only in scattered, partly outdated passages, and community program pages do not say who can apply or when.
+- **Traces of the RTA.** Rider forms and brochures still carry the RTA name and mailing address, the FOIA instructions misname the agency and point to RTA contact details, and permit, program, and fare portal names vary between rider pages. Google's AI Overviews repeated the RTA mailing address and the wrong agency name.
+- **Board meetings.** The meeting day, time, and comment details differ between pages, and an image label on Meeting Materials leads Google's AI Overview to place the next board meeting in Oak Park.
 
-On several pages, heading levels, table header cells, and the markup of steps and FAQ questions do not match the visual layout. Google states that heading order does not matter for Google Search, and pages built this way, such as Ride Safe, are already used in AI Overviews. These patterns mainly affect screen-reader users, so they are passed to the accessibility review rather than recorded as AEO findings ([matrix](aeo-review-matrix.md#review-controls-and-current-status)).
-
-No structured data type is recommended as a stand-alone AEO action. Google no longer shows FAQ or HowTo results and states that its AI features need no special markup. `Event` markup is an option only if each board meeting or hearing gets its own page (`AEO-NITA-009`). Corrections to the existing markup are in SEO (`SEO-NITA-016`).
-
-All recommendations are editorial, or editorial with template changes. None changes indexing; the only redirects suggested keep the URLs of reissued documents working. Their type and what NITA should confirm first are listed in “Recommendation types and confirmations” below, and their timing in the [roadmap](../06-recommendations-and-roadmap.md). Three actions are immediate: the board meeting corrections before the meeting of 2026-12-10 (`AEO-NITA-003`, `009`) and the FOIA contact details (`AEO-NITA-007`).
+All recommendations are editorial, some with template changes, and none changes indexing. Three are immediate: the board meeting corrections before the next board meeting (`AEO-NITA-003`, `009`) and the FOIA contact details (`AEO-NITA-007`).
 
 ### Findings at a glance
 
@@ -42,9 +31,49 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 | [`AEO-NITA-003`](#board-meeting-day-time-and-comment-details-differ-between-pages) | Board meeting day, time, and comment details differ between pages | Medium | Low | Immediate |
 | [`AEO-NITA-009`](#googles-ai-overview-places-the-next-board-meeting-in-oak-park-taken-from-an-image-label-on-meeting-materials) | Google's AI Overview places the next board meeting in Oak Park, taken from an image label on Meeting Materials | Medium | Low | Immediate |
 | [`AEO-NITA-005`](#the-nita-act-and-the-new-transit-sales-tax-are-explained-only-in-scattered-partly-outdated-passages) | The NITA Act and the new transit sales tax are explained only in scattered, partly outdated passages | Medium | Low | Short-term |
-| [`AEO-NITA-007`](#foia-request-instructions-name-the-wrong-agency-and-send-requests-to-rta-contact-details) | FOIA request instructions name the wrong agency and send requests to RTA contact details | Medium | Low | Immediate |
+| [`AEO-NITA-007`](#the-foia-page-misnames-nita-and-sends-requests-to-former-rta-contact-details) | The FOIA page misnames NITA and sends requests to former RTA contact details | Medium | Low | Immediate |
 | [`AEO-NITA-006`](#community-program-pages-do-not-say-who-can-apply-or-when) | Community program pages do not say who can apply or when | Low | Low | Short-term |
 | [`AEO-NITA-008`](#permit-program-and-fare-portal-names-vary-between-rider-pages) | Permit, program, and fare portal names vary between rider pages | Low | Low | Short-term |
+
+## Coverage
+
+**Questions and pages reviewed.** The review starts from 42 questions that riders, the public, and local governments ask, built from Google autocomplete, “People also ask”, question-style headings on the website, and the SEO search sample. Answers were traced on 28 pages and 2 documents:
+
+- **The 16 pages reviewed in the SEO section**, which cover the rider, community, funding, and news templates.
+- **12 pages expected to answer questions that the SEO sample does not cover:** [Registration Sites](https://nita.illinois.gov/riders/free-and-reduced-fare-programs/registration-sites) (redirects to a map), [Ride Safe App](https://nita.illinois.gov/safety/app), [Getting to the Obama Presidential Center](https://nita.illinois.gov/riders/how-to-ride/getting-to-the-obama-presidential-center), [About NITA](https://nita.illinois.gov/about-nita), [Meeting Materials](https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials), [Board of Directors](https://nita.illinois.gov/about-nita/boards-and-committees/board-of-directors), [Contact](https://nita.illinois.gov/contact), [NITA Riders Advisory Council](https://nita.illinois.gov/nita-rider-advisory-council), [FOIA](https://nita.illinois.gov/about-nita/transparency/foia), [Funding](https://nita.illinois.gov/transit-funding), [People Over Parking Act](https://nita.illinois.gov/communities/people-over-parking-act), and [Section 5310](https://nita.illinois.gov/region/section-5310).
+- **The Reduced Fare and Ride Free application PDFs.**
+
+While tracing missing answers, the review also read [Moving the system](https://nita.illinois.gov/transit-funding/moving-the-system), the other rider PDFs, a few older posts and press releases, and the FOIA request form.
+
+**Priority questions.** For 14 of the questions, covering the main rider, public, and local-government topics, the Google results were also captured:
+
+- How much is a CTA bus or train fare, including paying in cash?
+- How much does Metra cost and how do fare zones work?
+- How do I apply for a Reduced Fare Permit?
+- How do I renew my Reduced Fare Permit?
+- How do I apply for or renew a Ride Free permit?
+- How do seniors ride free or at a reduced fare in the Chicago area?
+- What is the Access Program and who qualifies?
+- How do I apply for ADA Paratransit in Chicago?
+- What is the ADA Paratransit phone number and when can I call?
+- How do I plan a trip on CTA, Metra, and Pace?
+- How do I report a safety problem on CTA, Metra, or Pace, and what is the Ride Safe app?
+- What is NITA and what does it do?
+- How can I comment on NITA's proposed 2027 budget, and when is the deadline?
+- What is the People Over Parking Act, and what does it mean for my municipality?
+
+**Areas checked.** All six AEO areas in the agreed scope were checked:
+
+| Area | Result |
+| --- | --- |
+| Content structure and information hierarchy | `AEO-NITA-001`, `004` |
+| Featured snippet and direct-answer opportunities | `AEO-NITA-001` |
+| Question-based content and FAQ opportunities | `AEO-NITA-004`–`006` |
+| Semantic content organization | `AEO-NITA-004`, `005`, `007`, `008` |
+| Structured data opportunities | `AEO-NITA-009` |
+| Content clarity and relevance for answer-oriented queries | `AEO-NITA-002`, `003`, `005`, `007` |
+
+**Not verifiable with public access.** Actual queries, impressions, clicks, and how often NITA appears in featured snippets or AI Overviews over time require Search Console and analytics, which are outside the agreed scope. The Google captures show what one signed-out session saw on the capture dates.
 
 ## Findings
 
@@ -57,10 +86,10 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 
   | Question | Where the answer is | Google result page, 2026-11-26 |
   | --- | --- | --- |
-  | How much is a CTA bus or train fare? (`Q-NITA-01`) | Only in a table (“CTA 'L' train fare \| $2.50*”, “CTA Bus fare \| $2.25”) inside the closed “CTA and Pace” accordion, 226 words below the H1 | CTA ranks first; NITA third. The AI Overview answers from CTA and lists NITA as one source |
-  | How much does Metra cost? (`Q-NITA-02`) | The zone system is explained in visible text; prices only in tables inside the closed “Metra” accordion | Metra pages hold six of the first eight results; NITA is not among them |
-  | How do I apply for ADA Paratransit? (`Q-NITA-19`) | First sentence of the closed “Paratransit Certification” accordion (“To apply for ADA Paratransit, call NITA's ADA Paratransit Certification program at 312-663-HELP (4357)”), about 1,100 words below the H1, with no “How to apply” heading | NITA ranks second and is cited, but the call hours in the AI Overview (8:30 AM to 5:00 PM) are attributed to Pace |
-  | What is the ADA Paratransit phone number and when can I call? (`Q-NITA-21`) | Same accordion (“between 8:00 a.m. and 5:00 p.m., Monday through Friday”) | Pace holds the first three results; NITA is fifth |
+  | How much is a CTA bus or train fare? | Only in a table (“CTA 'L' train fare \| $2.50*”, “CTA Bus fare \| $2.25”) inside the closed “CTA and Pace” accordion, 226 words below the H1 | CTA ranks first; NITA third. The AI Overview answers from CTA and lists NITA as one source |
+  | How much does Metra cost? | The zone system is explained in visible text; prices only in tables inside the closed “Metra” accordion | Metra pages hold six of the first eight results; NITA is not among them |
+  | How do I apply for ADA Paratransit? | First sentence of the closed “Paratransit Certification” accordion (“To apply for ADA Paratransit, call NITA's ADA Paratransit Certification program at 312-663-HELP (4357)”), about 1,100 words below the H1, with no “How to apply” heading | NITA ranks second and is cited, but the call hours in the AI Overview (8:30 AM to 5:00 PM) are attributed to Pace |
+  | What is the ADA Paratransit phone number and when can I call? | Same accordion (“between 8:00 a.m. and 5:00 p.m., Monday through Friday”) | Pace holds the first three results; NITA is fifth |
 
   Measured in the built-in browser at 1280 × 900 px on 2026-11-25, 87% of the text after the H1 on Paying for your ride and 49% on Accessible transit is not visible until a reader opens an accordion or tab ([`browser-hidden-content.csv`](../../../evidence/aeo/2026-11-25/structure/browser-hidden-content.csv)). The text is in the HTML, so it can be indexed. On phones, the fare tables inside these accordions are wider than the screen (`UX-NITA-019`). The fares match CTA, Metra, and Pace (SEO fare check of 2026-11-24 and Regional Day Pass check of 2026-11-25). The two Google result pages for paratransit gave different call hours in the same session (8:30 and 8:00), which reflects the conflict already recorded in `SEO-NITA-027` ([answer-feature evidence](../../../evidence/aeo/2026-11-26/answer-features/README.md)).
 
@@ -81,10 +110,10 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 
   | Question | What the website says | Google result page, 2026-11-26 |
   | --- | --- | --- |
-  | How do seniors ride free or at a reduced fare? (`Q-NITA-13`) | Ride Free Permits: people “enrolled in the Illinois Department on Aging’s Benefit Access program are eligible to ride free”, with no age stated. The rule for age 65 and over is in the closed “Senior Reduced Fare” accordion under Reduced Fare Permits. No passage puts the two together. | “how do i get a senior cta pass in chicago”: CTA ranks first and NITA second. The AI Overview combines CTA, NITA, the 44th Ward, and CHI 311 to explain both programs |
-  | Is paratransit only for medical appointments? (`Q-NITA-22`) | Not stated. The section calls ADA Paratransit “a shared ride, advanced reservation, origin-to-destination transportation service” | No NITA page in the first nine results; Pace is second. The AI Overview answers “No” from National RTAP, SMART Bus, and Ecolane |
-  | Who qualifies for ADA Paratransit? (`Q-NITA-20`) | Only the service definition (“individuals who, because of their disability, are unable to use CTA or Pace fixed route transit service for some or all of their trip”) and the closed “Types of Eligibility” accordion | No NITA page in the first eight results; Pace is third. The AI Overview cites the Federal Transit Administration, DREDF, and other transit agencies |
-  | How do I plan a trip, or get help by phone? (`Q-NITA-24`, `Q-NITA-25`) | How to ride: “Use the trip planner to find the best transit route for your trip.”, followed by the embedded tool (its behavior is covered by `UX-NITA-008`). The NITA Travel Information number (312-836-7000) appears only in the Contact table, without hours | “plan a trip on cta” (Step 2 part C): How to ride is sixth and not cited. The AI Overview gives the Travel Information Center number and hours from CTA |
+  | How do seniors ride free or at a reduced fare? | Ride Free Permits: people “enrolled in the Illinois Department on Aging’s Benefit Access program are eligible to ride free”, with no age stated. The rule for age 65 and over is in the closed “Senior Reduced Fare” accordion under Reduced Fare Permits. No passage puts the two together. | “how do i get a senior cta pass in chicago”: CTA ranks first and NITA second. The AI Overview combines CTA, NITA, the 44th Ward, and CHI 311 to explain both programs |
+  | Is paratransit only for medical appointments? | Not stated. The section calls ADA Paratransit “a shared ride, advanced reservation, origin-to-destination transportation service” | No NITA page in the first nine results; Pace is second. The AI Overview answers “No” from National RTAP, SMART Bus, and Ecolane |
+  | Who qualifies for ADA Paratransit? | Only the service definition (“individuals who, because of their disability, are unable to use CTA or Pace fixed route transit service for some or all of their trip”) and the closed “Types of Eligibility” accordion | No NITA page in the first eight results; Pace is third. The AI Overview cites the Federal Transit Administration, DREDF, and other transit agencies |
+  | How do I plan a trip, or get help by phone? | How to ride: “Use the trip planner to find the best transit route for your trip.”, followed by the embedded tool (its behavior is covered by `UX-NITA-008`). The NITA Travel Information number (312-836-7000) appears only in the Contact table, without hours | “plan a trip on cta”: How to ride is sixth and not cited. The AI Overview gives the Travel Information Center number and hours from CTA |
 
   Federal rules for ADA complementary paratransit state that the operator “shall not impose restrictions or priorities based on trip purpose” ([49 CFR 37.131(d)](https://www.ecfr.gov/current/title-49/subtitle-A/part-37/subpart-F/section-37.131), checked on 2026-11-26).
 
@@ -165,7 +194,7 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 
   Recheck the AI Overview after the change; Google may take time to recrawl the page, and the result cannot be guaranteed.
 - **Implementation complexity:** Low (template alternative text and labels); Medium if single-meeting pages are added
-- **Related standard:** [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features); [Event structured data](https://developers.google.com/search/docs/appearance/structured-data/event); WCAG 2.1 success criterion 1.1.1 (Non-text Content), for the accessibility review
+- **Related standard:** [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features); [Event structured data](https://developers.google.com/search/docs/appearance/structured-data/event); WCAG 2.1 success criterion 1.1.1 (Non-text Content), see the accessibility section
 
 ### The NITA Act and the new transit sales tax are explained only in scattered, partly outdated passages
 
@@ -187,7 +216,7 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
   - The Illinois Department of Revenue bulletin FY 2026-34 (June 2026) sets the NITA rate from 2026-08-01 at 1.25% on general merchandise and 1.50% on qualifying food, drugs, and medical appliances in Cook County, and 1.00% in the five collar counties ([bulletin text](../../../evidence/aeo/2026-11-26/step3b/nita-act-docs/idor-fy-2026-34.txt)).
   - NITA's own board summary of the act (January 2026) gives the rates before the increase as 1.00% and 1.25% in Cook County and 0.75% in the collar counties. It gives 2026-06-01 as the act's effective date and 2026-09-01 as the end of the RTA Board members' terms ([summary text](../../../evidence/aeo/2026-11-26/step3b/nita-act-docs/6a_NITA_Act_Summary_and_Timeline.txt)).
 
-  The collar-county rate on Moving the system (.50%) matches neither the rate before nor the rate after the increase, and the page does not say whether its Cook County 1.25% includes the increase. The answer-map row for `Q-NITA-30`, which first recorded no answer, was corrected ([Step 3 part B evidence](../../../evidence/aeo/2026-11-26/step3b/README.md#correction-to-step-2-part-a)).
+  The collar-county rate on Moving the system (.50%) matches neither the rate before nor the rate after the increase, and the page does not say whether its Cook County 1.25% includes the increase.
 
   Google result pages captured on 2026-11-26 through a US connection with a Chicago, Illinois IP address ([`question-gaps.csv`](../../../evidence/aeo/2026-11-26/step3b/question-gaps.csv)):
   - “what is the nita tax in illinois”: the Illinois Department of Revenue ranked first and third, and Moving the system fifth. The AI Overview listed both as sources and took the rates from the Department of Revenue.
@@ -201,7 +230,7 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 - **Implementation complexity:** Low (content edits on three pages)
 - **Related standard:** [Google Search Central: creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
-### FOIA request instructions name the wrong agency and send requests to RTA contact details
+### The FOIA page misnames NITA and sends requests to former RTA contact details
 
 - **Finding ID:** AEO-NITA-007
 - **Page or component:** The “How to submit a request” panel on [FOIA](https://nita.illinois.gov/about-nita/transparency/foia) and the [Freedom of Information Request form](https://nita.illinois.gov/uploads/files/general/About-RTA/FOIA-Request-Form-9-30-2015-1.docx) (Word document) that it links as “request”.
@@ -245,9 +274,9 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 - **Page or component:** [Access to Transit](https://nita.illinois.gov/communities/access-to-transit-program), [Community Planning](https://nita.illinois.gov/communities/community-planning), and [Section 5310](https://nita.illinois.gov/region/section-5310).
 - **Priority:** Low
 - **Evidence:** Page text of 2026-11-25, unchanged on 2026-11-26 ([page text](../../../evidence/aeo/2026-11-25/answer-map/page-text/); [`live-recheck.txt`](../../../evidence/aeo/2026-11-26/step3b/live-recheck.txt)), and Google result pages captured on 2026-11-26 through a US connection with a Chicago, Illinois IP address ([`question-gaps.csv`](../../../evidence/aeo/2026-11-26/step3b/question-gaps.csv)):
-  - **Access to Transit** (`Q-NITA-40`, missing). The page explains the program's history (“launched … in 2014”, “71 projects … $34.4 million”) and lists the 2026 awards. It does not say who can apply, when the next call for projects opens, or how to apply, and it links no program guide. For “access to transit program grant illinois”, the page ranked first and a NITA PDF titled “ACCESS TO TRANSIT PROGRAM” (`nita.illinois.gov › general › ProgramGuide`) ranked fourth. The AI Overview, citing NITA, said that eligible applicants are municipalities in the six counties and that projects are selected under federal CMAQ requirements, which the program page does not state.
-  - **Community Planning** (`Q-NITA-41`, partial). The page describes the program and the 10 projects for 2026. The application window and the online form are only in the blog post [“RTA Community Planning program Call for Projects open now…”](https://nita.illinois.gov/blog/2026/04/01/rta-community-planning-program-call-for-projects-open-now-includes-new-people-over-parking-implementation-category) of 2026-04-01 (“now accepting applications through April 17, 2026”; [page text](../../../evidence/aeo/2026-11-26/step3b/page-text/blog-2026-04-01-community-planning-call.md)). The program page does not link that post. For “rta community planning program”, the program page ranked first and the post second.
-  - **Section 5310** (`Q-NITA-42`, partial). The page defines the federal program, lists the funded projects, and states the local match (“An operating project … must provide a 50% local funding match … Capital and mobility management projects require a 20% local match”). It does not say who can apply or when applications open; it links a Program Management Plan and a Subrecipient Guide as PDFs.
+  - **Access to Transit** (no answer). The page explains the program's history (“launched … in 2014”, “71 projects … $34.4 million”) and lists the 2026 awards. It does not say who can apply, when the next call for projects opens, or how to apply, and it links no program guide. For “access to transit program grant illinois”, the page ranked first and a NITA PDF titled “ACCESS TO TRANSIT PROGRAM” (`nita.illinois.gov › general › ProgramGuide`) ranked fourth. The AI Overview, citing NITA, said that eligible applicants are municipalities in the six counties and that projects are selected under federal CMAQ requirements, which the program page does not state.
+  - **Community Planning** (partial answer). The page describes the program and the 10 projects for 2026. The application window and the online form are only in the blog post [“RTA Community Planning program Call for Projects open now…”](https://nita.illinois.gov/blog/2026/04/01/rta-community-planning-program-call-for-projects-open-now-includes-new-people-over-parking-implementation-category) of 2026-04-01 (“now accepting applications through April 17, 2026”; [page text](../../../evidence/aeo/2026-11-26/step3b/page-text/blog-2026-04-01-community-planning-call.md)). The program page does not link that post. For “rta community planning program”, the program page ranked first and the post second.
+  - **Section 5310** (partial answer). The page defines the federal program, lists the funded projects, and states the local match (“An operating project … must provide a 50% local funding match … Capital and mobility management projects require a 20% local match”). It does not say who can apply or when applications open; it links a Program Management Plan and a Subrecipient Guide as PDFs.
 - **Impact:** Municipal and agency staff who search for these programs land on the right pages, but must find a PDF, a past blog post, or an AI summary to learn whether they are eligible and when to apply. The AI Overview for Access to Transit gives eligibility that NITA's page does not state, so NITA cannot be sure it matches the program rules.
 - **Recommendation:** Add a short “Who can apply and when” section near the top of each page: eligible applicants, how often calls for projects open and when the next one is expected, how to apply, and a link to the program guide or the current call. Update it at each call for projects, and link the call announcement from the program page while the call is open.
 - **Implementation complexity:** Low (content edits on three pages)
@@ -260,8 +289,8 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 - **Priority:** Low
 - **Evidence:** The sources are:
   - the page text of 2026-11-25, unchanged on 2026-11-26 ([`live-recheck.txt`](../../../evidence/aeo/2026-11-26/step3c/live-recheck.txt));
-  - the term counts of Step 2 part B ([`term-usage.csv`](../../../evidence/aeo/2026-11-25/structure/term-usage.csv));
-  - the portal links listed in Step 3 part C ([evidence](../../../evidence/aeo/2026-11-26/step3c/README.md#names-assessed-for-aeo)).
+  - the program-name counts ([`term-usage.csv`](../../../evidence/aeo/2026-11-25/structure/term-usage.csv));
+  - the list of fare portal links ([evidence](../../../evidence/aeo/2026-11-26/step3c/README.md#names-assessed-for-aeo)).
 
   | Name | What the pages say |
   | --- | --- |
@@ -272,7 +301,7 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
   | Access Program | The Access page says “Access Program” 7 times, including the H1. Its FAQ and related-article list say “Access Pilot Program” (3 times), as does the blog post (4 times, including its tag). The credential is an “Access Permit” on the Access page and an “Access card” on Paying for your ride (4 links, two of them broken, `SEO-NITA-008`); the blog post says permit holders “will be sent a new card in the mail” |
   | RTA | How to ride describes “maps for specific suburban areas in the RTA region”. Accessible transit says “Use the RTA's trip planner and maps”, which is already part of `SEO-NITA-028` |
 
-  The three portal addresses all redirect to one portal at `fares.nita.illinois.gov`, whose page heading is “Welcome To NITA Fare Programs Online” ([redirect check](../../../evidence/aeo/2026-11-26/step3a/rta-domains-check.txt)). In the Step 2 part C captures, Google's AI Overviews used “Access Permit”, “GetAccess.org”, and “NITA Fare Programs portal (formerly RTA Fare Programs Online)” correctly, so no capture showed an error caused by these variations.
+  The three portal addresses all redirect to one portal at `fares.nita.illinois.gov`, whose page heading is “Welcome To NITA Fare Programs Online” ([redirect check](../../../evidence/aeo/2026-11-26/step3a/rta-domains-check.txt)). In the Google captures for the priority questions, the AI Overviews used “Access Permit”, “GetAccess.org”, and “NITA Fare Programs portal (formerly RTA Fare Programs Online)” correctly, so no capture showed an error caused by these variations.
 - **Impact:**
   - A rider who has lost a Ride Free Permit reads replacement instructions that name the other permit and may not be sure the steps apply to them.
   - The same portal appears as “GetAccess.org” on one page and as the “NITA Fare Programs Portal” on another, which makes it look like two different websites.
@@ -288,7 +317,7 @@ Findings are listed in report order: by priority, then by user impact. IDs are s
 
 ## Recommendation types and confirmations
 
-Each recommendation is classified as **technical** (CMS configuration or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting. New answer passages, question-and-answer content, and any wording that states a rule, fee, date, or contact detail need the approval of the program owner before they are published. Recommendations that change a document URL keep the old URL working or redirect it (Step 4 part C, 2026-11-26).
+Each recommendation is classified as **technical** (CMS configuration or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting. New answer passages, question-and-answer content, and any wording that states a rule, fee, date, or contact detail need the approval of the program owner before they are published. Recommendations that change a document URL keep the old URL working or redirect it.
 
 | Finding | Priority | Type | Confirm before acting |
 | --- | --- | --- | --- |
@@ -318,5 +347,5 @@ Each recommendation is classified as **technical** (CMS configuration or templat
 - Whether former RTA mailing and email addresses still receive mail cannot be verified in the public scope.
 - Tax rates, the act's dates, and the federal paratransit rule were checked against the Illinois Department of Revenue, NITA's board summary, and the eCFR on 2026-11-26 only. Whether the 0.25% increase was approved by the RTA Board, as the funding list says it must be, was not checked beyond the Department of Revenue bulletin.
 - The Access to Transit program guide that Google listed (`ProgramGuide`) was not reviewed, because the program page does not link it.
-- Heading, table, list, and FAQ markup was assessed only for answer extraction; its effect on screen-reader users is left to the accessibility review.
+- Heading, table, list, and FAQ markup was assessed only for answer extraction; its effect on screen-reader users is covered in the accessibility section.
 - The value of `Event` markup could not be tested, because no NITA page is dedicated to a single meeting; the captures recorded only that no events panel appeared for the board meeting searches.

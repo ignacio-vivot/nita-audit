@@ -127,7 +127,21 @@ The AEO workstream is ready for consolidation when:
 
 - Approve the question inventory and the extended page sample (Step 1).
 
-## Current work status — 2026-11-26
+## Current work status — 2026-12-03
+
+- **Section complete (2026-12-03).** The team's close-out review of both AEO site reports is finished; the AEO section is final and ready for the PDF. Changes made in the review are listed below; no finding, priority, complexity, or status changed.
+- Close-out review. The structural criteria applied to SEO were applied to both AEO site reports so they stand on their own in the client PDF ([final deliverable contents](../../../README.md#final-deliverable-contents)):
+  - a Coverage section (questions, pages and documents reviewed, the six areas with their findings, and what is not verifiable publicly) replaces the “Control checklist” line and the links to this plan and the matrix;
+  - the “ready for team review” status line and the US connection sentence were removed from both summaries (the connection is stated in Limitations);
+  - the AI-assisted work is described without naming the model, with the audit team's review stated;
+  - Step references that stay in the PDF text were reworded, the “Step 4 part C” notes removed, and “passed to / left to the accessibility review” changed to “reported in / covered in the accessibility section”;
+  - the NITA summary now groups the nine findings into three themes instead of repeating the “Findings at a glance” table; the internal note about correcting the `Q-NITA-30` answer-map row was removed from `AEO-NITA-005`.
+  - Consistency check passed: 9 NITA findings (7 Medium, 2 Low) and 3 My Transit Benefit findings (2 Medium, 1 Low) match the summaries, “Findings at a glance”, Coverage, “Recommendation types and confirmations”, and the roadmap rows.
+- Team decisions during the reading (2026-12-03): the NITA summary was cut to the opening, the three themes, and a two-sentence recommendation note (“before the next board meeting” instead of the 2026-12-10 date); the 20 priority questions are listed in each report's Coverage section; question IDs (`Q-NITA-…`, `Q-MTB-…`) were removed from the reports, because the inventory stays internal; the full inventory is not added as an appendix.
+- `AEO-NITA-007` renamed “The FOIA page misnames NITA and sends requests to former RTA contact details”, so the title makes clear that the page is NITA's own; the My Transit Benefit summary was shortened with the same criterion as NITA's.
+- Final check (2026-12-03): 9 NITA findings (7 Medium, 2 Low) and 3 My Transit Benefit findings (2 Medium, 1 Low) match the summaries, “Findings at a glance” (titles, anchors, priorities), Coverage, “Recommendation types and confirmations”, and the roadmap rows; cross-references from other sections point to existing AEO IDs; the text that stays in the PDF has no Step references, model name, matrix or plan references, internal status, or question IDs.
+
+Earlier status (2026-11-26):
 
 - Step 1 completed 2026-11-25 and approved by the team: [AEO review matrix](aeo-review-matrix.md) created; both site reports updated to the authoring guide structure; question inventory of 57 questions (42 NITA, 15 My Transit Benefit; 20 marked for the answer-feature sample) built from autocomplete, “People also ask” on 17 result pages, question-style headings on the websites, and the SEO search sample; proposed sample of 32 pages and 2 documents ([Step 1 evidence](../../../evidence/aeo/2026-11-25/README.md)).
 - Step 2 part A completed 2026-11-25: answer map for all 57 questions ([evidence](../../../evidence/aeo/2026-11-25/README.md#step-2-part-a--answer-map); summary in the [matrix](aeo-review-matrix.md#answer-map)). NITA: 24 direct, 6 partial, 3 scattered, 4 conflicting, 2 outdated, 1 link-only, 2 missing (after the corrections of `Q-NITA-04` and `Q-NITA-30`). My Transit Benefit: 4 direct, 5 partial, 1 outdated, 1 link-only, 4 missing. Reviewed by the team.
