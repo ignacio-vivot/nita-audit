@@ -107,7 +107,22 @@ The following stay internal and are shared only if the client asks: the section 
 Because of this, the site reports must stand on their own:
 
 - Each report states its own coverage (pages or sample reviewed, controls checked, and what could not be verified) instead of pointing to the review matrix.
-- Links to repository files (evidence, matrices, plans) do not work in the PDF; the dated detail they carry stays in the repository as the evidence package.
+- Links to repository files (evidence, matrices, plans) are kept in the Markdown: it is the internal, fully documented version, and every figure stays traceable to its evidence. They are removed only when the PDF is generated (see below).
+
+### Evidence links in the PDF export
+
+Team decision (2026-12-03). The Markdown keeps every evidence link; the PDF export transforms links as follows:
+
+| Link in the Markdown | In the PDF |
+| --- | --- |
+| Screenshot or image in the repository (`.png`, `.jpg`) | Embedded as an image, captioned with its file name. |
+| Public URL (`https://…`): audited pages, partner websites, documentation | Kept as a clickable link. |
+| Repository file in parentheses at the end of a sentence, for example `… on 2026-11-20 ([step2a-live-checks.txt](../../../evidence/…))` | The whole parenthesis is removed. |
+| Repository file inside the sentence | The link text is kept as plain text; the link is removed. |
+
+For this to work, every sentence must read correctly without its evidence links: put the evidence link in parentheses at the end of the sentence, and keep the fact itself (figure, affected URL, quotation) in the text. Text that stays in the PDF must not refer to internal steps; link text inside a removed parenthesis may keep an internal label.
+
+If the client asks for the evidence, share the repository or a copy of `evidence/` separately; the Markdown links work there as they are.
 - Reports do not refer to internal work-plan steps (“Step 2 part C”) or to the team's internal workflow. See the [authoring guide](docs/audit/authoring-guide.md#7-language-and-formatting).
 
 ## Project reference

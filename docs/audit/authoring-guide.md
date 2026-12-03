@@ -136,9 +136,9 @@ These are audit estimates, not delivery commitments. State assumptions when comp
 - Use **user** for the people using the websites. Identify a specific group only when evidence supports it.
 - Spell out a term on first use, followed by its abbreviation: Search Engine Optimization (SEO), Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO).
 - Use US English spelling and date format `YYYY-MM-DD`.
-- Use descriptive link text and Markdown links for URLs and repository evidence. Describe what the evidence is (“PDF check results”), never the internal step that produced it (“Step 2 part E”).
+- Use descriptive link text and Markdown links for URLs and repository evidence. Keep evidence links in the Markdown; the PDF export removes them (see [Evidence links in the PDF export](../../README.md#evidence-links-in-the-pdf-export)). Place an evidence link in parentheses at the end of the sentence, and write the sentence so it reads correctly without it. Link text inside the sentence stays in the PDF as plain text, so it must describe the evidence (“PDF check results”), never the internal step that produced it (“Step 2 part E”).
 - Keep recommendations actionable: start with a verb and identify the intended change.
-- Site reports, the executive summary, and the roadmap are client deliverables (see [Final deliverable contents](../../README.md#final-deliverable-contents)). Do not refer in them to internal work-plan steps or parts (“Step 3”, “Step 4 part C”), internal status (“ready for team review”), or the review matrix as the place where coverage is explained.
+- Site reports, the executive summary, and the roadmap are client deliverables (see [Final deliverable contents](../../README.md#final-deliverable-contents)). In the text that remains in the PDF, do not refer to internal work-plan steps or parts (“Step 3”, “Step 4 part C”), internal status (“ready for team review”), or the review matrix as the place where coverage is explained.
 - AI assistance may be mentioned (for example, “AI-assisted browser review”), but never name the model, its provider, or the AI application used. Wherever AI assistance is mentioned, state that the audit team reviewed the results and the final report (team decision, 2026-12-03).
 
 ## 8. Review checklist
