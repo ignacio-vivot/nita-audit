@@ -124,7 +124,7 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 - **Translation and content gaps (nita.illinois.gov):** investigate why the homepage's first hero slide isn't translated (`UX-NITA-002`); add a homepage section with task-oriented entry points, reusing the existing `/riders` tabbed pattern (`UX-NITA-004`, partial).
 - **Meeting Materials filter (nita.illinois.gov):** update the Category/Year filters in place instead of a full page reload (`UX-NITA-026`).
 - **Low-priority polish (nita.illinois.gov):** add introductory copy to the Contact page form (`UX-NITA-024`); make the automatic browser-language translation less silent (`UX-NITA-012`); fix the stray duplicate comma in the Spanish footer text (`UX-NITA-015`).
-- **My Transit Benefit:** confirm with the ArcGIS provider why the Employers map embed never loads on mobile, then fix (`UX-MTB-001`); fix the mixed "RTA"/"NITA" branding on the prepaid card page as part of the already-planned redesign (`UX-MTB-004`).
+- **My Transit Benefit:** confirm with the ArcGIS provider why the Employers map embed never loads on mobile, then fix (`UX-MTB-001`); fix the mixed "RTA"/"NITA" branding on the prepaid card page as part of the already-planned redesign (`UX-MTB-004`); add clearly named registration links for new employers and employees next to the login buttons (`UX-MTB-006`).
 - **Accessibility — after a NITA decision (nita.illinois.gov):**
   - Accommodations: the channel for accommodation requests (`A11Y-NITA-037`).
   - Forms: required fields and checks on the Freeform forms, then autofill (`033`, `012`).
@@ -274,6 +274,7 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 | UX — Remove the mid-sentence `<br>` causing the Spanish duplicate comma. (`UX-NITA-015`) | nita.illinois.gov | Low | Low | Short-term |
 | UX — Confirm with the ArcGIS provider why the Employers map embed fails on mobile, then fix. (`UX-MTB-001`) | mytransitbenefit.com | Medium | Medium | Short-term |
 | UX — Fix the mixed "RTA"/"NITA" branding as part of the planned card redesign. (`UX-MTB-004`) | mytransitbenefit.com | Low | Low | Short-term |
+| UX — Add registration links for new employers and employees next to the login buttons. (`UX-MTB-006`) | mytransitbenefit.com | Low | Low | Short-term |
 | Accessibility — Make the mobile menu's Back control and section items buttons, and keep focus inside the open menu (with `UX-NITA-007`). (`A11Y-NITA-030`) | nita.illinois.gov | Medium | Medium | Short-term |
 | Accessibility — Mark required fields, use email and phone field types, and check entries before sending on the Freeform forms. (`A11Y-NITA-033`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Re-export the rider applications and English brochures with headings and alternative text; make the applications fillable or point to the online application (with `AEO-NITA-002`). (`A11Y-NITA-025`) | nita.illinois.gov | Medium | Medium | Short-term |

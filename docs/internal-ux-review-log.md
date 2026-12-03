@@ -42,8 +42,9 @@ Tracks who found each UX finding and how, for the team's own reference. This fil
 | UX-MTB-003 | Claude | Employee Savings Calculator shows a lower tax rate (30.45%) for the $100,526-191,950 bracket than for the bracket below it (34.65% for $47,151-100,525) — found during a full heuristic pass, while testing the calculator's interactivity across several income brackets |
 | UX-MTB-004 | Claude | "RTA/NITA" mixed branding on the Prepaid Mastercard product (heading, card artwork, and body copy all inconsistent, sometimes within the same sentence) — found during the same full heuristic pass of Behind the Benefits |
 | UX-MTB-005 | Fernando, confirmed by Claude | Site has no language switcher at all (unlike nita.illinois.gov's 7 languages) — Fernando asked whether this would count as a finding; Claude confirmed via DOM inspection (no Weglot, no hreflang, no visible switcher) across all 4 pages |
+| UX-MTB-006 | Claude, at the team's request | New employers and employees can reach registration only through buttons labeled “Login” — found on 2026-12-03 during a specific check of MTB navigation and calls to action, requested by the team during the close-out review because those two Coverage areas had no dedicated control. Priority set to Low by the team. Not yet cross-confirmed by Fernando. |
 
-All 5 MTB findings (`UX-MTB-001`–`005`) cross-confirmed by Fernando on 2026-11-30: he reviewed the 4 MTB pages independently and reported his own findings matched this set, both his and Claude's.
+All 5 original MTB findings (`UX-MTB-001`–`005`) cross-confirmed by Fernando on 2026-11-30: he reviewed the 4 MTB pages independently and reported his own findings matched this set, both his and Claude's.
 
 ## Page verification status
 

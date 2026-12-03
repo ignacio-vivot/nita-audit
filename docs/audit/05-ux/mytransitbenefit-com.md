@@ -3,23 +3,37 @@
 ## Assessment Scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
-- **Review date:** 2026-11-29 to 2026-11-30
+- **Review date:** 2026-11-29 to 2026-12-03
 - **Pages, templates, or journeys reviewed:** All 4 known pages, full heuristic pass (desktop, 360×740 mobile; selected widths 500-1024px for the hero-caption defect) — Homepage (`/`), I'm an Employer (`/employers`), I'm an Employee (`/employees`), Behind the Benefits (`/behind-the-benefits`)
-- **Methods and tools:** Manual heuristic walkthrough (Nielsen's 10 usability heuristics) in a desktop browser and at 360×740 mobile (Chrome DevTools device emulation); DOM/network inspection for the hero-caption and map-embed defects; live interaction testing of both savings calculators. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
+- **Methods and tools:** Manual heuristic walkthrough (Nielsen's 10 usability heuristics) in a desktop browser and at 360×740 mobile (Chrome DevTools device emulation); DOM/network inspection for the hero-caption and map-embed defects; live interaction testing of both savings calculators; a check of every navigation link and call to action, including the public landing pages of the two account portals (2026-12-03). Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
-The review found five issues: one High, three Medium, and one Low; none is Critical. Both savings calculators update as values are entered, and the navigation, forms, and footer are consistent across the four pages. The issues:
+The review found six issues: one High, three Medium, and two Low; none is Critical. Both savings calculators update as values are entered, and the navigation, forms, and footer are consistent across the four pages. The issues:
 
 - **No translated version (`UX-MTB-005`):** the website has no language switcher, unlike nita.illinois.gov, which offers seven languages.
 - **Layout at mobile and mid widths:** the Employers map never loads at mobile width (`UX-MTB-001`), and the hero caption becomes unreadable at some widths on three pages (`UX-MTB-002`).
 - **Content accuracy:** the Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket (`UX-MTB-003`), and the prepaid card mixes the RTA and NITA names (`UX-MTB-004`).
+- **Path to enroll (`UX-MTB-006`):** the homepage says “Enroll Now and Save”, but new employers and employees can register only through buttons labeled “Login”.
 
-The layout fixes are technical; the calculator rates and the card wording need confirmation from the program team, and adding translation needs a decision by NITA. Recommendations are classified in “Recommendation types and confirmations” below and sequenced in the [roadmap](../06-recommendations-and-roadmap.md).
+The layout fixes are technical; the calculator rates, the card wording, and the registration links need confirmation from the program team, and adding translation needs a decision by NITA. Recommendations are classified in “Recommendation types and confirmations” below and sequenced in the [roadmap](../06-recommendations-and-roadmap.md).
+
+### Findings at a glance
+
+Findings are listed in report order: by priority, then by user or business impact. IDs are stable references assigned when each finding was created, so they are not consecutive. Timing follows the [roadmap](../06-recommendations-and-roadmap.md).
+
+| ID | Finding | Priority | Complexity | Timing |
+| --- | --- | --- | --- | --- |
+| [`UX-MTB-005`](#site-has-no-language-switcher-at-all-unlike-nitaillinoisgov) | Site has no language switcher at all, unlike nita.illinois.gov | High | High | Long-term |
+| [`UX-MTB-001`](#embedded-arcgis-map-never-loads-at-mobile-width-leaving-a-text-filled-empty-box) | Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box | Medium | Medium | Short-term |
+| [`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px) | Homepage hero caption becomes unreadable at a mid-width range (~861-1023px) | Medium | Low | Immediate |
+| [`UX-MTB-003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket) | Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket | Medium | Low | Immediate |
+| [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) | New employers and employees can reach registration only through buttons labeled “Login” | Low | Low | Short-term |
+| [`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence) | Prepaid card product mixes "RTA" and "NITA" branding, including within the same sentence | Low | Low | Short-term |
 
 ## Coverage
 
-**Pages and widths reviewed.** All four public pages (homepage, I'm an Employer, I'm an Employee, and Behind the Benefits) were reviewed against Nielsen's 10 usability heuristics at desktop width and at 360×740, with widths from 500 to 1024 px checked for the hero caption. Both savings calculators were tested with live input.
+**Pages and widths reviewed.** All four public pages (homepage, I'm an Employer, I'm an Employee, and Behind the Benefits) were reviewed against Nielsen's 10 usability heuristics at desktop width and at 360×740, with widths from 500 to 1024 px checked for the hero caption. Both savings calculators were tested with live input. On 2026-12-03, every navigation link and call to action was followed, including the public landing pages of the employer and employee portals.
 
 **Areas checked.** All eight UX areas in the agreed scope were checked:
 
@@ -27,14 +41,14 @@ The layout fixes are technical; the calculator rates and the card wording need c
 | --- | --- |
 | Navigation structure and information architecture | No issue observed |
 | Visual hierarchy and content presentation | `UX-MTB-002` |
-| User journeys and clarity of key actions | `UX-MTB-001`, `003` |
+| User journeys and clarity of key actions | `UX-MTB-001`, `003`, `006` |
 | Mobile responsiveness and usability | `UX-MTB-001`, `002` |
 | Consistency across pages and interface elements | `UX-MTB-004` |
-| Calls to action and user engagement opportunities | No issue observed |
+| Calls to action and user engagement opportunities | `UX-MTB-006` |
 | Content readability and accessibility, including translated versions | `UX-MTB-004`, `005` |
 | Friction points and usability improvements | Every finding names the friction observed and a practical improvement |
 
-**Not verifiable with public access.** Task completion and user sentiment require analytics or research with users, which are outside the agreed scope. The employer and employee account portals require sign-in and were not reviewed.
+**Not verifiable with public access.** Task completion and user sentiment require analytics or research with users, which are outside the agreed scope. Beyond their public landing pages, the employer and employee account portals require sign-in and were not reviewed.
 
 ## Findings
 
@@ -82,6 +96,21 @@ Ordered by priority, then by user or business impact.
 - **Recommendation:** Correct the `$100,526-191,950` bracket's underlying tax-rate value so the sequence increases monotonically with income, consistent with the other six brackets (the value should sit between 22 and 25.8, not below the bracket beneath it). Spot-check the Employer Savings Calculator's own rate table for the same kind of error while making this fix.
 - **Implementation complexity:** Low
 
+### New employers and employees can reach registration only through buttons labeled “Login”
+
+- **Finding ID:** UX-MTB-006
+- **Page or component:** Enrollment calls to action on the [homepage](https://www.mytransitbenefit.com/), [I'm an Employer](https://www.mytransitbenefit.com/employers), and [I'm an Employee](https://www.mytransitbenefit.com/employees), and the “Login” menu in the header
+- **Priority:** Low
+- **Evidence:** Checked on 2026-12-03 at desktop width by following every link and button on the four pages and opening the two account portals they link to ([navigation and calls-to-action check](../../../evidence/ux/mytransitbenefit-com/2026-12-03/cta-and-navigation-check.md)):
+  - The homepage heading reads “NITA Pre-Tax Transit Benefits Program. Enroll Now and Save.” with no button or link next to it, and the “Registration” card (“Employers can sign up to enroll and begin offering this benefit to employees.”) is not a link ([hero](../../../evidence/ux/mytransitbenefit-com/2026-12-03/home-hero-enroll-now-no-action.jpg), [Registration card](../../../evidence/ux/mytransitbenefit-com/2026-12-03/home-registration-card-no-link.jpg)).
+  - On I'm an Employer, the only buttons are “Employer Login” and “Account Set Up Guide” ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-03/employers-ctas-login-and-guide.jpg)).
+  - On I'm an Employee, the only button is “Employee Login”, under a “Login” heading that describes it as the way to “check your balance, order a new card, add more money, and more” ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-03/employees-cta-login-only.jpg)).
+  - The portals these buttons open are where new accounts are created. The employer portal offers “New Employer”: “register your company and establish your NITA Transit Benefit account. Please allow up to 10 business days for account approval.” The employee portal offers “New Employee”: “register and set up your account” ([employer portal](../../../evidence/ux/mytransitbenefit-com/2026-12-03/employer-portal-new-employer-register.jpg), [employee portal](../../../evidence/ux/mytransitbenefit-com/2026-12-03/employee-portal-new-employee-register.jpg)). Both new-account pages have their own addresses.
+  - The only other action labeled “Sign Up” is the “Sign Up to Start Saving” contact form at the foot of every page, which asks for a message rather than starting registration.
+- **Impact:** An employer ready to offer the benefit, or an employee whose employer already takes part, sees only “Login”, which suggests an existing account. They may send a message through the contact form and wait for a reply, or leave, instead of registering. Users who click “Login” find the new-account option on the next screen, so the task can be completed; the cost is hesitation and an extra step at the point of enrolling.
+- **Recommendation:** Add a clearly named registration action where the website invites people to enroll: next to “Enroll Now and Save” on the homepage, on the Registration card, and next to the login buttons on I'm an Employer (for example, “Register your company”) and I'm an Employee (for example, “Register as an employee”). Link each one to the portal's new-account page. Keep the login buttons for returning users, and say on the Employees page that employees can register only if their employer takes part.
+- **Implementation complexity:** Low
+
 ### Prepaid card product mixes "RTA" and "NITA" branding, including within the same sentence
 
 - **Finding ID:** UX-MTB-004
@@ -102,6 +131,7 @@ Each recommendation is classified as **technical** (template, component, style, 
 | `UX-MTB-001` | Medium | Technical | Web developer, with the owner of the ArcGIS map: why the embed does not load at mobile width, or whether to use a static map with a link. |
 | `UX-MTB-002` | Medium | Technical | None. |
 | `UX-MTB-003` | Medium | Technical | Program team: the correct tax rate for the bracket, and a check of the Employer calculator's rates. |
+| `UX-MTB-006` | Low | Technical and editorial | Program team, with the portal operator (Edenred): the button wording and whether the new-account pages can be linked directly. |
 | `UX-MTB-004` | Low | Editorial | Program team: the NITA name on the card heading, artwork, and copy in the planned redesign, and whether to keep “Coming Soon” without a date. |
 
 ## Positive Observations
@@ -109,10 +139,11 @@ Each recommendation is classified as **technical** (template, component, style, 
 - Both savings calculators (Employer and Employee) update their output live as values are entered, with no page reload — a responsive, low-friction interaction pattern.
 - The mobile navigation menu covers the full viewport height with no gap, unlike the equivalent component on nita.illinois.gov (`UX-NITA-007`).
 - The "Recent News" links to rtachicago.org correctly redirect to the current nita.illinois.gov URLs; an extra redirect hop, but not a broken or dead link for the visitor.
+- Navigation is simple and the same on every page: the header menu, the “Contact” link to the form, and the footer all lead to the three content pages, and each audience page is one click from anywhere on the website.
 - Forms, footer, and partner-agency logos (NITA, CTA, Metra, Pace, Chicago Water Taxi, Amtrak) are consistent across all 4 pages.
 
 ## Limitations
 
 - All four public pages were reviewed with the same heuristic method as nita.illinois.gov; this is not an exhaustive review of every element.
 - Two outdated accessible names are not visible to sighted users and are covered in the accessibility section (`A11Y-MTB-014`): the logo is named “Regional Transportation Authority”, and the footer social icons “RTA on Facebook” and similar.
-- The employer and employee account portals require sign-in and are outside the public-access scope.
+- Beyond their public landing pages, the employer and employee account portals require sign-in and are outside the public-access scope.
