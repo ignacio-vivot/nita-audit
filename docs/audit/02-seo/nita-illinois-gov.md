@@ -3,10 +3,9 @@
 ## Assessment Scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
-- **Review date:** 2026-11-19 to 2026-11-24 (crawl baseline 2026-11-19; Step 2 checks 2026-11-20; Step 3 manual and AI-assisted review 2026-11-24)
-- **Pages, templates, or journeys reviewed:** Crawl-level review of 1,736 URLs (1,613 HTML pages returning 200), combining the 1,286-URL public sitemap with every HTML URL reachable through internal links; dated live header and HTML checks on 2026-11-19; navigation and spot checks across the agreed 16-URL sample listed in the [SEO review matrix](seo-review-matrix.md#page-level-review-scope). Rendered review of the 16 sample pages on 2026-11-24 (raw HTML compared with the rendered page after scripts run; [comparison](../../../evidence/public-technical/2026-11-24/rendered-review/raw-vs-rendered.csv)); mobile review, full internal link crawl, and content and keyword review on 2026-11-24 ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)).
-- **Methods and tools:** link-discovery script with no depth limit ([B1 README](../../../evidence/crawls/link-discovery/2026-11-19/README.md)); Screaming Frog SEO Spider 25.1 free version, List mode, Text Only ([B2 README](../../../evidence/crawls/screaming-frog/nita-illinois-gov/2026-11-19/README.md)); curl 8.7.1 ([`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt)); full internal link crawl of the 1,609 HTML pages on 2026-11-24 ([README](../../../evidence/crawls/link-discovery/2026-11-24/README.md)); Schema.org Validator and Google Rich Results Test; PageSpeed Insights (Lighthouse 13.6.0) through its web interface ([README](../../../evidence/public-technical/2026-11-24/README.md)); Chromium browser review in the Claude desktop app, including raw and rendered HTML comparison and mobile emulation at 375×812 ([rendered review](../../../evidence/public-technical/2026-11-24/rendered-review/README.md), [mobile review](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)); Google autocomplete and a seven-query result sample ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)); Google Search Central guidance. Step 3 was AI-assisted: Claude ran the browser checks and analyses, and the team reviewed each part.
-- **Control checklist:** [SEO review matrix](seo-review-matrix.md#review-controls-and-current-status)
+- **Review date:** 2026-11-19 to 2026-11-24 (crawl baseline 2026-11-19; technical checks 2026-11-20; manual and AI-assisted review 2026-11-24)
+- **Pages, templates, or journeys reviewed:** Crawl-level review of 1,736 URLs (1,613 HTML pages returning 200), combining the 1,286-URL public sitemap with every HTML URL reachable through internal links; dated live header and HTML checks on 2026-11-19; navigation and spot checks across a 16-URL sample (listed under Coverage). Rendered review of the 16 sample pages on 2026-11-24 (raw HTML compared with the rendered page after scripts run; [comparison](../../../evidence/public-technical/2026-11-24/rendered-review/raw-vs-rendered.csv)); mobile review, full internal link crawl, and content and keyword review on 2026-11-24 ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)).
+- **Methods and tools:** link-discovery script with no depth limit ([B1 README](../../../evidence/crawls/link-discovery/2026-11-19/README.md)); Screaming Frog SEO Spider 25.1, List mode, Text Only ([B2 README](../../../evidence/crawls/screaming-frog/nita-illinois-gov/2026-11-19/README.md)); curl 8.7.1 ([`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt)); full internal link crawl of the 1,609 HTML pages on 2026-11-24 ([README](../../../evidence/crawls/link-discovery/2026-11-24/README.md)); Schema.org Validator and Google Rich Results Test; PageSpeed Insights (Lighthouse 13.6.0) through its web interface ([README](../../../evidence/public-technical/2026-11-24/README.md)); AI-assisted Chromium browser review, including raw and rendered HTML comparison and mobile emulation at 375×812 ([rendered review](../../../evidence/public-technical/2026-11-24/rendered-review/README.md), [mobile review](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)); Google autocomplete and a seven-query result sample ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)); Google Search Central guidance. The browser checks and their analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
@@ -56,6 +55,37 @@ Findings are listed in report order: by priority, then technical issues first. I
 | [`SEO-NITA-001`](#blog-tag-archive-titles-and-headings-do-not-identify-their-topics) | Blog tag archive titles and headings do not identify their topics | Low | Low | Short-term |
 | [`SEO-NITA-017`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) | Image alternative text repeats file names, and the footer logo is labeled “RTA” | Low | Medium | Long-term |
 | [`SEO-NITA-028`](#rider-program-pages-do-not-use-the-permit-names-and-former-rta-name-that-people-search-with) | Rider program pages do not use the permit names and former RTA name that people search with | Low | Low | Short-term |
+
+## Coverage
+
+**Pages reviewed.** Crawl-level checks covered every URL found in the public sitemap or through internal links: 1,736 URLs, of which 1,613 are HTML pages returning 200. Page-level checks (rendered HTML, mobile, content, structured data, and image alternative text) used a representative sample of 16 URLs:
+
+- **Core pages (12):** [Homepage](https://nita.illinois.gov/), [Riders](https://nita.illinois.gov/riders), [How to ride](https://nita.illinois.gov/riders/how-to-ride), [Paying for your ride](https://nita.illinois.gov/riders/paying-for-your-ride), [Discounted Fare and Ride Free Programs](https://nita.illinois.gov/riders/free-and-reduced-fare-programs), [Access Program](https://nita.illinois.gov/riders/access), [Accessible transit](https://nita.illinois.gov/riders/accessible-transit), [Communities](https://nita.illinois.gov/communities), [Community Planning](https://nita.illinois.gov/communities/community-planning), [Access to Transit](https://nita.illinois.gov/communities/access-to-transit-program), [2027 NITA Regional Budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget), and [How the system is working](https://nita.illinois.gov/region/how-system-working).
+- **Template checks (4):** the [On Track blog](https://nita.illinois.gov/blog) listing, one [blog post](https://nita.illinois.gov/blog/2026/10/01/nita-expanding-access-pilot-program-to-cta-and-pace-starting-october-1-offering-income-based-reduced-fare-transit-regionwide), one [tag archive](https://nita.illinois.gov/blog/tags/cta), and one [press release](https://nita.illinois.gov/about-rta/press-releases/northern-illinois-transit-authoritys-first-regional-budget-proposal-expands-service-creates-jobs-and-improves-safety-across-six-counties).
+
+The sample represents the website's templates and main tasks; it is not a page-by-page review of all 1,613 pages.
+
+**Areas checked.** All 15 SEO areas in the agreed scope were checked:
+
+| Area | Result |
+| --- | --- |
+| Crawl configuration and coverage | No issue observed |
+| HTTPS and protocol consistency | `SEO-NITA-003` |
+| Technical SEO and crawlability | `SEO-NITA-004`, `006`, `008`, `009`, `018`, `024` |
+| Indexability | `SEO-NITA-005`, `007`, `021` |
+| `robots.txt` | No issue observed |
+| Sitemap | `SEO-NITA-001`, `007`, `015` |
+| Page titles | `SEO-NITA-001`, `010`–`013` |
+| Meta descriptions | `SEO-NITA-002`, `012`, `014` |
+| Heading structure | `SEO-NITA-001`, `010`, `013` |
+| URL structure and internal linking | `SEO-NITA-001`, `009`, `023`–`025` |
+| Structured data | `SEO-NITA-016` |
+| Performance and Core Web Vitals | `SEO-NITA-019`, `020` |
+| Mobile | `SEO-NITA-020`, `022`, `023` |
+| Content and keyword opportunities | `SEO-NITA-010`, `011`, `025`–`028` |
+| Image alternative text | `SEO-NITA-017` |
+
+**Not verifiable with public access.** Rankings, search queries, traffic, click-through rate, and Google index coverage require Search Console and analytics, which are outside the agreed scope. 38 external URLs could not be checked because of bot challenges or sign-in walls (see Limitations).
 
 ## Findings
 
@@ -761,7 +791,7 @@ Findings are listed in report order: by priority, then technical issues first. I
 
 ## Recommendation types and confirmations
 
-Each recommendation is classified as **technical** (server, CMS configuration, or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting; recommendations that change URLs, redirects, or indexing wait for that confirmation (Step 4 part C, 2026-11-24).
+Each recommendation is classified as **technical** (server, CMS configuration, or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting; recommendations that change URLs, redirects, or indexing wait for that confirmation.
 
 | Finding | Priority | Type | Confirm before acting |
 | --- | --- | --- | --- |
@@ -796,7 +826,7 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 
 ## Content observations
 
-The manual review priorities listed in the [matrix](seo-review-matrix.md#public-content-inventory-and-review-priorities) were validated on the sample pages on 2026-11-24 ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)):
+The content review checked the following priorities on the sample pages on 2026-11-24 ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)):
 
 - **Time-sensitive content:** the fares on Paying for your ride match CTA, Pace, and Metra, including the Metra tables labeled “Effective February 1, 2024”. Past events, an expired alert, and conflicting phone hours are reported in `SEO-NITA-027`.
 - **Program naming:** “Access Program” (reduced fares) and “Access to Transit” (infrastructure grants) are kept apart on their pages and in link labels. The reduced-fare credential is called “Access card”, “Access permit”, and “Access Permit” in different places; one name would be clearer.
@@ -814,7 +844,7 @@ The manual review priorities listed in the [matrix](seo-review-matrix.md#public-
 ## Limitations
 
 - The crawl baseline uses raw HTML only (no JavaScript rendering). Links generated only by JavaScript are not covered; on the 16 sample pages, rendered and raw HTML had the same links (2026-11-24).
-- The free Screaming Frog version does not extract structured data, and List mode does not crawl images, so structured data and image alternative text are reviewed on the page-level sample instead. JSON-LD was extracted from all 16 sample pages; the official validators (Schema.org Validator and Google Rich Results Test) were run on the homepage and one press release ([results](../../../evidence/public-technical/2026-11-20/structured-data/validation-results.md)).
+- The crawl configuration did not extract structured data, and List mode does not crawl images, so structured data and image alternative text are reviewed on the page-level sample instead. JSON-LD was extracted from all 16 sample pages; the official validators (Schema.org Validator and Google Rich Results Test) were run on the homepage and one press release ([results](../../../evidence/public-technical/2026-11-20/structured-data/validation-results.md)).
 - Live checks are single dated fetches of the listed URLs; protocol behavior was confirmed on ten URLs across templates and is presumed website-wide.
 - Public crawl data cannot establish Google index coverage, rankings, queries, traffic, click-through rate, or conversions. Search Console and analytics are outside the agreed scope.
 - External links were checked by script and in a browser on 2026-11-20, and the URLs that could not be confirmed were checked again on 2026-11-24 through a US connection with a Chicago, Illinois IP address ([US check](../../../evidence/crawls/link-discovery/2026-11-24/us-check/README.md)). Only definitive failures are reported in `SEO-NITA-018`; 38 URLs (41 links) remain unverified because of bot challenges, sign-in walls, a temporary error, or sites not opened in the audit browser. Bot challenges were not bypassed.

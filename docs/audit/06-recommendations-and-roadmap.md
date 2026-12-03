@@ -35,7 +35,7 @@ Each recommendation's type (technical or editorial) and the confirmation it need
 
 ## Timing used for the accessibility inputs
 
-The accessibility inputs use the same three groups, applied as follows (accessibility Step 4 part D, 2026-12-01):
+The accessibility inputs use the same three groups, applied as follows:
 
 - **Immediate:**
   - Critical and High items;
@@ -52,7 +52,7 @@ The ADA Title II rule's compliance dates were checked again on 2026-12-01. They 
 
 ## Timing used for the GEO inputs
 
-The GEO inputs use the same three groups and rules as the SEO and AEO inputs (GEO Step 4 part D, 2026-12-01). In addition:
+The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In addition:
 
 - **Third-party changes:** a recommendation that only another owner can carry out is placed by when NITA should start the request. Its completion depends on that owner. This applies to the City of Chicago, ward, county, and municipal pages, to Wikidata (`GEO-NITA-009`), and to the CTA and Ventra pages (`GEO-MTB-002`).
 - **Shared changes:** where a GEO action is the same change as an SEO, AEO, or accessibility action, it is listed with that action and takes the earlier timing.

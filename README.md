@@ -92,6 +92,24 @@ For accessibility findings, include the relevant WCAG success criterion when it 
 4. Write the cross-site executive summary and recommended action plan.
 5. Assemble the reviewed Markdown into a structured PDF with screenshots and references where appropriate.
 
+## Final deliverable contents
+
+Team decision (2026-12-03): the PDF delivered to the client contains only the following files, in this order:
+
+1. `docs/audit/00-executive-summary.md`
+2. The site reports of each section: `nita-illinois-gov.md` and `mytransitbenefit-com.md` in `01-accessibility-ada/`, `02-seo/`, `03-aeo/`, `04-geo/`, and `05-ux/`
+3. `docs/audit/06-recommendations-and-roadmap.md`
+
+Screenshots referenced in the reports are embedded in the PDF.
+
+The following stay internal and are shared only if the client asks: the section work plans (`*-audit-plan.md`), the review matrices (`*-review-matrix.md`), the VoiceOver session script, `authoring-guide.md`, the `docs/internal-*` files, and everything under `evidence/` (crawls, CSVs, scripts, READMEs).
+
+Because of this, the site reports must stand on their own:
+
+- Each report states its own coverage (pages or sample reviewed, controls checked, and what could not be verified) instead of pointing to the review matrix.
+- Links to repository files (evidence, matrices, plans) do not work in the PDF; the dated detail they carry stays in the repository as the evidence package.
+- Reports do not refer to internal work-plan steps (“Step 2 part C”) or to the team's internal workflow. See the [authoring guide](docs/audit/authoring-guide.md#7-language-and-formatting).
+
 ## Project reference
 
 See [`docs/project-overview.md`](docs/project-overview.md) for the full proposal, scope, methodology, deliverables, assumptions, and timeline.

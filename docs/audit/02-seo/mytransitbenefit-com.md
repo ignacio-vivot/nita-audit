@@ -3,10 +3,9 @@
 ## Assessment Scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
-- **Review date:** 2026-11-19 to 2026-11-24 (crawl 2026-11-19; Step 2 checks 2026-11-20; Step 3 manual and AI-assisted review 2026-11-24)
-- **Pages, templates, or journeys reviewed:** Complete four-page scope confirmed by the user on 2026-11-19: [homepage](https://www.mytransitbenefit.com/), [Behind the Benefits](https://www.mytransitbenefit.com/behind-the-benefits), [Employees](https://www.mytransitbenefit.com/employees), and [Employers](https://www.mytransitbenefit.com/employers); plus the `/404` URL listed in the sitemap. Rendered review on 2026-11-24 (raw HTML compared with the rendered page; [comparison](../../../evidence/public-technical/2026-11-24/rendered-review/raw-vs-rendered.csv)); mobile and content review on 2026-11-24 ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)).
-- **Methods and tools:** Screaming Frog SEO Spider 25.1 free version, full Spider crawl with default configuration on 2026-11-19 ([README](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/README.md)); curl 8.7.1 ([`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt)); public sitemap and `robots.txt`; Schema.org Validator and Google Rich Results Test; PageSpeed Insights (Lighthouse 13.6.0) through its web interface ([README](../../../evidence/public-technical/2026-11-24/README.md)); Chromium browser review in the Claude desktop app, including raw and rendered HTML comparison and mobile emulation at 375×812 ([rendered review](../../../evidence/public-technical/2026-11-24/rendered-review/README.md), [mobile review](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)); Google autocomplete and a seven-query result sample ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)); Google Search Central guidance. Step 3 was AI-assisted: Claude ran the browser checks and analyses, and the team reviewed each part.
-- **Control checklist:** [SEO review matrix](seo-review-matrix.md#review-controls-and-current-status)
+- **Review date:** 2026-11-19 to 2026-11-24 (crawl 2026-11-19; technical checks 2026-11-20; manual and AI-assisted review 2026-11-24)
+- **Pages, templates, or journeys reviewed:** Complete four-page scope agreed by the audit team on 2026-11-19: [homepage](https://www.mytransitbenefit.com/), [Behind the Benefits](https://www.mytransitbenefit.com/behind-the-benefits), [Employees](https://www.mytransitbenefit.com/employees), and [Employers](https://www.mytransitbenefit.com/employers); plus the `/404` URL listed in the sitemap. Rendered review on 2026-11-24 (raw HTML compared with the rendered page; [comparison](../../../evidence/public-technical/2026-11-24/rendered-review/raw-vs-rendered.csv)); mobile and content review on 2026-11-24 ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)).
+- **Methods and tools:** Screaming Frog SEO Spider 25.1, full Spider crawl with default configuration on 2026-11-19 ([README](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/README.md)); curl 8.7.1 ([`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt)); public sitemap and `robots.txt`; Schema.org Validator and Google Rich Results Test; PageSpeed Insights (Lighthouse 13.6.0) through its web interface ([README](../../../evidence/public-technical/2026-11-24/README.md)); AI-assisted Chromium browser review, including raw and rendered HTML comparison and mobile emulation at 375×812 ([rendered review](../../../evidence/public-technical/2026-11-24/rendered-review/README.md), [mobile review](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)); Google autocomplete and a seven-query result sample ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)); Google Search Central guidance. The browser checks and their analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
@@ -33,6 +32,32 @@ Findings are listed in report order: by priority, then technical issues first. I
 | [`SEO-MTB-003`](#h1-headings-are-slogans-that-do-not-name-the-page-topic) | H1 headings are slogans that do not name the page topic | Low | Low | Short-term |
 | [`SEO-MTB-005`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) | Image alternative text repeats file names, and the footer logo is labeled “RTA” | Low | Low | Short-term |
 | [`SEO-MTB-008`](#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming) | The Employers page names the Illinois commuter benefit law incorrectly and describes it as upcoming | Low | Low | Short-term |
+
+## Coverage
+
+**Pages reviewed.** The website has four public pages, and all four were reviewed at crawl and page level: [homepage](https://www.mytransitbenefit.com/), [Behind the Benefits](https://www.mytransitbenefit.com/behind-the-benefits), [Employees](https://www.mytransitbenefit.com/employees), and [Employers](https://www.mytransitbenefit.com/employers). The `/404` URL listed in the sitemap was also checked.
+
+**Areas checked.** All 15 SEO areas in the agreed scope were checked:
+
+| Area | Result |
+| --- | --- |
+| Crawl configuration and coverage | No issue observed |
+| HTTPS and protocol consistency | No issue observed |
+| Technical SEO and crawlability | No issue observed |
+| Indexability | `SEO-MTB-001` |
+| `robots.txt` | No issue observed |
+| Sitemap | `SEO-MTB-001` |
+| Page titles | `SEO-MTB-002` |
+| Meta descriptions | `SEO-MTB-002` |
+| Heading structure | `SEO-MTB-003` |
+| URL structure and internal linking | `SEO-MTB-007` |
+| Structured data | `SEO-MTB-004` |
+| Performance and Core Web Vitals | `SEO-MTB-006` |
+| Mobile | No issue observed (mobile loading speed is covered under performance) |
+| Content and keyword opportunities | `SEO-MTB-007`, `008` |
+| Image alternative text | `SEO-MTB-005` |
+
+**Not verifiable with public access.** Rankings, search queries, traffic, click-through rate, and Google index coverage require Search Console and analytics, which are outside the agreed scope. Google has no field performance data for the website.
 
 ## Findings
 
@@ -178,7 +203,7 @@ Findings are listed in report order: by priority, then technical issues first. I
 
 ## Recommendation types and confirmations
 
-Each recommendation is classified as **technical** (server, CMS configuration, or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting; recommendations that change URLs, redirects, or indexing wait for that confirmation (Step 4 part C, 2026-11-24).
+Each recommendation is classified as **technical** (server, CMS configuration, or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting; recommendations that change URLs, redirects, or indexing wait for that confirmation.
 
 | Finding | Priority | Type | Confirm before acting |
 | --- | --- | --- | --- |
@@ -193,7 +218,7 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 
 ## Observations under review
 
-- **Legacy and third-party links (reviewed in Step 2 part F):** no external link is confirmed broken. The links to `rtachicago.org` blog posts redirect to the matching NITA posts; see `SEO-MTB-007`. A script is loaded from `unpkg.com` with the floating `@latest` version, which 302-redirects to a pinned version on every page; pinning the version is a maintenance and performance consideration to review in Step 3.
+- **Legacy and third-party links:** no external link is confirmed broken. The links to `rtachicago.org` blog posts redirect to the matching NITA posts; see `SEO-MTB-007`. A script is loaded from `unpkg.com` with the floating `@latest` version, which 302-redirects to a pinned version on every page; pinning the version is a maintenance and performance consideration.
 
 ## Positive Observations
 
@@ -205,7 +230,7 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 
 ## Limitations
 
-- The 2026-11-19 crawl (default configuration, Text Only) replaces the undocumented 2026-11-16 crawl and confirms the four-page scope. The free Screaming Frog version does not extract structured data, so markup is validated manually.
+- The 2026-11-19 crawl (default configuration, Text Only) confirms the four-page scope. The crawl configuration did not extract structured data, so markup was validated manually.
 - The public spot checks did not submit forms, follow authenticated flows, or verify transaction completion.
 - Public crawl data cannot establish Google index coverage, rankings, queries, traffic, click-through rate, or conversions. Search Console and analytics are outside the agreed scope.
-- Performance was measured with PageSpeed Insights on 2026-11-24 (lab data only; Google has no field data for the website). Lab tests run on Google's servers with simulated device and network conditions, so the tester's location does not affect them; field data, where available, reflects real Chrome users. Mobile checks used Chromium device emulation at 375×812, not physical phones ([method](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)). Internal linking and content accuracy have not yet been assessed.
+- Performance was measured with PageSpeed Insights on 2026-11-24 (lab data only; Google has no field data for the website). Lab tests run on Google's servers with simulated device and network conditions, so the tester's location does not affect them; field data, where available, reflects real Chrome users. Mobile checks used Chromium device emulation at 375×812, not physical phones ([method](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)).

@@ -8,7 +8,7 @@ This matrix is the single place for coverage detail and caveats; the site report
 
 Crawl-wide technical checks may use the available exports within their recorded coverage limits. Manual page-level review uses the URLs below.
 
-**My Transit Benefit — confirmed complete four-URL scope (user confirmed 2026-11-19):**
+**My Transit Benefit — confirmed complete four-URL scope (audit team confirmed 2026-11-19):**
 
 - [Homepage](https://www.mytransitbenefit.com/)
 - [Behind the benefits](https://www.mytransitbenefit.com/behind-the-benefits)
@@ -91,7 +91,7 @@ Keep source exports under the dated `evidence/crawls/screaming-frog/` folders re
 | 2026-11-16 | My Transit Benefit | Crawl inventory and exports | [Screaming Frog exports and README](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-16/) | Completion, rendering, and configuration not recorded. |
 | 2026-11-18 | NITA | Blog archive title/content spot check | [CTA tag archive](https://nita.illinois.gov/blog/tags/cta) | Archive lists CTA-related posts; title does not identify the topic. |
 | 2026-11-18 | My Transit Benefit | Public page spot checks | [Homepage](https://www.mytransitbenefit.com/), [employees](https://www.mytransitbenefit.com/employees), [employers](https://www.mytransitbenefit.com/employers) | Surface-level review; enrollment journeys not submitted. |
-| 2026-11-19 | Both websites | Page-level scope | User confirmed the four My Transit Benefit URLs and the 15-URL NITA sample. | Agreed URLs appear in crawl inventory and public navigation. |
+| 2026-11-19 | Both websites | Page-level scope | The audit team confirmed the four My Transit Benefit URLs and the 15-URL NITA sample. | Agreed URLs appear in crawl inventory and public navigation. |
 | 2026-11-19 | Both websites | Robots and sitemap review | [Robots/sitemap files and URL-level comparison](../../../evidence/public-technical/2026-11-19/README.md) | Unmatched URLs are not automatically orphan or error findings. |
 | 2026-11-19 | Both websites | Protocol, redirects, pagination, soft 404, titles, JSON-LD presence | [`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt) (curl 8.7.1) | Supports `SEO-NITA-003`–`005` and `SEO-MTB-001`–`002`; shows the structured-data exports are unreliable and a probable crawl depth limit. |
 | 2026-11-19 | Both websites | Crawl baseline (Step 1 redo) | [Link discovery](../../../evidence/crawls/link-discovery/2026-11-19/README.md), [NITA List mode](../../../evidence/crawls/screaming-frog/nita-illinois-gov/2026-11-19/README.md), [My Transit Benefit crawl](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/README.md) | Step 1 closed. 2026-11-16 crawls superseded; findings re-pointed and counts updated. |
