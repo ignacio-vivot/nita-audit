@@ -140,8 +140,17 @@ The SEO workstream is ready for consolidation when:
 - Public-only limitations are explicit, and no first-party performance or comprehensive index claims are made.
 - The site reports and consolidated recommendations are consistent with the matrix and authoring guide.
 
-## Current work status — 2026-11-24
+## Current work status — 2026-12-03
+
+- **Section complete (2026-12-03).** The team's close-out review of both SEO site reports is finished; the SEO section is final and ready for the PDF. Changes made in the review (also logged in the [matrix](seo-review-matrix.md)):
+  - Reports made self-contained for the client PDF ([final deliverable contents](../../../README.md#final-deliverable-contents)): a Coverage section replaces the links to this plan and the matrix; internal Step references, status lines (“ready for team review”), and the “team decision” note were removed; the AI-assisted checks are described without naming the model or application, with the audit team's review stated; Screaming Frog is cited without “free version”.
+  - Summaries rewritten as themes, without repeating the “Findings at a glance” table; the US connection note moved to Limitations in both reports.
+  - `SEO-NITA-022` removed as a duplicate of `UX-NITA-019`, its table detail moved to that UX finding; `SEO-NITA-008` now refers to `SEO-NITA-026` for Safe Links instead of repeating it; `SEO-MTB-008` trimmed to the Employers page issues; MTB “Observations under review” renamed “Other observations”; an outdated MTB limitation removed.
+  - Decided to keep as is: report dates (no stripping of internal-process dates for now) and `SEO-NITA-023` in SEO (the UX report does not cover the missing third menu level on mobile). Finding IDs are not renumbered; `SEO-NITA-022` is not reused.
+  - Final check: 27 NITA findings (1 High, 9 Medium, 17 Low) and 8 My Transit Benefit findings (4 Medium, 4 Low) match the summary counts, “Findings at a glance”, Coverage, “Recommendation types and confirmations”, and the roadmap rows (priority, complexity, and timing).
+
+Earlier status (2026-11-24):
 
 - Step 1 is closed with the 2026-11-19 crawl baseline. Step 2 is complete (parts A to F, 2026-11-20). Step 3 is complete (AI-assisted, parts A to E, 2026-11-24). Step 4 is complete (parts A to D, 2026-11-24): the SEO section is ready for team review and for consolidation with the other sections in the roadmap and executive summary. External links that were inconclusive on 2026-11-20 were checked on 2026-11-24 through a US connection with a Chicago, Illinois IP address; 38 URLs remain unverified behind bot challenges or sign-in walls (`SEO-NITA-018`).
-- Findings: `SEO-NITA-001` to `SEO-NITA-028` (1 High, 9 Medium, 18 Low) and `SEO-MTB-001` to `SEO-MTB-008` (4 Medium, 4 Low). The protocol, redirect, pagination-canonical, soft 404, and title findings were verified with dated live checks on 2026-11-19.
+- Findings: `SEO-NITA-001` to `SEO-NITA-028` except `SEO-NITA-022`, removed on 2026-12-03 as a duplicate of `UX-NITA-019` (1 High, 9 Medium, 17 Low) and `SEO-MTB-001` to `SEO-MTB-008` (4 Medium, 4 Low). The protocol, redirect, pagination-canonical, soft 404, and title findings were verified with dated live checks on 2026-11-19.
 - Decisions recorded 2026-11-19: the crawl baseline is redone with the free Screaming Frog version (no paid license) plus a documented link-discovery script, and no Search Console or analytics access is requested from DHD at this stage.

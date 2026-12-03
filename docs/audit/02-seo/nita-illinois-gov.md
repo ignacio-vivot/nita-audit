@@ -9,15 +9,15 @@
 
 ## Summary
 
-**Review complete; ready for team review** (2026-11-24). Location-sensitive checks (external links and search results) were run through a US connection with a Chicago, Illinois IP address.
+The website is crawlable and indexable: every HTML page in the 2026-11-19 baseline has a title, description, and H1, none is marked `noindex`, almost every sitemap URL is also reachable through internal links, page content does not depend on JavaScript, and the same responsive HTML is served to all devices. The review found 27 issues: 1 High, 9 Medium, and 17 Low. None blocks indexing of the website as a whole.
 
-The website is crawlable and indexable: every HTML page in the 2026-11-19 baseline has a title, description, and H1, none is marked `noindex`, almost every sitemap URL is also reachable through internal links, page content does not depend on JavaScript, and the same responsive HTML is served to all devices. The review found 28 issues: 1 High, 9 Medium, and 18 Low. None blocks indexing of the website as a whole.
+The main themes are:
 
-- **Protocol and redirects:** the website serves every page over unencrypted HTTP without redirecting to HTTPS (`SEO-NITA-003`, High). Former RTA paths still linked from older content redirect to general section pages instead of the matching current page (`SEO-NITA-024`), the former coalition URLs pass through six redirects and end in a 404 (`SEO-NITA-006`), and legacy document redirects point to HTTP (`SEO-NITA-004`).
-- **Links and information on current pages:** two current pages link to “not found” pages (`SEO-NITA-008`); 68 links copied from Outlook emails route through Microsoft Safe Links and expose staff email addresses (`SEO-NITA-026`); and past hearing and application dates, an expired alert, and conflicting paratransit call hours appear as current information (`SEO-NITA-027`).
-- **Titles and search language:** the homepage title is “Home” with rotating announcement H1s, and Google showed the hidden form confirmation text as its snippet (`SEO-NITA-010`); core page titles are slogans rather than topics (`SEO-NITA-011`) and rider program pages do not use the permit names or the former RTA name people still search with (`SEO-NITA-028`). Lower-priority metadata issues include truncated, duplicated, and generic titles and descriptions.
-- **Translations and performance:** translations into seven languages exist only in the visitor's browser, on the English URLs, so search engines cannot find them (`SEO-NITA-021`); the homepage fails the desktop Core Web Vitals check because its slider shifts the page while loading (`SEO-NITA-019`), while mobile field data passes on all templates tested.
-- **Archive, navigation, and mobile:** about three quarters of the HTML pages are blog posts and press releases, most from the RTA period, reached mainly through long pagination; their “Related Articles” block does not relate posts by topic (`SEO-NITA-025`), and many contain broken internal or external links (`SEO-NITA-009`, `SEO-NITA-018`). Some current pages are linked only from the desktop menu or one news post (`SEO-NITA-023`), and fare tables are wider than a phone screen (`SEO-NITA-022`).
+- **Protocol and redirects.** The only High-priority issue: every page is also served over unencrypted HTTP, with no redirect to HTTPS (`SEO-NITA-003`). Redirects from former RTA addresses are also incomplete: some end in a general section page, a 404, or an HTTP address.
+- **Accuracy of current pages.** A few current pages show broken links, staff email addresses inside links copied from Outlook, and past dates or conflicting phone hours as current information. These are quick editorial fixes with a direct effect on users.
+- **Titles and search language.** The homepage and core pages use “Home”, slogans, or generic text instead of the topics and program names people search for.
+- **Reach beyond English and desktop.** The translations into seven languages are invisible to search engines, and the homepage slider fails the desktop Core Web Vitals check.
+- **The RTA-era archive.** About three quarters of the pages are older posts and press releases, reached through long pagination and with many broken links. It is the largest body of work but the lowest priority.
 
 Recommendations are classified and sequenced in “Recommendation types and confirmations” below and in the [roadmap](../06-recommendations-and-roadmap.md). This review does not establish rankings, clicks, or Google index status.
 
@@ -46,7 +46,6 @@ Findings are listed in report order: by priority, then technical issues first. I
 | [`SEO-NITA-023`](#some-current-pages-are-linked-only-from-the-desktop-menu-or-from-a-single-news-post) | Some current pages are linked only from the desktop menu or from a single news post | Low | Low to Medium | Short-term |
 | [`SEO-NITA-025`](#related-articles-and-pagination-do-not-connect-the-archive-of-posts-and-press-releases) | Related Articles and pagination do not connect the archive of posts and press releases | Low | Medium | Long-term |
 | [`SEO-NITA-020`](#mobile-lab-tests-show-slow-loading-caused-by-scripts-and-oversized-images) | Mobile lab tests show slow loading caused by scripts and oversized images | Low | Medium | Short-term |
-| [`SEO-NITA-022`](#fare-tables-are-wider-than-a-phone-screen-and-push-the-whole-page-sideways) | Fare tables are wider than a phone screen and push the whole page sideways | Low | Low | Short-term |
 | [`SEO-NITA-016`](#structured-data-labels-every-page-as-a-website-and-omits-article-markup) | Structured data labels every page as a website and omits article markup | Low | Low | Short-term |
 | [`SEO-NITA-012`](#the-cms-cuts-titles-and-descriptions-off-with-a-literal-ellipsis) | The CMS cuts titles and descriptions off with a literal ellipsis | Low | Low to Medium | Short-term |
 | [`SEO-NITA-013`](#recurring-posts-and-press-releases-share-identical-titles) | Recurring posts and press releases share identical titles | Low | Low to Medium | Long-term |
@@ -81,7 +80,7 @@ The sample represents the website's templates and main tasks; it is not a page-b
 | URL structure and internal linking | `SEO-NITA-001`, `009`, `023`–`025` |
 | Structured data | `SEO-NITA-016` |
 | Performance and Core Web Vitals | `SEO-NITA-019`, `020` |
-| Mobile | `SEO-NITA-020`, `022`, `023` |
+| Mobile | `SEO-NITA-020`, `023` |
 | Content and keyword opportunities | `SEO-NITA-010`, `011`, `025`–`028` |
 | Image alternative text | `SEO-NITA-017` |
 
@@ -95,7 +94,7 @@ The sample represents the website's templates and main tasks; it is not a page-b
 - **Page or component:** Website-wide protocol handling; confirmed on every template tested over HTTP (homepage, rider, community, funding, blog listing and post, press-release listing and release, tag archive, and a PDF).
 - **Priority:** High
 - **Evidence:** On 2026-11-19, `curl -sI` requests to `http://nita.illinois.gov/` and `http://nita.illinois.gov/riders` returned `HTTP/1.1 200 OK` with no `Location` header. On 2026-11-20, HTTP requests to ten URLs across templates, including a PDF, all returned 200 without redirecting ([`step2a-live-checks.txt`](../../../evidence/public-technical/2026-11-20/step2a-live-checks.txt)). The `www.` host redirects correctly to `https://nita.illinois.gov/`, so only the HTTP scheme is affected. The HTTPS homepage returned no `Strict-Transport-Security` header. The HTTP homepage declares `https://nita.illinois.gov/` as canonical. The 2026-11-19 crawl baseline also found two internal links that use `http://` (to a press release and to `/popa`) and two tag archives whose canonical uses `http://` (`/blog/tags/chicago`, `/blog/tags/moving-you`). See [`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt), [`pages.csv`](../../../evidence/crawls/link-discovery/2026-11-19/nita-illinois-gov/pages.csv), and [`url-inventory.csv`](../../../evidence/crawls/screaming-frog/nita-illinois-gov/2026-11-19/url-inventory.csv). By contrast, My Transit Benefit redirects HTTP to HTTPS.
-- **Impact:** Every page is available at two protocol versions. Search engines have to rely on canonical tags to consolidate them, and links or bookmarks to HTTP URLs keep users on an unencrypted connection. Google's canonicalization guidance states a preference for HTTPS pages as canonical and lists redirects as a strong signal for consolidating duplicate URLs. Priority is High (team decision, 2026-11-24) because the issue affects every page and template, including pages with forms, and is a recurring condition rather than an isolated defect.
+- **Impact:** Every page is available at two protocol versions. Search engines have to rely on canonical tags to consolidate them, and links or bookmarks to HTTP URLs keep users on an unencrypted connection. Google's canonicalization guidance states a preference for HTTPS pages as canonical and lists redirects as a strong signal for consolidating duplicate URLs. Priority is High because the issue affects every page and template, including pages with forms, and is a recurring condition rather than an isolated defect.
 - **Recommendation:** Add a website-wide, server-level 301 redirect from HTTP to the equivalent HTTPS URL, then consider adding an HSTS header after the redirects are verified. Update internal links and canonicals that still use `http://`.
 - **Implementation complexity:** Low (assumes a server or CDN configuration change; confirm with the hosting team)
 - **Related standard:** [Google Search Central: consolidate duplicate URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) and [redirects](https://developers.google.com/search/docs/crawling-indexing/301-redirects)
@@ -113,9 +112,9 @@ The sample represents the website's templates and main tasks; it is not a page-b
   | [`/riders/paying-for-your-ride`](https://nita.illinois.gov/riders/paying-for-your-ride) | NITA-issued Access card | `getaccess.org` | `https://nita.illinois.gov/riders/getaccess.org` | 404 |
   | [`/riders/paying-for-your-ride`](https://nita.illinois.gov/riders/paying-for-your-ride) | NITA-issued Access card; | `getaccess.org` | `https://nita.illinois.gov/riders/getaccess.org` | 404 |
 
-  The Access card links omit `https://`, so browsers treat `getaccess.org` as a relative path on the NITA website. The second link also carries a `title` attribute with a Microsoft Outlook Safe Links URL (`https://gcc02.safelinks.protection.outlook.com/?url=http%3A%2F%2Fgetaccess.org%2F&data=…Natalie.Rzucidlo%40RTACHICAGO.ORG…`), pasted from an email; it shows as a tooltip and exposes a staff email address and tracking parameters in the page source. NITA's own `/dashboards` URL currently redirects to an ArcGIS Experience dashboard (`https://experience.arcgis.com/experience/b1a29e850bf44bf087e01277eabfcaad/page/Home`), a likely destination for the Data Portal button. The complete link records are in [`nita-broken-link-edges.csv`](../../../evidence/crawls/link-discovery/2026-11-20/nita-broken-link-edges.csv).
+  The Access card links omit `https://`, so browsers treat `getaccess.org` as a relative path on the NITA website. The second link also carries Safe Links hover text copied from an email; it is reported with the other Safe Links URLs in `SEO-NITA-026`. NITA's own `/dashboards` URL currently redirects to an ArcGIS Experience dashboard (`https://experience.arcgis.com/experience/b1a29e850bf44bf087e01277eabfcaad/page/Home`), a likely destination for the Data Portal button. The complete link records are in [`nita-broken-link-edges.csv`](../../../evidence/crawls/link-discovery/2026-11-20/nita-broken-link-edges.csv).
 - **Impact:** Riders looking for how to get an Access card, a reduced-fare task on a high-value page, and users looking for regional data reach an error page instead of the intended destination. Broken links on core pages also stop crawlers from following those paths.
-- **Recommendation:** Change both Access card links to the full `https://getaccess.org/` address (or the current Access program page) and delete the Safe Links `title` attribute. Point the Data Portal button to the current data destination (for example the dashboard `/dashboards` redirects to) or add a 301 redirect from `/data`. Check other pages edited from email content for pasted Safe Links URLs.
+- **Recommendation:** Change both Access card links to the full `https://getaccess.org/` address (or the current Access program page). Point the Data Portal button to the current data destination (for example the dashboard `/dashboards` redirects to) or add a 301 redirect from `/data`.
 - **Implementation complexity:** Low
 - **Related standard:** [Google Search Central: make links crawlable](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)
 
@@ -200,7 +199,7 @@ The sample represents the website's templates and main tasks; it is not a page-b
 ### Links copied from Outlook emails route through Microsoft Safe Links and include staff email addresses
 
 - **Finding ID:** SEO-NITA-026
-- **Page or component:** Rich-text content on 21 pages, including seven core pages; follows up the Safe Links attribute noted in `SEO-NITA-008`.
+- **Page or component:** Rich-text content on 21 pages, including seven core pages.
 - **Priority:** Medium
 - **Evidence:** The HTML of all 1,609 NITA pages, fetched on 2026-11-24 for the internal link review, was searched for Microsoft Outlook Safe Links URLs (`*.safelinks.protection.outlook.com`): 68 were found on 21 pages, 49 as the link address (`href`) and 19 as the hover text (`title`) of another link ([`safelinks-urls.csv`](../../../evidence/public-technical/2026-11-24/content-review/safelinks-urls.csv), with each page, attribute, decoded destination, and the email address in the URL). Each Safe Links URL contains the mailbox of the person who copied it: `melissa.meyer@rtachicago.org` (30), `Jessica.Cabe@RTACHICAGO.ORG` (16), `MeyerM@RTACHICAGO.ORG` / `meyerm@rtachicago.org` (14), `Natalie.Rzucidlo@RTACHICAGO.ORG` (4), `gerry.tumbali@nita.illinois.gov` (2), and `Robert.Morris@RTACHICAGO.ORG` (2). Core pages affected:
 
@@ -608,27 +607,6 @@ The sample represents the website's templates and main tasks; it is not a page-b
 - **Implementation complexity:** Medium (template, plugin, and image pipeline changes)
 - **Related standard:** [web.dev: Largest Contentful Paint](https://web.dev/articles/lcp) and [Google Search Central: Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals)
 
-### Fare tables are wider than a phone screen and push the whole page sideways
-
-- **Finding ID:** SEO-NITA-022
-- **Page or component:** Data tables inside accordions on [Paying for your ride](https://nita.illinois.gov/riders/paying-for-your-ride) and [Discounted Fare and Ride Free Programs](https://nita.illinois.gov/riders/free-and-reduced-fare-programs).
-- **Priority:** Low
-- **Evidence:** On 2026-11-24 the 20 sample pages were opened in a Chromium browser emulating a 375×812 phone screen ([`mobile-results.csv`](../../../evidence/public-technical/2026-11-24/mobile-review/mobile-results.csv); method in the [README](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)). With accordions closed, no sample page is wider than the screen. When the fare accordions are opened, tables that are not wrapped in a scrolling container extend past the right edge and widen the whole page:
-
-  | Page | Accordion | Table (columns) | Right edge on a 375 px screen | Page width |
-  | --- | --- | --- | --- | --- |
-  | Paying for your ride | CTA and Pace | Ventra Full Fare, Ventra Reduced Fare, Cash Fare, Cash Reduced (5) | 465 px; “Cash Reduced” starts off-screen | 465 px |
-  | Paying for your ride | Regional Passes | Metra Zones, RDP Weekday, RDP Saturday/Sunday/Holidays (3) | 457 px | 465 px |
-  | Paying for your ride | Metra | Monthly Passes by zone (5) | 427 px | 465 px |
-  | Paying for your ride | Metra | Day Passes by zone (5) | 410 px | 465 px |
-  | Discounted Fare and Ride Free Programs | Registration Site Alerts | four senior-center registration sites (4) | 408 px; the Northeast (Levy) Senior Center column starts off-screen | 409 px |
-
-  The tables have `overflow-x: auto` set on the `<table>` element itself, which does not create a scrolling area, and their parent `<details>` element has no scrolling wrapper. On Community Planning, Access to Transit, and the 2027 budget page, wider tables are inside a scrolling container and the page stays 375 px wide. Screenshot: [`paying-for-your-ride-cta-pace-table-375px.jpg`](../../../evidence/public-technical/2026-11-24/mobile-review/paying-for-your-ride-cta-pace-table-375px.jpg).
-- **Impact:** On a phone, riders opening the main fare tables have to drag the whole page sideways, and the browser may zoom the page out, to see the last columns. Google indexes the mobile version of pages, and the table content stays in the HTML, so the effect on search is likely small; the cost is usability on the pages riders most often need for fares and registration.
-- **Recommendation:** Wrap tables in the rich-text template in a container with `overflow-x: auto` (as the Community Planning template already does), or restack the fare tables on small screens (for example one card per fare type). Re-test the accordions at 360–390 px widths.
-- **Implementation complexity:** Low (template CSS or rich-text wrapper)
-- **Related standard:** [Google Search Central: mobile-first indexing best practices](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) and [web.dev: responsive web design basics](https://web.dev/articles/responsive-web-design-basics)
-
 ### Structured data labels every page as a website and omits article markup
 
 - **Finding ID:** SEO-NITA-016
@@ -814,7 +792,6 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 | `SEO-NITA-023` | Low | Technical and editorial | NITA and the UX section: parent-page links, any move of the advisory council URLs, and mobile menu changes. |
 | `SEO-NITA-025` | Low | Technical and editorial | NITA: the rule for related articles and any archive or listing design change. |
 | `SEO-NITA-020` | Low | Technical | Form and analytics owners: whether reCAPTCHA is needed on every page and whether both Google tag scripts are required. |
-| `SEO-NITA-022` | Low | Technical | None. |
 | `SEO-NITA-016` | Low | Technical | NITA: the official social profiles to list as `sameAs`. |
 | `SEO-NITA-012` | Low | Technical and editorial | None for the configuration change; editors write summaries for priority pages. |
 | `SEO-NITA-013` | Low | Editorial | NITA: whether blog copies of press releases should point to one version. |
@@ -848,6 +825,7 @@ The content review checked the following priorities on the sample pages on 2026-
 - Live checks are single dated fetches of the listed URLs; protocol behavior was confirmed on ten URLs across templates and is presumed website-wide.
 - Public crawl data cannot establish Google index coverage, rankings, queries, traffic, click-through rate, or conversions. Search Console and analytics are outside the agreed scope.
 - External links were checked by script and in a browser on 2026-11-20, and the URLs that could not be confirmed were checked again on 2026-11-24 through a US connection with a Chicago, Illinois IP address ([US check](../../../evidence/crawls/link-discovery/2026-11-24/us-check/README.md)). Only definitive failures are reported in `SEO-NITA-018`; 38 URLs (41 links) remain unverified because of bot challenges, sign-in walls, a temporary error, or sites not opened in the audit browser. Bot challenges were not bypassed.
+- Google autocomplete and the search result sample were checked through a US connection with a Chicago, Illinois IP address; Google returned US results that were not localized to Chicago.
 - Image alternative text was reviewed on the 16-page sample only; screen-reader impact is assessed in the accessibility section.
 - Performance was measured with PageSpeed Insights on 7 templates on 2026-11-24 (one run per URL, two for the homepage); lab results vary between runs and depend on Google's test conditions. Lab tests run on Google's servers with simulated device and network conditions, so the tester's location does not affect them; field data reflects real Chrome users who visited the pages. Field data for 4 of the 7 templates is origin-level because those URLs have too few Chrome UX Report samples.
 - Mobile checks used Chromium device emulation at 375×812 on the 16 sample pages, not physical phones ([method](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)). Internal links were recorded on all 1,609 HTML pages on 2026-11-24 from the raw HTML ([method](../../../evidence/crawls/link-discovery/2026-11-24/README.md)); link regions are inferred from the page template's `<nav>`, `<header>`, and `<footer>` elements.

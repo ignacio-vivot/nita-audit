@@ -9,12 +9,15 @@
 
 ## Summary
 
-**Review complete; ready for team review** (2026-11-24).
-
 The website's technical base is sound for its size: HTTP and non-www requests redirect to the HTTPS www homepage, the four pages are indexable with self-referencing canonicals and distinct meta descriptions, page content does not depend on JavaScript, and the pages fit a phone screen. The review found 8 issues: 4 Medium and 4 Low.
 
-- **Medium:** the sitemap lists a `/404` URL that returns 200 and is indexable (`SEO-MTB-001`); mobile pages load slowly in lab tests because masthead images are oversized, static files are not cached, and Employers loads a map and reCAPTCHA three times (`SEO-MTB-006`; no field data is available); the structured data describes NITA as a business with a misspelled name and a former RTA email address (`SEO-MTB-004`); and all four titles and the homepage description are cut off with a literal ellipsis (`SEO-MTB-002`).
-- **Low:** the website has no direct link to NITA and its logo and social links are still labeled RTA (`SEO-MTB-007`); inner-page H1s are slogans (`SEO-MTB-003`); image `alt` text often repeats file names (`SEO-MTB-005`); and the Employers page misnames the Illinois Transportation Benefits Program Act and describes its 2024 start as upcoming (`SEO-MTB-008`).
+The main themes are:
+
+- **The transition from the RTA.** The structured data describes NITA as a business, with a misspelled name and a former RTA email address. The website does not link to NITA directly, and its logo, social links, and news links still use RTA names and addresses.
+- **Titles and headings.** All four page titles and the homepage description are cut off with a literal ellipsis, and the inner-page headings are slogans that do not name the page topic.
+- **Mobile speed.** In lab tests, pages load slowly on mobile because images are oversized and static files are not cached; the Employers page also loads its map and reCAPTCHA three times. Google has no field data for the website.
+- **Accuracy for employers.** The Employers page misnames the Illinois law that requires covered employers to offer a commuter benefit and still describes its 2024 start as upcoming.
+- **Technical housekeeping.** The sitemap lists a `/404` URL that returns 200 and can be indexed, and image alternative text often repeats file names.
 
 Recommendations are classified and sequenced in “Recommendation types and confirmations” below and in the [roadmap](../06-recommendations-and-roadmap.md). This review does not establish rankings, clicks, or Google index status.
 
@@ -195,9 +198,9 @@ Findings are listed in report order: by priority, then technical issues first. I
 - **Finding ID:** SEO-MTB-008
 - **Page or component:** [Employers](https://www.mytransitbenefit.com/employers) page text about the Illinois law that requires covered employers to offer a pre-tax commuter benefit.
 - **Priority:** Low
-- **Evidence:** On 2026-11-24 the Employers page said ([page text](../../../evidence/public-technical/2026-11-24/content-review/page-text/www-mytransitbenefit-com-employers.md)): “…comply with the new Transit Benefits Program Act, which goes into effect on January 1, 2024.” and, further down, “…comply with the Transit Benefits Program Act, which went into effect on January 1, 2024.” Both link to a 2023 RTA blog post through `rtachicago.org` (see `SEO-MTB-007`). The statute and the employer articles found in a Google search the same day call the law the “Transportation Benefits Program Act”, and the suggestions for “transit benefits program act” offered “transportation benefits program act illinois” ([search sample](../../../evidence/public-technical/2026-11-24/content-review/search-sample-2026-11-24.md), query 6; [`autocomplete-2026-11-24.txt`](../../../evidence/public-technical/2026-11-24/content-review/autocomplete-2026-11-24.txt)). The page describes covered employers as those “with more than 50 full-time or part-time employees”; the legal summaries in the same results describe the threshold as 50 or more covered employees. In that search the Employers page was shown with its meta description. For “pre tax transit benefit chicago”, the homepage appeared on the first page after CTA, City of Chicago, Ventra, and other pages, two of them with older monthly limits ($325 and $270); the state's Commuter Savings Program page confirms $340 for 2026.
+- **Evidence:** On 2026-11-24 the Employers page said ([page text](../../../evidence/public-technical/2026-11-24/content-review/page-text/www-mytransitbenefit-com-employers.md)): “…comply with the new Transit Benefits Program Act, which goes into effect on January 1, 2024.” and, further down, “…comply with the Transit Benefits Program Act, which went into effect on January 1, 2024.” Both link to a 2023 RTA blog post through `rtachicago.org` (see `SEO-MTB-007`). The statute and the employer articles found in a Google search the same day call the law the “Transportation Benefits Program Act”, and the suggestions for “transit benefits program act” offered “transportation benefits program act illinois” ([search sample](../../../evidence/public-technical/2026-11-24/content-review/search-sample-2026-11-24.md), query 6; [`autocomplete-2026-11-24.txt`](../../../evidence/public-technical/2026-11-24/content-review/autocomplete-2026-11-24.txt)). The page describes covered employers as those “with more than 50 full-time or part-time employees”; the legal summaries in the same results describe the threshold as 50 or more covered employees. In that search the Employers page was shown with its meta description.
 - **Impact:** Employers researching their obligations search by the law's name and look for current, accurate requirements. An incorrect name, a 2024 effective date written in the future tense, and a threshold worded differently from the law weaken the page as the official program's answer to those searches and could confuse employers checking whether they are covered.
-- **Recommendation:** Use the law's official name (Transportation Benefits Program Act) with a link to the statute on ilga.gov, rewrite both sentences in the past tense, confirm the employer threshold and coverage area wording with NITA's legal team, and consider a short employer section that summarizes who is covered and how the program helps them comply. Keep the 2026 monthly limit current each January.
+- **Recommendation:** Use the law's official name (Transportation Benefits Program Act) with a link to the statute on ilga.gov, rewrite both sentences in the past tense, confirm the employer threshold and coverage area wording with NITA's legal team, and consider a short employer section that summarizes who is covered and how the program helps them comply.
 - **Implementation complexity:** Low (content edit after legal review)
 - **Related standard:** [Google Search Central: creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
@@ -216,9 +219,9 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 | `SEO-MTB-005` | Low | Technical and editorial | None. |
 | `SEO-MTB-008` | Low | Editorial | NITA legal team: the law name, employer threshold, and coverage wording. |
 
-## Observations under review
+## Other observations
 
-- **Legacy and third-party links:** no external link is confirmed broken. The links to `rtachicago.org` blog posts redirect to the matching NITA posts; see `SEO-MTB-007`. A script is loaded from `unpkg.com` with the floating `@latest` version, which 302-redirects to a pinned version on every page; pinning the version is a maintenance and performance consideration.
+- **External links and third-party scripts:** no external link is confirmed broken. The links to `rtachicago.org` blog posts redirect to the matching NITA posts; see `SEO-MTB-007`. A script is loaded from `unpkg.com` with the floating `@latest` version, which 302-redirects to a pinned version on every page; pinning the version in the page code avoids the extra redirect and unexpected library updates.
 
 ## Positive Observations
 
@@ -233,4 +236,5 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 - The 2026-11-19 crawl (default configuration, Text Only) confirms the four-page scope. The crawl configuration did not extract structured data, so markup was validated manually.
 - The public spot checks did not submit forms, follow authenticated flows, or verify transaction completion.
 - Public crawl data cannot establish Google index coverage, rankings, queries, traffic, click-through rate, or conversions. Search Console and analytics are outside the agreed scope.
+- Google autocomplete and the search result sample were checked through a US connection with a Chicago, Illinois IP address; Google returned US results that were not localized to Chicago.
 - Performance was measured with PageSpeed Insights on 2026-11-24 (lab data only; Google has no field data for the website). Lab tests run on Google's servers with simulated device and network conditions, so the tester's location does not affect them; field data, where available, reflects real Chrome users. Mobile checks used Chromium device emulation at 375×812, not physical phones ([method](../../../evidence/public-technical/2026-11-24/mobile-review/README.md)).
