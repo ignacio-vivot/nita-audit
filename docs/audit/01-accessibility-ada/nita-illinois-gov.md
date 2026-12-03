@@ -3,8 +3,8 @@
 ## Assessment Scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
-- **Review date:** 2026-11-30 to 2026-12-01 (screen reader session pending)
-- **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and 12 key documents (11 rider, program, and budget PDFs and the FOIA request form) ([page, component, journey, and document scope](accessibility-review-matrix.md#page-level-review-scope)).
+- **Review date:** 2026-11-30 to 2026-12-03 (screen reader session pending)
+- **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and 14 key documents (11 rider, program, and budget PDFs, the FOIA request form, and, checked on 2026-12-03, the two scanned PDFs linked from About NITA and Contact) ([page, component, journey, and document scope](accessibility-review-matrix.md#page-level-review-scope)).
 - **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites ([context](accessibility-audit-plan.md#ada-title-ii-context-and-how-the-audit-frames-it)).
 - **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). SEO, AEO, and UX evidence is reused as listed in the [work plan](accessibility-audit-plan.md#boundaries-with-the-other-sections). The review is AI-assisted: Claude runs the scripts and browser checks, and the team reviews each part.
 - **Control checklist:** [accessibility review matrix](accessibility-review-matrix.md#review-controls-and-current-status) and [WCAG 2.1 Level AA coverage](accessibility-review-matrix.md#wcag-21-level-aa-coverage)
@@ -18,7 +18,7 @@
 - part D, keyboard ([evidence](../../../evidence/accessibility/2026-11-30/step2d/README.md));
 - part E, documents ([evidence](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
-Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 23 criteria, 21 verified, 3 not applicable, 1 not verifiable in public scope, and 2 pending a viewing of the rider videos. Step 4 part B checked every finding against the authoring guide, removed two overlaps, and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). Step 4 parts C and D classified each recommendation by type and dependency, checked the status of the Title II rule again, and set the timing used in the [roadmap](../06-recommendations-and-roadmap.md). The VoiceOver session (Step 3 part D) is prepared and postponed. Forms were tested with empty and invalid values only, with every submission blocked in the browser.
+Step 3 parts A (operation of interactive components), B (forms and errors), and C (content) were completed on 2026-11-30 ([part A](../../../evidence/accessibility/2026-11-30/step3a/README.md), [part B](../../../evidence/accessibility/2026-11-30/step3b/README.md), [part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)). On 2026-12-01, Step 4 part A gave every WCAG 2.1 Level A and AA criterion a status ([evidence](../../../evidence/accessibility/2026-12-01/step4a/README.md)): findings under 23 criteria, 21 verified, 3 not applicable, 1 not verifiable in public scope, and 2 pending a viewing of the rider videos. On 2026-12-03, 1.4.5 Images of Text moved from verified to a finding (`A11Y-NITA-038`). Step 4 part B checked every finding against the authoring guide, removed two overlaps, and reviewed the priorities and their order ([evidence](../../../evidence/accessibility/2026-12-01/step4b/README.md)). Step 4 parts C and D classified each recommendation by type and dependency, checked the status of the Title II rule again, and set the timing used in the [roadmap](../06-recommendations-and-roadmap.md). The VoiceOver session (Step 3 part D) is prepared and postponed. Forms were tested with empty and invalid values only, with every submission blocked in the browser.
 
 Most issues on the web pages come from a few shared templates rather than individual pages. Most document issues come from how the PDFs are exported.
 
@@ -35,6 +35,7 @@ Medium-priority issues, in report order:
 - the menus: the mobile menu's Back control cannot be reached by keyboard, and an open desktop menu panel hides the focused element;
 - the contact and budget comment forms do not identify required fields or check entries before sending, and their newsletter checkbox is announced only as “checkbox”;
 - rider application PDFs with flat or missing tags and no fields that can be filled in on screen;
+- the board by-laws and the English Title VI complaint form, which are scanned images with no text;
 - accommodation instructions that point to a form “to the right” that is not there;
 - every video has only auto-generated captions;
 - content cut off at 320 px and 200% zoom, and fare and project tables without header cells;
@@ -45,9 +46,9 @@ Medium-priority issues, in report order:
 
 Lower-priority issues cover two buttons without a focus indicator, landmarks and the missing skip link, the footer's sideways scrolling, the breadcrumb, autofill, heading levels, empty links, and the trip planner's unannounced error message. They also cover document titles, images and headings in the budget executive summaries, the FOIA request form, the language switcher's ARIA, the newsletter button's name, and video titles.
 
-Most fixes are template or component changes for the web developer: 29 of the 37 recommendations, 18 of them with no other kind of work. Ten also involve content edits and 6 are document fixes. Nine need a decision from NITA, for example which channel handles accommodation requests, whether to caption meetings live, and whether to make the rider applications fillable. Twelve depend on platform or third-party code: Craft CMS, Freeform, Mailchimp, Weglot, fslightbox, YouTube, or Vimeo ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
+Most fixes are template or component changes for the web developer: 29 of the 38 recommendations, 18 of them with no other kind of work. Ten also involve content edits and 7 are document fixes. Ten need a decision from NITA, for example which channel handles accommodation requests, whether to caption meetings live, and whether to make the rider applications fillable. Twelve depend on platform or third-party code: Craft CMS, Freeform, Mailchimp, Weglot, fslightbox, YouTube, or Vimeo ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and every checked document is real text rather than a scanned image. Screen reader confirmation is pending the postponed VoiceOver session, so this list may still change.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and the 12 key documents checked on 2026-11-30 are real text rather than scanned images. Screen reader confirmation is pending the postponed VoiceOver session, so this list may still change.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -68,7 +69,7 @@ The rule covers the web content and mobile apps a public entity provides or make
 1. **Rider program and civil-rights information in tabs (`A11Y-NITA-019`, Level A):** on 9 core pages, keyboard users cannot open the tabs that explain how to apply for Access, how to renew or replace a Ride Free permit, and how to file a Title VI complaint.
 2. **Documents used to apply for programs or take part in public processes:**
    - The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a service, program, or activity (28 CFR 35.201(b)).
-   - The rider applications and brochures are linked as the way to apply (`A11Y-NITA-023`, `025`), and the FOIA form is the request form (`028`).
+   - The rider applications and brochures are linked as the way to apply (`A11Y-NITA-023`, `025`), the FOIA form is the request form (`028`), and the Title VI complaint form is the way to file a civil-rights complaint (`038`).
    - The 2027 budget book is posted for public comment (`A11Y-NITA-024`).
 3. **Keyboard and form barriers in shared templates:**
    - unlabeled trip planner, map, and filter fields (`A11Y-NITA-001`);
@@ -104,6 +105,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | The contact and budget comment forms do not identify required fields or check entries before sending | Medium | Low | Short-term |
 | [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low | Immediate |
 | [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen) | Rider application PDFs have flat or missing tags and cannot be filled in on screen | Medium | Medium | Short-term |
+| [`A11Y-NITA-038`](#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text) | The board by-laws and the English Title VI complaint form are scanned images with no text | Medium | Low | Short-term |
 | [`A11Y-NITA-037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) | The accommodation request instructions point to “the form to the right”, which is not there | Medium | Low | Short-term |
 | [`A11Y-NITA-036`](#videos-have-only-auto-generated-captions) | Videos have only auto-generated captions | Medium | Medium | Short-term |
 | [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium | Short-term |
@@ -352,6 +354,25 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Combine this with the NITA-name reissue (`AEO-NITA-002`) and the Spanish brochures (`A11Y-NITA-023`).
 - **Implementation complexity:** Medium
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A), 1.1.1 Non-text Content (Level A), and 3.1.1 Language of Page (Level A, permit replacement application); WCAG techniques PDF9 (heading tags), PDF1 and PDF4 (images), PDF16 (language), and PDF10 and PDF12 (form fields, if added).
+
+### The board by-laws and the English Title VI complaint form are scanned images with no text
+
+- **Finding ID:** A11Y-NITA-038
+- **Page or component:** The board by-laws (`16-RTA Board By-Laws.pdf`), linked as “by-laws” from [About NITA](https://nita.illinois.gov/about-nita), and the English Title VI complaint form (`Title VI Complaint Form.pdf`), linked as “NITA Title VI Complaint Form” from [Contact](https://nita.illinois.gov/contact).
+- **Priority:** Medium
+- **Evidence:** Checked on 2026-12-03 with `pdfinfo`, `pdffonts`, `pdftotext`, and veraPDF (PDF/UA-1 profile) on the live files ([scanned PDF checks](../../../evidence/accessibility/2026-12-03/scanned-pdfs/README.md)).
+  - **Images only:** both files are page images made on office copiers (17 and 2 pages), with no text layer, no fonts, and no tags. No text can be extracted, and veraPDF reports the content of every page as untagged.
+  - **The complaint form:** it is headed “RTA's Title VI Complaint Form” and asks for the complainant's name, address, and phone, the person discriminated against, and the reason, on drawn lines ([render](../../../evidence/accessibility/2026-12-03/scanned-pdfs/pages/title-vi-complaint-form-1.png)). It has no form fields, and its only stored title is the copier's job name, “16th Floor Mailroom COLOR Copier-20170508154415”.
+  - **The Spanish form is text:** the Spanish complaint form linked next to it is a tagged Word export with real text.
+  - **No other channel on the page:** the Title VI section of Contact says “File a complaint using the NITA Title VI Complaint Form” and names no other way to file.
+- **Impact:** A screen reader finds no text in either file. A blind user cannot read the questions of the complaint form or the board's by-laws without help, and users who enlarge text or change its colors cannot adapt them. The complaint form is the way the website tells people to file a civil-rights complaint, so the barrier falls on a process that people with disabilities may need to use.
+- **Recommendation:**
+  - **Replace the complaint form** with a tagged, text-based PDF exported from its source, with the NITA name, a document title, and labeled form fields, or with a web form. Reissue the Spanish version at the same time.
+  - **Replace the by-laws** with a tagged, text-based PDF or a web page. The file is named for the RTA: if NITA has adopted its own by-laws, publish those instead.
+  - **Until then,** state on Contact another way to file a complaint, such as a phone number or email address, and how to request either document in another format.
+  - **Prevent new scans:** add “no scanned documents” to the publication checklist (`A11Y-NITA-027`).
+- **Implementation complexity:** Low
+- **Related standard:** WCAG 2.1 success criteria 1.1.1 Non-text Content (Level A) and 1.4.5 Images of Text (Level AA); WCAG technique PDF7 (performing OCR on a scanned PDF document).
 
 ### The accommodation request instructions point to “the form to the right”, which is not there
 
@@ -744,6 +765,7 @@ A recommendation can have more than one type. The fourth column names the platfo
 | `A11Y-NITA-033` | Medium | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | NITA: which fields are required on each form. DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
 | `A11Y-NITA-007` | Medium | Template or component | Freeform | None. |
 | `A11Y-NITA-025` | Medium | Document; NITA decision | Online permit application (fares.rtachicago.org), linked but not audited | NITA: make the applications fillable, or point to the online application and confirm that it is accessible. Fare programs team: the reissue (`AEO-NITA-002`). |
+| `A11Y-NITA-038` | Medium | Document; NITA decision | None | Title VI program staff: the current complaint form, its mailing address, another way to file, and whether to offer a web form. Board office or general counsel: which by-laws document applies. |
 | `A11Y-NITA-037` | Medium | Content; NITA decision | None | NITA: which channel handles accommodation requests (the contact form, a dedicated form, or an email address). |
 | `A11Y-NITA-036` | Medium | Content; NITA decision | YouTube and Vimeo (caption tracks); a live-captioning provider for future meetings | NITA: who corrects captions, and whether to caption meetings live (CART or reviewed automatic captions). |
 | `A11Y-NITA-015` | Medium | Template or component; content | None | None. |
@@ -800,7 +822,7 @@ Linked services that NITA does not host were not audited: Google Maps, which rec
 - Where a field is `type="email"` or `required` (the budget comment form's email field and the Mailchimp newsletter), the browser rejects an empty or invalid value with its own message and moves focus to the field. The trip planner shows a readable text message (14.26:1) when a location is missing, and the search results page (Google Programmable Search) shows a result count and a named search field ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)).
 - 75 of the 174 unique images on the sample pages have written descriptions, most of them good (for example “Person in wheelchair boarding CTA L train.”), and the agency logos linking to CTA, Metra, and Pace are named correctly. Every video offers captions, even if automatic. Generic link texts (“Learn more”, “here”) are preceded by a heading or sentence that gives their purpose, and position words such as “the table below” also name what they point to ([Step 3 part C](../../../evidence/accessibility/2026-11-30/step3c/README.md)).
 - Nothing moves, plays, or flashes on its own: no autoplaying media, no running animations, and no carousel rotation. There are no time limits or automatic redirects, no single-key shortcuts, and no actions that need gestures, device motion, or a press without release. Content can be reached by the menus, search, the footer, and breadcrumbs, and reordering with CSS never changes the order of text ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
-- Every checked document is real text rather than a scanned image (except three cover and divider pages of the budget book), and all fonts are embedded. The NITA Act summary and timeline has 39 heading tags, list tags, a table, 33 bookmarks, and a declared language. The English rider brochures and applications are tagged and declare English ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
+- Every key document checked on 2026-11-30 is real text rather than a scanned image (except three cover and divider pages of the budget book), and all fonts are embedded. The NITA Act summary and timeline has 39 heading tags, list tags, a table, 33 bookmarks, and a declared language. The English rider brochures and applications are tagged and declare English ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
 
 ## Limitations
 

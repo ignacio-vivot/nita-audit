@@ -143,7 +143,7 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
     - the breadcrumb and empty links (`004`, `003`);
     - heading levels (`010`);
     - Vimeo titles (`006`).
-  - Documents: document titles and a publication checklist (`027`), and the budget executive summaries (`026`).
+  - Documents: document titles and a publication checklist (`027`), the budget executive summaries (`026`), and text versions of the scanned by-laws and Title VI complaint form, with another way to file a complaint until then (`038`).
 - **Accessibility — My Transit Benefit:**
   - the header buttons, once NITA confirms there are no submenus (`A11Y-MTB-002`);
   - mobile menu focus (`009`);
@@ -277,6 +277,7 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 | UX — Confirm with the ArcGIS provider why the Employers map embed fails on mobile, then fix. (`UX-MTB-001`) | mytransitbenefit.com | Medium | Medium | Short-term |
 | UX — Fix the mixed "RTA"/"NITA" branding as part of the planned card redesign. (`UX-MTB-004`) | mytransitbenefit.com | Low | Low | Short-term |
 | Accessibility — Make the mobile menu's Back control and section items buttons, and keep focus inside the open menu (with `UX-NITA-007`). (`A11Y-NITA-030`) | nita.illinois.gov | Medium | Medium | Short-term |
+| Accessibility — Replace the scanned by-laws and Title VI complaint form with tagged text versions or web pages; name another way to file a complaint until then. (`A11Y-NITA-038`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Mark required fields, use email and phone field types, and check entries before sending on the Freeform forms. (`A11Y-NITA-033`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Re-export the rider applications and English brochures with headings and alternative text; make the applications fillable or point to the online application (with `AEO-NITA-002`). (`A11Y-NITA-025`) | nita.illinois.gov | Medium | Medium | Short-term |
 | Accessibility — Name the channel for accommodation requests instead of “the form to the right”. (`A11Y-NITA-037`) | nita.illinois.gov | Medium | Low | Short-term |

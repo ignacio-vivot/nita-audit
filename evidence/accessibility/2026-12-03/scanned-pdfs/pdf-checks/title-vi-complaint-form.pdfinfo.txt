@@ -1,0 +1,19 @@
+Title:           16th Floor Mailroom COLOR Copier-20170508154415
+Creator:         16th Floor Mailroom COLOR Copier
+Producer:        KONICA MINOLTA bizhub C454e
+CreationDate:    2017-05-08T15:44:15-06
+ModDate:         2017-05-08T15:52:56-05
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           2
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       421651 bytes
+Optimized:       yes
+PDF version:     1.4

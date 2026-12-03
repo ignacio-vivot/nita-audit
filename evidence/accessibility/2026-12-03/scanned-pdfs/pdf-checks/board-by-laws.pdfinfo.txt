@@ -1,0 +1,18 @@
+Creator:         Xerox WorkCentre 5645
+Producer:        Xerox WorkCentre 5645
+CreationDate:    2013-09-24T10:52:58-06
+ModDate:         2013-09-25T14:56:01-05
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           17
+Encrypted:       no
+Page size:       792 x 612 pts (letter)
+Page rot:        270
+File size:       699240 bytes
+Optimized:       yes
+PDF version:     1.4

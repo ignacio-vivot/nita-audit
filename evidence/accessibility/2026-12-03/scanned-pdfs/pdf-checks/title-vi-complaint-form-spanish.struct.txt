@@ -1,0 +1,362 @@
+Sect
+  P (block):
+     /StartIndent 175.2
+     /WritingMode /LrTb
+  Figure:
+     /BBox [236.2 678.05 248.462 685.75]
+     /Placement /Block
+  Figure:
+     /BBox [390.9 640.55 589.168 725]
+     /Placement /Block
+  P (block):
+     /SpaceBefore 2.75
+     /StartIndent 108
+     /TextIndent 36
+     /WritingMode /LrTb
+    Span (inline):
+       /TextDecorationColor [0 0 0]
+       /TextDecorationType /Underline
+  P (block):
+     /EndIndent 85
+     /SpaceBefore 2.75
+     /StartIndent 13.5
+     /TextAlign /Center
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.0500031
+     /WritingMode /LrTb
+  P (block):
+     /EndIndent 65.6
+     /StartIndent 10.95
+     /TextAlign /Justify
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.5
+     /WritingMode /LrTb
+  H1 (block):
+     /StartIndent 11
+     /WritingMode /LrTb
+  P (block):
+     /EndIndent 366.2
+     /StartIndent 11
+     /WritingMode /LrTb
+  H1 (block):
+     /StartIndent 11
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 11
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.350006
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.95
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.100006
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.95
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.95
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.0500031
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.399994
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 2.8
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.149994
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.449997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 2.8
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.399994
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 2.8
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.6999 220.4 538.05 222.9]
+     /Placement /Block
+  P (block):
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.5
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 2.75
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.25
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.25
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.6999 175.15 538.2 177.65]
+     /Placement /Block
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 2.75
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.9
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 10.9
+     /WritingMode /LrTb
+    Span (inline):
+       /TextDecorationColor [0 0 0]
+       /TextDecorationType /Underline
+  P (block):
+     /SpaceBefore 6
+     /StartIndent 10.8
+     /WritingMode /LrTb
+  P (block):
+     /WritingMode /LrTb
+  P (block):
+     /WritingMode /LrTb
+  P (block):
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 4.3
+     /StartIndent 11
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.300003
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 638 538.2 640.5]
+     /Placement /Block
+  P (block):
+     /StartIndent 10.95
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 625.15 538.2 627.65]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 612.2 538.2 614.7]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 599.35 538.2 601.85]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 586.4 538.1 588.9]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 573.55 538.1 576.05]
+     /Placement /Block
+  P (block):
+     /SpaceBefore 0.100006
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.300003
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.300003
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.25
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 532.55 538.2 535.05]
+     /Placement /Block
+  P (block):
+     /StartIndent 10.95
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 519.7 538.2 522.2]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 506.85 538.2 509.35]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 493.9 538.2 496.4]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 481.05 538.2 483.55]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 468.1 538.1 470.6]
+     /Placement /Block
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.300003
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.300003
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.100006
+     /StartIndent 10.95
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 426.45 538.15 428.95]
+     /Placement /Block
+  P (block):
+     /SpaceBefore 0.100006
+     /StartIndent 10.95
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 413.6 538.2 416.1]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 400.65 538.2 403.15]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 387.8 538.2 390.3]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 374.85 538.2 377.35]
+     /Placement /Block
+  Figure:
+     /BBox [70.7499 362 538.1 364.5]
+     /Placement /Block
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.300003
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.300003
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.350006
+     /WritingMode /LrTb
+  P (block):
+     /EndIndent 65.6
+     /StartIndent 11
+     /TextIndent -0.0499878
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 293.45 248.6 295.95]
+     /Placement /Block
+  P (block):
+     /WritingMode /LrTb
+  Figure:
+     /BBox [286.75 293.45 464.6 295.95]
+     /Placement /Block
+  P (block):
+     /SpaceBefore 0.449997
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 59.2
+     /WritingMode /LrTb
+  P (block):
+     /WritingMode /LrTb
+  Figure:
+     /BBox [70.7499 243.15 248.6 245.65]
+     /Placement /Block
+  P (block):
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.399994
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 82.9
+     /WritingMode /LrTb
+  P (block):
+     /SpaceBefore 0.199997
+     /WritingMode /LrTb
+  H1 (block):
+     /EndIndent 109
+     /StartIndent 5
+     /TextAlign /Justify
+     /WritingMode /LrTb
+  P (block):
+     /EndIndent 398.1
+     /SpaceBefore 0.75
+     /StartIndent 5
+     /WritingMode /LrTb
+  P (block):
+     /EndIndent 398.1
+     /SpaceBefore 0.75
+     /StartIndent 5
+     /WritingMode /LrTb
+  P (block):
+     /EndIndent 384.5
+     /StartIndent 5
+     /WritingMode /LrTb
+  P (block):
+     /EndIndent 424.85
+     /StartIndent 5
+     /WritingMode /LrTb
+  P (block):
+     /WritingMode /LrTb
+  P (block):
+     /StartIndent 5
+     /WritingMode /LrTb
+    Link (inline)
+      Object 14 0
+    Link (inline)
+      Object 17 0
+    Link (inline)
+      Object 16 0
+  P (block):
+     /StartIndent 5
+     /WritingMode /LrTb

@@ -1,0 +1,306 @@
+{"report":{"buildInformation":{"releaseDetails":[{
+  "id" : "core",
+  "version" : "1.30.4",
+  "buildDate" : 1794240420000
+},{
+  "id" : "validation-model",
+  "version" : "1.30.4",
+  "buildDate" : 1794240600000
+},{
+  "id" : "apps",
+  "version" : "1.30.0",
+  "buildDate" : 1794248340000
+}]},"jobs":[{"itemDetails":{
+  "name" : "/Volumes/ZebraDrive/apps/nita/audit/evidence/accessibility/2026-12-03/scanned-pdfs/docs/title-vi-complaint-form-spanish.pdf",
+  "size" : 198729
+},"validationResult":[ {
+  "details" : {
+    "passedRules" : 100,
+    "failedRules" : 6,
+    "passedChecks" : 6112,
+    "failedChecks" : 34,
+    "tags" : [ "annotation", "metadata", "figure", "alt-text", "syntax", "structure", "font" ],
+    "ruleSummaries" : [ {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.5",
+      "testNumber" : 2,
+      "status" : "failed",
+      "failedChecks" : 3,
+      "tags" : [ "annotation", "alt-text", "structure" ],
+      "description" : "Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3",
+      "object" : "PDLinkAnnot",
+      "test" : "(Contents != null && Contents != '') || isOutsideCropBox == true || (F & 2) == 2",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/annots[0](14 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/annots[1](17 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/annots[2](16 0 obj PDLinkAnnot)",
+        "errorMessage" : "A link annotation does not include an alternate description in the Contents key",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "5",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "metadata" ],
+      "description" : "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+      "object" : "MainXMPPackage",
+      "test" : "containsPDFUAIdentification == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/metadata[0](9 0 obj PDMetadata)/XMPPackage[0]",
+        "errorMessage" : "The document metadata stream doesn't contain PDF/UA Identification Schema",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.18.1",
+      "testNumber" : 2,
+      "status" : "failed",
+      "failedChecks" : 3,
+      "tags" : [ "annotation", "alt-text" ],
+      "description" : "An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry in the enclosing structure element",
+      "object" : "PDAnnot",
+      "test" : "Subtype == 'Widget' || isOutsideCropBox == true || (F & 2) == 2 || (Contents != null && Contents != '') || (Alt != null && Alt != '')",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/annots[0](14 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/annots[1](17 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[1](1 0 obj PDPage)/annots[2](16 0 obj PDLinkAnnot)",
+        "errorMessage" : "Link annotation whose hidden flag is not set and whose rectangle is not outside the crop-box has neither Contents key nor an Alt entry in the enclosing structure element",
+        "errorArguments" : [ "Link" ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.21.4.1",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "font" ],
+      "description" : "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file, as defined in ISO 32000-1:2008, 9.9",
+      "object" : "PDFont",
+      "test" : "Subtype == \"Type3\" || Subtype == \"Type0\" || renderingMode == 3 || containsFontFile == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/pages[0](264 0 obj PDPage)/contentStream[0]/operators[98]/font[0](TimesNewRomanPSMT)",
+        "errorMessage" : "The font program is not embedded",
+        "errorArguments" : [ ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.1",
+      "testNumber" : 10,
+      "status" : "failed",
+      "failedChecks" : 1,
+      "tags" : [ "syntax" ],
+      "description" : "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+      "object" : "CosDocument",
+      "test" : "DisplayDocTitle == true",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root",
+        "errorMessage" : "ViewerPreferences dictionary is not present in the document Catalog, or DisplayDocTitle key is set to false or is not present in the ViewerPreferences dictionary (ViewerPreferences = null, DisplayDocTitle = null)",
+        "errorArguments" : [ null, null ]
+      } ]
+    }, {
+      "ruleStatus" : "FAILED",
+      "specification" : "ISO 14289-1:2014",
+      "clause" : "7.3",
+      "testNumber" : 1,
+      "status" : "failed",
+      "failedChecks" : 25,
+      "tags" : [ "figure", "alt-text", "structure" ],
+      "description" : "Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008, 14.7.2, Table 323",
+      "object" : "SEFigure",
+      "test" : "(Alt != null && Alt != '') || ActualText != null",
+      "checks" : [ {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[1](210 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[2](211 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[29](170 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[35](171 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[48](38 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[50](39 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[51](40 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[52](41 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[53](42 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[54](43 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[62](44 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[64](45 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[65](46 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[66](47 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[67](48 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[68](49 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[76](50 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[78](51 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[79](52 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[80](53 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[81](54 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[82](55 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[91](56 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[93](57 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      }, {
+        "status" : "failed",
+        "context" : "root/document[0]/StructTreeRoot[0](27 0 obj PDStructTreeRoot)/K[0](28 0 obj SESect Sect)/K[97](58 0 obj SEFigure Figure)",
+        "errorMessage" : "Figure structure element neither has an alternate description nor a replacement text",
+        "errorArguments" : [ ]
+      } ]
+    } ]
+  },
+  "jobEndStatus" : "normal",
+  "profileName" : "PDF/UA-1 validation profile",
+  "statement" : "PDF file is not compliant with Validation Profile requirements.",
+  "compliant" : false
+} ],"processingTime":{
+  "start" : 1796327041745,
+  "finish" : 1796327042377,
+  "difference" : 632,
+  "duration" : "00:00:00.632"
+}}],"batchSummary":{
+  "duration" : {
+    "start" : 1796327041700,
+    "finish" : 1796327042396,
+    "difference" : 696,
+    "duration" : "00:00:00.696"
+  },
+  "totalJobs" : 1,
+  "outOfMemory" : 0,
+  "veraExceptions" : 0,
+  "failedEncryptedJobs" : 0,
+  "failedParsingJobs" : 0,
+  "validationSummary" : {
+    "nonCompliantPdfaCount" : 1,
+    "compliantPdfaCount" : 0,
+    "failedJobCount" : 0,
+    "totalJobCount" : 1,
+    "successfulJobCount" : 1
+  },
+  "featuresSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "repairSummary" : {
+    "failedJobCount" : 0,
+    "totalJobCount" : 0,
+    "successfulJobCount" : 0
+  },
+  "multiJob" : false
+}}}
