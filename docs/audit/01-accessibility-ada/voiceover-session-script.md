@@ -1,6 +1,6 @@
 # VoiceOver session script — Step 3 part D
 
-Script for the screen reader session of the [accessibility work plan](accessibility-audit-plan.md#step-3--manual-and-assistive-technology-review). Fernando runs the session (team decision, 2026-11-30) on macOS Safari and on an iPhone. Claude prepared this script on 2026-11-30 (section Q added on 2026-12-01) and records the results afterwards. The team postponed the session on 2026-12-01.
+Script for the screen reader session of the [accessibility work plan](accessibility-audit-plan.md#step-3--manual-and-assistive-technology-review). The team runs the session (team decision, 2026-11-30) on macOS Safari and on an iPhone. Claude prepared this script on 2026-11-30 (section Q added on 2026-12-01) and records the results afterwards. The team postponed the session on 2026-12-01.
 
 The session confirms with a real screen reader what the scripts found in Steps 2 and 3, and checks what scripts cannot judge: what VoiceOver announces, and whether a task can be completed by listening. It covers the key journeys and the findings where screen reader behavior could change the conclusion or the priority. One assistive technology on one date does not represent every user; the reports will say so.
 

@@ -2,7 +2,7 @@
 
 > Consolidate and sequence recommendations from both websites after the audit findings are reviewed.
 
-**Status (2026-12-01):** Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), User Experience (UX), and accessibility inputs. The SEO, AEO, GEO, and UX reviews are complete; the accessibility review is complete except for its screen reader session, which the team postponed:
+**Status (2026-12-04):** Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), User Experience (UX), and accessibility inputs. All five reviews are complete; the accessibility review includes a VoiceOver session on 2026-12-02 on a selection of steps:
 - SEO: [NITA report](02-seo/nita-illinois-gov.md), [My Transit Benefit report](02-seo/mytransitbenefit-com.md), [review matrix](02-seo/seo-review-matrix.md);
 - AEO: [NITA report](03-aeo/nita-illinois-gov.md), [My Transit Benefit report](03-aeo/mytransitbenefit-com.md), [review matrix](03-aeo/aeo-review-matrix.md);
 - GEO: [NITA report](04-geo/nita-illinois-gov.md), [My Transit Benefit report](04-geo/mytransitbenefit-com.md), [review matrix](04-geo/geo-review-matrix.md);
@@ -83,6 +83,7 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
   - Rebuild the tabbed-section component (`A11Y-NITA-019`, Critical; with `UX-NITA-010`).
   - Re-export the 2027 budget book, and say on the budget page how to request an accessible format (`A11Y-NITA-024`).
   - Re-export the Spanish rider brochures with tags and Spanish as the language (`A11Y-NITA-023`).
+  - Make the video lightbox an accessible dialog, or replace it or embed the video (`A11Y-NITA-031`, High).
   - Fix the FOIA request form when it is reissued (`A11Y-NITA-028`, with `AEO-NITA-007`).
 - **Accessibility — shared templates (nita.illinois.gov):**
   - Trip planner: connect the trip planner, map selector, and year filter labels, and announce the trip planner's error (`A11Y-NITA-001`, `034`).
@@ -135,7 +136,6 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 - **Accessibility — components and documents (nita.illinois.gov):**
   - Components:
     - the mobile menu (`030`, with `UX-NITA-007`);
-    - the video lightbox (`031`);
     - table and section reflow (`015`, with `UX-NITA-019`, `UX-NITA-021`, and `UX-NITA-023`);
     - the language switcher through Weglot (`032`);
     - the search and back-to-top buttons (`022`);
@@ -212,6 +212,7 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 | Accessibility — Connect the visible labels of the trip planner, map selectors, and year filters to their fields. (`A11Y-NITA-001`) | nita.illinois.gov | High | Low | Immediate |
 | Accessibility — Restore visible text on the blog tag archives (with `UX-NITA-027` and `SEO-NITA-001`). (`A11Y-NITA-013`) | nita.illinois.gov | High | Low | Immediate |
 | Accessibility — Re-export the Spanish rider brochures with tags and Spanish as the document language. (`A11Y-NITA-023`) | nita.illinois.gov | High | Low | Immediate |
+| Accessibility — Make the video lightbox an accessible dialog, or replace it or embed the video. (`A11Y-NITA-031`) | nita.illinois.gov | High | Medium | Immediate |
 | Accessibility — Close the open desktop menu panel on Escape and when focus leaves it. (`A11Y-NITA-029`) | nita.illinois.gov | Medium | Low | Immediate |
 | Accessibility — Point the contact forms' newsletter checkbox at its visible label, and close and connect the field labels. (`A11Y-NITA-007`) | nita.illinois.gov | Medium | Low | Immediate |
 | Accessibility — Mark the header rows of the Metra fare and project tables as header cells. (`A11Y-NITA-008`) | nita.illinois.gov | Medium | Low | Immediate |
@@ -283,7 +284,6 @@ The GEO inputs use the same three groups and rules as the SEO and AEO inputs. In
 | Accessibility — Correct the rider videos' captions, publish corrected captions or transcripts for meetings, and plan live captions. (`A11Y-NITA-036`) | nita.illinois.gov | Medium | Medium | Short-term |
 | Accessibility — Let data tables scroll in their own container and remove the clipping section wrapper (with `UX-NITA-019`, `UX-NITA-021`, and `UX-NITA-023`). (`A11Y-NITA-015`) | nita.illinois.gov | Medium | Medium | Short-term |
 | Accessibility — Darken the link color on light-blue sections and remove the pasted press-release color (with `A11Y-MTB-003`). (`A11Y-NITA-002`) | nita.illinois.gov | Medium | Low | Short-term |
-| Accessibility — Make the video lightbox an accessible dialog, or replace it or embed the video. (`A11Y-NITA-031`) | nita.illinois.gov | Medium | Medium | Short-term |
 | Accessibility — Make the carousel indicators named buttons with a visible active state, or use a static list (with `UX-NITA-001`). (`A11Y-NITA-020`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Give the Ride Safe App hero text a solid dark backing (with `UX-NITA-029`). (`A11Y-NITA-018`) | nita.illinois.gov | Medium | Low | Short-term |
 | Accessibility — Give the search and back-to-top buttons a focus style and clear names. (`A11Y-NITA-022`) | nita.illinois.gov | Low | Low | Short-term |

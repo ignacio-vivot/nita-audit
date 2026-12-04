@@ -72,7 +72,7 @@ Three limits apply whatever the class:
 
 1. **A clean automated result is not a pass.** Rule engines check only part of each criterion. A criterion is marked **Verified — no issue observed** only after the review step for its class, within the stated sample.
 2. **Screen reader behavior.** Scripts can read the browser's accessibility tree, which is what screen readers receive, and that catches most naming and role problems. How a screen reader actually announces menus, accordions, tabs, live messages, and the language switcher still needs a person listening. The proposal names screen reader compatibility explicitly, so the plan includes a short human session with VoiceOver, which is built into macOS and iOS (Step 3 part D).
-3. **Mobile.** Reflow, orientation, and zoom can be scripted in Chromium device emulation, as in the SEO and UX mobile reviews. Touch screen reader behavior is checked by Fernando with VoiceOver on an iPhone (Step 3 part D); other mobile results come from emulation, and the report says so. TalkBack (Android) is not tested.
+3. **Mobile.** Reflow, orientation, and zoom can be scripted in Chromium device emulation, as in the SEO and UX mobile reviews. Touch screen reader behavior is checked by the team with VoiceOver on an iPhone (Step 3 part D); other mobile results come from emulation, and the report says so. TalkBack (Android) is not tested.
 
 ## Tools and evidence
 
@@ -85,7 +85,7 @@ Three limits apply whatever the class:
 | [veraPDF](https://verapdf.org/) (open source) | PDF/UA-1 machine checks on the key documents. | **Installed 2026-11-30** (team decision) with Homebrew: package 1.30.4; the binary reports veraPDF 1.30.0. Version recorded with each run. Machine checks cover only part of PDF/UA. |
 | Python standard library scripts | DOCX checks (headings, alternative text in the XML), result tables, joining axe output with the SEO inventories. | No install. |
 | Existing evidence from SEO, AEO, and UX | Image alt inventory, heading outlines, multiple-H1 list, link-text graph, mobile measurements, rendered-versus-raw comparison, PDFs already downloaded. | Snapshots from their review dates; re-check live before citing a changed page. |
-| VoiceOver (macOS Safari and iPhone) | Human screen reader session on the key journeys (Step 3 part D). | Fernando runs it (team decision, 2026-11-30); Claude prepares the script and records results. One assistive technology, one date. |
+| VoiceOver (macOS Safari and iPhone) | Human screen reader session on the key journeys (Step 3 part D). | The team runs it (team decision, 2026-11-30); Claude prepares the script and records results. One assistive technology, one date. |
 | WebAIM WAVE (web interface) | Optional cross-check of two or three pages if an axe result is disputed. | Free one page at a time; the WAVE API is paid and is not used. |
 
 Alternatives considered and not used: Screaming Frog's accessibility tab (needs JavaScript rendering, which the free version lacks; see the [SEO plan](../02-seo/seo-audit-plan.md#crawl-baseline-method)); Lighthouse's accessibility score (a subset of axe, already shown in PageSpeed Insights); Pa11y (wraps the same engines); paid platforms such as Siteimprove or the axe DevTools Pro tier (paid subscriptions are excluded by the proposal unless agreed).
@@ -136,7 +136,7 @@ Work in parts:
 - **(A) Interactive components.** Operate each shared component with the keyboard and check its role, name, state, and behavior in the accessibility tree: menus and dropdowns (including content shown on hover or focus), mobile menu, tabs, accordions, carousel, language switcher, video modal, search, trip planner, calculator.
 - **(B) Forms and errors.** Footer contact form, budget comment form, trip planner, savings calculator, and search: labels and instructions, required fields, error identification and suggestions with empty or invalid values, status messages. No valid submission.
 - **(C) Content.** Alternative text quality and decorative images (with SEO's inventory), media captions and alternatives, sensory instructions, link purpose, language of parts, use of color, and the facts relevant to Title II exceptions (archive labeling, documents in active use).
-- **(D) Screen reader session.** Fernando runs the key journeys with VoiceOver on macOS Safari and on an iPhone, following the [VoiceOver session script](voiceover-session-script.md) (prepared 2026-11-30: 38 Mac steps and 10 iPhone steps, about 3 hours), and notes what is announced. The script includes opening a Spanish rider brochure, to hear how its Arabic language value is handled (`A11Y-NITA-023`); Claude records the results and links them to criteria.
+- **(D) Screen reader session.** The team runs the key journeys with VoiceOver on macOS Safari and on an iPhone, following the [VoiceOver session script](voiceover-session-script.md) (prepared 2026-11-30: 38 Mac steps and 10 iPhone steps, about 3 hours), and notes what is announced. The script includes opening a Spanish rider brochure, to hear how its Arabic language value is handled (`A11Y-NITA-023`); Claude records the results and links them to criteria.
 
 **Output:** accessibility findings for both websites with WCAG references, evidence, priority, and complexity; matrix statuses.
 
@@ -178,11 +178,19 @@ The accessibility workstream is ready for consolidation when:
 3. ~~Page sample.~~ **Decided 2026-11-30:** align with the 23-page UX scope plus the SEO press release (24 NITA, 4 My Transit Benefit).
 4. ~~Automated sweep.~~ **Decided 2026-11-30:** the 75 core pages plus about 20 posts and press releases.
 5. ~~Documents.~~ **Decided 2026-11-30:** about 10 key documents, machine checks only (`pdfinfo`, veraPDF, DOCX script); no manual document review and no triage of all 836 PDFs.
-6. ~~Screen reader session.~~ **Decided 2026-11-30:** Fernando, VoiceOver on macOS Safari and on an iPhone.
+6. ~~Screen reader session.~~ **Decided 2026-11-30:** the team, VoiceOver on macOS Safari and on an iPhone.
 
 All Step 1 decisions are closed.
 
-## Current work status — 2026-12-03
+## Current work status — 2026-12-04
+
+- **VoiceOver results applied (2026-12-04).** The team ran the screen reader session (Step 3 part D) on 2026-12-02 with the [short script](voiceover-session-script-short.md), on macOS Safari and an iPhone ([evidence](../../../evidence/accessibility/2026-12-02/step3d/README.md)). The viewing of the rider videos (V01–V03) was suspended by the team, so WCAG 1.2.3 and 1.2.5 stay not assessed. The section is ready for the team's final review.
+  - **Priority:** `A11Y-NITA-031` (video lightbox) raised from Medium to High, and to Immediate in the roadmap. `A11Y-NITA-019` (Critical), `A11Y-NITA-023` (High), and `A11Y-MTB-002` (Medium) were reviewed and kept (team decision, 2026-12-04).
+  - **Findings updated with the VoiceOver result:** `A11Y-NITA-001`, `019`, `020`, `023`, `030`, `031`, `038`; `A11Y-MTB-001`, `002`, `010` (with the iPhone focus jump, cause not confirmed), `012`. `A11Y-MTB-002` now also lists WCAG 2.1.1 (Safari), so the My Transit Benefit counts are findings under 13 criteria and no issue under 30.
+  - **Reports:** review dates, Methods, Summary, Title II summary, Coverage (the screen reader row and “Not assessed”), and Limitations now describe the session and what it did not cover. The items left for the session on 2026-12-03 are closed.
+  - **Check:** 38 NITA findings (1 Critical, 5 High, 18 Medium, 14 Low) and 14 My Transit Benefit findings (5 Medium, 9 Low) match the summaries, “Findings at a glance” (order, titles, anchors, priorities, complexity, timing), the recommendation types tables, Coverage, and the roadmap.
+
+## Status as of 2026-12-03
 
 - **Close-out review in progress (2026-12-03).** Both accessibility site reports were adjusted to the structure of the client PDF, with the same criteria applied to SEO, AEO, GEO, and UX ([final deliverable contents](../../../README.md#final-deliverable-contents)); no finding, priority, complexity, or status changed:
   - **Coverage:** a new section in each report states the pages, journeys, and documents reviewed; the proposal's accessibility areas with their findings (each finding listed under every area it belongs to); the WCAG 2.1 result counts; what was not assessed (the VoiceOver session, the rider videos with sound, the documents not in scope); and what cannot be verified publicly.

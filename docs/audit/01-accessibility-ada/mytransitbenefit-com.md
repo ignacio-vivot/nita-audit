@@ -3,23 +3,23 @@
 ## Assessment Scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
-- **Review date:** 2026-11-30 to 2026-12-01 (screen reader session pending)
+- **Review date:** 2026-11-30 to 2026-12-02
 - **Pages, templates, or journeys reviewed:** all four pages of the website (Homepage, Behind the benefits, Employees, Employers), two key journeys (reach Login as an employee; estimate savings as an employer), and the transit benefit set-up guide (listed under Coverage).
 - **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites.
-- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for the set-up guide; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). Evidence already collected in the SEO, AEO, and UX reviews was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
+- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for the set-up guide; a VoiceOver session on macOS Safari and an iPhone on 2026-12-02, covering a selection of steps. Evidence already collected in the SEO, AEO, and UX reviews was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
 The review found 14 issues: 5 Medium and 9 Low. No issue blocks a task on this website, so none is Critical or High. The issues fall into four themes:
 
 - **The savings calculator, the website's main interactive feature:** its fields have no programmatic labels, its results are not announced, and it accepts letters and negative amounts, showing “$NaN” or negative savings.
-- **Header and navigation:** each header menu link is wrapped in a button that does nothing, the mobile menu does not close with Escape and lets focus move under it, the Login drop-down is marked up as an application menu, and pages have no main landmark.
+- **Header and navigation:** each header menu link is wrapped in a button that does nothing, so in Safari the menu cannot open those pages from the keyboard; the mobile menu does not close with Escape and lets focus move under it, the Login drop-down is marked up as an application menu, and pages have no main landmark.
 - **The contact form and the employer set-up guide:** the form's required fields are marked only with a low-contrast asterisk that assistive technology does not receive, and its personal-information fields do not support autofill; the set-up guide that employers use to join the program is an untagged PDF.
 - **Images, links, and contrast:** images and icons are named with file names and the logos with the former agency's name, four “Learn More” links lead to different pages, the current-page link falls just below the contrast minimum, and the hero caption loses its dark background at medium widths.
 
 Thirteen of the 14 recommendations are template or component changes for the web developer; 2 also involve content edits, and 1 is a document fix. Two need a decision from NITA: whether the header will have submenus, and whether the account portals open in the same tab ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
 
-Positive results: the contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. The keyboard review found a visible indicator on every focus stop, no traps, and focus that leaves the embedded map. No screen reader has yet confirmed these results, so this list may still change.
+Positive results: the contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. The keyboard review found a visible indicator on every focus stop, no traps, and focus that leaves the embedded map. The VoiceOver session on 2026-12-02 tested the calculator, the header menu, and the contact form, not these positive results.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -33,7 +33,7 @@ No barrier on this website blocks a task, but four Medium-priority areas are the
 1. **Savings calculator, the website's main interactive feature:**
    - its fields have no programmatic labels (`A11Y-MTB-001`, Level A);
    - its results are not announced (`010`).
-2. **Header menu on every page:** each link is wrapped in a button that does nothing (`A11Y-MTB-002`, Level A).
+2. **Header menu on every page:** each link is wrapped in a button that does nothing (`A11Y-MTB-002`, Level A). In Safari, keyboard users cannot open the linked pages from the menu; the same pages are linked from the homepage and the footer.
 3. **The employer set-up guide (`A11Y-MTB-008`):** it is linked as how employers set up the program. The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a program (28 CFR 35.201(b)).
 4. **The contact form's required fields (`A11Y-MTB-012`, Level A).**
 
@@ -68,9 +68,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 
 | Area | Result |
 | --- | --- |
-| Evaluation against WCAG 2.1 Level AA | Every Level A and AA criterion has a result: findings under 12 criteria, no issue under 31, and 7 not applicable |
+| Evaluation against WCAG 2.1 Level AA | Every Level A and AA criterion has a result: findings under 13 criteria, no issue under 30, and 7 not applicable |
 | Navigation and keyboard accessibility | `A11Y-MTB-002`, `009` |
-| Screen reader compatibility | Names, roles, and states checked in the browser's accessibility tree (`A11Y-MTB-001`, `010`, `011`); screen reader session not yet run (see below) |
+| Screen reader compatibility | VoiceOver on macOS Safari and an iPhone on 2026-12-02, for the calculator, the header menu, and the contact form (`A11Y-MTB-001`, `002`, `010`, `012`); other names, roles, and states checked in the browser's accessibility tree (`011`) |
 | Color contrast, typography, and visual accessibility | `A11Y-MTB-003`, `007` |
 | Images and text alternatives | `A11Y-MTB-014` |
 | Links | `A11Y-MTB-005` |
@@ -81,7 +81,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | Documents (PDF) | `A11Y-MTB-008` |
 | Potential ADA Title II compliance risks | See the ADA Title II risk summary above |
 
-**Not assessed.** The screen reader session with VoiceOver on macOS Safari and an iPhone has not been run, so no screen reader has yet confirmed the results; names, roles, and states were read from the browser's accessibility tree. The reading order, alternative-text quality, and tag accuracy of the set-up guide were not judged.
+**Not assessed.** The VoiceOver session covered the calculator, the header menu, and the contact form only. The mobile menu, the Login drop-down, landmarks, headings, and the set-up guide were not checked with a screen reader; their findings rest on the browser's accessibility tree and the keyboard checks. No other screen reader (JAWS, NVDA, or TalkBack) was tested. The reading order, alternative-text quality, and tag accuracy of the set-up guide were not judged.
 
 **Not verifiable with public access.** Testing with people with disabilities, the CMS's authoring controls, the server's response to a valid contact form submission, and the password-protected transit benefit account portals reached through Login.
 
@@ -93,7 +93,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Page or component:** Savings calculators on [Employees](https://www.mytransitbenefit.com/employees) (“Average transportation expenses per month” and the salary range) and [Employers](https://www.mytransitbenefit.com/employers) (“Number of employees” and “Average monthly transportation expense per employee”).
 - **Priority:** Medium
 - **Evidence:** Axe-core 4.14.1 reported `label` and `select-name` violations on both pages on 2026-11-30 at desktop and mobile widths ([`rule-summary.csv`](../../../evidence/accessibility/2026-11-30/step2a/rule-summary.csv)). On the live pages, each field's visible label is an `<h3>` above it, for example `<h3 class="text-xl pt-6 pb-2">Number of employees</h3> <input … id="employees" type="text">`; the inputs `trans_expense` and `employees` and the select `salary_rate` have no `<label>`, `aria-label`, or `aria-labelledby` ([`context-check.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/context-check.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/mtb-calculator.png)). The contact form on the same pages labels every field correctly.
-- **Impact:** Screen reader users reach fields announced only as “edit text” or “pop-up button”, so they must leave the field to find out what to enter; voice-control users cannot name the fields. The calculator is the main interactive feature for both audiences. Marking the labels as headings also puts field labels into the page outline that screen reader users navigate by (noted by the AEO review).
+
+  In the VoiceOver session on 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)), the Employers fields were announced only as “text field” in macOS Safari, the second one with “$”. On Employees, in Safari on an iPhone, the visible title was read as separate text before each field, and the field itself only as “text field”.
+- **Impact:** Screen reader users reach fields announced with no name (VoiceOver said only “text field”), so they must leave the field to find out what to enter; voice-control users cannot name the fields. The calculator is the main interactive feature for both audiences. Marking the labels as headings also puts field labels into the page outline that screen reader users navigate by (noted by the AEO review).
 - **Recommendation:** Replace each `<h3>` with a `<label for="…">` styled the same way (or keep the visual style and add `aria-labelledby` pointing at it), and give the salary-range select a label that names it. Fix the calculator's announcements (`A11Y-MTB-010`) and input checks (`A11Y-MTB-013`) in the same change; all three are in the same script and markup.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
@@ -108,8 +110,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - The calculators contain no live region (`aria-live`, `role="status"`, or `<output>`), so nothing is announced when the results appear or change.
   - Focus moves on to the next element on the page, not to the results.
   - The fields are plain text inputs with no numeric input mode.
-- **Impact:** Screen reader users get no signal that the estimate appeared or changed. They have to look for it in the content after the fields each time they change a value. The calculator is the main interactive feature for both audiences, and its fields are also unlabeled (`A11Y-MTB-001`).
-- **Recommendation:** Wrap the estimate in a polite live region (`role="status"`) so changes are announced once the values are complete. Use `inputmode="decimal"` (or `numeric` for the number of employees) to bring up a number keypad on phones.
+  - **VoiceOver, 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** on Employers, in macOS Safari, after `25` and `120` were typed and Tab was pressed, focus moved to a link further down and nothing was said about the estimate. On Employees, in Safari on an iPhone, the estimate was not announced either. After a salary range was chosen, VoiceOver moved to the top of the page, and the calculator had to be found again by swiping through the page. The page's script does not move focus, so the cause of the jump was not confirmed.
+- **Impact:** Screen reader users get no signal that the estimate appeared or changed. They have to look for it in the content after the fields each time they change a value. On an iPhone, choosing a salary range also sent VoiceOver to the top of the page in the session, so the user had to find the calculator again before reading the result. The calculator is the main interactive feature for both audiences, and its fields are also unlabeled (`A11Y-MTB-001`).
+- **Recommendation:** Wrap the estimate in a polite live region (`role="status"`) so changes are announced once the values are complete. Use `inputmode="decimal"` (or `numeric` for the number of employees) to bring up a number keypad on phones. After the change, check with VoiceOver on an iPhone that choosing a salary range leaves focus on the selector.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 4.1.3 Status Messages (Level AA).
 
@@ -119,10 +122,12 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Page or component:** Header menu on all four pages (“Behind the Benefits”, “I'm an Employer”, “I'm an Employee”).
 - **Priority:** Medium
 - **Evidence:** Axe-core `nested-interactive` violation on all four pages on 2026-11-30 (desktop). On the live homepage each item is `<button type="button" class="droptrigger …" aria-expanded="false"> <a href="…/behind-the-benefits">Behind the Benefits</a> </button>`. A keyboard test with Playwright on 2026-11-30 found two focus stops per item, the button and then the link; pressing Enter on the button does not open a menu or change the page, and `aria-expanded` stays `false`. The accessibility tree exposes each item as a button containing a link ([`mtb-menu-keyboard.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/mtb-menu-keyboard.txt)).
-- **Impact:** Keyboard users need six Tab presses instead of three to cross the main navigation, and the first stop of each pair does nothing. The accessibility tree gives each button a collapsed state, so screen reader users are likely to hear something like “Behind the Benefits, button, collapsed”, which suggests a submenu that never opens; how VoiceOver announces it is to be confirmed in the screen reader session, which was postponed. Some assistive technologies do not expose links nested inside buttons at all.
+
+  In the VoiceOver session on the homepage in macOS Safari on 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)), Tab stopped once on each item, on the button, and VoiceOver announced it as “Behind the Benefits, collapsed, button” ([screenshot](../../../evidence/accessibility/2026-12-02/step3d/m34-voiceover-menu-item.png)). Pressing Return on “Behind the Benefits” did nothing, so the link inside could not be followed from the keyboard. VoiceOver's own commands (VO+Space, or moving into the item) did open the page. The other items use the same markup.
+- **Impact:** Keyboard users meet a stop that does nothing on each item. In Chrome they need six Tab presses instead of three to cross the main navigation. In Safari the only stop is the button and Return does nothing, so keyboard users cannot open the linked pages from the menu; they can reach them through the links on the homepage and in the footer. VoiceOver announces each item as a collapsed button, which suggests a submenu that never opens, although VoiceOver users can open the page with VoiceOver's own commands. Some assistive technologies do not expose links nested inside buttons at all.
 - **Recommendation:** Remove the `<button>` wrapper and keep the links, or, if submenus are planned, use a button that opens a list of links and updates `aria-expanded`.
 - **Implementation complexity:** Low
-- **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A); also affects 2.4.3 Focus Order (Level A).
+- **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A); also affects 2.4.3 Focus Order (Level A) and, in Safari, 2.1.1 Keyboard (Level A).
 
 ### The transit benefit set-up guide is an untagged PDF
 
@@ -151,7 +156,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - **Not exposed:** no input has `required` or `aria-required`. Chrome's accessibility tree gives the First Name field the name “First Name*” with `required=false`.
   - **No check before sending:** submitted empty, the form tried to send at once. With “not-an-email” in the `type="email"` field, the browser showed its own message and moved focus to the field.
   - **Server response not observed:** the server's error response was not observed, because sending the form is outside the audit's access boundary.
-- **Impact:** Users with low vision may not see the asterisks, and no user is told what they mean. Screen reader users hear “star” in the field names at best, and are not told that the fields are required. Errors for empty required fields are left to the server's response, which could not be checked.
+  - **VoiceOver on macOS Safari, 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** the required fields were announced with “star”, not as required.
+- **Impact:** Users with low vision may not see the asterisks, and no user is told what they mean. Screen reader users hear “star” in the field names, as VoiceOver confirmed, and are not told that the fields are required. Errors for empty required fields are left to the server's response, which could not be checked.
 - **Recommendation:**
   - Write “(required)” in the label text, or add a legend explaining the asterisk, and raise its contrast to at least 4.5:1.
   - Add `required` to the required inputs and validate before sending, with errors next to the fields linked by `aria-describedby`.
@@ -328,7 +334,7 @@ The transit benefit account portals reached through Login are separate services 
 
 - Automated rules check only part of each WCAG criterion; no criterion is considered met on a clean automated result alone.
 - The savings calculator is tested with sample values only. The transit benefit account portal reached through Login is a separate service and is not audited.
-- Mobile results come from Chromium device emulation. The planned VoiceOver session on macOS Safari and an iPhone ([script](voiceover-session-script.md)) was postponed by the team on 2026-12-01, so no screen reader has confirmed these results yet; names, roles, and states were read from Chrome's accessibility tree. When the session runs, it will test one screen reader (VoiceOver); others, such as JAWS, NVDA, and TalkBack, are not tested.
+- Mobile results come from Chromium device emulation, except the calculator steps tested with VoiceOver on an iPhone. The VoiceOver session on 2026-12-02 (macOS Safari and an iPhone) covered a selection of steps, chosen because their results could change a finding's conclusion or priority; the other names, roles, and states were read from Chrome's accessibility tree. One screen reader on one date does not represent every user; others, such as JAWS, NVDA, and TalkBack, were not tested.
 - The set-up guide is checked by machine only (`pdfinfo` and veraPDF); reading order, alternative-text quality, and whether tags match the content are not judged.
 - No testing with people with disabilities, and no access to the CMS.
 - Which ADA Title II compliance date applies, and whether a rule exception applies to any content, are legal determinations outside this audit.

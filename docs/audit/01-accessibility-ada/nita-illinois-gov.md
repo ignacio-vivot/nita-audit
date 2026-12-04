@@ -3,16 +3,16 @@
 ## Assessment Scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
-- **Review date:** 2026-11-30 to 2026-12-03 (screen reader session pending)
+- **Review date:** 2026-11-30 to 2026-12-03
 - **Pages, templates, or journeys reviewed:** 24 representative pages (the 23-page UX scope plus one press release), an automated sweep of the 75 core pages and about 20 posts and press releases, six key journeys, and 14 key documents (11 rider, program, and budget PDFs, the FOIA request form, and, checked on 2026-12-03, the two scanned PDFs linked from About NITA and Contact) (listed under Coverage).
 - **Standard:** Web Content Accessibility Guidelines (WCAG) 2.1 Level A and AA, the technical standard of the Department of Justice's ADA Title II rule for state and local government websites.
-- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone (prepared, postponed on 2026-12-01). Evidence already collected in the SEO, AEO, and UX reviews was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
+- **Methods and tools:** axe-core 4.14.1 run through Playwright 1.65.1 with Google Chrome 158 at desktop (1280×800) and mobile (375×812) widths; scripted keyboard, reflow, zoom, and text-spacing checks; manual operation of components in the browser; `pdfinfo` and veraPDF for documents; a VoiceOver session on macOS Safari and an iPhone on 2026-12-02, covering a selection of steps. Evidence already collected in the SEO, AEO, and UX reviews was reused where it applied. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
 ## Summary
 
-The review found 38 issues: 1 Critical, 4 High, 19 Medium, and 14 Low. Most issues on the web pages come from a few shared templates rather than individual pages, and most document issues come from how the PDFs are exported. The issues fall into five themes:
+The review found 38 issues: 1 Critical, 5 High, 18 Medium, and 14 Low. Most issues on the web pages come from a few shared templates rather than individual pages, and most document issues come from how the PDFs are exported. The issues fall into five themes:
 
-- **Components that do not work with a keyboard:** the most serious barrier (Critical) is the tabbed-section component. On 9 core pages, including Access Program, Discounted Fare and Ride Free Programs, Accessible transit, and Contact, keyboard users cannot open any tab after the first, so they cannot reach how to apply for Access, how to renew or replace a Ride Free permit, or how to file a Title VI complaint. The desktop and mobile menus, the video lightbox, the homepage carousel, and several drop-down menus also hide focus or cannot be fully operated from the keyboard.
+- **Components that do not work with a keyboard:** the most serious barrier (Critical) is the tabbed-section component. On 9 core pages, including Access Program, Discounted Fare and Ride Free Programs, Accessible transit, and Contact, keyboard users cannot open any tab after the first, so they cannot reach how to apply for Access, how to renew or replace a Ride Free permit, or how to file a Title VI complaint. Screen reader users can open the tabs with VoiceOver's own commands, but are not told that the labels are controls. The video lightbox (High) cannot be used with a keyboard, and with VoiceOver the video could not be started or closed. The desktop and mobile menus, the homepage carousel, and several drop-down menus also hide focus or cannot be fully operated from the keyboard.
 - **Documents used to apply for programs or take part in public processes:** the 300-page proposed 2027 budget book has no usable tags, language, or bookmarks during its public comment period, and the Spanish Reduced Fare and Ride Free brochures are untagged and declare Arabic as their language (both High). The rider applications cannot be filled in on screen, the English Title VI complaint form and the board by-laws are scanned images with no text, and the FOIA form and other documents lack structure or a title.
 - **Forms:** the trip planner, map selectors, and year filters have visible labels that are not connected to the fields (High). The contact and budget comment forms do not identify required fields or check entries before sending, their newsletter checkbox is announced only as “checkbox”, and the trip planner's error message is not announced.
 - **Text that people cannot see or read:** the 78 blog tag archives show their text in white on white (High), and so does text typed into the newsletter sign-up. Link text on light-blue sections and the Ride Safe App hero fall below the contrast minimum, and content is cut off at 320 px, at 200% zoom, or with increased text spacing.
@@ -20,7 +20,7 @@ The review found 38 issues: 1 Critical, 4 High, 19 Medium, and 14 Low. Most issu
 
 Most fixes are template or component changes for the web developer: 29 of the 38 recommendations, 18 of them with no other kind of work. Ten also involve content edits and 7 are document fixes. Ten need a decision from NITA, for example which channel handles accommodation requests, whether to caption meetings live, and whether to make the rider applications fillable. Twelve depend on platform or third-party code: Craft CMS, Freeform, Mailchimp, Weglot, fslightbox, YouTube, or Vimeo ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
 
-Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and the 12 key documents checked on 2026-11-30 are real text rather than scanned images. No screen reader has yet confirmed these results, so this list may still change.
+Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and the 12 key documents checked on 2026-11-30 are real text rather than scanned images. The VoiceOver session on 2026-12-02 tested a selection of barriers, not these positive results, which rest on the keyboard checks and the browser's accessibility tree.
 
 This review identifies accessibility barriers and potential ADA Title II compliance risks; it is not a legal determination or certification.
 
@@ -45,7 +45,7 @@ The rule covers the web content and mobile apps a public entity provides or make
    - The 2027 budget book is posted for public comment (`A11Y-NITA-024`).
 3. **Keyboard and form barriers in shared templates:**
    - unlabeled trip planner, map, and filter fields (`A11Y-NITA-001`);
-   - menus and the video lightbox that hide focus or cannot be closed or left with the keyboard (`029`, `030`, `031`);
+   - menus and the video lightbox that hide focus or cannot be closed or left with the keyboard (`029`, `030`, `031`); with VoiceOver, the video in the lightbox could not be started or closed;
    - forms that do not identify required fields (`033`), and a checkbox announced only as “checkbox” (`007`).
 4. **Content processes that keep producing barriers:**
    - The CMS fills alternative text from file names (`A11Y-NITA-035`), and videos have only automatic captions (`036`).
@@ -58,7 +58,7 @@ The review also recorded, for NITA's counsel, the facts that bear on the rule's 
 - the third-party services used for NITA's own content (Weglot, YouTube, Vimeo, Mailchimp, reCAPTCHA, and Google services);
 - the password-protected portals that were not audited.
 
-The [roadmap](../06-recommendations-and-roadmap.md) schedules every Critical and High finding as Immediate. The other findings in points 2 to 5 are Immediate or Short-term, except the backlog of image descriptions (Long-term). The Low-priority findings are refinements, most of them small template changes. The positive observations below show that much of the website already works with a keyboard and assistive technology. Screen reader confirmation is still pending.
+The [roadmap](../06-recommendations-and-roadmap.md) schedules every Critical and High finding as Immediate. The other findings in points 2 to 5 are Immediate or Short-term, except the backlog of image descriptions (Long-term). The Low-priority findings are refinements, most of them small template changes. The positive observations below show that much of the website already works with a keyboard and assistive technology. The VoiceOver session on 2026-12-02 tested a selection of these barriers; its results are in each finding, and it raised the video lightbox (`A11Y-NITA-031`) to High.
 
 ### Findings at a glance
 
@@ -71,6 +71,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low | Immediate |
 | [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low | Immediate |
 | [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | The Spanish rider brochures are untagged and declare Arabic as their language | High | Low | Immediate |
+| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | High | Medium | Immediate |
 | [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) | Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative | Medium | Medium | Long-term |
 | [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium | Short-term |
 | [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | An open main-menu panel stays open over the page and hides the focused element | Medium | Low | Immediate |
@@ -83,7 +84,6 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium | Short-term |
 | [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low | Immediate |
 | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low | Short-term |
-| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | Medium | Medium | Short-term |
 | [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low | Short-term |
 | [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Meeting Materials marks dates, meeting types, and link labels all as level-2 headings | Medium | Low | Immediate |
 | [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning | Medium | Low | Immediate |
@@ -119,7 +119,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | --- | --- |
 | Evaluation against WCAG 2.1 Level AA | Every Level A and AA criterion has a result: findings under 24 criteria, no issue under 20, 3 not applicable, 1 not verifiable, and 2 not assessed (see below) |
 | Navigation and keyboard accessibility | `A11Y-NITA-019`, `020`, `021`, `022`, `029`, `030`, `031`, `032`, `003` |
-| Screen reader compatibility | Names, roles, and states checked in the browser's accessibility tree (`A11Y-NITA-005`, `007`, `032`); screen reader session not yet run (see below) |
+| Screen reader compatibility | VoiceOver on macOS Safari and an iPhone on 2026-12-02, for a selection of steps (`A11Y-NITA-001`, `019`, `020`, `023`, `030`, `031`, `038`); other names, roles, and states checked in the browser's accessibility tree (`005`, `007`, `032`) |
 | Color contrast, typography, and visual accessibility | `A11Y-NITA-002`, `013`, `014`, `015`, `016`, `017`, `018` |
 | Images, video, and text alternatives | `A11Y-NITA-035`, `036`, `030`, `025`, `026`, `006` |
 | Links | `A11Y-NITA-003`, `022`, `031`, `035` |
@@ -131,8 +131,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | Potential ADA Title II compliance risks | See the ADA Title II risk summary above |
 
 **Not assessed.**
-- The screen reader session with VoiceOver on macOS Safari and an iPhone has not been run, so no screen reader has yet confirmed the results; names, roles, and states were read from the browser's accessibility tree.
-- Whether the three rider videos show information only visually (WCAG 1.2.3 and 1.2.5) needs someone to watch them with sound.
+- The VoiceOver session covered selected steps only. Landmarks, headings, the desktop menus, tables, the other forms, and the language switcher were not checked with a screen reader; their findings rest on the browser's accessibility tree and the keyboard checks. No other screen reader (JAWS, NVDA, or TalkBack) was tested.
+- Whether the three rider videos show information only visually (WCAG 1.2.3 and 1.2.5): the viewing with sound planned for the screen reader session was not done.
 - The other 836 PDFs and 16 DOCX files linked from the website, and the reading order, alternative-text quality, and tag accuracy of the 14 documents checked.
 
 **Not verifiable with public access.** Testing with people with disabilities, the CMS's authoring controls (such as required alternative-text fields), the server's response to valid form submissions, captions during past live streams (WCAG 1.2.4), and the password-protected and third-party services linked from the website (Google Maps, the online permit application, and Ventra).
@@ -160,13 +160,17 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - The scripted keyboard traversal never reached a tab label on any of the 9 pages.
 
   The content of every tab except the first can therefore not be displayed from the keyboard. Because hidden panels are also removed from the accessibility tree, screen readers do not read it until someone clicks the label.
-- **Impact:** People who use a keyboard instead of a mouse, including many people with motor disabilities and screen reader users, cannot reach essential rider and civil-rights information, for example:
+
+  The VoiceOver session on 2026-12-02 tested the component on Discounted Fare and Ride Free Programs and Access Program ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):
+  - **macOS Safari:** Tab skipped the three labels and went to the next link, “Illinois Department of Aging's”. The VoiceOver cursor reached each label, which was announced as plain text: “How to renew Ride Free Permits”, then “You are currently on a selectable text, inside of web content” ([screenshot](../../../evidence/accessibility/2026-12-02/step3d/m14-voiceover-hint.png)). No tab or button role was announced. VO+Space opened the tab, and its content could then be read.
+  - **iPhone Safari:** “How do I get Access?” was announced as text; a double-tap opened it, and the content could be read by swiping.
+- **Impact:** People who use a keyboard without a screen reader, including many people with motor disabilities, cannot reach essential rider and civil-rights information, for example:
   - how to apply for the income-based Access Program;
   - how to renew or replace a Ride Free permit (a program for older adults and people with disabilities);
   - the accessibility of CTA trains and Metra;
   - how to file a Title VI complaint or reach the whistle-blower hotline.
 
-  The barrier blocks these tasks completely for those users and affects the pages most used by riders with disabilities, which is why it is rated Critical.
+  Screen reader users can open the tabs with the screen reader's own commands, as VoiceOver did, but each label is announced as plain text. Nothing tells them that it is a control or that more content is hidden behind it, so they find the content only if they try to activate text. The barrier blocks these tasks completely for keyboard users and affects the pages most used by riders with disabilities, which is why it is rated Critical.
 - **Recommendation:** Rebuild the tab component as an accessible tab pattern:
   - each label a `<button role="tab">` with `aria-selected` and `aria-controls`, inside a `role="tablist"`;
   - panels with `role="tabpanel"` and `aria-labelledby`;
@@ -208,7 +212,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Trip planner: “Starting Location” is a `<label for="saddr">`, but `saddr` is the field's `name`; its `id` is `start`, so the label is not connected. “Destination”, “Date”, and “Time” are `<span>` elements with a `for` attribute, which has no effect on a `<span>`. None of the four fields has an accessible name.
   - Map selectors: four `<select>` elements without `id`, label, or `aria-label`; the visible headings above them (for example “Neighborhood Maps”) are not connected ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-map-selects.png)).
   - Year filter: “Filter news by year:” is a `<span>` next to `<select id="yearFilterNews">` (`yearFilterPR` on press releases) ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-year-filter.png)).
-- **Impact:** Screen reader users hear these fields only as “edit text” or “pop-up button” with no name, so in the trip planner they cannot tell the starting location from the destination, or the date from the time, without guessing from field order. Voice-control users cannot target the fields by their visible label (“click Destination”). Planning a trip and finding maps are core rider tasks.
+  - VoiceOver on macOS Safari, 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)): Tab reached the trip planner fields, which were announced only as a text field, with no name (“You are currently on a text field, inside of web content”, [screenshot](../../../evidence/accessibility/2026-12-02/step3d/m22-voiceover-hint.png)). “Starting Location” and “Destination” were not read. The button was announced as “Submit”.
+- **Impact:** Screen reader users hear these fields with no name (VoiceOver said only “text field” in the trip planner), so in the trip planner they cannot tell the starting location from the destination, or the date from the time, without guessing from field order. Voice-control users cannot target the fields by their visible label (“click Destination”). Planning a trip and finding maps are core rider tasks.
 - **Recommendation:** Connect each visible label to its field: change the trip planner's `<span>` elements to `<label>` elements and point every `for` at the field's `id` (for example `for="start"`); add `<label>` elements (or `aria-labelledby` pointing at the visible heading) to the map selectors and the year filters. These are template changes, so each fix applies to every page that uses the component.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
@@ -239,10 +244,32 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Both brochures are untagged (`Tagged: no`). veraPDF finds no structure tree and 460 and 466 content items that are neither tagged nor marked as decorative.
   - The document catalog of each file sets the language to Arabic: `/Lang(ar-SA)`.
   - The English versions of the same brochures are tagged and declare `en-US`. The Spanish files were made with Adobe InDesign 19.1 for Windows, and the English ones with InDesign 19.2 for Mac.
-- **Impact:** The Reduced Fare and Ride Free programs serve seniors and people with disabilities, and these files are the programs' information in Spanish. Screen readers that follow the declared language may read the Spanish text with Arabic pronunciation rules or voice. Without tags, users also get no headings or lists to move through. The users who depend on both are Spanish-speaking blind and low-vision riders. How VoiceOver handles the file is to be confirmed in the screen reader session, which was postponed.
+  - **VoiceOver on macOS Safari, 2026-12-02, Spanish Ride Free brochure ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** with Spanish and Arabic voices installed and VoiceOver's “Detect languages” option on, the text was read with a Spanish voice, and numbers and URLs with the default English voice. With the option off, the whole file was read with the English voice. The Arabic voice was never used, so VoiceOver on macOS did not apply the declared language. On page 1, VoiceOver read only a first sentence and could not reach the rest of the page; on page 2 it read more of the text.
+- **Impact:** The Reduced Fare and Ride Free programs serve seniors and people with disabilities, and these files are the programs' information in Spanish. In the VoiceOver session, most of page 1 of the Ride Free brochure could not be read at all, and the files offer no headings or lists to move through; both follow from the missing tags. VoiceOver on macOS ignored the declared Arabic and chose the voice from the text itself, and only when its automatic language detection was on. Screen readers that follow the declared language, which were not tested, may read the Spanish text with Arabic pronunciation rules or voice. The users who depend on these files are Spanish-speaking blind and low-vision riders.
 - **Recommendation:** Re-export both brochures from InDesign with tags turned on and the document language set to Spanish (`es-US` or `es`). Set a document title, describe meaningful images, and mark decorative images as artifacts. Check the result with veraPDF or the Adobe Acrobat accessibility checker. The AEO review already recommends reissuing these brochures with the NITA name (`AEO-NITA-002`), so both changes can go into the same reissue, together with the English brochures and applications (`A11Y-NITA-025`).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 3.1.1 Language of Page (Level A) and 1.3.1 Info and Relationships (Level A); WCAG techniques PDF16 (document language) and PDF9 (heading tags).
+
+### The video lightbox is not a keyboard-accessible dialog
+
+- **Finding ID:** A11Y-NITA-031
+- **Page or component:** The accessible-features video on [Accessible transit](https://nita.illinois.gov/riders/accessible-transit), which opens in a lightbox (fslightbox library) over the page.
+- **Priority:** High
+- **Evidence:** Operated with the keyboard on 2026-11-30 at 1280×800 ([`video-modal.txt`](../../../evidence/accessibility/2026-11-30/step3a/video-modal.txt), [`video-modal-reach.txt`](../../../evidence/accessibility/2026-11-30/step3a/video-modal-reach.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3a/video-modal-open.png)).
+  - **Trigger:** a link (`<a data-fslightbox href="//www.youtube.com/embed/439Aw3fSoBE">`) whose only name is the photo's alternative text, “Person in wheelchair about to board onto a handicap lift on a CTA bus.” Nothing tells the user that it plays a video.
+  - **Lightbox:** Enter opens a full-screen overlay (`position: fixed`, 1280×800) with no `role="dialog"`, name, or `aria-modal`. Its Close and Enter fullscreen controls are `<div>`s with a `title` and `tabindex=-1`, so they cannot be reached with Tab. The YouTube player inside has no `title`.
+  - **Focus:** focus stays on the trigger behind the overlay. The next Tab presses move through the page's links, all covered by the overlay. Focus reached the player only after 55 Tab presses (or 19 Shift+Tab presses).
+  - **Escape:** Escape closes the lightbox. If it is pressed immediately, focus is still on the trigger.
+  - **VoiceOver on macOS Safari, 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** activating the video opened the lightbox, but VoiceOver announced only “You are currently on a link”, with no dialog or video. Neither Tab nor the VoiceOver cursor reached the player or its controls; both kept moving through the page behind the overlay. The video could not be started or closed.
+- **Impact:** A keyboard user who opens the video sees it but cannot reach the play button without dozens of presses on hidden links. For screen reader users the video cannot be used: in the VoiceOver session it could not be started or closed, and no dialog was announced. The video, “How to Use Accessibility Features”, is aimed at riders with disabilities, which is why the finding is rated High. It can also be watched on YouTube; its captions are automatic only (`A11Y-NITA-036`).
+- **Recommendation:**
+  - When the lightbox opens, move focus into it and keep it there until it closes.
+  - Give the container `role="dialog"`, `aria-modal="true"`, and a name (the video title). Make Close a `<button>` named “Close video”, and give the player a `title`.
+  - Return focus to the trigger on close.
+  - Name the trigger as a video, for example “Play video: How to Use Accessibility Features”, the title shown in the player.
+  - If the library cannot be configured this way, replace it with an accessible modal or embed the video in the page.
+- **Implementation complexity:** Medium. The lightbox is a third-party library; the effort depends on whether it can be configured or must be replaced.
+- **Related standard:** WCAG 2.1 success criteria 2.4.3 Focus Order (Level A), 2.1.1 Keyboard (Level A), 4.1.2 Name, Role, Value (Level A), 2.4.4 Link Purpose (In Context) (Level A), and 2.4.7 Focus Visible (Level AA).
 
 ### Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative
 
@@ -279,7 +306,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - **Back:** the sub-panel's visible “Back” control is a `<div>` with only a click listener (`tabindex=-1`). Tab and Shift+Tab skip it, so a keyboard user cannot return to the section list ([screenshot](../../../evidence/accessibility/2026-11-30/step3a/mobile-menu-region-enter.png)).
   - **Covered focus:** after the last link of a sub-panel, Tab moves to the next section items (Communities, Riders, …), which are hidden under the sub-panel. After the menu's last link (“Contact”), Tab moves into the page, starting with the carousel “Learn more” link, which is covered by the open menu ([screenshot](../../../evidence/accessibility/2026-11-30/step3a/mobile-menu-covers-focus.png)).
   - **Close and Escape:** “Close menu” closes the menu but leaves focus on the page body, at the top of the document. Escape does nothing.
-- **Impact:** On a phone or a zoomed-in desktop browser, the mobile menu is the only way to use the main navigation. A keyboard user can open one section, but cannot go back to choose another one without closing and reopening the whole menu. Meanwhile, Tab takes them to links they cannot see. After closing the menu they start again from the top of the page. Screen reader users hear section names prefixed with file-name text and are not told that the items open a sub-panel.
+  - **VoiceOver on an iPhone, 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** the Region item was announced as “Icon region rv Region”, in the navigation landmark. After it was opened, swiping did not reach “Back”: at times it moved to elements of the page under the open menu. “Back” could be reached only by touching it on the screen.
+- **Impact:** On a phone or a zoomed-in desktop browser, the mobile menu is the only way to use the main navigation. A keyboard user can open one section, but cannot go back to choose another one without closing and reopening the whole menu. Meanwhile, Tab takes them to links they cannot see. After closing the menu they start again from the top of the page. Screen reader users hear section names prefixed with file-name text and are not told that the items open a sub-panel. On an iPhone, VoiceOver users cannot reach Back by swiping, and their swipes move to the page under the menu; they can reach it only by finding it on the screen by touch.
 - **Recommendation:**
   - Make “Back” a `<button>`.
   - Make the section items buttons with `aria-expanded`. Give their icons empty alternative text (`alt=""`) as part of `A11Y-NITA-035`.
@@ -369,7 +397,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - **The complaint form:** it is headed “RTA's Title VI Complaint Form” and asks for the complainant's name, address, and phone, the person discriminated against, and the reason, on drawn lines ([render](../../../evidence/accessibility/2026-12-03/scanned-pdfs/pages/title-vi-complaint-form-1.png)). It has no form fields, and its only stored title is the copier's job name, “16th Floor Mailroom COLOR Copier-20170508154415”.
   - **The Spanish form is text:** the Spanish complaint form linked next to it is a tagged Word export with real text.
   - **No other channel on the page:** the Title VI section of Contact says “File a complaint using the NITA Title VI Complaint Form” and names no other way to file.
-- **Impact:** A screen reader finds no text in either file. A blind user cannot read the questions of the complaint form or the board's by-laws without help, and users who enlarge text or change its colors cannot adapt them. The complaint form is the way the website tells people to file a civil-rights complaint, so the barrier falls on a process that people with disabilities may need to use.
+  - **VoiceOver, 2026-12-02, complaint form ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** in Safari, VoiceOver read nothing from the file and could move only between “Page 1” and “Page 2”. In Google Chrome, which ran its own text recognition on the file, VoiceOver could read the recognized text in large, disorganized blocks, but reached no form field.
+- **Impact:** A screen reader finds no text in either file, as VoiceOver confirmed for the complaint form in Safari; a browser's own text recognition, where it exists, gives disorganized text and no fields. A blind user cannot read the questions of the complaint form or the board's by-laws without help, and users who enlarge text or change its colors cannot adapt them. The complaint form is the way the website tells people to file a civil-rights complaint, so the barrier falls on a process that people with disabilities may need to use.
 - **Recommendation:**
   - **Replace the complaint form** with a tagged, text-based PDF exported from its source, with the NITA name, a document title, and labeled form fields, or with a web form. Reissue the Spanish version at the same time.
   - **Replace the by-laws** with a tagged, text-based PDF or a web page. The file is named for the RTA: if NITA has adopted its own by-laws, publish those instead.
@@ -461,26 +490,6 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
-### The video lightbox is not a keyboard-accessible dialog
-
-- **Finding ID:** A11Y-NITA-031
-- **Page or component:** The accessible-features video on [Accessible transit](https://nita.illinois.gov/riders/accessible-transit), which opens in a lightbox (fslightbox library) over the page.
-- **Priority:** Medium
-- **Evidence:** Operated with the keyboard on 2026-11-30 at 1280×800 ([`video-modal.txt`](../../../evidence/accessibility/2026-11-30/step3a/video-modal.txt), [`video-modal-reach.txt`](../../../evidence/accessibility/2026-11-30/step3a/video-modal-reach.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step3a/video-modal-open.png)).
-  - **Trigger:** a link (`<a data-fslightbox href="//www.youtube.com/embed/439Aw3fSoBE">`) whose only name is the photo's alternative text, “Person in wheelchair about to board onto a handicap lift on a CTA bus.” Nothing tells the user that it plays a video.
-  - **Lightbox:** Enter opens a full-screen overlay (`position: fixed`, 1280×800) with no `role="dialog"`, name, or `aria-modal`. Its Close and Enter fullscreen controls are `<div>`s with a `title` and `tabindex=-1`, so they cannot be reached with Tab. The YouTube player inside has no `title`.
-  - **Focus:** focus stays on the trigger behind the overlay. The next Tab presses move through the page's links, all covered by the overlay. Focus reached the player only after 55 Tab presses (or 19 Shift+Tab presses).
-  - **Escape:** Escape closes the lightbox. If it is pressed immediately, focus is still on the trigger.
-- **Impact:** A keyboard user who opens the video sees it but cannot reach the play button without dozens of presses on hidden links. Screen reader users are not told that a dialog opened and do not hear the player's name. The video, “How to Use Accessibility Features”, is aimed at riders with disabilities. It can also be watched on YouTube; its captions are automatic only (`A11Y-NITA-036`).
-- **Recommendation:**
-  - When the lightbox opens, move focus into it and keep it there until it closes.
-  - Give the container `role="dialog"`, `aria-modal="true"`, and a name (the video title). Make Close a `<button>` named “Close video”, and give the player a `title`.
-  - Return focus to the trigger on close.
-  - Name the trigger as a video, for example “Play video: How to Use Accessibility Features”, the title shown in the player.
-  - If the library cannot be configured this way, replace it with an accessible modal or embed the video in the page.
-- **Implementation complexity:** Medium. The lightbox is a third-party library; the effort depends on whether it can be configured or must be replaced.
-- **Related standard:** WCAG 2.1 success criteria 2.4.3 Focus Order (Level A), 2.1.1 Keyboard (Level A), 4.1.2 Name, Role, Value (Level A), 2.4.4 Link Purpose (In Context) (Level A), and 2.4.7 Focus Visible (Level AA).
-
 ### Homepage carousel slides 2 to 4 cannot be reached with a keyboard
 
 - **Finding ID:** A11Y-NITA-020
@@ -491,7 +500,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - slide 3: “Municipalities can apply for assistance in adhering to POPA”;
   - slide 4: “Ride into the holidays with CTA, Metra, and Pace”.
 
-  The keyboard traversal of the homepage reached slide 1's “Learn more” link but no indicator and no link on slides 2–4. The carousel does not advance on its own (UX review), so keyboard users only ever see slide 1.
+  The keyboard traversal of the homepage reached slide 1's “Learn more” link but no indicator and no link on slides 2–4. The carousel does not advance on its own (UX review), so keyboard users only ever see slide 1. In the VoiceOver session on macOS Safari on 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)), the VoiceOver cursor did not reach slides 2 to 4, VoiceOver did not read them, and the indicators were not announced.
 
   For pointer users, the indicator of the current slide is the hardest to see. It is light blue (`#6dcff6`) on the near-white banner (`#eff9fe`), 1.65:1, while the other three are dark blue (14.26:1) (measured 2026-12-01, [`states-ways.txt`](../../../evidence/accessibility/2026-12-01/step4a/states-ways.txt), [screenshot](../../../evidence/accessibility/2026-12-01/step4a/carousel-dots.png)).
 - **Impact:** Keyboard and screen reader users miss three of the four homepage announcements, including the invitation to comment on the budget. The pages behind them are also in the main menu, so the information can be found another way, which limits the impact.
@@ -763,6 +772,7 @@ A recommendation can have more than one type. The fourth column names the platfo
 | `A11Y-NITA-001` | High | Template or component | None | None. |
 | `A11Y-NITA-013` | High | Template or component | None | None. |
 | `A11Y-NITA-023` | High | Document | None | Fare programs team and NITA communications: the reissue with the NITA name (`AEO-NITA-002`). |
+| `A11Y-NITA-031` | High | Template or component | fslightbox (lightbox library); YouTube player | DHD: whether fslightbox can be configured as an accessible dialog or must be replaced. |
 | `A11Y-NITA-035` | Medium | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
 | `A11Y-NITA-030` | Medium | Template or component | None | None. |
 | `A11Y-NITA-029` | Medium | Template or component | None | None. |
@@ -775,7 +785,6 @@ A recommendation can have more than one type. The fourth column names the platfo
 | `A11Y-NITA-015` | Medium | Template or component; content | None | None. |
 | `A11Y-NITA-008` | Medium | Content; template or component if the table field cannot output header cells | Craft CMS (table field) | None. |
 | `A11Y-NITA-002` | Medium | Template or component; content | None | NITA communications: the slightly darker link color, shared with My Transit Benefit (`A11Y-MTB-003`). |
-| `A11Y-NITA-031` | Medium | Template or component | fslightbox (lightbox library); YouTube player | DHD: whether fslightbox can be configured as an accessible dialog or must be replaced. |
 | `A11Y-NITA-020` | Medium | Template or component; NITA decision | None | NITA communications: keep the carousel with accessible controls, or replace it with a static list; the active indicator's color. |
 | `A11Y-NITA-009` | Medium | Template or component | None | None. |
 | `A11Y-NITA-021` | Medium | Template or component; NITA decision | None | None for a Go button. NITA: whether the Quick Links and map menus become lists of links. |
@@ -833,7 +842,7 @@ Linked services that NITA does not host were not audited: Google Maps, which rec
 - The review covers a representative sample of pages, components, journeys, and documents, not every page or interaction on the website.
 - Automated rules check only part of each WCAG criterion; no criterion is considered met on a clean automated result alone.
 - Forms are tested only with empty or invalid values; no form is submitted with valid data, so server-side errors and confirmation messages are not verified.
-- Mobile results come from Chromium device emulation. The planned VoiceOver session on macOS Safari and an iPhone ([script](voiceover-session-script.md)) was postponed by the team on 2026-12-01, so no screen reader has confirmed these results yet; names, roles, and states were read from Chrome's accessibility tree. When the session runs, it will test one screen reader (VoiceOver); others, such as JAWS, NVDA, and TalkBack, are not tested.
-- Documents are checked by machine only (`pdfinfo` and veraPDF for 11 PDFs, a script for the FOIA DOCX form); reading order, alternative-text quality, and whether tags match the content are not judged. About 836 other linked PDFs and 16 DOCX files were not checked.
+- Mobile results come from Chromium device emulation, except the steps tested with VoiceOver on an iPhone. The VoiceOver session on 2026-12-02 (macOS Safari and an iPhone) covered a selection of steps, chosen because their results could change a finding's conclusion or priority; the other names, roles, and states were read from Chrome's accessibility tree. One screen reader on one date does not represent every user; others, such as JAWS, NVDA, and TalkBack, were not tested. The viewing of the rider videos with sound, planned for the same session, was not done.
+- Documents are checked by machine (`pdfinfo` and veraPDF for the PDFs, a script for the FOIA DOCX form), and two of them were also opened with VoiceOver (the Spanish Ride Free brochure and the Title VI complaint form); reading order, alternative-text quality, and whether tags match the content are not judged. About 836 other linked PDFs and 16 DOCX files were not checked.
 - No testing with people with disabilities, and no access to the CMS, so authoring controls such as required alternative-text fields cannot be verified.
 - Which ADA Title II compliance date applies to NITA, and whether a rule exception applies to any content, are legal determinations outside this audit.
