@@ -1,6 +1,6 @@
 # Answer Engine Optimization (AEO) — mytransitbenefit.com
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-25 to 2026-11-26
@@ -126,7 +126,7 @@ Each recommendation is classified as **technical** (CMS configuration or templat
 | [`AEO-MTB-003`](#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all) | Editorial | Program team: each answer on enrollment, card and Ventra use, when funds arrive, unused funds, and fees, and the single support phone number. NITA communications: the archive note on the 2013 press release. |
 | [`AEO-MTB-002`](#no-page-opens-by-saying-what-the-program-is-and-who-runs-it) | Editorial | Program team and NITA communications: the program name and the opening wording, aligned with the entity description in GEO and the organization markup in [`SEO-MTB-004`](../02-seo/mytransitbenefit-com.md#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email). |
 
-## Positive Observations
+## Positive observations
 
 - **The 2026 limits are correct where they are stated in full.** Behind the Benefits and Employees give the separate $340 monthly limits for transit and parking, which match the federal limit cited in Google's AI Overview on 2026-11-26.
 - **Employees answers the parking question directly.** The “How you save” section states in its first sentences that employees can set aside money for transit and for parking.

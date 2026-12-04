@@ -1,6 +1,6 @@
 # User Experience (UX) — nita.illinois.gov
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-24 to 2026-11-30
@@ -435,7 +435,7 @@ Each recommendation is classified as **technical** (template, component, style, 
 | [`UX-NITA-012`](#site-auto-translates-based-on-browser-language-without-the-visitor-choosing-it) | Technical | NITA: whether automatic language detection is intended and, if it is kept, the wording of the notice. |
 | [`UX-NITA-015`](#footer-nearest-customer-service-location-sentence-renders-a-stray-duplicate-comma-in-spanish) | Editorial | None. |
 
-## Positive Observations
+## Positive observations
 
 - The language switcher offers seven real, distinct languages (Spanish, Polish, Arabic, Chinese (Simplified), Tagalog, Urdu, Gujarati) in addition to English — a strong fit for the Chicago region's rider demographics. This makes the defects in [`UX-NITA-001`](#hero-carousel-text-overlaps-itself-and-on-page-controls-in-translated-languages), [`002`](#first-hero-slide-is-not-translated-by-the-sites-translation-tool), [`003`](#automated-translation-mistranslates-riders-in-polish-navigation), and [`006`](#right-to-left-languages-arabic-urdu-are-translated-but-the-layout-is-not-mirrored) more consequential: the intent to serve these audiences is right, but execution gaps undermine it.
 - Header, typography, color palette, and button styling are consistent between the homepage and the two inner pages spot-checked (`/riders`, `/riders/paying-for-your-ride`); hovering primary navigation links produces clear visual feedback (link color change).

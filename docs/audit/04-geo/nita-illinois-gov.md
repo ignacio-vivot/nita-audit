@@ -1,6 +1,6 @@
 # Generative Engine Optimization (GEO) — nita.illinois.gov
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-26 to 2026-12-01
@@ -273,7 +273,7 @@ Each recommendation is classified as **technical** (CMS, template, server, or do
 | [`GEO-NITA-008`](#rta-era-posts-and-press-releases-do-not-say-on-the-page-that-the-rta-wrote-them-and-their-markup-credits-nita) | Technical and editorial | NITA CMS team and communications | NITA communications: the wording of the archive note, and which posts get a line linking current information. CMS team: the template and markup change for posts dated before 2026-09-01. |
 | [`GEO-NITA-006`](#the-blog-feed-is-titled-rta-and-no-page-links-to-it) | Technical | NITA CMS team | NITA communications: whether to keep the feed, and its title and description. |
 
-## Positive Observations
+## Positive observations
 
 - **Website open to AI crawler user agents:** `nita.illinois.gov` serves the same content to all 12 AI and search crawler user agents tested as to a plain request, and its `robots.txt` has no AI crawler rules ([Step 2 part A](../../../evidence/geo/2026-11-30/step2a/README.md)).
 - **Content in the raw HTML:** pages do not depend on JavaScript for their text. This includes the text inside tabbed sections, which crawlers that do not run scripts can read.

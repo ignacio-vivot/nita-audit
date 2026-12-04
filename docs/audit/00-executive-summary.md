@@ -1,8 +1,8 @@
-# Executive Summary
+# Executive summary
 
-This audit assessed [nita.illinois.gov](https://nita.illinois.gov/) and [mytransitbenefit.com](https://www.mytransitbenefit.com/) in five areas: digital accessibility and ADA Title II, search engine optimization (SEO), answer engine optimization (AEO), generative engine optimization (GEO), and user experience (UX). The audit ran from 2026-11-02 to 2026-12-03. It began with scoping and planning; the evidence behind the findings was collected from 2026-11-19 onward, through a crawl of both websites, automated and scripted checks, a manual review of representative pages, templates, user journeys, and key documents, a screen reader session with VoiceOver, and checks of how Google and AI platforms answer questions about NITA and the transit benefit program. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
+This audit assessed [nita.illinois.gov](https://nita.illinois.gov/) and [mytransitbenefit.com](https://www.mytransitbenefit.com/) in five areas: digital accessibility and ADA Title II, Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and User Experience (UX). The audit ran from 2026-11-02 to 2026-12-03. It began with scoping and planning; the evidence behind the findings was collected from 2026-11-19 onward, through a crawl of both websites, automated and scripted checks, a manual review of representative pages, templates, user journeys, and key documents, a screen reader session with VoiceOver, and checks of how Google and AI platforms answer questions about NITA and the transit benefit program. Evidence collection and analysis were AI-assisted; the audit team reviewed each result and the final report.
 
-## Overall Assessment
+## Overall assessment
 
 Both websites have a sound technical base. nita.illinois.gov can be crawled and indexed, its navigation is consistent across pages, and AI platforms state most facts about NITA correctly: 105 of the 115 answers checked were correct. My Transit Benefit redirects correctly to HTTPS, its four pages are indexable, and its savings calculators update as values are entered.
 
@@ -13,7 +13,7 @@ The audit found 144 issues: 111 on nita.illinois.gov and 33 on mytransitbenefit.
 
 Most fixes are changes to shared templates and components, so one change usually corrects many pages.
 
-## Key Findings
+## Key findings
 
 ### 1. Essential rider information is not accessible to everyone (nita.illinois.gov)
 
@@ -118,14 +118,14 @@ This audit identifies accessibility barriers and potential compliance risks; it 
 - **AI access:** nita.illinois.gov is open to AI crawlers, it is the source that AI platforms cite most for NITA, and its page structure is not what limits answer accuracy.
 - **My Transit Benefit:** the technical base is sound for its size, and the navigation, forms, and footer are consistent across its four pages.
 
-## Priority Overview
+## Priority overview
 
 Priorities follow the definitions in the project proposal: **Critical** for issues that need immediate attention, particularly accessibility and compliance risks; **High** for significant issues that affect usability, performance, or discoverability; **Medium** for improvements that meaningfully enhance the experience; **Low** for minor and longer-term enhancements.
 
 | Section | Website | Critical | High | Medium | Low | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| Accessibility and ADA | nita.illinois.gov | 1 | 5 | 18 | 14 | 38 |
-| Accessibility and ADA | mytransitbenefit.com | 0 | 0 | 5 | 9 | 14 |
+| Accessibility & ADA | nita.illinois.gov | 1 | 5 | 18 | 14 | 38 |
+| Accessibility & ADA | mytransitbenefit.com | 0 | 0 | 5 | 9 | 14 |
 | SEO | nita.illinois.gov | 0 | 1 | 9 | 17 | 27 |
 | SEO | mytransitbenefit.com | 0 | 0 | 4 | 4 | 8 |
 | AEO | nita.illinois.gov | 0 | 0 | 7 | 2 | 9 |
@@ -139,7 +139,7 @@ Priorities follow the definitions in the project proposal: **Critical** for issu
 
 The [roadmap](06-recommendations-and-roadmap.md) places 65 findings in the Immediate period, 69 in the Short term, and 10 in the Long term. Every Critical and High finding on nita.illinois.gov is in the Immediate period. The only High finding on mytransitbenefit.com, the missing translated version, is in the Long term, because it depends on a decision by NITA about scope.
 
-## Recommended Next Steps
+## Recommended next steps
 
 The roadmap sets out the full sequence of work. Four steps depend on NITA and should come first:
 
@@ -148,7 +148,7 @@ The roadmap sets out the full sequence of work. Four steps depend on NITA and sh
 3. **Approve the roadmap's Immediate period,** so that the web developer can start with the shared template and component changes, which correct many pages at once.
 4. **Take the decisions and confirmations that the section reports list before acting,** such as the channel for accommodation requests and whether My Transit Benefit should offer translations.
 
-## Scope and Limitations
+## Scope and limitations
 
 - **Sample:** the audit reviewed a representative sample of pages, templates, journeys, and documents, using public access only. It did not submit forms with valid data, sign in to any portal, or test with people with disabilities.
 - **Screen reader testing:** one screen reader (VoiceOver) was tested, on a selection of steps. Whether the rider videos show information only visually was not assessed.

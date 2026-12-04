@@ -1,6 +1,6 @@
 # Accessibility & ADA — mytransitbenefit.com
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-30 to 2026-12-02
@@ -17,7 +17,7 @@ The review found 14 issues: 5 Medium and 9 Low. No issue blocks a task on this w
 - **The contact form and the employer set-up guide:** the form's required fields are marked only with a low-contrast asterisk that assistive technology does not receive, and its personal-information fields do not support autofill; the set-up guide that employers use to join the program is an untagged PDF.
 - **Images, links, and contrast:** images and icons are named with file names and the logos with the former agency's name, four “Learn More” links lead to different pages, the current-page link falls just below the contrast minimum, and the hero caption loses its dark background at medium widths.
 
-Thirteen of the 14 recommendations are template or component changes for the web developer; 2 also involve content edits, and 1 is a document fix. Two need a decision from NITA: whether the header will have submenus, and whether the account portals open in the same tab ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
+Thirteen of the 14 recommendations are template or component changes for the web developer; 2 also involve content edits, and 1 is a document fix. Two need a decision from NITA: whether the header will have submenus, and whether the account portals open in the same tab ([recommendation types and confirmations](#recommendation-types-and-confirmations)).
 
 Positive results: the contact form is labeled correctly, the navigation and footer are identical on all four pages, and the pages reflow at 320 px without losing content. The keyboard review found a visible indicator on every focus stop, no traps, and focus that leaves the embedded map. The VoiceOver session on 2026-12-02 tested the calculator, the header menu, and the contact form, not these positive results.
 
@@ -284,7 +284,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.5 Identify Input Purpose (Level AA).
 
-## Recommendation types and dependencies
+## Recommendation types and confirmations
 
 Each recommendation is classified by the kind of work it needs:
 - **Template or component:** a change to a shared template, component, style, or CMS setting, usually made by the web developer (DHD).
@@ -319,7 +319,7 @@ A recommendation can have more than one type. The third column names the platfor
 
 The transit benefit account portals reached through Login are separate services and were not audited ([`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links)).
 
-## Positive Observations
+## Positive observations
 
 - The contact form labels every field with a connected `<label>` (how required fields are marked is covered in [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology)) ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
 - The navigation and footer are identical on all four pages, and every page declares `lang="en"` ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
