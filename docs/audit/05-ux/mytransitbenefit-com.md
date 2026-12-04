@@ -12,7 +12,7 @@
 The review found six issues: one High, three Medium, and two Low; none is Critical. Both savings calculators update as values are entered, and the navigation, forms, and footer are consistent across the four pages. The issues:
 
 - **No translated version (`UX-MTB-005`):** the website has no language switcher, unlike nita.illinois.gov, which offers seven languages.
-- **Layout at mobile and mid widths:** the Employers map never loads at mobile width (`UX-MTB-001`), and the hero caption becomes unreadable at some widths on three pages (`UX-MTB-002`).
+- **Layout at mobile and mid widths:** the Employers map is hidden behind its description panel at mobile width (`UX-MTB-001`), and the hero caption becomes unreadable at some widths on three pages (`UX-MTB-002`).
 - **Content accuracy:** the Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket (`UX-MTB-003`), and the prepaid card mixes the RTA and NITA names (`UX-MTB-004`).
 - **Path to enroll (`UX-MTB-006`):** the homepage says “Enroll Now and Save”, but new employers and employees can register only through buttons labeled “Login”.
 
@@ -25,7 +25,7 @@ Findings are listed in report order: by priority, then by user or business impac
 | ID | Finding | Priority | Complexity |
 | --- | --- | --- | --- |
 | [`UX-MTB-005`](#site-has-no-language-switcher-at-all-unlike-nitaillinoisgov) | Site has no language switcher at all, unlike nita.illinois.gov | High | High |
-| [`UX-MTB-001`](#embedded-arcgis-map-never-loads-at-mobile-width-leaving-a-text-filled-empty-box) | Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box | Medium | Medium |
+| [`UX-MTB-001`](#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width) | The Employers map is hidden behind its description panel at mobile width | Medium | Low |
 | [`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px) | Homepage hero caption becomes unreadable at a mid-width range (~861-1023px) | Medium | Low |
 | [`UX-MTB-003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket) | Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket | Medium | Low |
 | [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) | New employers and employees can reach registration only through buttons labeled “Login” | Low | Low |
@@ -64,15 +64,20 @@ Ordered by priority, then by user or business impact.
 - **Recommendation:** Evaluate adding the same translation mechanism nita.illinois.gov uses (or an equivalent) to mytransitbenefit.com, prioritized by the languages most common among the region's workforce. At minimum, confirm with the client whether this is an intentional scope decision (e.g., employer-facing content assumed English-fluent) or an oversight, since the employee-facing pages (`/employees`, the homepage) serve the same multilingual population as nita.illinois.gov.
 - **Implementation complexity:** High (adding a sitewide translation layer, or integrating an existing one, to a second site)
 
-### Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box
+### The Employers map is hidden behind its description panel at mobile width
 
 - **Finding ID:** UX-MTB-001
-- **Page or component:** `https://www.mytransitbenefit.com/employers`, "Transit Benefit Fare Program" map embed (below "New law requires employers to offer transit benefits")
+- **Page or component:** [I'm an Employer](https://www.mytransitbenefit.com/employers), “Transit Benefit Fare Program” map embed, an ArcGIS Instant App below “New law requires employers to offer transit benefits”
 - **Priority:** Medium
-- **Evidence:** Observed at 375×812 on 2026-11-29. The embed is an `<iframe>` pointing to an ArcGIS Instant App (`https://rtagis.maps.arcgis.com/apps/instant/basic/index.html?appid=...`) with a valid, correctly-sized bounding box (327×262px). However, a full network request log of the page load shows the iframe's request is never made at all — no request to `arcgis.com` appears, on first load or after scrolling the embed into view and waiting. With the map never rendering, the surrounding paragraph text ("...or part-time employees located within a mile of fixed-route transit service inside the six-county RTA region will be required to offer employees this program. See if your employer qualifies using this map...") visually shows through inside the empty widget box, overlapping the "Find address or place" search field — reproduced consistently across page reloads, not a one-time timing artifact. It works correctly at desktop width (~800px), as checked on 2026-11-26, so the failure is width- or breakpoint-specific, not a broken embed outright. A second capture on 2026-11-29 shows the same text-bleed pattern. Screenshots: [`employers-map-widget-text-bleed-mobile-reviewer.png`](../../../evidence/ux/mytransitbenefit-com/2026-11-29/employers-map-widget-text-bleed-mobile-reviewer.png) (second capture), [`employers-map-widget-text-bleed-mobile.jpg`](../../../evidence/ux/mytransitbenefit-com/2026-11-29/employers-map-widget-text-bleed-mobile.jpg) (reproduced).
-- **Impact:** A mobile visitor — plausibly the majority on this page, an employer checking "whether their company qualifies" under the new law — cannot see the eligibility map at all, only an unreadable overlap of search-box placeholder and body text. The page's own call to action ("See if your employer qualifies using this map") is unusable on mobile, for the one interactive tool the page offers.
-- **Recommendation:** Confirm with the ArcGIS Instant App provider whether the embed has a minimum-width requirement or a lazy-load condition that fails to trigger inside this page's layout at mobile breakpoints; if so, either load the iframe unconditionally (remove the lazy-load gate) or switch to a static map image with a link to the full interactive version at narrow widths.
-- **Implementation complexity:** Medium
+- **Evidence:** First observed on 2026-11-29 at 375×812 ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-11-29/employers-map-widget-text-bleed-mobile.jpg)), and rechecked on 2026-12-04 at 375×812 and 1280×800 ([recheck notes](../../../evidence/ux/mytransitbenefit-com/2026-12-04/README.md)):
+  - The embed's height is set to 80% of its width, so at 375 px it measures 327×262 px.
+  - At that size the map app loads, with its header and its “Find address or place” search box, but its description panel fills the whole embed and the map is not visible. The search box sits on top of the panel's text, and no close control is visible ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-04/employers-map-embed-375px-description-panel.jpg)).
+  - The text in the panel is the app's own description, not the page's paragraph. It reads “inside the six-county RTA region will be required to offer employees this program. See if your employer qualifies using this map.”, while the page says “six-county NITA region”.
+  - Opened on its own at 375×812, the same app shows the map, with the description in a panel at the bottom that has a close button ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-04/arcgis-app-standalone-375x812.jpg)).
+  - At 1280×800 the embed measures 1217×974 px and the map is visible, with the description in a small box in a corner ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-04/employers-map-embed-1280px.jpg)).
+- **Impact:** An employer who opens the page on a phone to check whether their business is covered by the law cannot see the map the page offers for that purpose (“See if your employer qualifies using this map”). They see only overlapping text and a search box, and the text still names the RTA.
+- **Recommendation:** Give the map a taller embed at mobile widths, for example a minimum height of 480 px instead of a height set to 80% of the width, or show a static map image on small screens with an “Open the interactive map” link to the full-screen app. Test the result at 360 and 375 px. Ask the map's owner to update the app description, which still says “six-county RTA region”. A click-to-load preview also removes the map's weight from the initial page load (`SEO-MTB-006`).
+- **Implementation complexity:** Low
 
 ### Homepage hero caption becomes unreadable at a mid-width range (~861-1023px)
 
@@ -128,7 +133,7 @@ Each recommendation is classified as **technical** (template, component, style, 
 | Finding | Type | Confirm before acting |
 | --- | --- | --- |
 | `UX-MTB-005` | Technical | NITA and the program team: whether English only is intentional; if not, which languages and which translation service to use. |
-| `UX-MTB-001` | Technical | Web developer, with the owner of the ArcGIS map: why the embed does not load at mobile width, or whether to use a static map with a link. |
+| `UX-MTB-001` | Technical and editorial | Web developer: a taller embed or a static preview on phones, decided together with `SEO-MTB-006`. Owner of the ArcGIS map: the RTA wording in the map's description. |
 | `UX-MTB-002` | Technical | None. |
 | `UX-MTB-003` | Technical | Program team: the correct tax rate for the bracket, and a check of the Employer calculator's rates. |
 | `UX-MTB-006` | Technical and editorial | Program team, with the portal operator (Edenred): the button wording and whether the new-account pages can be linked directly. |

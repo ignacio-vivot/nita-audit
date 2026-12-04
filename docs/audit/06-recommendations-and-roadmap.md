@@ -101,7 +101,7 @@ The periods also take into account the following:
   - give paginated listings self-referencing canonicals, after confirming that they should be indexed (`SEO-NITA-005`);
   - correct the structured data types, logo, `sameAs`, and press-release breadcrumbs (`SEO-NITA-016`).
 - **Performance (both websites):**
-  - compress and resize the My Transit Benefit masthead images, add caching headers, and load the Employers map on demand (`SEO-MTB-006`);
+  - compress and resize the My Transit Benefit masthead images, and add caching headers (`SEO-MTB-006`; the Employers map is listed with `UX-MTB-001`);
   - defer the Weglot script, limit reCAPTCHA to the form, and optimize the slider images on nita.illinois.gov (`SEO-NITA-020`).
 - **Answer passages on rider pages (nita.illinois.gov):**
   - add visible fare and ADA Paratransit answer passages, and move the paratransit accordions into the ADA Paratransit section (`AEO-NITA-001`);
@@ -139,7 +139,7 @@ The periods also take into account the following:
   - update the Meeting Materials filters in place instead of reloading the page (`UX-NITA-026`);
   - add introductory copy before the Contact page form (`UX-NITA-024`).
 - **My Transit Benefit map and card:**
-  - confirm with the ArcGIS provider why the Employers map fails on mobile, then fix it (`UX-MTB-001`);
+  - replace the Employers map embed with a static preview that opens the interactive map, or make the embed taller on phones, and ask the map's owner to update its RTA description (`UX-MTB-001`, `SEO-MTB-006`);
   - correct the mixed RTA and NITA names on the prepaid card page as part of the planned card redesign (`UX-MTB-004`).
 - **Accessibility decisions for NITA (nita.illinois.gov):**
   - name the channel for accommodation requests instead of “the form to the right” (`A11Y-NITA-037`);

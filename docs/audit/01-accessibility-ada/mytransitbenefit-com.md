@@ -315,7 +315,7 @@ A recommendation can have more than one type. The third column names the platfor
 
 - **Craft CMS:** the asset fields that fill alternative text from the file name (`A11Y-MTB-014`), the same pattern as on nita.illinois.gov.
 - **Freeform (Craft CMS forms plugin) and reCAPTCHA:** the contact form (`A11Y-MTB-012`, `004`). reCAPTCHA itself caused no finding ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
-- **ArcGIS:** the map on Employers. No accessibility finding; it has zoom buttons as well as dragging, and the text before it states the rule it illustrates. Its loading problem on phones is `UX-MTB-001`.
+- **ArcGIS:** the map on Employers. No accessibility finding; it has zoom buttons as well as dragging, and the text before it states the rule it illustrates. Its display problem on phones, where the description panel covers the map, is `UX-MTB-001`.
 
 The transit benefit account portals reached through Login are separate services and were not audited (`A11Y-MTB-011`).
 
