@@ -120,7 +120,7 @@ This audit identifies accessibility barriers and potential compliance risks; it 
 
 ## Priority overview
 
-Priorities follow the definitions in the project proposal: **Critical** for issues that need immediate attention, particularly accessibility and compliance risks; **High** for significant issues that affect usability, performance, or discoverability; **Medium** for improvements that meaningfully enhance the experience; **Low** for minor and longer-term enhancements.
+Priorities follow the definitions in the project proposal: **Critical** for issues that need immediate attention, particularly accessibility and compliance risks; **High** for significant issues that affect usability, performance, or discoverability; **Medium** for improvements that meaningfully enhance the experience; **Low** for minor and longer-term enhancements. Each section rates priority from its own perspective, so the same component can carry different priorities in two sections: for example, the footer that makes pages scroll sideways on narrow screens is High in UX and Low in Accessibility & ADA.
 
 | Section | Website | Critical | High | Medium | Low | Total |
 | --- | --- | --- | --- | --- | --- | --- |
