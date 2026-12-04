@@ -10,7 +10,7 @@ Independent audit of NITA's public digital platforms for DHD Marketing. The audi
 - Assess accessibility against WCAG 2.1 Level AA and identify potential ADA Title II risks. This audit is not a legal certification.
 - Review SEO, answer-engine readiness (AEO), generative-engine readiness (GEO), and user experience (UX).
 - Prioritize practical recommendations and prepare an action plan.
-- Produce a final PDF report after the Markdown audit content is complete and reviewed.
+- Produce the final report after the Markdown audit content is complete and reviewed: assembled in a Google Doc and delivered as a PDF exported from it.
 
 ## Scope and method
 
@@ -35,6 +35,7 @@ Organize the audit **by section, with a separate subsection or file for each web
 ├── README.md
 ├── docs/
 │   ├── project-overview.md
+│   ├── internal-final-document-assembly.md
 │   └── audit/
 │       ├── 00-executive-summary.md
 │       ├── 01-accessibility-ada/
@@ -64,7 +65,7 @@ Organize the audit **by section, with a separate subsection or file for each web
 │       │   └── mytransitbenefit-com.md
 │       └── 06-recommendations-and-roadmap.md
 └── report/
-    └── nita-website-audit.pdf  (final deliverable, when ready)
+    └── nita-website-audit.pdf  (final deliverable, exported from the Google Doc, when ready)
 ```
 
 ## Finding template
@@ -91,24 +92,26 @@ For accessibility findings, include the relevant WCAG success criterion when it 
 2. Record observations and evidence in the relevant section and site file.
 3. Review and deduplicate findings; assign priority and implementation complexity.
 4. Write the cross-site executive summary and recommended action plan.
-5. Assemble the reviewed Markdown into a structured PDF with screenshots and references where appropriate.
+5. Assemble the reviewed Markdown into the final Google Doc, part by part, then export it to PDF (see [Final document assembly](docs/internal-final-document-assembly.md)).
 
 ## Final deliverable contents
 
-Team decision (2026-12-03): the PDF delivered to the client contains only the following files, in this order:
+Team decision (2026-12-03): the report delivered to the client contains only the following files, in this order:
 
 1. `docs/audit/00-executive-summary.md`
 2. The site reports of each section: `nita-illinois-gov.md` and `mytransitbenefit-com.md` in `01-accessibility-ada/`, `02-seo/`, `03-aeo/`, `04-geo/`, and `05-ux/`
 3. `docs/audit/06-recommendations-and-roadmap.md`
 
-Screenshots referenced in the reports are embedded in the PDF.
+Screenshots referenced in the reports are embedded in the final document.
+
+Team decision (2026-12-04): the final document is assembled in a Google Doc, with a report cover, a table of contents, and a cover for each of the five sections; the team reviews it there and exports it to PDF. The process, open points, and checks are in [Final document assembly](docs/internal-final-document-assembly.md).
 
 The following stay internal and are shared only if the client asks: the section work plans (`*-audit-plan.md`), the review matrices (`*-review-matrix.md`), the VoiceOver session scripts (full and short), `authoring-guide.md`, the `docs/internal-*` files, and everything under `evidence/` (crawls, CSVs, scripts, READMEs).
 
 Because of this, the site reports must stand on their own:
 
 - Each report states its own coverage (pages or sample reviewed, controls checked, and what could not be verified) instead of pointing to the review matrix.
-- Links to repository files (evidence, matrices, plans) are kept in the Markdown: it is the internal, fully documented version, and every figure stays traceable to its evidence. They are removed only when the PDF is generated (see below).
+- Links to repository files (evidence, matrices, plans) are kept in the Markdown: it is the internal, fully documented version, and every figure stays traceable to its evidence. They are removed only when the final document is assembled (see below).
 
 ### One place for each piece of information
 
@@ -121,19 +124,19 @@ Team decision (2026-12-04): a piece of information is written in one deliverable
 | Timing (Immediate, Short-term, Long-term), the order of work, and which changes go together | The roadmap only. Each finding appears in one period; the roadmap has no table that repeats priority or complexity |
 | Cross-site overview, priority counts, and the first steps that depend on NITA | The executive summary, without technical lists or finding-by-finding actions |
 
-### Evidence links in the PDF export
+### Links in the final document
 
-Team decision (2026-12-03). The Markdown keeps every evidence link; the PDF export transforms links as follows:
+Team decision (2026-12-03). The Markdown keeps every evidence link; when the final document is assembled (Google Doc and the PDF exported from it), links are transformed as follows:
 
-| Link in the Markdown | In the PDF |
+| Link in the Markdown | In the final document |
 | --- | --- |
 | Screenshot or image in the repository (`.png`, `.jpg`) | Embedded as an image, captioned with its file name. |
 | Public URL (`https://…`): audited pages, partner websites, documentation | Kept as a clickable link. |
-| Finding ID linked to its finding, in the same report or in another deliverable, for example ``[`A11Y-NITA-015`](../01-accessibility-ada/nita-illinois-gov.md#…)`` | Kept as a clickable link to the finding inside the PDF (team decision, 2026-12-04). This is the only repository link the PDF keeps. |
+| Finding ID linked to its finding, in the same report or in another deliverable, for example ``[`A11Y-NITA-015`](../01-accessibility-ada/nita-illinois-gov.md#…)`` | Kept as a clickable link to the finding inside the document (team decision, 2026-12-04). This is the only repository link the final document keeps. |
 | Repository file in parentheses at the end of a sentence, for example `… on 2026-11-20 ([step2a-live-checks.txt](../../../evidence/…))` | The whole parenthesis is removed. |
 | Repository file inside the sentence | The link text is kept as plain text; the link is removed. |
 
-For this to work, every sentence must read correctly without its evidence links: put the evidence link in parentheses at the end of the sentence, and keep the fact itself (figure, affected URL, quotation) in the text. Text that stays in the PDF must not refer to internal steps; link text inside a removed parenthesis may keep an internal label.
+For this to work, every sentence must read correctly without its evidence links: put the evidence link in parentheses at the end of the sentence, and keep the fact itself (figure, affected URL, quotation) in the text. Text that stays in the final document must not refer to internal steps; link text inside a removed parenthesis may keep an internal label.
 
 If the client asks for the evidence, share the repository or a copy of `evidence/` separately; the Markdown links work there as they are.
 - Reports do not refer to internal work-plan steps (“Step 2 part C”) or to the team's internal workflow. See the [authoring guide](docs/audit/authoring-guide.md#7-language-and-formatting).
