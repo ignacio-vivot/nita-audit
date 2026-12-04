@@ -19,39 +19,39 @@ Most recommendations are template and component changes for the web developer; s
 
 ### Findings at a glance
 
-Findings are listed in report order: by priority, then by user or business impact. IDs are stable references assigned when each finding was created, so they are not consecutive. Timing follows the [roadmap](../06-recommendations-and-roadmap.md); for `UX-NITA-004`, the optional guided eligibility tool is High complexity and Long-term.
+Findings are listed in report order: by priority, then by user or business impact. IDs are stable references assigned when each finding was created, so they are not consecutive. For `UX-NITA-004`, the optional guided eligibility tool is High complexity.
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
-| [`UX-NITA-001`](#hero-carousel-text-overlaps-itself-and-on-page-controls-in-translated-languages) | Hero carousel text overlaps itself and on-page controls in translated languages | High | Medium | Immediate |
-| [`UX-NITA-006`](#right-to-left-languages-arabic-urdu-are-translated-but-the-layout-is-not-mirrored) | Right-to-left languages (Arabic, Urdu) are translated but the layout is not mirrored | High | Medium | Immediate |
-| [`UX-NITA-011`](#logo-renders-at-a-tiny-size-across-a-wide-range-of-intermediate-viewport-widths) | Logo renders at a tiny size across a wide range of intermediate viewport widths | High | Low | Immediate |
-| [`UX-NITA-010`](#tabbed-sections-are-hard-to-use-at-tablet-and-mobile-widths-because-switching-tabs-requires-repeated-scrolling) | Tabbed sections are hard to use at tablet and mobile widths because switching tabs requires repeated scrolling | High | Medium | Immediate |
-| [`UX-NITA-017`](#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-950px-causing-page-wide-horizontal-scroll) | Footer's three-column layout overflows the viewport at tablet widths (~768-950px), causing page-wide horizontal scroll | High | Medium | Immediate |
-| [`UX-NITA-018`](#intro-banner-component-silently-hides-page-text-when-it-is-longer-than-the-adjacent-photo-is-tall) | Intro banner component silently hides page text when it is longer than the adjacent photo is tall | High | Medium | Immediate |
-| [`UX-NITA-019`](#fare-comparison-tables-overflow-the-viewport-at-mobile-width-hiding-columns-with-no-scroll-affordance) | Fare comparison tables overflow the viewport at mobile width, hiding columns with no scroll affordance | High | Medium | Immediate |
-| [`UX-NITA-021`](#projects-table-is-silently-clipped-at-mobile-width-with-no-scroll-or-indicator-that-content-is-missing) | Projects table is silently clipped at mobile width, with no scroll or indicator that content is missing | High | Medium | Immediate |
-| [`UX-NITA-022`](#mega-menu-sub-pages-are-styled-as-plain-description-text-with-no-visible-link-affordance) | Mega-menu sub-pages are styled as plain description text, with no visible link affordance | High | Low | Immediate |
-| [`UX-NITA-023`](#ride-safe-app-hero-heading-is-clipped-off-screen-at-mobile-and-tablet-widths) | Ride Safe App hero heading is clipped off-screen at mobile and tablet widths | High | Low | Immediate |
-| [`UX-NITA-029`](#ride-safe-apps-text-button-is-a-phone-call-link-not-a-text-message-link) | Ride Safe App's "Text" button is a phone-call link, not a text-message link | High | Low | Immediate |
-| [`UX-NITA-025`](#were-here-to-help-section-on-contact-has-an-unexplained-280-330px-blank-gap-before-its-content) | "We're Here to Help" section on Contact has an unexplained 280-330px blank gap before its content | Medium | Low | Immediate |
-| [`UX-NITA-026`](#selecting-a-meeting-materials-filter-reloads-the-page-and-scrolls-to-top-losing-context-on-mobile) | Selecting a Meeting Materials filter reloads the page and scrolls to top, losing context on mobile | Medium | Medium | Short-term |
-| [`UX-NITA-027`](#blog-tag-archive-pages-give-no-visible-indication-of-which-tag-is-being-viewed) | Blog tag archive pages give no visible indication of which tag is being viewed | Medium | Low | Immediate |
-| [`UX-NITA-028`](#blog-article-newsletter-sidebar-leaves-a-large-empty-colored-block-on-long-articles-at-desktop) | Blog article newsletter sidebar leaves a large empty colored block on long articles, at desktop | Medium | Low | Immediate |
-| [`UX-NITA-002`](#first-hero-slide-is-not-translated-by-the-sites-translation-tool) | First hero slide is not translated by the site's translation tool | Medium | Medium | Short-term |
-| [`UX-NITA-003`](#automated-translation-mistranslates-riders-in-polish-navigation) | Automated translation mistranslates "Riders" in Polish navigation | Medium | Low | Immediate |
-| [`UX-NITA-004`](#homepage-body-offers-no-visible-path-to-key-tasks-below-the-hero) | Homepage body offers no visible path to key tasks below the hero | Medium | Low to Medium | Short-term |
-| [`UX-NITA-007`](#mobile-navigation-menu-does-not-cover-the-full-screen) | Mobile navigation menu does not cover the full screen | Medium | Low | Immediate |
-| [`UX-NITA-008`](#trip-planner-silently-redirects-to-google-maps-with-no-warning) | Trip Planner silently redirects to Google Maps with no warning | Medium | Low | Immediate |
-| [`UX-NITA-009`](#neighborhood-maps-and-bus-connection-maps-dropdowns-list-20-options-in-no-discernible-order) | "Neighborhood Maps" and "Bus Connection Maps" dropdowns list 20+ options in no discernible order | Medium | Low | Immediate |
-| [`UX-NITA-013`](#buttons-give-no-visible-hover-feedback-on-desktop-unlike-navigation-links) | Buttons give no visible hover feedback on desktop, unlike navigation links | Medium | Low | Immediate |
-| [`UX-NITA-020`](#transit-mode-sections-have-an-oversized-gap-and-misaligned-columns-between-the-photo-row-and-the-text-row-below-it) | "Transit mode" sections have an oversized gap and misaligned columns between the photo row and the text row below it | Medium | Low | Immediate |
-| [`UX-NITA-014`](#footer-contact-icons-shrink-when-their-adjacent-text-wraps-to-more-lines) | Footer contact icons shrink when their adjacent text wraps to more lines | Medium | Low | Immediate |
-| [`UX-NITA-016`](#footer-contact-forms-email-and-home-phone-fields-misalign-when-one-label-wraps-to-more-lines-than-the-other) | Footer contact form's "Email" and "Home Phone" fields misalign when one label wraps to more lines than the other | Medium | Low | Immediate |
-| [`UX-NITA-024`](#contact-page-goes-directly-from-heading-to-form-with-no-introductory-copy) | Contact page goes directly from heading to form, with no introductory copy | Low | Low | Short-term |
-| [`UX-NITA-005`](#riders-the-largest-and-most-frequent-audience-has-no-more-visual-weight-than-smaller-institutional-audiences) | Riders, the largest and most frequent audience, has no more visual weight than smaller institutional audiences | Low | Medium | Long-term |
-| [`UX-NITA-012`](#site-auto-translates-based-on-browser-language-without-the-visitor-choosing-it) | Site auto-translates based on browser language without the visitor choosing it | Low | Low | Short-term |
-| [`UX-NITA-015`](#footer-nearest-customer-service-location-sentence-renders-a-stray-duplicate-comma-in-spanish) | Footer "nearest customer service location" sentence renders a stray duplicate comma in Spanish | Low | Low | Short-term |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`UX-NITA-001`](#hero-carousel-text-overlaps-itself-and-on-page-controls-in-translated-languages) | Hero carousel text overlaps itself and on-page controls in translated languages | High | Medium |
+| [`UX-NITA-006`](#right-to-left-languages-arabic-urdu-are-translated-but-the-layout-is-not-mirrored) | Right-to-left languages (Arabic, Urdu) are translated but the layout is not mirrored | High | Medium |
+| [`UX-NITA-011`](#logo-renders-at-a-tiny-size-across-a-wide-range-of-intermediate-viewport-widths) | Logo renders at a tiny size across a wide range of intermediate viewport widths | High | Low |
+| [`UX-NITA-010`](#tabbed-sections-are-hard-to-use-at-tablet-and-mobile-widths-because-switching-tabs-requires-repeated-scrolling) | Tabbed sections are hard to use at tablet and mobile widths because switching tabs requires repeated scrolling | High | Medium |
+| [`UX-NITA-017`](#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-950px-causing-page-wide-horizontal-scroll) | Footer's three-column layout overflows the viewport at tablet widths (~768-950px), causing page-wide horizontal scroll | High | Medium |
+| [`UX-NITA-018`](#intro-banner-component-silently-hides-page-text-when-it-is-longer-than-the-adjacent-photo-is-tall) | Intro banner component silently hides page text when it is longer than the adjacent photo is tall | High | Medium |
+| [`UX-NITA-019`](#fare-comparison-tables-overflow-the-viewport-at-mobile-width-hiding-columns-with-no-scroll-affordance) | Fare comparison tables overflow the viewport at mobile width, hiding columns with no scroll affordance | High | Medium |
+| [`UX-NITA-021`](#projects-table-is-silently-clipped-at-mobile-width-with-no-scroll-or-indicator-that-content-is-missing) | Projects table is silently clipped at mobile width, with no scroll or indicator that content is missing | High | Medium |
+| [`UX-NITA-022`](#mega-menu-sub-pages-are-styled-as-plain-description-text-with-no-visible-link-affordance) | Mega-menu sub-pages are styled as plain description text, with no visible link affordance | High | Low |
+| [`UX-NITA-023`](#ride-safe-app-hero-heading-is-clipped-off-screen-at-mobile-and-tablet-widths) | Ride Safe App hero heading is clipped off-screen at mobile and tablet widths | High | Low |
+| [`UX-NITA-029`](#ride-safe-apps-text-button-is-a-phone-call-link-not-a-text-message-link) | Ride Safe App's "Text" button is a phone-call link, not a text-message link | High | Low |
+| [`UX-NITA-025`](#were-here-to-help-section-on-contact-has-an-unexplained-280-330px-blank-gap-before-its-content) | "We're Here to Help" section on Contact has an unexplained 280-330px blank gap before its content | Medium | Low |
+| [`UX-NITA-026`](#selecting-a-meeting-materials-filter-reloads-the-page-and-scrolls-to-top-losing-context-on-mobile) | Selecting a Meeting Materials filter reloads the page and scrolls to top, losing context on mobile | Medium | Medium |
+| [`UX-NITA-027`](#blog-tag-archive-pages-give-no-visible-indication-of-which-tag-is-being-viewed) | Blog tag archive pages give no visible indication of which tag is being viewed | Medium | Low |
+| [`UX-NITA-028`](#blog-article-newsletter-sidebar-leaves-a-large-empty-colored-block-on-long-articles-at-desktop) | Blog article newsletter sidebar leaves a large empty colored block on long articles, at desktop | Medium | Low |
+| [`UX-NITA-002`](#first-hero-slide-is-not-translated-by-the-sites-translation-tool) | First hero slide is not translated by the site's translation tool | Medium | Medium |
+| [`UX-NITA-003`](#automated-translation-mistranslates-riders-in-polish-navigation) | Automated translation mistranslates "Riders" in Polish navigation | Medium | Low |
+| [`UX-NITA-004`](#homepage-body-offers-no-visible-path-to-key-tasks-below-the-hero) | Homepage body offers no visible path to key tasks below the hero | Medium | Low to Medium |
+| [`UX-NITA-007`](#mobile-navigation-menu-does-not-cover-the-full-screen) | Mobile navigation menu does not cover the full screen | Medium | Low |
+| [`UX-NITA-008`](#trip-planner-silently-redirects-to-google-maps-with-no-warning) | Trip Planner silently redirects to Google Maps with no warning | Medium | Low |
+| [`UX-NITA-009`](#neighborhood-maps-and-bus-connection-maps-dropdowns-list-20-options-in-no-discernible-order) | "Neighborhood Maps" and "Bus Connection Maps" dropdowns list 20+ options in no discernible order | Medium | Low |
+| [`UX-NITA-013`](#buttons-give-no-visible-hover-feedback-on-desktop-unlike-navigation-links) | Buttons give no visible hover feedback on desktop, unlike navigation links | Medium | Low |
+| [`UX-NITA-020`](#transit-mode-sections-have-an-oversized-gap-and-misaligned-columns-between-the-photo-row-and-the-text-row-below-it) | "Transit mode" sections have an oversized gap and misaligned columns between the photo row and the text row below it | Medium | Low |
+| [`UX-NITA-014`](#footer-contact-icons-shrink-when-their-adjacent-text-wraps-to-more-lines) | Footer contact icons shrink when their adjacent text wraps to more lines | Medium | Low |
+| [`UX-NITA-016`](#footer-contact-forms-email-and-home-phone-fields-misalign-when-one-label-wraps-to-more-lines-than-the-other) | Footer contact form's "Email" and "Home Phone" fields misalign when one label wraps to more lines than the other | Medium | Low |
+| [`UX-NITA-024`](#contact-page-goes-directly-from-heading-to-form-with-no-introductory-copy) | Contact page goes directly from heading to form, with no introductory copy | Low | Low |
+| [`UX-NITA-005`](#riders-the-largest-and-most-frequent-audience-has-no-more-visual-weight-than-smaller-institutional-audiences) | Riders, the largest and most frequent audience, has no more visual weight than smaller institutional audiences | Low | Medium |
+| [`UX-NITA-012`](#site-auto-translates-based-on-browser-language-without-the-visitor-choosing-it) | Site auto-translates based on browser language without the visitor choosing it | Low | Low |
+| [`UX-NITA-015`](#footer-nearest-customer-service-location-sentence-renders-a-stray-duplicate-comma-in-spanish) | Footer "nearest customer service location" sentence renders a stray duplicate comma in Spanish | Low | Low |
 
 ## Coverage
 
@@ -403,37 +403,37 @@ Findings are listed in report order: by priority, then by user or business impac
 
 Each recommendation is classified as **technical** (template, component, style, or CMS changes, usually made by the web developer), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA, the web developer, or another owner should decide or confirm before acting. Changes to shared components should be tested in every language the switcher offers and at desktop, tablet, and mobile widths before they are published.
 
-| Finding | Priority | Type | Confirm before acting |
-| --- | --- | --- | --- |
-| `UX-NITA-001` | High | Technical | None. Test the fix in every language offered and at tablet width. |
-| `UX-NITA-006` | High | Technical | None. |
-| `UX-NITA-011` | High | Technical | None. |
-| `UX-NITA-010` | High | Technical | NITA communications and web developer: sticky tab headers or an accordion at tablet and mobile widths. Same component as `A11Y-NITA-019`. |
-| `UX-NITA-017` | High | Technical | None. |
-| `UX-NITA-018` | High | Technical | None. |
-| `UX-NITA-019` | High | Technical | NITA communications: scrolling tables or restacked cards for the fare tables on small screens. |
-| `UX-NITA-021` | High | Technical | None. |
-| `UX-NITA-022` | High | Technical | NITA communications: the style of sub-page links in the menus. |
-| `UX-NITA-023` | High | Technical | None. |
-| `UX-NITA-029` | High | Technical | Safety program team: that the number accepts text messages. |
-| `UX-NITA-025` | Medium | Technical and editorial | NITA communications: the subtitle text, or its removal. |
-| `UX-NITA-026` | Medium | Technical | None. |
-| `UX-NITA-027` | Medium | Technical and editorial | None. |
-| `UX-NITA-028` | Medium | Technical | None. |
-| `UX-NITA-002` | Medium | Technical | None. |
-| `UX-NITA-003` | Medium | Editorial | NITA communications: the Polish term for “Riders”, ideally from a Polish speaker, and who reviews navigation terms in each language. |
-| `UX-NITA-004` | Medium | Technical and editorial | NITA communications: the homepage entry points. NITA: whether to pursue a guided eligibility tool later. |
-| `UX-NITA-007` | Medium | Technical | None. Make the change with the mobile menu fix in `A11Y-NITA-030`. |
-| `UX-NITA-008` | Medium | Technical and editorial | NITA communications: the note that the Trip Planner uses Google Maps. |
-| `UX-NITA-009` | Medium | Editorial | NITA: alphabetical order or a geographic grouping. |
-| `UX-NITA-013` | Medium | Technical | NITA communications: the button hover style, consistent with links. |
-| `UX-NITA-020` | Medium | Technical | None. |
-| `UX-NITA-014` | Medium | Technical | None. |
-| `UX-NITA-016` | Medium | Technical | None. |
-| `UX-NITA-024` | Low | Editorial | NITA communications: the purpose of the form, who answers, and the expected response time. |
-| `UX-NITA-005` | Low | Technical and editorial | NITA: which audience the website should prioritize, before any change. |
-| `UX-NITA-012` | Low | Technical | NITA: whether automatic language detection is intended and, if it is kept, the wording of the notice. |
-| `UX-NITA-015` | Low | Editorial | None. |
+| Finding | Type | Confirm before acting |
+| --- | --- | --- |
+| `UX-NITA-001` | Technical | None. Test the fix in every language offered and at tablet width. |
+| `UX-NITA-006` | Technical | None. |
+| `UX-NITA-011` | Technical | None. |
+| `UX-NITA-010` | Technical | NITA communications and web developer: sticky tab headers or an accordion at tablet and mobile widths. Same component as `A11Y-NITA-019`. |
+| `UX-NITA-017` | Technical | None. |
+| `UX-NITA-018` | Technical | None. |
+| `UX-NITA-019` | Technical | NITA communications: scrolling tables or restacked cards for the fare tables on small screens. |
+| `UX-NITA-021` | Technical | None. |
+| `UX-NITA-022` | Technical | NITA communications: the style of sub-page links in the menus. |
+| `UX-NITA-023` | Technical | None. |
+| `UX-NITA-029` | Technical | Safety program team: that the number accepts text messages. |
+| `UX-NITA-025` | Technical and editorial | NITA communications: the subtitle text, or its removal. |
+| `UX-NITA-026` | Technical | None. |
+| `UX-NITA-027` | Technical and editorial | None. |
+| `UX-NITA-028` | Technical | None. |
+| `UX-NITA-002` | Technical | None. |
+| `UX-NITA-003` | Editorial | NITA communications: the Polish term for “Riders”, ideally from a Polish speaker, and who reviews navigation terms in each language. |
+| `UX-NITA-004` | Technical and editorial | NITA communications: the homepage entry points. NITA: whether to pursue a guided eligibility tool later. |
+| `UX-NITA-007` | Technical | None. Make the change with the mobile menu fix in `A11Y-NITA-030`. |
+| `UX-NITA-008` | Technical and editorial | NITA communications: the note that the Trip Planner uses Google Maps. |
+| `UX-NITA-009` | Editorial | NITA: alphabetical order or a geographic grouping. |
+| `UX-NITA-013` | Technical | NITA communications: the button hover style, consistent with links. |
+| `UX-NITA-020` | Technical | None. |
+| `UX-NITA-014` | Technical | None. |
+| `UX-NITA-016` | Technical | None. |
+| `UX-NITA-024` | Editorial | NITA communications: the purpose of the form, who answers, and the expected response time. |
+| `UX-NITA-005` | Technical and editorial | NITA: which audience the website should prioritize, before any change. |
+| `UX-NITA-012` | Technical | NITA: whether automatic language detection is intended and, if it is kept, the wording of the notice. |
+| `UX-NITA-015` | Editorial | None. |
 
 ## Positive Observations
 

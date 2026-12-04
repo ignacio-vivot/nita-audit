@@ -28,10 +28,10 @@ Each website file within an audit section should use this structure:
 Briefly state the overall observation for this section and website. If the review is not complete, label this as a draft.
 
 ### Findings at a glance
-When the file has more than five findings, end the summary with this table, one row per finding in report order. Link each ID to its finding heading. Add the Timing column once the roadmap groups the findings, using the same values as the roadmap.
+When the file has more than five findings, end the summary with this table, one row per finding in report order. Link each ID to its finding heading. Timing is not part of the table: it is set only in the roadmap (team decision, 2026-12-04).
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
 
 ## Coverage
 State the pages or sample reviewed, list each area of the agreed scope with its result (“No issue observed” or the related finding IDs), and name what could not be verified with public access. The review matrix stays internal, so the report must not depend on it.
@@ -153,5 +153,7 @@ Before marking a section ready for consolidation, confirm:
 - Impact and recommendation are understandable without specialist knowledge.
 - Priority and complexity follow the definitions above.
 - Findings are distinct, IDs are unique, and no unsupported compliance or outcome claims are made.
-- Files with more than five findings include the “Findings at a glance” table, and its order, priorities, complexity, and timing match the findings and the roadmap.
+- Files with more than five findings include the “Findings at a glance” table, and its order, titles, priorities, and complexity match the findings.
+- Each finding appears in exactly one roadmap period (a later part may be listed in a later period), and no report states a finding's timing.
+- No information is repeated across deliverables (see [One place for each piece of information](../../README.md#one-place-for-each-piece-of-information)).
 - Spelling, terminology, heading style, and formatting are consistent with this guide.

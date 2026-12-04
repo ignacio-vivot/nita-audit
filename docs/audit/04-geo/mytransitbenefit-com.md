@@ -20,7 +20,7 @@ The review found two issues, one Medium and one Low; none is High. There is no a
 
 The structure and markup issues are already recorded in AEO and SEO (`AEO-MTB-002`, `SEO-MTB-004`).
 
-Redirecting the earlier guide is technical; correcting the partner pages depends on CTA and Ventra. The request to CTA and Ventra is immediate, together with the on-site limit statement; the redirect is short-term.
+Redirecting the earlier guide is technical; correcting the partner pages depends on CTA and Ventra.
 
 ## Coverage
 
@@ -106,10 +106,10 @@ Redirecting the earlier guide is technical; correcting the partner pages depends
 
 Each recommendation is classified as **technical** (CMS, template, server, or document-property changes), **editorial** (content and wording changes made by editors), both, or **third-party outreach** (changes that only the owner of another website or record can make). The “Owner” column names who makes the change. The last column lists what NITA or another owner should confirm before acting. Wording that states a rule, fee, date, address, or contact detail needs the program owner's approval before it is published. Recommendations that remove or replace a document keep its URL working or redirect it (301). Changes to third-party pages and records depend on their owners and cannot be scheduled by NITA alone.
 
-| Finding | Priority | Type | Owner | Confirm before acting |
-| --- | --- | --- | --- | --- |
-| `GEO-MTB-002` | Medium | Third-party outreach, and editorial on the program website | CTA and Ventra for their pages; program team for `mytransitbenefit.com` | Program team: the 2026 limit wording and the program name that partners should use, who asks CTA and Ventra, and a yearly date for updating the limit. The on-site wording follows `AEO-MTB-001` to `AEO-MTB-003` and `SEO-MTB-008`. The partner changes depend on CTA and Ventra. |
-| `GEO-MTB-001` | Low | Technical | Website host or CMS team | Program team: that the October 2026 Account Setup Guide is the only current version. Then redirect the earlier file. |
+| Finding | Type | Owner | Confirm before acting |
+| --- | --- | --- | --- |
+| `GEO-MTB-002` | Third-party outreach, and editorial on the program website | CTA and Ventra for their pages; program team for `mytransitbenefit.com` | Program team: the 2026 limit wording and the program name that partners should use, who asks CTA and Ventra, and a yearly date for updating the limit. The on-site wording follows `AEO-MTB-001` to `AEO-MTB-003` and `SEO-MTB-008`. The partner changes depend on CTA and Ventra. |
+| `GEO-MTB-001` | Technical | Website host or CMS team | Program team: that the October 2026 Account Setup Guide is the only current version. Then redirect the earlier file. |
 
 ## Positive Observations
 

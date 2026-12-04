@@ -17,23 +17,23 @@ The main themes are:
 - **Traces of the RTA.** Rider forms and brochures still carry the RTA name and mailing address, the FOIA instructions misname the agency and point to RTA contact details, and permit, program, and fare portal names vary between rider pages. Google's AI Overviews repeated the RTA mailing address and the wrong agency name.
 - **Board meetings.** The meeting day, time, and comment details differ between pages, and an image label on Meeting Materials leads Google's AI Overview to place the next board meeting in Oak Park.
 
-All recommendations are editorial, some with template changes, and none changes indexing. Three are immediate: the board meeting corrections before the next board meeting (`AEO-NITA-003`, `009`) and the FOIA contact details (`AEO-NITA-007`).
+All recommendations are editorial, some with template changes, and none changes indexing.
 
 ### Findings at a glance
 
-Findings are listed in report order: by priority, then by user impact. IDs are stable references assigned when each finding was created, so they are not consecutive. Timing follows the [roadmap](../06-recommendations-and-roadmap.md).
+Findings are listed in report order: by priority, then by user impact. IDs are stable references assigned when each finding was created, so they are not consecutive.
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
-| [`AEO-NITA-001`](#fare-and-ada-paratransit-answers-have-no-visible-answer-passage) | Fare and ADA Paratransit answers have no visible answer passage | Medium | Low | Short-term |
-| [`AEO-NITA-004`](#common-rider-questions-about-seniors-paratransit-and-trip-planning-have-no-answer-passage) | Common rider questions about seniors, paratransit, and trip planning have no answer passage | Medium | Low | Short-term |
-| [`AEO-NITA-002`](#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address) | Rider application forms and brochures still carry the RTA name and mailing address | Medium | Medium | Short-term |
-| [`AEO-NITA-003`](#board-meeting-day-time-and-comment-details-differ-between-pages) | Board meeting day, time, and comment details differ between pages | Medium | Low | Immediate |
-| [`AEO-NITA-009`](#googles-ai-overview-places-the-next-board-meeting-in-oak-park-taken-from-an-image-label-on-meeting-materials) | Google's AI Overview places the next board meeting in Oak Park, taken from an image label on Meeting Materials | Medium | Low | Immediate |
-| [`AEO-NITA-005`](#the-nita-act-and-the-new-transit-sales-tax-are-explained-only-in-scattered-partly-outdated-passages) | The NITA Act and the new transit sales tax are explained only in scattered, partly outdated passages | Medium | Low | Short-term |
-| [`AEO-NITA-007`](#the-foia-page-misnames-nita-and-sends-requests-to-former-rta-contact-details) | The FOIA page misnames NITA and sends requests to former RTA contact details | Medium | Low | Immediate |
-| [`AEO-NITA-006`](#community-program-pages-do-not-say-who-can-apply-or-when) | Community program pages do not say who can apply or when | Low | Low | Short-term |
-| [`AEO-NITA-008`](#permit-program-and-fare-portal-names-vary-between-rider-pages) | Permit, program, and fare portal names vary between rider pages | Low | Low | Short-term |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`AEO-NITA-001`](#fare-and-ada-paratransit-answers-have-no-visible-answer-passage) | Fare and ADA Paratransit answers have no visible answer passage | Medium | Low |
+| [`AEO-NITA-004`](#common-rider-questions-about-seniors-paratransit-and-trip-planning-have-no-answer-passage) | Common rider questions about seniors, paratransit, and trip planning have no answer passage | Medium | Low |
+| [`AEO-NITA-002`](#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address) | Rider application forms and brochures still carry the RTA name and mailing address | Medium | Medium |
+| [`AEO-NITA-003`](#board-meeting-day-time-and-comment-details-differ-between-pages) | Board meeting day, time, and comment details differ between pages | Medium | Low |
+| [`AEO-NITA-009`](#googles-ai-overview-places-the-next-board-meeting-in-oak-park-taken-from-an-image-label-on-meeting-materials) | Google's AI Overview places the next board meeting in Oak Park, taken from an image label on Meeting Materials | Medium | Low |
+| [`AEO-NITA-005`](#the-nita-act-and-the-new-transit-sales-tax-are-explained-only-in-scattered-partly-outdated-passages) | The NITA Act and the new transit sales tax are explained only in scattered, partly outdated passages | Medium | Low |
+| [`AEO-NITA-007`](#the-foia-page-misnames-nita-and-sends-requests-to-former-rta-contact-details) | The FOIA page misnames NITA and sends requests to former RTA contact details | Medium | Low |
+| [`AEO-NITA-006`](#community-program-pages-do-not-say-who-can-apply-or-when) | Community program pages do not say who can apply or when | Low | Low |
+| [`AEO-NITA-008`](#permit-program-and-fare-portal-names-vary-between-rider-pages) | Permit, program, and fare portal names vary between rider pages | Low | Low |
 
 ## Coverage
 
@@ -319,17 +319,17 @@ While tracing missing answers, the review also read [Moving the system](https://
 
 Each recommendation is classified as **technical** (CMS configuration or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting. New answer passages, question-and-answer content, and any wording that states a rule, fee, date, or contact detail need the approval of the program owner before they are published. Recommendations that change a document URL keep the old URL working or redirect it.
 
-| Finding | Priority | Type | Confirm before acting |
-| --- | --- | --- | --- |
-| `AEO-NITA-001` | Medium | Editorial | Fare programs and paratransit teams: the wording of the fare and “How to apply” passages, and the ADA Paratransit call hours (`SEO-NITA-027`). Moving the accordions needs no confirmation. |
-| `AEO-NITA-004` | Medium | Editorial | Fare programs and paratransit teams: the senior, eligibility, and trip-purpose wording; the Travel Information Center hours. NITA communications: the archive note on the 2011 press release. |
-| `AEO-NITA-002` | Medium | Technical and editorial | Fare programs team: the current mailing address and whether the RTA PO Box still receives NITA's mail. NITA communications: the reissued forms and brochures in English and Spanish. CMS team: keeping or redirecting the current PDF URLs. |
-| `AEO-NITA-003` | Medium | Technical and editorial | Board office: the adopted meeting schedule and the start time of each meeting; that `communications@nita.illinois.gov` is the comment mailbox. CMS team: the calendar title in the template. |
-| `AEO-NITA-009` | Medium | Technical and editorial | None for the alternative text and the labels. NITA: whether to publish one page per meeting or hearing before any `Event` markup is added. |
-| `AEO-NITA-005` | Medium | Editorial | Finance and government affairs staff: the current sales tax rates and effective dates, the NITA Act dates, and the status of the 0.25% increase. |
-| `AEO-NITA-007` | Medium | Editorial | FOIA officer: the FOIA email address, mailing address, suite, and phone number, and the wording of the reissued request form. CMS team: keeping or redirecting the current form URL. |
-| `AEO-NITA-006` | Low | Editorial | Program managers for Access to Transit, Community Planning, and Section 5310: eligible applicants, the call schedule, and the guide or call to link. |
-| `AEO-NITA-008` | Low | Editorial | Fare programs team: the official names of the permits, the portal, and the Access Program, and how its pilot status is described. |
+| Finding | Type | Confirm before acting |
+| --- | --- | --- |
+| `AEO-NITA-001` | Editorial | Fare programs and paratransit teams: the wording of the fare and “How to apply” passages, and the ADA Paratransit call hours (`SEO-NITA-027`). Moving the accordions needs no confirmation. |
+| `AEO-NITA-004` | Editorial | Fare programs and paratransit teams: the senior, eligibility, and trip-purpose wording; the Travel Information Center hours. NITA communications: the archive note on the 2011 press release. |
+| `AEO-NITA-002` | Technical and editorial | Fare programs team: the current mailing address and whether the RTA PO Box still receives NITA's mail. NITA communications: the reissued forms and brochures in English and Spanish. CMS team: keeping or redirecting the current PDF URLs. |
+| `AEO-NITA-003` | Technical and editorial | Board office: the adopted meeting schedule and the start time of each meeting; that `communications@nita.illinois.gov` is the comment mailbox. CMS team: the calendar title in the template. |
+| `AEO-NITA-009` | Technical and editorial | None for the alternative text and the labels. NITA: whether to publish one page per meeting or hearing before any `Event` markup is added. |
+| `AEO-NITA-005` | Editorial | Finance and government affairs staff: the current sales tax rates and effective dates, the NITA Act dates, and the status of the 0.25% increase. |
+| `AEO-NITA-007` | Editorial | FOIA officer: the FOIA email address, mailing address, suite, and phone number, and the wording of the reissued request form. CMS team: keeping or redirecting the current form URL. |
+| `AEO-NITA-006` | Editorial | Program managers for Access to Transit, Community Planning, and Section 5310: eligible applicants, the call schedule, and the guide or call to link. |
+| `AEO-NITA-008` | Editorial | Fare programs team: the official names of the permits, the portal, and the Access Program, and how its pilot status is described. |
 
 ## Positive Observations
 

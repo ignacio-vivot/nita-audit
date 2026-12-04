@@ -137,41 +137,16 @@ Priorities follow the definitions in the project proposal: **Critical** for issu
 | **Total** | **nita.illinois.gov** | **1** | **17** | **52** | **41** | **111** |
 | **Total** | **mytransitbenefit.com** | **0** | **1** | **15** | **17** | **33** |
 
-The [roadmap](06-recommendations-and-roadmap.md) groups the 145 recommendations by timing: 63 Immediate, 71 Short-term, and 11 Long-term (`UX-NITA-004` has a short-term and a long-term part). Every Critical and High issue on nita.illinois.gov is Immediate. The only High issue on mytransitbenefit.com, the missing translated version, is Long-term, because it depends on a decision by NITA about scope.
-
-Where two sections recommend the same change, the roadmap lists them together, so one change closes both. Examples include the tabbed sections (`A11Y-NITA-019` with `UX-NITA-010`) and the rider documents reissue (`AEO-NITA-002`, `A11Y-NITA-025`, `GEO-NITA-007`).
+The [roadmap](06-recommendations-and-roadmap.md) places 65 findings in the Immediate period, 69 in the Short term, and 10 in the Long term. Every Critical and High finding on nita.illinois.gov is in the Immediate period. The only High finding on mytransitbenefit.com, the missing translated version, is in the Long term, because it depends on a decision by NITA about scope.
 
 ## Recommended Next Steps
 
-1. **Before the board meeting of 2026-12-10:** correct the meeting day, times, and public-comment link, and the “Oak Park Meeting” image label on Meeting Materials (`AEO-NITA-003`, `AEO-NITA-009`).
-2. **Rebuild the tabbed-section component** as accessible tabs or always-visible sections (`A11Y-NITA-019`, with `UX-NITA-010`). It is one shared component that corrects nine core pages.
-3. **Ask NITA's counsel which ADA Title II compliance date applies.** Then plan the document work in one reissue:
-   - the rider brochures and applications with the NITA name, tags, and the correct language (`A11Y-NITA-023`, `A11Y-NITA-025`, `AEO-NITA-002`, `GEO-NITA-007`);
-   - a tagged budget book, and until then a note on the budget page on how to request an accessible format (`A11Y-NITA-024`);
-   - a text version of the Title VI complaint form, with another way to file until then (`A11Y-NITA-038`).
-4. **Make the quick technical and editorial corrections:**
-   - the server-level HTTPS redirect (`SEO-NITA-003`);
-   - the broken links, Outlook links, and outdated information on current pages (`SEO-NITA-008`, `SEO-NITA-026`, `SEO-NITA-027`);
-   - the FOIA contact details (`AEO-NITA-007`).
-5. **Fix the shared templates in one development cycle:**
-   - the layout and translation issues listed as Immediate in the roadmap, such as the carousel, footer, tables, intro banner, logo, and right-to-left languages;
-   - the accessibility template fixes that go with them, such as form labels, menus, the video lightbox, and contrast.
-6. **Correct My Transit Benefit's calculator and program facts:**
-   - the calculator's tax rates, labels, announcements, and input checks (`UX-MTB-003`, `A11Y-MTB-001`, `A11Y-MTB-010`, `A11Y-MTB-013`);
-   - one statement of the 2026 limits on every page (`AEO-MTB-001`);
-   - a request to CTA and Ventra to correct their pages (`GEO-MTB-002`).
-7. **Add checks to the publishing process:**
-   - an alternative-text field with a decorative option;
-   - reviewed captions;
-   - tagged PDFs with titles, and no scanned documents;
-   - no links copied from email;
-   - review dates for time-sensitive content.
-8. **Take the decisions the roadmap depends on:**
-   - the channel for accommodation requests;
-   - live captions for meetings;
-   - which translations should be discoverable by search engines;
-   - whether My Transit Benefit should offer translations;
-   - which audience the homepage should put first.
+The roadmap sets out the full sequence of work. Four steps depend on NITA and should come first:
+
+1. **Correct the board meeting details before the meeting of 2026-12-10,** including the image label that led Google's AI Overview to place the meeting in Oak Park.
+2. **Ask NITA's counsel which ADA Title II compliance date applies,** because it sets the deadline for the accessibility work.
+3. **Approve the roadmap's Immediate period,** so that the web developer can start with the shared template and component changes, which correct many pages at once.
+4. **Take the decisions and confirmations that the section reports list before acting,** such as the channel for accommodation requests and whether My Transit Benefit should offer translations.
 
 ## Scope and Limitations
 

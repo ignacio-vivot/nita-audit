@@ -37,28 +37,28 @@ No barrier on this website blocks a task, but four Medium-priority areas are the
 3. **The employer set-up guide (`A11Y-MTB-008`):** it is linked as how employers set up the program. The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a program (28 CFR 35.201(b)).
 4. **The contact form's required fields (`A11Y-MTB-012`, Level A).**
 
-The transit benefit account portals reached through Login are password-protected services that were not audited. The ArcGIS map on Employers is a third-party embed with no accessibility finding. The [roadmap](../06-recommendations-and-roadmap.md) schedules the calculator, the set-up guide, and the contact form fixes as Immediate.
+The transit benefit account portals reached through Login are password-protected services that were not audited. The ArcGIS map on Employers is a third-party embed with no accessibility finding.
 
 ### Findings at a glance
 
-Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created. Timing uses the groups in the [roadmap](../06-recommendations-and-roadmap.md#timing-used-for-the-accessibility-inputs).
+Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created.
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
-| [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels) | Savings calculator fields have no programmatic labels | Medium | Low | Immediate |
-| [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) | The savings calculator's results are not announced | Medium | Low | Immediate |
-| [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Each header menu link is wrapped in a button that does nothing | Medium | Low | Short-term |
-| [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | The transit benefit set-up guide is an untagged PDF | Medium | Low | Immediate |
-| [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology) | Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology | Medium | Low | Immediate |
-| [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | The mobile menu does not close with Escape, and focus moves under the open menu | Low | Low | Short-term |
-| [`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency) | Images and icons use file names as their text alternative, and the logos name the former agency | Low | Low | Short-term |
-| [`A11Y-MTB-006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) | Pages have no main landmark, and slogans and the Login label are marked as headings | Low | Low | Short-term |
-| [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | The Login menu on Employees and Employers is marked up as an application menu but works like a list of links | Low | Low | Short-term |
-| [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low | Short-term |
-| [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings | Low | Low | Immediate |
-| [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low | Short-term |
-| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low | Immediate |
-| [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low | Immediate |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels) | Savings calculator fields have no programmatic labels | Medium | Low |
+| [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) | The savings calculator's results are not announced | Medium | Low |
+| [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Each header menu link is wrapped in a button that does nothing | Medium | Low |
+| [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | The transit benefit set-up guide is an untagged PDF | Medium | Low |
+| [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology) | Required fields in the contact form are marked only with a low-contrast asterisk that is not exposed to assistive technology | Medium | Low |
+| [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | The mobile menu does not close with Escape, and focus moves under the open menu | Low | Low |
+| [`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency) | Images and icons use file names as their text alternative, and the logos name the former agency | Low | Low |
+| [`A11Y-MTB-006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) | Pages have no main landmark, and slogans and the Login label are marked as headings | Low | Low |
+| [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | The Login menu on Employees and Employers is marked up as an application menu but works like a list of links | Low | Low |
+| [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Four “Learn More” links on the homepage lead to different pages | Low | Low |
+| [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | The savings calculator accepts letters and negative amounts and shows “$NaN” or negative savings | Low | Low |
+| [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | The current-page link in the header falls just below the contrast minimum | Low | Low |
+| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | The homepage hero caption loses its dark background at medium widths | Low | Low |
+| [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | The contact form's personal-information fields do not identify their purpose for autofill | Low | Low |
 
 ## Coverage
 
@@ -292,24 +292,24 @@ Each recommendation is classified by the kind of work it needs:
 - **Document:** a corrected PDF or DOCX, exported again from its source file or repaired.
 - **NITA decision:** NITA must decide or confirm something before or during the fix, such as a policy, a channel, or a design choice.
 
-A recommendation can have more than one type. The fourth column names the platform or third-party code the fix depends on. The last column lists what NITA, DHD, or another owner should decide or confirm before acting.
+A recommendation can have more than one type. The third column names the platform or third-party code the fix depends on. The last column lists what NITA, DHD, or another owner should decide or confirm before acting.
 
-| Finding | Priority | Type | Platform or third-party dependency | Decide or confirm before acting |
-| --- | --- | --- | --- | --- |
-| `A11Y-MTB-001` | Medium | Template or component | None | None (with `A11Y-MTB-010` and `013`). |
-| `A11Y-MTB-010` | Medium | Template or component | None | None. |
-| `A11Y-MTB-002` | Medium | Template or component; NITA decision | None | NITA: whether the header will have submenus. If not, the buttons are removed. |
-| `A11Y-MTB-008` | Medium | Document | None | None. |
-| `A11Y-MTB-012` | Medium | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
-| `A11Y-MTB-009` | Low | Template or component | None | None. |
-| `A11Y-MTB-014` | Low | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
-| `A11Y-MTB-006` | Low | Template or component | None | None (with `SEO-MTB-003`). |
-| `A11Y-MTB-011` | Low | Template or component; NITA decision | Transit benefit account portals, linked but not audited | NITA: whether the portals open in the same tab. |
-| `A11Y-MTB-005` | Low | Template or component; content | None | None. |
-| `A11Y-MTB-013` | Low | Template or component | None | Transit benefit program team: the valid range for each field, for example the highest monthly amount the calculator should accept. Fix together with the tax-rate error in `UX-MTB-003`. |
-| `A11Y-MTB-003` | Low | Template or component | None | NITA communications: the slightly darker link color, shared with nita.illinois.gov (`A11Y-NITA-002`). |
-| `A11Y-MTB-007` | Low | Template or component | None | None (same fix as `UX-MTB-002`). |
-| `A11Y-MTB-004` | Low | Template or component | Freeform | None. |
+| Finding | Type | Platform or third-party dependency | Decide or confirm before acting |
+| --- | --- | --- | --- |
+| `A11Y-MTB-001` | Template or component | None | None (with `A11Y-MTB-010` and `013`). |
+| `A11Y-MTB-010` | Template or component | None | None. |
+| `A11Y-MTB-002` | Template or component; NITA decision | None | NITA: whether the header will have submenus. If not, the buttons are removed. |
+| `A11Y-MTB-008` | Document | None | None. |
+| `A11Y-MTB-012` | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
+| `A11Y-MTB-009` | Template or component | None | None. |
+| `A11Y-MTB-014` | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
+| `A11Y-MTB-006` | Template or component | None | None (with `SEO-MTB-003`). |
+| `A11Y-MTB-011` | Template or component; NITA decision | Transit benefit account portals, linked but not audited | NITA: whether the portals open in the same tab. |
+| `A11Y-MTB-005` | Template or component; content | None | None. |
+| `A11Y-MTB-013` | Template or component | None | Transit benefit program team: the valid range for each field, for example the highest monthly amount the calculator should accept. Fix together with the tax-rate error in `UX-MTB-003`. |
+| `A11Y-MTB-003` | Template or component | None | NITA communications: the slightly darker link color, shared with nita.illinois.gov (`A11Y-NITA-002`). |
+| `A11Y-MTB-007` | Template or component | None | None (same fix as `UX-MTB-002`). |
+| `A11Y-MTB-004` | Template or component | Freeform | None. |
 
 ### Platform and third-party dependencies
 

@@ -58,52 +58,52 @@ The review also recorded, for NITA's counsel, the facts that bear on the rule's 
 - the third-party services used for NITA's own content (Weglot, YouTube, Vimeo, Mailchimp, reCAPTCHA, and Google services);
 - the password-protected portals that were not audited.
 
-The [roadmap](../06-recommendations-and-roadmap.md) schedules every Critical and High finding as Immediate. The other findings in points 2 to 5 are Immediate or Short-term, except the backlog of image descriptions (Long-term). The Low-priority findings are refinements, most of them small template changes. The positive observations below show that much of the website already works with a keyboard and assistive technology. The VoiceOver session on 2026-12-02 tested a selection of these barriers; its results are in each finding, and it raised the video lightbox (`A11Y-NITA-031`) to High.
+The Low-priority findings are refinements, most of them small template changes. The positive observations below show that much of the website already works with a keyboard and assistive technology. The VoiceOver session on 2026-12-02 tested a selection of these barriers; its results are in each finding, and it raised the video lightbox (`A11Y-NITA-031`) to High.
 
 ### Findings at a glance
 
-Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created. Timing uses the groups in the [roadmap](../06-recommendations-and-roadmap.md#timing-used-for-the-accessibility-inputs).
+Findings are listed in report order, by priority. IDs are stable references assigned when each finding was created.
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
-| [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable) | Tabbed sections cannot be operated with a keyboard, so their hidden content is unreachable | Critical | Medium | Immediate |
-| [`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks) | The proposed 2027 budget book is a 300-page PDF without usable tags, language, or bookmarks | High | Medium | Immediate |
-| [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low | Immediate |
-| [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low | Immediate |
-| [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | The Spanish rider brochures are untagged and declare Arabic as their language | High | Low | Immediate |
-| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | High | Medium | Immediate |
-| [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) | Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative | Medium | Medium | Long-term |
-| [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium | Short-term |
-| [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | An open main-menu panel stays open over the page and hides the focused element | Medium | Low | Immediate |
-| [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | The contact and budget comment forms do not identify required fields or check entries before sending | Medium | Low | Short-term |
-| [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low | Immediate |
-| [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen) | Rider application PDFs have flat or missing tags and cannot be filled in on screen | Medium | Medium | Short-term |
-| [`A11Y-NITA-038`](#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text) | The board by-laws and the English Title VI complaint form are scanned images with no text | Medium | Low | Short-term |
-| [`A11Y-NITA-037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) | The accommodation request instructions point to “the form to the right”, which is not there | Medium | Low | Short-term |
-| [`A11Y-NITA-036`](#videos-have-only-auto-generated-captions) | Videos have only auto-generated captions | Medium | Medium | Short-term |
-| [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium | Short-term |
-| [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low | Immediate |
-| [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low | Short-term |
-| [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low | Short-term |
-| [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Meeting Materials marks dates, meeting types, and link labels all as level-2 headings | Medium | Low | Immediate |
-| [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning | Medium | Low | Immediate |
-| [`A11Y-NITA-014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field) | Text typed into the newsletter sign-up is white on a white field | Medium | Low | Immediate |
-| [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | The intro banner hides more text when users increase text spacing | Medium | Low | Immediate |
-| [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Ride Safe App hero text is hard to read over the lighter part of its gradient | Medium | Low | Short-term |
-| [`A11Y-NITA-022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names) | The search button and the back-to-top button show no focus indicator and have unclear names | Low | Low | Short-term |
-| [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | The main landmark sits inside the header and wraps only the introduction, and there is no skip link | Low | Medium | Long-term |
-| [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | The footer's social-media icons make every page scroll sideways on narrow screens | Low | Low | Immediate |
-| [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low | Short-term |
-| [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low | Short-term |
-| [`A11Y-NITA-010`](#heading-levels-on-several-pages-do-not-match-the-page-structure) | Heading levels on several pages do not match the page structure | Low | Low | Short-term |
-| [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low | Short-term |
-| [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields) | The trip planner's error message is not announced or linked to the fields | Low | Low | Immediate |
-| [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | The checked documents show a file name instead of a title | Low | Low | Short-term |
-| [`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags) | The budget executive summaries have images without alternative text, and the Spanish version has no heading tags | Low | Low | Short-term |
-| [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low | Immediate |
-| [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low | Short-term |
-| [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low | Immediate |
-| [`A11Y-NITA-006`](#embedded-vimeo-videos-have-no-title) | Embedded Vimeo videos have no title | Low | Low | Short-term |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable) | Tabbed sections cannot be operated with a keyboard, so their hidden content is unreachable | Critical | Medium |
+| [`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks) | The proposed 2027 budget book is a 300-page PDF without usable tags, language, or bookmarks | High | Medium |
+| [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Trip planner, map selectors, and year filters have visible labels that are not connected to the fields | High | Low |
+| [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Text on all blog tag archives is white on a white background | High | Low |
+| [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | The Spanish rider brochures are untagged and declare Arabic as their language | High | Low |
+| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | The video lightbox is not a keyboard-accessible dialog | High | Medium |
+| [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) | Images use file names, photo codes, or the wrong brand as their text alternative, and none is marked decorative | Medium | Medium |
+| [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | The mobile menu's Back control cannot be used with a keyboard, and focus moves under the open menu | Medium | Medium |
+| [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | An open main-menu panel stays open over the page and hides the focused element | Medium | Low |
+| [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | The contact and budget comment forms do not identify required fields or check entries before sending | Medium | Low |
+| [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | The newsletter checkbox in the contact forms is announced only as “checkbox” | Medium | Low |
+| [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen) | Rider application PDFs have flat or missing tags and cannot be filled in on screen | Medium | Medium |
+| [`A11Y-NITA-038`](#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text) | The board by-laws and the English Title VI complaint form are scanned images with no text | Medium | Low |
+| [`A11Y-NITA-037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) | The accommodation request instructions point to “the form to the right”, which is not there | Medium | Low |
+| [`A11Y-NITA-036`](#videos-have-only-auto-generated-captions) | Videos have only auto-generated captions | Medium | Medium |
+| [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Tables and layout blocks are cut off or push the page sideways at 320 px and 200% zoom | Medium | Medium |
+| [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Fare and project tables mark their header row as ordinary cells | Medium | Low |
+| [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Link and emphasis text falls below the contrast minimum on light-blue and dark-blue sections | Medium | Low |
+| [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Homepage carousel slides 2 to 4 cannot be reached with a keyboard | Medium | Low |
+| [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Meeting Materials marks dates, meeting types, and link labels all as level-2 headings | Medium | Low |
+| [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Choosing an option in several drop-down menus opens a page immediately, without a Go button or warning | Medium | Low |
+| [`A11Y-NITA-014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field) | Text typed into the newsletter sign-up is white on a white field | Medium | Low |
+| [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | The intro banner hides more text when users increase text spacing | Medium | Low |
+| [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Ride Safe App hero text is hard to read over the lighter part of its gradient | Medium | Low |
+| [`A11Y-NITA-022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names) | The search button and the back-to-top button show no focus indicator and have unclear names | Low | Low |
+| [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | The main landmark sits inside the header and wraps only the introduction, and there is no skip link | Low | Medium |
+| [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | The footer's social-media icons make every page scroll sideways on narrow screens | Low | Low |
+| [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Breadcrumb lists contain the current page name as loose text | Low | Low |
+| [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Personal-information fields do not identify their purpose for autofill | Low | Low |
+| [`A11Y-NITA-010`](#heading-levels-on-several-pages-do-not-match-the-page-structure) | Heading levels on several pages do not match the page structure | Low | Low |
+| [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Empty links receive keyboard focus on How to ride, Section 5310, and two other pages | Low | Low |
+| [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields) | The trip planner's error message is not announced or linked to the fields | Low | Low |
+| [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | The checked documents show a file name instead of a title | Low | Low |
+| [`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags) | The budget executive summaries have images without alternative text, and the Spanish version has no heading tags | Low | Low |
+| [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | The FOIA request form has no headings, an unnamed text box for the request, and unlabeled checkboxes | Low | Low |
+| [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | The language switcher's ARIA does not match how it works | Low | Low |
+| [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | The newsletter button reads “Subscribe” but is named “Submit” | Low | Low |
+| [`A11Y-NITA-006`](#embedded-vimeo-videos-have-no-title) | Embedded Vimeo videos have no title | Low | Low |
 
 ## Coverage
 
@@ -763,48 +763,48 @@ Each recommendation is classified by the kind of work it needs:
 - **Document:** a corrected PDF or DOCX, exported again from its source file or repaired.
 - **NITA decision:** NITA must decide or confirm something before or during the fix, such as a policy, a channel, or a design choice.
 
-A recommendation can have more than one type. The fourth column names the platform or third-party code the fix depends on. The last column lists what NITA, DHD, or another owner should decide or confirm before acting.
+A recommendation can have more than one type. The third column names the platform or third-party code the fix depends on. The last column lists what NITA, DHD, or another owner should decide or confirm before acting.
 
-| Finding | Priority | Type | Platform or third-party dependency | Decide or confirm before acting |
-| --- | --- | --- | --- | --- |
-| `A11Y-NITA-019` | Critical | Template or component; NITA decision | None | NITA and DHD: rebuild the tabs as an accessible tab pattern, or show the sections openly or as accordions. |
-| `A11Y-NITA-024` | High | Document; content | None | Finance team: whether the book's source files can be exported again with tags. NITA communications: the note on the budget page about requesting an accessible format. |
-| `A11Y-NITA-001` | High | Template or component | None | None. |
-| `A11Y-NITA-013` | High | Template or component | None | None. |
-| `A11Y-NITA-023` | High | Document | None | Fare programs team and NITA communications: the reissue with the NITA name (`AEO-NITA-002`). |
-| `A11Y-NITA-031` | High | Template or component | fslightbox (lightbox library); YouTube player | DHD: whether fslightbox can be configured as an accessible dialog or must be replaced. |
-| `A11Y-NITA-035` | Medium | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
-| `A11Y-NITA-030` | Medium | Template or component | None | None. |
-| `A11Y-NITA-029` | Medium | Template or component | None | None. |
-| `A11Y-NITA-033` | Medium | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | NITA: which fields are required on each form. DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
-| `A11Y-NITA-007` | Medium | Template or component | Freeform | None. |
-| `A11Y-NITA-025` | Medium | Document; NITA decision | Online permit application (fares.rtachicago.org), linked but not audited | NITA: make the applications fillable, or point to the online application and confirm that it is accessible. Fare programs team: the reissue (`AEO-NITA-002`). |
-| `A11Y-NITA-038` | Medium | Document; NITA decision | None | Title VI program staff: the current complaint form, its mailing address, another way to file, and whether to offer a web form. Board office or general counsel: which by-laws document applies. |
-| `A11Y-NITA-037` | Medium | Content; NITA decision | None | NITA: which channel handles accommodation requests (the contact form, a dedicated form, or an email address). |
-| `A11Y-NITA-036` | Medium | Content; NITA decision | YouTube and Vimeo (caption tracks); a live-captioning provider for future meetings | NITA: who corrects captions, and whether to caption meetings live (CART or reviewed automatic captions). |
-| `A11Y-NITA-015` | Medium | Template or component; content | None | None. |
-| `A11Y-NITA-008` | Medium | Content; template or component if the table field cannot output header cells | Craft CMS (table field) | None. |
-| `A11Y-NITA-002` | Medium | Template or component; content | None | NITA communications: the slightly darker link color, shared with My Transit Benefit (`A11Y-MTB-003`). |
-| `A11Y-NITA-020` | Medium | Template or component; NITA decision | None | NITA communications: keep the carousel with accessible controls, or replace it with a static list; the active indicator's color. |
-| `A11Y-NITA-009` | Medium | Template or component | None | None. |
-| `A11Y-NITA-021` | Medium | Template or component; NITA decision | None | None for a Go button. NITA: whether the Quick Links and map menus become lists of links. |
-| `A11Y-NITA-014` | Medium | Template or component | Mailchimp (embedded sign-up form; its styles are on the NITA page) | None. |
-| `A11Y-NITA-017` | Medium | Template or component | None | None (same fix as `UX-NITA-018`). |
-| `A11Y-NITA-018` | Medium | Template or component; NITA decision | None | NITA communications: the change to the hero design. |
-| `A11Y-NITA-022` | Low | Template or component | None | None. |
-| `A11Y-NITA-011` | Low | Template or component | None | None. |
-| `A11Y-NITA-016` | Low | Template or component | None | None (with `UX-NITA-017`). |
-| `A11Y-NITA-004` | Low | Template or component | None | None. |
-| `A11Y-NITA-012` | Low | Template or component | Freeform; Mailchimp | None. |
-| `A11Y-NITA-010` | Low | Template or component; content | None | None. |
-| `A11Y-NITA-003` | Low | Template or component; content | None | None. |
-| `A11Y-NITA-034` | Low | Template or component | None | None. |
-| `A11Y-NITA-027` | Low | Document; NITA decision | None | NITA communications: add the title and the other document checks to the publication checklist. |
-| `A11Y-NITA-026` | Low | Document | None | None. |
-| `A11Y-NITA-028` | Low | Document; NITA decision | None | FOIA officer: the contact details (`AEO-NITA-007`), and whether to offer a web form as well. |
-| `A11Y-NITA-032` | Low | Template or component | Weglot (language switcher) | DHD: whether a Weglot setting or version fixes it; if not, report it to Weglot or build a custom switcher with Weglot's API. |
-| `A11Y-NITA-005` | Low | Template or component | Mailchimp | None. |
-| `A11Y-NITA-006` | Low | Template or component; content | Vimeo (the `title` is set in the embed code on the NITA page) | None. |
+| Finding | Type | Platform or third-party dependency | Decide or confirm before acting |
+| --- | --- | --- | --- |
+| `A11Y-NITA-019` | Template or component; NITA decision | None | NITA and DHD: rebuild the tabs as an accessible tab pattern, or show the sections openly or as accordions. |
+| `A11Y-NITA-024` | Document; content | None | Finance team: whether the book's source files can be exported again with tags. NITA communications: the note on the budget page about requesting an accessible format. |
+| `A11Y-NITA-001` | Template or component | None | None. |
+| `A11Y-NITA-013` | Template or component | None | None. |
+| `A11Y-NITA-023` | Document | None | Fare programs team and NITA communications: the reissue with the NITA name (`AEO-NITA-002`). |
+| `A11Y-NITA-031` | Template or component | fslightbox (lightbox library); YouTube player | DHD: whether fslightbox can be configured as an accessible dialog or must be replaced. |
+| `A11Y-NITA-035` | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
+| `A11Y-NITA-030` | Template or component | None | None. |
+| `A11Y-NITA-029` | Template or component | None | None. |
+| `A11Y-NITA-033` | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | NITA: which fields are required on each form. DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
+| `A11Y-NITA-007` | Template or component | Freeform | None. |
+| `A11Y-NITA-025` | Document; NITA decision | Online permit application (fares.rtachicago.org), linked but not audited | NITA: make the applications fillable, or point to the online application and confirm that it is accessible. Fare programs team: the reissue (`AEO-NITA-002`). |
+| `A11Y-NITA-038` | Document; NITA decision | None | Title VI program staff: the current complaint form, its mailing address, another way to file, and whether to offer a web form. Board office or general counsel: which by-laws document applies. |
+| `A11Y-NITA-037` | Content; NITA decision | None | NITA: which channel handles accommodation requests (the contact form, a dedicated form, or an email address). |
+| `A11Y-NITA-036` | Content; NITA decision | YouTube and Vimeo (caption tracks); a live-captioning provider for future meetings | NITA: who corrects captions, and whether to caption meetings live (CART or reviewed automatic captions). |
+| `A11Y-NITA-015` | Template or component; content | None | None. |
+| `A11Y-NITA-008` | Content; template or component if the table field cannot output header cells | Craft CMS (table field) | None. |
+| `A11Y-NITA-002` | Template or component; content | None | NITA communications: the slightly darker link color, shared with My Transit Benefit (`A11Y-MTB-003`). |
+| `A11Y-NITA-020` | Template or component; NITA decision | None | NITA communications: keep the carousel with accessible controls, or replace it with a static list; the active indicator's color. |
+| `A11Y-NITA-009` | Template or component | None | None. |
+| `A11Y-NITA-021` | Template or component; NITA decision | None | None for a Go button. NITA: whether the Quick Links and map menus become lists of links. |
+| `A11Y-NITA-014` | Template or component | Mailchimp (embedded sign-up form; its styles are on the NITA page) | None. |
+| `A11Y-NITA-017` | Template or component | None | None (same fix as `UX-NITA-018`). |
+| `A11Y-NITA-018` | Template or component; NITA decision | None | NITA communications: the change to the hero design. |
+| `A11Y-NITA-022` | Template or component | None | None. |
+| `A11Y-NITA-011` | Template or component | None | None. |
+| `A11Y-NITA-016` | Template or component | None | None (with `UX-NITA-017`). |
+| `A11Y-NITA-004` | Template or component | None | None. |
+| `A11Y-NITA-012` | Template or component | Freeform; Mailchimp | None. |
+| `A11Y-NITA-010` | Template or component; content | None | None. |
+| `A11Y-NITA-003` | Template or component; content | None | None. |
+| `A11Y-NITA-034` | Template or component | None | None. |
+| `A11Y-NITA-027` | Document; NITA decision | None | NITA communications: add the title and the other document checks to the publication checklist. |
+| `A11Y-NITA-026` | Document | None | None. |
+| `A11Y-NITA-028` | Document; NITA decision | None | FOIA officer: the contact details (`AEO-NITA-007`), and whether to offer a web form as well. |
+| `A11Y-NITA-032` | Template or component | Weglot (language switcher) | DHD: whether a Weglot setting or version fixes it; if not, report it to Weglot or build a custom switcher with Weglot's API. |
+| `A11Y-NITA-005` | Template or component | Mailchimp | None. |
+| `A11Y-NITA-006` | Template or component; content | Vimeo (the `title` is set in the embed code on the NITA page) | None. |
 
 ### Platform and third-party dependencies
 

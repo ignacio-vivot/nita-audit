@@ -20,16 +20,16 @@ The layout fixes are technical; the calculator rates, the card wording, and the 
 
 ### Findings at a glance
 
-Findings are listed in report order: by priority, then by user or business impact. IDs are stable references assigned when each finding was created, so they are not consecutive. Timing follows the [roadmap](../06-recommendations-and-roadmap.md).
+Findings are listed in report order: by priority, then by user or business impact. IDs are stable references assigned when each finding was created, so they are not consecutive.
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
-| [`UX-MTB-005`](#site-has-no-language-switcher-at-all-unlike-nitaillinoisgov) | Site has no language switcher at all, unlike nita.illinois.gov | High | High | Long-term |
-| [`UX-MTB-001`](#embedded-arcgis-map-never-loads-at-mobile-width-leaving-a-text-filled-empty-box) | Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box | Medium | Medium | Short-term |
-| [`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px) | Homepage hero caption becomes unreadable at a mid-width range (~861-1023px) | Medium | Low | Immediate |
-| [`UX-MTB-003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket) | Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket | Medium | Low | Immediate |
-| [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) | New employers and employees can reach registration only through buttons labeled “Login” | Low | Low | Short-term |
-| [`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence) | Prepaid card product mixes "RTA" and "NITA" branding, including within the same sentence | Low | Low | Short-term |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`UX-MTB-005`](#site-has-no-language-switcher-at-all-unlike-nitaillinoisgov) | Site has no language switcher at all, unlike nita.illinois.gov | High | High |
+| [`UX-MTB-001`](#embedded-arcgis-map-never-loads-at-mobile-width-leaving-a-text-filled-empty-box) | Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box | Medium | Medium |
+| [`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px) | Homepage hero caption becomes unreadable at a mid-width range (~861-1023px) | Medium | Low |
+| [`UX-MTB-003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket) | Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket | Medium | Low |
+| [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) | New employers and employees can reach registration only through buttons labeled “Login” | Low | Low |
+| [`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence) | Prepaid card product mixes "RTA" and "NITA" branding, including within the same sentence | Low | Low |
 
 ## Coverage
 
@@ -125,14 +125,14 @@ Ordered by priority, then by user or business impact.
 
 Each recommendation is classified as **technical** (template, component, style, or CMS changes, usually made by the web developer), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA, the web developer, or another owner should decide or confirm before acting. Changes to shared components should be tested in every language the switcher offers and at desktop, tablet, and mobile widths before they are published.
 
-| Finding | Priority | Type | Confirm before acting |
-| --- | --- | --- | --- |
-| `UX-MTB-005` | High | Technical | NITA and the program team: whether English only is intentional; if not, which languages and which translation service to use. |
-| `UX-MTB-001` | Medium | Technical | Web developer, with the owner of the ArcGIS map: why the embed does not load at mobile width, or whether to use a static map with a link. |
-| `UX-MTB-002` | Medium | Technical | None. |
-| `UX-MTB-003` | Medium | Technical | Program team: the correct tax rate for the bracket, and a check of the Employer calculator's rates. |
-| `UX-MTB-006` | Low | Technical and editorial | Program team, with the portal operator (Edenred): the button wording and whether the new-account pages can be linked directly. |
-| `UX-MTB-004` | Low | Editorial | Program team: the NITA name on the card heading, artwork, and copy in the planned redesign, and whether to keep “Coming Soon” without a date. |
+| Finding | Type | Confirm before acting |
+| --- | --- | --- |
+| `UX-MTB-005` | Technical | NITA and the program team: whether English only is intentional; if not, which languages and which translation service to use. |
+| `UX-MTB-001` | Technical | Web developer, with the owner of the ArcGIS map: why the embed does not load at mobile width, or whether to use a static map with a link. |
+| `UX-MTB-002` | Technical | None. |
+| `UX-MTB-003` | Technical | Program team: the correct tax rate for the bracket, and a check of the Employer calculator's rates. |
+| `UX-MTB-006` | Technical and editorial | Program team, with the portal operator (Edenred): the button wording and whether the new-account pages can be linked directly. |
+| `UX-MTB-004` | Editorial | Program team: the NITA name on the card heading, artwork, and copy in the planned redesign, and whether to keep “Coming Soon” without a date. |
 
 ## Positive Observations
 

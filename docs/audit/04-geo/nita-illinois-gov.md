@@ -15,22 +15,22 @@ The review found eight issues, four Medium and four Low; none is High. Platforms
 - **Machine access:** two NITA services on other hosts, the fare portal and the data hub, refuse crawlers.
 - **Identity:** the organization markup and the blog feed do not clearly identify NITA, the RTA's Wikidata item still describes the RTA as current, and 10 answers mention another organization called NITA.
 
-Most recommendations are technical or editorial changes that NITA can make; the third-party pages depend on their owners. The expired Access documents, the Digital Library note, and the fare portal link are immediate; most of the rest is short-term.
+Most recommendations are technical or editorial changes that NITA can make; the third-party pages depend on their owners.
 
 ### Findings at a glance
 
-Findings are listed in report order: by priority, then technical access issues first, then by their observed effect on answers. IDs are stable references assigned when each finding was created, so they are not consecutive. Timing follows the [roadmap](../06-recommendations-and-roadmap.md).
+Findings are listed in report order: by priority, then technical access issues first, then by their observed effect on answers. IDs are stable references assigned when each finding was created, so they are not consecutive.
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
-| [`GEO-NITA-001`](#the-fare-portal-is-closed-to-crawlers-and-the-website-never-gives-its-current-address) | The fare portal is closed to crawlers and the website never gives its current address | Medium | Low | Immediate |
-| [`GEO-NITA-002`](#most-crawler-user-agents-are-refused-by-the-nita-data-hub-which-hosts-reports-linked-from-the-website) | Most crawler user agents are refused by the NITA Data Hub, which hosts reports linked from the website | Medium | Medium | Short-term |
-| [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance) | The Travel Assistance Digital Library offers RTA-only rider documents, including an expired Access pilot, that platforms cite for current guidance | Medium | Medium | Immediate |
-| [`GEO-NITA-009`](#city-ward-and-other-third-party-pages-that-answers-cite-still-present-the-rta-rider-programs-as-current) | City, ward, and other third-party pages that answers cite still present the RTA rider programs as current | Medium | Medium | Short-term |
-| [`GEO-NITA-004`](#nitas-organization-markup-and-the-rtas-wikidata-item-do-not-make-clear-what-nita-is-or-that-it-replaced-the-rta) | NITA's organization markup and the RTA's Wikidata item do not make clear what NITA is or that it replaced the RTA | Low | Low | Short-term |
-| [`GEO-NITA-005`](#pdf-titles-stored-in-the-files-are-missing-or-name-the-rta-including-nita-board-decks-titled-as-a-2022-rta-meeting) | PDF titles stored in the files are missing or name the RTA, including NITA board decks titled as a 2022 RTA meeting | Low | Low | Short-term |
-| [`GEO-NITA-008`](#rta-era-posts-and-press-releases-do-not-say-on-the-page-that-the-rta-wrote-them-and-their-markup-credits-nita) | RTA-era posts and press releases do not say on the page that the RTA wrote them, and their markup credits NITA | Low | Low | Short-term |
-| [`GEO-NITA-006`](#the-blog-feed-is-titled-rta-and-no-page-links-to-it) | The blog feed is titled “RTA” and no page links to it | Low | Low | Short-term |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`GEO-NITA-001`](#the-fare-portal-is-closed-to-crawlers-and-the-website-never-gives-its-current-address) | The fare portal is closed to crawlers and the website never gives its current address | Medium | Low |
+| [`GEO-NITA-002`](#most-crawler-user-agents-are-refused-by-the-nita-data-hub-which-hosts-reports-linked-from-the-website) | Most crawler user agents are refused by the NITA Data Hub, which hosts reports linked from the website | Medium | Medium |
+| [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance) | The Travel Assistance Digital Library offers RTA-only rider documents, including an expired Access pilot, that platforms cite for current guidance | Medium | Medium |
+| [`GEO-NITA-009`](#city-ward-and-other-third-party-pages-that-answers-cite-still-present-the-rta-rider-programs-as-current) | City, ward, and other third-party pages that answers cite still present the RTA rider programs as current | Medium | Medium |
+| [`GEO-NITA-004`](#nitas-organization-markup-and-the-rtas-wikidata-item-do-not-make-clear-what-nita-is-or-that-it-replaced-the-rta) | NITA's organization markup and the RTA's Wikidata item do not make clear what NITA is or that it replaced the RTA | Low | Low |
+| [`GEO-NITA-005`](#pdf-titles-stored-in-the-files-are-missing-or-name-the-rta-including-nita-board-decks-titled-as-a-2022-rta-meeting) | PDF titles stored in the files are missing or name the RTA, including NITA board decks titled as a 2022 RTA meeting | Low | Low |
+| [`GEO-NITA-008`](#rta-era-posts-and-press-releases-do-not-say-on-the-page-that-the-rta-wrote-them-and-their-markup-credits-nita) | RTA-era posts and press releases do not say on the page that the RTA wrote them, and their markup credits NITA | Low | Low |
+| [`GEO-NITA-006`](#the-blog-feed-is-titled-rta-and-no-page-links-to-it) | The blog feed is titled “RTA” and no page links to it | Low | Low |
 
 ## Coverage
 
@@ -262,16 +262,16 @@ Findings are listed in report order: by priority, then technical access issues f
 
 Each recommendation is classified as **technical** (CMS, template, server, or document-property changes), **editorial** (content and wording changes made by editors), both, or **third-party outreach** (changes that only the owner of another website or record can make). The “Owner” column names who makes the change. The last column lists what NITA or another owner should confirm before acting. Wording that states a rule, fee, date, address, or contact detail needs the program owner's approval before it is published. Recommendations that remove or replace a document keep its URL working or redirect it (301). Changes to third-party pages and records depend on their owners and cannot be scheduled by NITA alone.
 
-| Finding | Priority | Type | Owner | Confirm before acting |
-| --- | --- | --- | --- | --- |
-| `GEO-NITA-001` | Medium | Technical and editorial | NITA CMS team; portal and security owners for the optional rule change | Fare programs team: that `fares.nita.illinois.gov` is the address to publish, and one link text for every page. Portal and security owners: whether the public welcome page and `robots.txt` may be opened to search engines and user-requested AI fetchers (optional). |
-| `GEO-NITA-002` | Medium | Technical and editorial | Data hub hosting or security team, which may be an outside vendor; NITA communications for a summary page | Data hub owners: whether the reports are meant to be public, and which crawlers the CloudFront rule is meant to refuse. NITA communications: whether to publish a summary of the key figures on `nita.illinois.gov`. |
-| `GEO-NITA-007` | Medium | Technical and editorial | NITA communications and CMS team | Fare programs team: the current Access text for the replacement documents, which file stays as the single version of each form, and the current mailing address (`AEO-NITA-002`). NITA communications: the page note and the reissued documents in English and Spanish. CMS team: the redirects for the duplicate and earlier files. |
-| `GEO-NITA-009` | Medium | Third-party outreach | City of Chicago (MOPD, which owns the CHI 311 article), 44th Ward, Kane County, SWCCCASE, City of St. Charles | NITA communications: the ready-to-use text, and who contacts each owner. Each change depends on the page owner. |
-| `GEO-NITA-004` | Low | Technical, and an edit to a third-party record | NITA CMS team (SEO plugin); NITA communications or an independent Wikidata editor | NITA communications: the wording of the organization description. NITA: the Wikidata and Wikipedia URLs to list, 2026-09-01 as the date to state in `foundingDate`, and how to handle Wikidata's conflict-of-interest guidance (disclose the affiliation or ask an independent editor). |
-| `GEO-NITA-005` | Low | Technical and editorial | Board office and document authors | Board office: a title format for meeting materials, and adding it to the publishing checklist. Fare programs team: the titles of rider PDFs when they are next revised. |
-| `GEO-NITA-008` | Low | Technical and editorial | NITA CMS team and communications | NITA communications: the wording of the archive note, and which posts get a line linking current information. CMS team: the template and markup change for posts dated before 2026-09-01. |
-| `GEO-NITA-006` | Low | Technical | NITA CMS team | NITA communications: whether to keep the feed, and its title and description. |
+| Finding | Type | Owner | Confirm before acting |
+| --- | --- | --- | --- |
+| `GEO-NITA-001` | Technical and editorial | NITA CMS team; portal and security owners for the optional rule change | Fare programs team: that `fares.nita.illinois.gov` is the address to publish, and one link text for every page. Portal and security owners: whether the public welcome page and `robots.txt` may be opened to search engines and user-requested AI fetchers (optional). |
+| `GEO-NITA-002` | Technical and editorial | Data hub hosting or security team, which may be an outside vendor; NITA communications for a summary page | Data hub owners: whether the reports are meant to be public, and which crawlers the CloudFront rule is meant to refuse. NITA communications: whether to publish a summary of the key figures on `nita.illinois.gov`. |
+| `GEO-NITA-007` | Technical and editorial | NITA communications and CMS team | Fare programs team: the current Access text for the replacement documents, which file stays as the single version of each form, and the current mailing address (`AEO-NITA-002`). NITA communications: the page note and the reissued documents in English and Spanish. CMS team: the redirects for the duplicate and earlier files. |
+| `GEO-NITA-009` | Third-party outreach | City of Chicago (MOPD, which owns the CHI 311 article), 44th Ward, Kane County, SWCCCASE, City of St. Charles | NITA communications: the ready-to-use text, and who contacts each owner. Each change depends on the page owner. |
+| `GEO-NITA-004` | Technical, and an edit to a third-party record | NITA CMS team (SEO plugin); NITA communications or an independent Wikidata editor | NITA communications: the wording of the organization description. NITA: the Wikidata and Wikipedia URLs to list, 2026-09-01 as the date to state in `foundingDate`, and how to handle Wikidata's conflict-of-interest guidance (disclose the affiliation or ask an independent editor). |
+| `GEO-NITA-005` | Technical and editorial | Board office and document authors | Board office: a title format for meeting materials, and adding it to the publishing checklist. Fare programs team: the titles of rider PDFs when they are next revised. |
+| `GEO-NITA-008` | Technical and editorial | NITA CMS team and communications | NITA communications: the wording of the archive note, and which posts get a line linking current information. CMS team: the template and markup change for posts dated before 2026-09-01. |
+| `GEO-NITA-006` | Technical | NITA CMS team | NITA communications: whether to keep the feed, and its title and description. |
 
 ## Positive Observations
 

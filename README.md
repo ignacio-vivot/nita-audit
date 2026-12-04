@@ -110,6 +110,17 @@ Because of this, the site reports must stand on their own:
 - Each report states its own coverage (pages or sample reviewed, controls checked, and what could not be verified) instead of pointing to the review matrix.
 - Links to repository files (evidence, matrices, plans) are kept in the Markdown: it is the internal, fully documented version, and every figure stays traceable to its evidence. They are removed only when the PDF is generated (see below).
 
+### One place for each piece of information
+
+Team decision (2026-12-04): a piece of information is written in one deliverable only; the others refer to it instead of repeating it.
+
+| Information | Where it lives |
+| --- | --- |
+| A finding: page or component, priority, evidence, impact, recommendation, complexity, standard | The section's site report |
+| Type of work, platform dependencies, and what to decide or confirm before acting | The site report, under “Recommendation types” (no priority column) |
+| Timing (Immediate, Short-term, Long-term), the order of work, and which changes go together | The roadmap only. Each finding appears in one period; the roadmap has no table that repeats priority or complexity |
+| Cross-site overview, priority counts, and the first steps that depend on NITA | The executive summary, without technical lists or finding-by-finding actions |
+
 ### Evidence links in the PDF export
 
 Team decision (2026-12-03). The Markdown keeps every evidence link; the PDF export transforms links as follows:

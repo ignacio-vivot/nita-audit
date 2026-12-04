@@ -23,37 +23,37 @@ Recommendations are classified and sequenced in “Recommendation types and conf
 
 ### Findings at a glance
 
-Findings are listed in report order: by priority, then technical issues first. IDs are stable references assigned when each finding was created, so they are not consecutive. Timing is the suggested grouping in the [roadmap](../06-recommendations-and-roadmap.md).
+Findings are listed in report order: by priority, then technical issues first. IDs are stable references assigned when each finding was created, so they are not consecutive.
 
-| ID | Finding | Priority | Complexity | Timing |
-| --- | --- | --- | --- | --- |
-| [`SEO-NITA-003`](#http-pages-load-without-redirecting-to-https) | HTTP pages load without redirecting to HTTPS | High | Low | Immediate |
-| [`SEO-NITA-008`](#links-on-two-current-pages-lead-to-not-found-pages) | Links on two current pages lead to “not found” pages | Medium | Low | Immediate |
-| [`SEO-NITA-024`](#former-rta-urls-redirect-to-section-overview-pages-instead-of-the-matching-current-page) | Former RTA URLs redirect to section overview pages instead of the matching current page | Medium | Low | Short-term |
-| [`SEO-NITA-006`](#coalition-page-redirects-pass-through-six-hops-and-end-in-a-404) | Coalition page redirects pass through six hops and end in a 404 | Medium | Low | Short-term |
-| [`SEO-NITA-021`](#translations-into-seven-languages-are-visible-to-users-but-not-to-search-engines) | Translations into seven languages are visible to users but not to search engines | Medium | Medium | Long-term |
-| [`SEO-NITA-019`](#homepage-content-jumps-during-loading-and-fails-the-desktop-core-web-vitals-check) | Homepage content jumps during loading and fails the desktop Core Web Vitals check | Medium | Low | Immediate |
-| [`SEO-NITA-026`](#links-copied-from-outlook-emails-route-through-microsoft-safe-links-and-include-staff-email-addresses) | Links copied from Outlook emails route through Microsoft Safe Links and include staff email addresses | Medium | Low | Immediate |
-| [`SEO-NITA-010`](#homepage-title-says-only-home-and-its-h1s-come-from-rotating-announcements) | Homepage title says only “Home” and its H1s come from rotating announcements | Medium | Low | Short-term |
-| [`SEO-NITA-011`](#core-page-titles-use-slogans-instead-of-the-page-topic) | Core page titles use slogans instead of the page topic | Medium | Low | Short-term |
-| [`SEO-NITA-027`](#past-events-an-expired-alert-and-conflicting-phone-hours-appear-as-current-information) | Past events, an expired alert, and conflicting phone hours appear as current information | Medium | Low to Medium | Immediate |
-| [`SEO-NITA-004`](#legacy-document-redirects-point-to-http-destinations) | Legacy document redirects point to HTTP destinations | Low | Low to Medium | Short-term |
-| [`SEO-NITA-009`](#older-blog-posts-and-press-releases-contain-broken-internal-links) | Older blog posts and press releases contain broken internal links | Low | Medium | Short-term |
-| [`SEO-NITA-007`](#sitemap-lists-a-404-page-that-returns-200-and-is-indexable) | Sitemap lists a “404” page that returns 200 and is indexable | Low | Low | Short-term |
-| [`SEO-NITA-015`](#sitemap-lists-redirecting-shortcuts-and-placeholder-entries) | Sitemap lists redirecting shortcuts and placeholder entries | Low | Low | Short-term |
-| [`SEO-NITA-005`](#paginated-listings-declare-the-first-page-as-canonical) | Paginated listings declare the first page as canonical | Low | Low | Short-term |
-| [`SEO-NITA-018`](#external-links-lead-to-removed-pages-and-closed-domains) | External links lead to removed pages and closed domains | Low | Medium | Long-term |
-| [`SEO-NITA-023`](#some-current-pages-are-linked-only-from-the-desktop-menu-or-from-a-single-news-post) | Some current pages are linked only from the desktop menu or from a single news post | Low | Low to Medium | Short-term |
-| [`SEO-NITA-025`](#related-articles-and-pagination-do-not-connect-the-archive-of-posts-and-press-releases) | Related Articles and pagination do not connect the archive of posts and press releases | Low | Medium | Long-term |
-| [`SEO-NITA-020`](#mobile-lab-tests-show-slow-loading-caused-by-scripts-and-oversized-images) | Mobile lab tests show slow loading caused by scripts and oversized images | Low | Medium | Short-term |
-| [`SEO-NITA-016`](#structured-data-labels-every-page-as-a-website-and-omits-article-markup) | Structured data labels every page as a website and omits article markup | Low | Low | Short-term |
-| [`SEO-NITA-012`](#the-cms-cuts-titles-and-descriptions-off-with-a-literal-ellipsis) | The CMS cuts titles and descriptions off with a literal ellipsis | Low | Low to Medium | Short-term |
-| [`SEO-NITA-013`](#recurring-posts-and-press-releases-share-identical-titles) | Recurring posts and press releases share identical titles | Low | Low to Medium | Long-term |
-| [`SEO-NITA-014`](#copied-meta-descriptions-describe-a-different-or-outdated-topic) | Copied meta descriptions describe a different or outdated topic | Low | Low to Medium | Long-term |
-| [`SEO-NITA-002`](#the-homepage-archives-and-some-core-pages-have-generic-or-placeholder-descriptions) | The homepage, archives, and some core pages have generic or placeholder descriptions | Low | Low | Short-term |
-| [`SEO-NITA-001`](#blog-tag-archive-titles-and-headings-do-not-identify-their-topics) | Blog tag archive titles and headings do not identify their topics | Low | Low | Short-term |
-| [`SEO-NITA-017`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) | Image alternative text repeats file names, and the footer logo is labeled “RTA” | Low | Medium | Long-term |
-| [`SEO-NITA-028`](#rider-program-pages-do-not-use-the-permit-names-and-former-rta-name-that-people-search-with) | Rider program pages do not use the permit names and former RTA name that people search with | Low | Low | Short-term |
+| ID | Finding | Priority | Complexity |
+| --- | --- | --- | --- |
+| [`SEO-NITA-003`](#http-pages-load-without-redirecting-to-https) | HTTP pages load without redirecting to HTTPS | High | Low |
+| [`SEO-NITA-008`](#links-on-two-current-pages-lead-to-not-found-pages) | Links on two current pages lead to “not found” pages | Medium | Low |
+| [`SEO-NITA-024`](#former-rta-urls-redirect-to-section-overview-pages-instead-of-the-matching-current-page) | Former RTA URLs redirect to section overview pages instead of the matching current page | Medium | Low |
+| [`SEO-NITA-006`](#coalition-page-redirects-pass-through-six-hops-and-end-in-a-404) | Coalition page redirects pass through six hops and end in a 404 | Medium | Low |
+| [`SEO-NITA-021`](#translations-into-seven-languages-are-visible-to-users-but-not-to-search-engines) | Translations into seven languages are visible to users but not to search engines | Medium | Medium |
+| [`SEO-NITA-019`](#homepage-content-jumps-during-loading-and-fails-the-desktop-core-web-vitals-check) | Homepage content jumps during loading and fails the desktop Core Web Vitals check | Medium | Low |
+| [`SEO-NITA-026`](#links-copied-from-outlook-emails-route-through-microsoft-safe-links-and-include-staff-email-addresses) | Links copied from Outlook emails route through Microsoft Safe Links and include staff email addresses | Medium | Low |
+| [`SEO-NITA-010`](#homepage-title-says-only-home-and-its-h1s-come-from-rotating-announcements) | Homepage title says only “Home” and its H1s come from rotating announcements | Medium | Low |
+| [`SEO-NITA-011`](#core-page-titles-use-slogans-instead-of-the-page-topic) | Core page titles use slogans instead of the page topic | Medium | Low |
+| [`SEO-NITA-027`](#past-events-an-expired-alert-and-conflicting-phone-hours-appear-as-current-information) | Past events, an expired alert, and conflicting phone hours appear as current information | Medium | Low to Medium |
+| [`SEO-NITA-004`](#legacy-document-redirects-point-to-http-destinations) | Legacy document redirects point to HTTP destinations | Low | Low to Medium |
+| [`SEO-NITA-009`](#older-blog-posts-and-press-releases-contain-broken-internal-links) | Older blog posts and press releases contain broken internal links | Low | Medium |
+| [`SEO-NITA-007`](#sitemap-lists-a-404-page-that-returns-200-and-is-indexable) | Sitemap lists a “404” page that returns 200 and is indexable | Low | Low |
+| [`SEO-NITA-015`](#sitemap-lists-redirecting-shortcuts-and-placeholder-entries) | Sitemap lists redirecting shortcuts and placeholder entries | Low | Low |
+| [`SEO-NITA-005`](#paginated-listings-declare-the-first-page-as-canonical) | Paginated listings declare the first page as canonical | Low | Low |
+| [`SEO-NITA-018`](#external-links-lead-to-removed-pages-and-closed-domains) | External links lead to removed pages and closed domains | Low | Medium |
+| [`SEO-NITA-023`](#some-current-pages-are-linked-only-from-the-desktop-menu-or-from-a-single-news-post) | Some current pages are linked only from the desktop menu or from a single news post | Low | Low to Medium |
+| [`SEO-NITA-025`](#related-articles-and-pagination-do-not-connect-the-archive-of-posts-and-press-releases) | Related Articles and pagination do not connect the archive of posts and press releases | Low | Medium |
+| [`SEO-NITA-020`](#mobile-lab-tests-show-slow-loading-caused-by-scripts-and-oversized-images) | Mobile lab tests show slow loading caused by scripts and oversized images | Low | Medium |
+| [`SEO-NITA-016`](#structured-data-labels-every-page-as-a-website-and-omits-article-markup) | Structured data labels every page as a website and omits article markup | Low | Low |
+| [`SEO-NITA-012`](#the-cms-cuts-titles-and-descriptions-off-with-a-literal-ellipsis) | The CMS cuts titles and descriptions off with a literal ellipsis | Low | Low to Medium |
+| [`SEO-NITA-013`](#recurring-posts-and-press-releases-share-identical-titles) | Recurring posts and press releases share identical titles | Low | Low to Medium |
+| [`SEO-NITA-014`](#copied-meta-descriptions-describe-a-different-or-outdated-topic) | Copied meta descriptions describe a different or outdated topic | Low | Low to Medium |
+| [`SEO-NITA-002`](#the-homepage-archives-and-some-core-pages-have-generic-or-placeholder-descriptions) | The homepage, archives, and some core pages have generic or placeholder descriptions | Low | Low |
+| [`SEO-NITA-001`](#blog-tag-archive-titles-and-headings-do-not-identify-their-topics) | Blog tag archive titles and headings do not identify their topics | Low | Low |
+| [`SEO-NITA-017`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) | Image alternative text repeats file names, and the footer logo is labeled “RTA” | Low | Medium |
+| [`SEO-NITA-028`](#rider-program-pages-do-not-use-the-permit-names-and-former-rta-name-that-people-search-with) | Rider program pages do not use the permit names and former RTA name that people search with | Low | Low |
 
 ## Coverage
 
@@ -771,35 +771,35 @@ The sample represents the website's templates and main tasks; it is not a page-b
 
 Each recommendation is classified as **technical** (server, CMS configuration, or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting; recommendations that change URLs, redirects, or indexing wait for that confirmation.
 
-| Finding | Priority | Type | Confirm before acting |
-| --- | --- | --- | --- |
-| `SEO-NITA-003` | High | Technical | Hosting or CDN team: where the redirect is configured; enable HSTS only after redirects are verified. |
-| `SEO-NITA-008` | Medium | Technical and editorial | NITA: the intended destination of the Data Portal button and of the Access card links. |
-| `SEO-NITA-024` | Medium | Technical | NITA: the successor page for each former RTA path before the redirect map changes. |
-| `SEO-NITA-006` | Medium | Technical | NITA: where the Transit is the Answer coalition is presented today. |
-| `SEO-NITA-021` | Medium | Technical and editorial | NITA: which languages and pages should be discoverable, the translation service plan and hosting setup, and who reviews translations. |
-| `SEO-NITA-019` | Medium | Technical | None. |
-| `SEO-NITA-026` | Medium | Technical and editorial | None for the link fixes (destinations are listed); editors confirm each destination is still the right reference. |
-| `SEO-NITA-010` | Medium | Technical and editorial | NITA communications: homepage title and H1 wording. |
-| `SEO-NITA-011` | Medium | Editorial | NITA communications: title wording. |
-| `SEO-NITA-027` | Medium | Editorial | Program owners: correct ADA Paratransit call hours, CTA accessibility figure, and advisory council status; NITA: who owns time-sensitive content reviews. |
-| `SEO-NITA-004` | Low | Technical | NITA: whether the two missing PDFs should be restored or the links removed. |
-| `SEO-NITA-009` | Low | Technical and editorial | NITA: the successor for each removed page before adding redirects. |
-| `SEO-NITA-007` | Low | Technical | CMS team: whether the error template depends on the `/404` entry. |
-| `SEO-NITA-015` | Low | Technical | NITA: whether the placeholder post and the `uncategorized` category can be unpublished. |
-| `SEO-NITA-005` | Low | Technical | NITA: that paginated listings are meant to be found in search. |
-| `SEO-NITA-018` | Low | Editorial | NITA: replacements for legacy RTA documents and a policy for updating or annotating links in historical posts. |
-| `SEO-NITA-023` | Low | Technical and editorial | NITA and the UX section: parent-page links, any move of the advisory council URLs, and mobile menu changes. |
-| `SEO-NITA-025` | Low | Technical and editorial | NITA: the rule for related articles and any archive or listing design change. |
-| `SEO-NITA-020` | Low | Technical | Form and analytics owners: whether reCAPTCHA is needed on every page and whether both Google tag scripts are required. |
-| `SEO-NITA-016` | Low | Technical | NITA: the official social profiles to list as `sameAs`. |
-| `SEO-NITA-012` | Low | Technical and editorial | None for the configuration change; editors write summaries for priority pages. |
-| `SEO-NITA-013` | Low | Editorial | NITA: whether blog copies of press releases should point to one version. |
-| `SEO-NITA-014` | Low | Editorial | None. |
-| `SEO-NITA-002` | Low | Editorial | NITA: the editorial purpose and indexability of archive and pagination pages before writing descriptions for them. |
-| `SEO-NITA-001` | Low | Technical and editorial | NITA: which tag archives should remain indexable and which duplicate tag to keep. |
-| `SEO-NITA-017` | Low | Technical and editorial | Accessibility section: alternative-text wording. |
-| `SEO-NITA-028` | Low | Editorial | NITA communications: title wording and the RTA-to-NITA transition message; partner websites for their own wording. |
+| Finding | Type | Confirm before acting |
+| --- | --- | --- |
+| `SEO-NITA-003` | Technical | Hosting or CDN team: where the redirect is configured; enable HSTS only after redirects are verified. |
+| `SEO-NITA-008` | Technical and editorial | NITA: the intended destination of the Data Portal button and of the Access card links. |
+| `SEO-NITA-024` | Technical | NITA: the successor page for each former RTA path before the redirect map changes. |
+| `SEO-NITA-006` | Technical | NITA: where the Transit is the Answer coalition is presented today. |
+| `SEO-NITA-021` | Technical and editorial | NITA: which languages and pages should be discoverable, the translation service plan and hosting setup, and who reviews translations. |
+| `SEO-NITA-019` | Technical | None. |
+| `SEO-NITA-026` | Technical and editorial | None for the link fixes (destinations are listed); editors confirm each destination is still the right reference. |
+| `SEO-NITA-010` | Technical and editorial | NITA communications: homepage title and H1 wording. |
+| `SEO-NITA-011` | Editorial | NITA communications: title wording. |
+| `SEO-NITA-027` | Editorial | Program owners: correct ADA Paratransit call hours, CTA accessibility figure, and advisory council status; NITA: who owns time-sensitive content reviews. |
+| `SEO-NITA-004` | Technical | NITA: whether the two missing PDFs should be restored or the links removed. |
+| `SEO-NITA-009` | Technical and editorial | NITA: the successor for each removed page before adding redirects. |
+| `SEO-NITA-007` | Technical | CMS team: whether the error template depends on the `/404` entry. |
+| `SEO-NITA-015` | Technical | NITA: whether the placeholder post and the `uncategorized` category can be unpublished. |
+| `SEO-NITA-005` | Technical | NITA: that paginated listings are meant to be found in search. |
+| `SEO-NITA-018` | Editorial | NITA: replacements for legacy RTA documents and a policy for updating or annotating links in historical posts. |
+| `SEO-NITA-023` | Technical and editorial | NITA and the UX section: parent-page links, any move of the advisory council URLs, and mobile menu changes. |
+| `SEO-NITA-025` | Technical and editorial | NITA: the rule for related articles and any archive or listing design change. |
+| `SEO-NITA-020` | Technical | Form and analytics owners: whether reCAPTCHA is needed on every page and whether both Google tag scripts are required. |
+| `SEO-NITA-016` | Technical | NITA: the official social profiles to list as `sameAs`. |
+| `SEO-NITA-012` | Technical and editorial | None for the configuration change; editors write summaries for priority pages. |
+| `SEO-NITA-013` | Editorial | NITA: whether blog copies of press releases should point to one version. |
+| `SEO-NITA-014` | Editorial | None. |
+| `SEO-NITA-002` | Editorial | NITA: the editorial purpose and indexability of archive and pagination pages before writing descriptions for them. |
+| `SEO-NITA-001` | Technical and editorial | NITA: which tag archives should remain indexable and which duplicate tag to keep. |
+| `SEO-NITA-017` | Technical and editorial | Accessibility section: alternative-text wording. |
+| `SEO-NITA-028` | Editorial | NITA communications: title wording and the RTA-to-NITA transition message; partner websites for their own wording. |
 
 ## Content observations
 

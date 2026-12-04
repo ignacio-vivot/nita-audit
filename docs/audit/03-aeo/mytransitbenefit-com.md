@@ -17,7 +17,7 @@ The review produced three findings: two Medium and one Low, none High. The websi
 
 In Google on 2026-11-26, My Transit Benefit appeared for enrollment, the employer law, and the “rta transit benefit card” search, and was a listed source in three of the nine AI Overviews checked; national benefit providers and federal sources answered the general benefit questions.
 
-All three recommendations are editorial. The limit wording is immediate (`AEO-MTB-001`); the new content is short-term.
+All three recommendations are editorial.
 
 ## Coverage
 
@@ -120,11 +120,11 @@ All three recommendations are editorial. The limit wording is immediate (`AEO-MT
 
 Each recommendation is classified as **technical** (CMS configuration or template changes), **editorial** (content and wording changes made by editors), or both. The last column lists what NITA or another owner should confirm before acting. New answer passages, question-and-answer content, and any wording that states a rule, fee, date, or contact detail need the approval of the program owner before they are published.
 
-| Finding | Priority | Type | Confirm before acting |
-| --- | --- | --- | --- |
-| `AEO-MTB-001` | Medium | Editorial | Program team: the limit wording, and what the 7.65%, 8.45%, and “up to 40%” figures represent. |
-| `AEO-MTB-003` | Medium | Editorial | Program team: each answer on enrollment, card and Ventra use, when funds arrive, unused funds, and fees, and the single support phone number. NITA communications: the archive note on the 2013 press release. |
-| `AEO-MTB-002` | Low | Editorial | Program team and NITA communications: the program name and the opening wording, aligned with the entity description in GEO and the organization markup in `SEO-MTB-004`. |
+| Finding | Type | Confirm before acting |
+| --- | --- | --- |
+| `AEO-MTB-001` | Editorial | Program team: the limit wording, and what the 7.65%, 8.45%, and “up to 40%” figures represent. |
+| `AEO-MTB-003` | Editorial | Program team: each answer on enrollment, card and Ventra use, when funds arrive, unused funds, and fees, and the single support phone number. NITA communications: the archive note on the 2013 press release. |
+| `AEO-MTB-002` | Editorial | Program team and NITA communications: the program name and the opening wording, aligned with the entity description in GEO and the organization markup in `SEO-MTB-004`. |
 
 ## Positive Observations
 
