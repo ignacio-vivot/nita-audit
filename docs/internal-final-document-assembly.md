@@ -72,7 +72,7 @@ Work on one part at a time, in the order above. For each part:
 
 1. **Clean a working copy.** The Markdown in the repository is not changed. Apply the link rules in [Links in the final document](../README.md#links-in-the-final-document):
    - public `https://` links stay as links;
-   - a parenthesis of repository links at the end of a sentence is removed;
+   - a parenthesis of evidence links at the end of a sentence is removed; a parenthesis that holds finding links, such as “(`029`, `030`, `031`)”, stays;
    - a repository link inside a sentence becomes plain text;
    - screenshots are embedded as images (below);
    - finding links are written as plain text in this pass and linked in the [final pass](#after-all-parts-are-written).
@@ -108,3 +108,4 @@ Work on one part at a time, in the order above. For each part:
 | 2026-12-04 | Screenshot folder | — | Drive folder “NITA Website Audit – Screenshots” created next to the Google Doc (https://drive.google.com/drive/folders/1NeUTXCMBFuI1raNn-3CtkdTc3EhmoyMA). The 112 screenshots linked in the reports have unique file names, so they are uploaded flat, without subfolders. |
 | 2026-12-04 | Screenshots uploaded | — | The team uploaded the 112 screenshots; all 112 are in the Drive folder, with the same file names and sizes as the repository files. |
 | 2026-12-04 | Report cover | — | Written in the Google Doc and checked in an exported PDF, followed by a page break. |
+| 2026-12-04 | Finding links in the Markdown | — | Every finding ID in the 12 deliverables now links to its finding: 616 full IDs and 169 short forms; 9 three-digit values that are not IDs (HTTP status codes and a typed amount) stay as they are. All links resolve to the right heading. |

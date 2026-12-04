@@ -11,14 +11,14 @@
 
 The review found two issues, one Medium and one Low; none is High. There is no access barrier: the website, the employer guide PDF, and the account portals are served to every AI crawler user agent tested. The gap is that platforms rarely use the program website:
 - **Citations:** 30 of the 42 signed-out program answers are correct, but only 15 cite `mytransitbenefit.com`. The others rely on IRS, state law, benefit providers, and the CTA and Ventra pages.
-- **Partner pages (`GEO-MTB-002`):**
+- **Partner pages ([`GEO-MTB-002`](#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program)):**
   - The CTA page, cited in 10 answers, gives a $325 limit and calls the program the “CTA / Ventra Transit Benefit Program”.
   - The Ventra page, cited in 7, gives $270.
   - Answers repeat these figures and names. Perplexity says in both runs that the program belongs to the CTA.
-- **Rules missing from the website:** 11 of the 12 program answers not scored correct concern rules that no program page states, such as unused funds, card use, and fees (`AEO-MTB-003`).
-- **An earlier guide:** an earlier RTA employer guide with the 2025 limit is still served and cited (`GEO-MTB-001`).
+- **Rules missing from the website:** 11 of the 12 program answers not scored correct concern rules that no program page states, such as unused funds, card use, and fees ([`AEO-MTB-003`](../03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all)).
+- **An earlier guide:** an earlier RTA employer guide with the 2025 limit is still served and cited ([`GEO-MTB-001`](#an-earlier-rta-employer-guide-with-the-2025-limit-is-still-served-and-cited)).
 
-The structure and markup issues are already recorded in AEO and SEO (`AEO-MTB-002`, `SEO-MTB-004`).
+The structure and markup issues are already recorded in AEO and SEO ([`AEO-MTB-002`](../03-aeo/mytransitbenefit-com.md#no-page-opens-by-saying-what-the-program-is-and-who-runs-it), [`SEO-MTB-004`](../02-seo/mytransitbenefit-com.md#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email)).
 
 Redirecting the earlier guide is technical; correcting the partner pages depends on CTA and Ventra.
 
@@ -39,9 +39,9 @@ Redirecting the earlier guide is technical; correcting the partner pages depends
 | Content accessibility for AI-powered search systems | No issue observed |
 | Semantic structure and content organization | No issue observed |
 | Structured data and machine-readable information | No issue observed |
-| Content clarity, authority, and contextual relevance | `GEO-MTB-001`, `002` |
-| Opportunities to improve content visibility in AI-generated answers | `GEO-MTB-002` |
-| Accurate retrieval, summary, and reference by generative platforms | `GEO-MTB-001`, `002` |
+| Content clarity, authority, and contextual relevance | [`GEO-MTB-001`](#an-earlier-rta-employer-guide-with-the-2025-limit-is-still-served-and-cited), [`002`](#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program) |
+| Opportunities to improve content visibility in AI-generated answers | [`GEO-MTB-002`](#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program) |
+| Accurate retrieval, summary, and reference by generative platforms | [`GEO-MTB-001`](#an-earlier-rta-employer-guide-with-the-2025-limit-is-still-served-and-cited), [`002`](#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program) |
 
 **Not verifiable with public access.** Which AI crawlers actually visit the website, what they receive, and how often answers cite it over time require server logs and analytics, which are outside the agreed scope. The crawler tests and answers show what one connection received on the test dates.
 
@@ -63,7 +63,7 @@ Redirecting the earlier guide is technical; correcting the partner pages depends
     - Perplexity, signed in ([fifth pass](../../../evidence/geo/2026-12-01/step2c-perplexity/README.md)), says in both runs that My Transit Benefit is the CTA's program, administered through Ventra. It cites only Ventra, CTA, and City of Chicago pages.
   - **The Ventra page:** it is cited in 7 program answers. It says “up to $270 per month” and calls the program the “Ventra Transit Benefits Program”.
   - **The current limit:** the 2026 limit on My Transit Benefit, and in the current employer guide, is $340.
-  - **Other answer errors:** the other errors in program answers trace to rules that appear on no program page: unused funds, card use, and employer fees (`AEO-MTB-003`). One also traces to a 2021 purchase-terms PDF, now removed.
+  - **Other answer errors:** the other errors in program answers trace to rules that appear on no program page: unused funds, card use, and employer fees ([`AEO-MTB-003`](../03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all)). One also traces to a 2021 purchase-terms PDF, now removed.
 - **Impact:**
   - **Wrong limit for employers and employees:** employers and employees who ask an AI assistant about the program get a limit that is $15 to $70 too low.
   - **Wrong program name:** they get the program under a CTA or Ventra name, without NITA. That makes it harder to find the program's own website and support.
@@ -74,10 +74,10 @@ Redirecting the earlier guide is technical; correcting the partner pages depends
     - Name the program as NITA's Transit Benefit Program (My Transit Benefit) and link `mytransitbenefit.com`.
     - Agree on a yearly date for updating the limit.
   - **Fix the program website first:** make it the clearest source for these questions:
-    - one limit statement (`AEO-MTB-001`);
-    - an opening passage that says what the program is and that NITA runs it (`AEO-MTB-002`);
-    - short answers on enrollment, card use, unused funds, and fees (`AEO-MTB-003`);
-    - the correct name and current status of the employer law (`SEO-MTB-008`).
+    - one limit statement ([`AEO-MTB-001`](../03-aeo/mytransitbenefit-com.md#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages));
+    - an opening passage that says what the program is and that NITA runs it ([`AEO-MTB-002`](../03-aeo/mytransitbenefit-com.md#no-page-opens-by-saying-what-the-program-is-and-who-runs-it));
+    - short answers on enrollment, card use, unused funds, and fees ([`AEO-MTB-003`](../03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all));
+    - the correct name and current status of the employer law ([`SEO-MTB-008`](../02-seo/mytransitbenefit-com.md#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming)).
 
   These changes may make the program website more useful to platforms, but they do not guarantee that platforms will cite it.
 - **Implementation complexity:** Low for the partner pages, which are short text edits that depend on CTA and Ventra. The on-site changes are estimated in the AEO and SEO findings.
@@ -95,7 +95,7 @@ Redirecting the earlier guide is technical; correcting the partner pages depends
     - a payment date of the 15th instead of the 17th.
   - **Cited:** ChatGPT cites it for questions on how employees enroll and how employers sign up (2026-11-30). Neither answer repeats its limit or dates. The $325 limits in other answers come from the CTA page.
   - **Another earlier guide:** `TBFP-Set-Up-Guide.pdf`, also cited by ChatGPT for questions on unused funds and on employer sign-up, returned `404` on 2026-12-01.
-- **Impact:** The employer guide is the only place where several program rules are written (`AEO-MTB-003`). That makes it a likely source for answers. A second, earlier version under the RTA name, with last year's limit and another payment date, gives platforms a conflicting source for the same rules. The effect in the sample is small, but the risk grows each year if earlier guides stay online.
+- **Impact:** The employer guide is the only place where several program rules are written ([`AEO-MTB-003`](../03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all)). That makes it a likely source for answers. A second, earlier version under the RTA name, with last year's limit and another payment date, gives platforms a conflicting source for the same rules. The effect in the sample is small, but the risk grows each year if earlier guides stay online.
 - **Recommendation:**
   - **Redirect the old guide:** redirect (301) `RTA-TBFP-Set-Up-Guide-mk-v5.pdf` to the current guide.
   - **Keep one guide online:** when the guide is updated each year, either publish it at a stable URL or redirect the previous file, so that only one version is online.
@@ -108,15 +108,15 @@ Each recommendation is classified as **technical** (CMS, template, server, or do
 
 | Finding | Type | Owner | Confirm before acting |
 | --- | --- | --- | --- |
-| `GEO-MTB-002` | Third-party outreach, and editorial on the program website | CTA and Ventra for their pages; program team for `mytransitbenefit.com` | Program team: the 2026 limit wording and the program name that partners should use, who asks CTA and Ventra, and a yearly date for updating the limit. The on-site wording follows `AEO-MTB-001` to `AEO-MTB-003` and `SEO-MTB-008`. The partner changes depend on CTA and Ventra. |
-| `GEO-MTB-001` | Technical | Website host or CMS team | Program team: that the October 2026 Account Setup Guide is the only current version. Then redirect the earlier file. |
+| [`GEO-MTB-002`](#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program) | Third-party outreach, and editorial on the program website | CTA and Ventra for their pages; program team for `mytransitbenefit.com` | Program team: the 2026 limit wording and the program name that partners should use, who asks CTA and Ventra, and a yearly date for updating the limit. The on-site wording follows [`AEO-MTB-001`](../03-aeo/mytransitbenefit-com.md#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages) to [`AEO-MTB-003`](../03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all) and [`SEO-MTB-008`](../02-seo/mytransitbenefit-com.md#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming). The partner changes depend on CTA and Ventra. |
+| [`GEO-MTB-001`](#an-earlier-rta-employer-guide-with-the-2025-limit-is-still-served-and-cited) | Technical | Website host or CMS team | Program team: that the October 2026 Account Setup Guide is the only current version. Then redirect the earlier file. |
 
 ## Positive Observations
 
 - **Website open to AI crawler user agents:** `mytransitbenefit.com` and the employer guide PDF are served the same way to all 12 AI and search crawler user agents tested as to a plain request, and its `robots.txt` has no AI crawler rules ([Step 2 part A](../../../evidence/geo/2026-11-30/step2a/README.md)).
 - **Account portals open:** the employer and employee account portals (`employer.mytransitbenefit.com`, `employee.mytransitbenefit.com`), which platform answers cite, return `200` to all 13 user agents tested on 2026-12-01 ([Step 3 part A](../../../evidence/geo/2026-12-01/step3a/README.md)).
 - **Current guide up to date:** the Account Setup Guide linked from Employers names NITA throughout and gives the 2026 limit of $340 ([Step 3 part C](../../../evidence/geo/2026-12-01/step3c/README.md#earlier-versions-still-served)).
-- **Readable employer guide:** the employer guide PDF has extractable text, so the program rules it holds can be read by machines (their placement only in a PDF is covered by `AEO-MTB-003`).
+- **Readable employer guide:** the employer guide PDF has extractable text, so the program rules it holds can be read by machines (their placement only in a PDF is covered by [`AEO-MTB-003`](../03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all)).
 
 ## Limitations
 
