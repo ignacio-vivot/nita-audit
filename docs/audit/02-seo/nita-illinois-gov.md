@@ -1,6 +1,6 @@
 # Search Engine Optimization (SEO) — nita.illinois.gov
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-19 to 2026-11-24 (crawl baseline 2026-11-19; technical checks 2026-11-20; manual and AI-assisted review 2026-11-24)
@@ -659,7 +659,7 @@ The sample represents the website's templates and main tasks; it is not a page-b
   Distribution: 54 groups of 2 pages, 6 of 3, 4 of 4, one of 6, and one of 8. Separately, the post [`/blog/2015/11/30/503`](https://nita.illinois.gov/blog/2015/11/30/503) has the brand-only title “NITA | Northern Illinois Transit Authority” and an H1 that contains only its date, “November 30, 2015”; its headline, “Good transportation system is critical to Chicago area”, is in a second H1 in the body.
 - **Impact:** Identical titles make it hard for users and search engines to tell which edition is relevant in results, and search engines may show only one of them. The three budget archive pages also carry the RTA-era title “Budgeting with the RTA”.
 - **Recommendation:** Add the year or edition to recurring titles (for example “… Summer Festivals (July 15, 2015)”); for the budget archive pages use the year in the title (for example “2024 Regional Transit Budget”). Fix the title and headings of the `/blog/2015/11/30/503` post. Consider whether blog copies of press releases should canonicalize to one version.
-- **Implementation complexity:** Low to Medium (mostly content edits to historical entries)
+- **Implementation complexity:** Low to Medium (Low for the budget pages and the `/503` post; Medium for the posts and press releases with repeated titles, which are edited one by one)
 - **Related standard:** [Google Search Central: influence title links](https://developers.google.com/search/docs/appearance/title-link)
 
 ### Copied meta descriptions describe a different or outdated topic
@@ -681,7 +681,7 @@ The sample represents the website's templates and main tasks; it is not a page-b
   The budget pages were confirmed live on 2026-11-20: the [2024 budget page](https://nita.illinois.gov/transit-funding/2024-regional-transit-budget) still describes adopting “a new budget for 2023” and refers to the RTA ([`step2c-live-checks.txt`](../../../evidence/public-technical/2026-11-20/step2c-live-checks.txt)).
 - **Impact:** A description that does not match the page misleads users in search results, and outdated statements (RTA controlling budgets, a 2023 budget “this coming December”) conflict with NITA's current role.
 - **Recommendation:** Write a specific description for each budget page and for the most-read posts in these groups; clear the copied descriptions on the rest so they are regenerated from each page's own summary (see [`SEO-NITA-012`](#the-cms-cuts-titles-and-descriptions-off-with-a-literal-ellipsis)).
-- **Implementation complexity:** Low to Medium (content edits)
+- **Implementation complexity:** Low to Medium (Low for clearing the copied descriptions; Medium for writing new ones for the budget pages and the most-read posts)
 - **Related standard:** [Google Search Central: control your snippets](https://developers.google.com/search/docs/appearance/snippet)
 
 ### The homepage, archives, and some core pages have generic or placeholder descriptions
@@ -801,7 +801,7 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 | [`SEO-NITA-017`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) | Technical and editorial | Accessibility section: alternative-text wording. |
 | [`SEO-NITA-028`](#rider-program-pages-do-not-use-the-permit-names-and-former-rta-name-that-people-search-with) | Editorial | NITA communications: title wording and the RTA-to-NITA transition message; partner websites for their own wording. |
 
-## Content observations
+## Other observations
 
 The content review checked the following priorities on the sample pages on 2026-11-24 ([content review](../../../evidence/public-technical/2026-11-24/content-review/README.md)):
 
@@ -810,7 +810,7 @@ The content review checked the following priorities on the sample pages on 2026-
 - **Editorial transition:** the On Track blog states that posts before September 1, 2026 were written by the RTA, and core pages describe earlier work as done under the RTA. Remaining RTA references in rider guidance are covered in [`SEO-NITA-027`](#past-events-an-expired-alert-and-conflicting-phone-hours-appear-as-current-information) and [`SEO-NITA-028`](#rider-program-pages-do-not-use-the-permit-names-and-former-rta-name-that-people-search-with); related-post blocks in [`SEO-NITA-025`](#related-articles-and-pagination-do-not-connect-the-archive-of-posts-and-press-releases).
 - **Content depth:** of the 71 pages under 200 words in the crawl, the core pages are the homepage, `/region`, the funding guide, Transparency and oversight, NITA Committees, `/investor-relations-sub`, and `/404`; the rest are short posts, press releases, and listings.
 
-## Positive Observations
+## Positive observations
 
 - All 1,613 HTML pages in the 2026-11-19 crawl baseline have a title, meta description, and H1, and none has a `noindex` directive. This does not assess whether their content is effective.
 - The website publishes an XML sitemap index with five child sitemaps, referenced from `robots.txt`. 1,280 of its 1,286 URLs are also reachable through internal links, and the sitemap updates promptly: the Ride Safe pages and posts published on 2026-11-19 (`/safety`, `/safety/app`, and the related blog post and press release) were listed by 2026-11-20 ([current sitemap copies](../../../evidence/public-technical/2026-11-20/sitemaps/)).

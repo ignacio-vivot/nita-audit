@@ -1,6 +1,6 @@
 # User Experience (UX) — mytransitbenefit.com
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-29 to 2026-12-03
@@ -139,7 +139,7 @@ Each recommendation is classified as **technical** (template, component, style, 
 | [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) | Technical and editorial | Program team, with the portal operator (Edenred): the button wording and whether the new-account pages can be linked directly. |
 | [`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence) | Editorial | Program team: the NITA name on the card heading, artwork, and copy in the planned redesign, and whether to keep “Coming Soon” without a date. |
 
-## Positive Observations
+## Positive observations
 
 - Both savings calculators (Employer and Employee) update their output live as values are entered, with no page reload — a responsive, low-friction interaction pattern.
 - The mobile navigation menu covers the full viewport height with no gap, unlike the equivalent component on nita.illinois.gov ([`UX-NITA-007`](nita-illinois-gov.md#mobile-navigation-menu-does-not-cover-the-full-screen)).

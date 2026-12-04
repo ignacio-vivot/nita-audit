@@ -1,4 +1,4 @@
-# Recommendations and Action Roadmap
+# Recommendations and action roadmap
 
 This roadmap sequences the recommendations of the five audit sections for both websites: when to start each one, and which changes should be made together. Each finding's priority, implementation complexity, and full recommendation are in its section report, together with the type of work it needs and what to confirm before acting.
 

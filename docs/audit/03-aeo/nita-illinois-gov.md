@@ -1,6 +1,6 @@
 # Answer Engine Optimization (AEO) — nita.illinois.gov
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-25 to 2026-11-26
@@ -331,7 +331,7 @@ Each recommendation is classified as **technical** (CMS configuration or templat
 | [`AEO-NITA-006`](#community-program-pages-do-not-say-who-can-apply-or-when) | Editorial | Program managers for Access to Transit, Community Planning, and Section 5310: eligible applicants, the call schedule, and the guide or call to link. |
 | [`AEO-NITA-008`](#permit-program-and-fare-portal-names-vary-between-rider-pages) | Editorial | Fare programs team: the official names of the permits, the portal, and the Access Program, and how its pilot status is described. |
 
-## Positive Observations
+## Positive observations
 
 - **Clear answer pages are used by Google.** [Ride Safe App](https://nita.illinois.gov/safety/app) opens with a short definition under the question “What is NITA Ride Safe?”, lists numbered steps, and ends with a plain-text FAQ; on 2026-11-26 it ranked first for “ride safe app chicago” and supplied every NITA statement in the AI Overview. [About NITA](https://nita.illinois.gov/about-nita), [Access Program](https://nita.illinois.gov/riders/access), and [People Over Parking Act](https://nita.illinois.gov/communities/people-over-parking-act) also answer their main question in their opening sentences, and NITA was cited in the AI Overviews for those questions.
 - **NITA is a recognized source.** NITA pages appeared in the first results for 13 of the 14 priority searches, ranked first for 6, and were listed as a source in 12 of the 14 AI Overviews.

@@ -1,6 +1,6 @@
 # Accessibility & ADA — nita.illinois.gov
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [nita.illinois.gov](https://nita.illinois.gov/)
 - **Review date:** 2026-11-30 to 2026-12-03
@@ -18,7 +18,7 @@ The review found 38 issues: 1 Critical, 5 High, 18 Medium, and 14 Low. Most issu
 - **Text that people cannot see or read:** the 78 blog tag archives show their text in white on white (High), and so does text typed into the newsletter sign-up. Link text on light-blue sections and the Ride Safe App hero fall below the contrast minimum, and content is cut off at 320 px, at 200% zoom, or with increased text spacing.
 - **Content processes:** the CMS fills alternative text from file names, every video has only automatic captions, the accommodation instructions point to a form that is not there, and headings, landmarks, and breadcrumbs do not match the page structure.
 
-Most fixes are template or component changes for the web developer: 29 of the 38 recommendations, 18 of them with no other kind of work. Ten also involve content edits and 7 are document fixes. Ten need a decision from NITA, for example which channel handles accommodation requests, whether to caption meetings live, and whether to make the rider applications fillable. Twelve depend on platform or third-party code: Craft CMS, Freeform, Mailchimp, Weglot, fslightbox, YouTube, or Vimeo ([recommendation types and dependencies](#recommendation-types-and-dependencies)).
+Most fixes are template or component changes for the web developer: 29 of the 38 recommendations, 18 of them with no other kind of work. Ten also involve content edits and 7 are document fixes. Ten need a decision from NITA, for example which channel handles accommodation requests, whether to caption meetings live, and whether to make the rider applications fillable. Twelve depend on platform or third-party code: Craft CMS, Freeform, Mailchimp, Weglot, fslightbox, YouTube, or Vimeo ([recommendation types and confirmations](#recommendation-types-and-confirmations)).
 
 Positive results: the global navigation is consistent, the page language is set correctly, form fields have visible boundaries and focus styles, there are no keyboard traps, focus follows the reading order, the accordions are native and work with the keyboard, and the 12 key documents checked on 2026-11-30 are real text rather than scanned images. The VoiceOver session on 2026-12-02 tested a selection of barriers, not these positive results, which rest on the keyboard checks and the browser's accessibility tree.
 
@@ -755,7 +755,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 4.1.2 Name, Role, Value (Level A).
 
-## Recommendation types and dependencies
+## Recommendation types and confirmations
 
 Each recommendation is classified by the kind of work it needs:
 - **Template or component:** a change to a shared template, component, style, or CMS setting, usually made by the web developer (DHD).
@@ -822,7 +822,7 @@ The fixes depend on code that DHD configures rather than writes in these cases:
 
 Linked services that NITA does not host were not audited: Google Maps, which receives the trip planner's request; the online permit application (fares.rtachicago.org), named in [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen); and Ventra. Where a recommendation points riders to one of them, NITA should confirm with the provider that it is accessible.
 
-## Positive Observations
+## Positive observations
 
 - The global navigation has the same 95 links in the same order on all 24 sample pages, and the footer is the same wherever the footer form appears ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
 - Every page declares `lang="en"`, and after a language change with the Weglot switcher the page's `lang` changes to the chosen language (checked for Spanish, Polish, and Arabic); each language option in the switcher is marked with its own `lang` ([`weglot-lang.txt`](../../../evidence/accessibility/2026-11-30/step2b/weglot-lang.txt)).

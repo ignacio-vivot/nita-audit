@@ -18,7 +18,7 @@ Each website file within an audit section should use this structure:
 ```markdown
 # [Audit Section] — [Website]
 
-## Assessment Scope
+## Assessment scope
 - **Website:**
 - **Review date:**
 - **Pages, templates, or journeys reviewed:**
@@ -39,7 +39,13 @@ State the pages or sample reviewed, list each area of the agreed scope with its 
 ## Findings
 Add findings using the format below, ordered by priority and then by user or business impact.
 
-## Positive Observations
+## Recommendation types and confirmations
+Classify each recommendation by the kind of work it needs, and list what NITA or another owner should decide or confirm before acting. A section may add a column, such as the platform or third-party code a fix depends on. Timing is not part of this table: it is set only in the roadmap.
+
+## Other observations
+Optional: observations that are not findings, such as checks of related content or third-party scripts.
+
+## Positive observations
 Record effective patterns worth preserving, where relevant.
 
 ## Limitations
@@ -119,7 +125,7 @@ Implementation complexity is a separate estimate:
 - **Medium:** A change involving several components, templates, or coordinated review.
 - **High:** A broad change involving architecture, multiple teams, significant content work, or external dependencies.
 
-These are audit estimates, not delivery commitments. State assumptions when complexity is uncertain.
+These are audit estimates, not delivery commitments. State assumptions when complexity is uncertain. When the effort depends on a choice, or a finding has parts of different size, a range such as “Low to Medium” may be used; say in the same line what each end depends on, and use the range in the “Findings at a glance” table too (team decision, 2026-12-04).
 
 ## 6. Section-specific guidance
 
@@ -131,7 +137,7 @@ These are audit estimates, not delivery commitments. State assumptions when comp
 
 ## 7. Language and formatting
 
-- Use sentence case for headings and labels.
+- Use sentence case for every heading and label, including the document titles and the standard sections (“Assessment scope”, “Positive observations”). Section names and defined terms keep their capitals: “Accessibility & ADA”, “Search Engine Optimization (SEO)” (team decision, 2026-12-04).
 - Use **website** consistently; avoid switching between “site,” “platform,” and “property” unless the distinction matters.
 - Use **user** for the people using the websites. Identify a specific group only when evidence supports it.
 - Spell out a term on first use, followed by its abbreviation: Search Engine Optimization (SEO), Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO).

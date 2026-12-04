@@ -1,6 +1,6 @@
 # Generative Engine Optimization (GEO) — mytransitbenefit.com
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-26 to 2026-12-01
@@ -111,7 +111,7 @@ Each recommendation is classified as **technical** (CMS, template, server, or do
 | [`GEO-MTB-002`](#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program) | Third-party outreach, and editorial on the program website | CTA and Ventra for their pages; program team for `mytransitbenefit.com` | Program team: the 2026 limit wording and the program name that partners should use, who asks CTA and Ventra, and a yearly date for updating the limit. The on-site wording follows [`AEO-MTB-001`](../03-aeo/mytransitbenefit-com.md#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages) to [`AEO-MTB-003`](../03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all) and [`SEO-MTB-008`](../02-seo/mytransitbenefit-com.md#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming). The partner changes depend on CTA and Ventra. |
 | [`GEO-MTB-001`](#an-earlier-rta-employer-guide-with-the-2025-limit-is-still-served-and-cited) | Technical | Website host or CMS team | Program team: that the October 2026 Account Setup Guide is the only current version. Then redirect the earlier file. |
 
-## Positive Observations
+## Positive observations
 
 - **Website open to AI crawler user agents:** `mytransitbenefit.com` and the employer guide PDF are served the same way to all 12 AI and search crawler user agents tested as to a plain request, and its `robots.txt` has no AI crawler rules ([Step 2 part A](../../../evidence/geo/2026-11-30/step2a/README.md)).
 - **Account portals open:** the employer and employee account portals (`employer.mytransitbenefit.com`, `employee.mytransitbenefit.com`), which platform answers cite, return `200` to all 13 user agents tested on 2026-12-01 ([Step 3 part A](../../../evidence/geo/2026-12-01/step3a/README.md)).

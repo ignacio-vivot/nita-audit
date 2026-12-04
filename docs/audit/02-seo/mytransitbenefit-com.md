@@ -1,6 +1,6 @@
 # Search Engine Optimization (SEO) — mytransitbenefit.com
 
-## Assessment Scope
+## Assessment scope
 
 - **Website:** [mytransitbenefit.com](https://www.mytransitbenefit.com/)
 - **Review date:** 2026-11-19 to 2026-11-24 (crawl 2026-11-19; technical checks 2026-11-20; manual and AI-assisted review 2026-11-24)
@@ -223,7 +223,7 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 
 - **External links and third-party scripts:** no external link is confirmed broken. The links to `rtachicago.org` blog posts redirect to the matching NITA posts; see [`SEO-MTB-007`](#the-program-website-does-not-link-to-nita-directly-and-its-news-links-use-former-rta-urls). A script is loaded from `unpkg.com` with the floating `@latest` version, which 302-redirects to a pinned version on every page; pinning the version in the page code avoids the extra redirect and unexpected library updates.
 
-## Positive Observations
+## Positive observations
 
 - On 2026-11-19, `http://www.mytransitbenefit.com/` and `https://mytransitbenefit.com/` each returned a single 301 redirect to `https://www.mytransitbenefit.com/`. Only the homepage was tested.
 - The four HTML pages in the 2026-11-19 crawl have distinct meta descriptions and self-referencing canonicals, and none of the 31 crawled images is missing alternative text. See [`meta_description_all.csv`](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/meta_description_all.csv), [`canonicals_all.csv`](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/canonicals_all.csv), and [`crawl_overview.csv`](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/crawl_overview.csv).
