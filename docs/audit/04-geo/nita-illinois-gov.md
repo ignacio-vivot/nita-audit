@@ -9,9 +9,9 @@
 
 ## Summary
 
-The review found eight issues, four Medium and four Low; none is High. Platforms get most facts about NITA right: 105 of the 115 signed-out answers about NITA are correct against the official facts, and `nita.illinois.gov` is the source they cite most. The website is open to AI crawlers, and its page structure is not what limits accuracy. The issues fall into three themes:
+The review found eight issues, four Medium and four Low; none is High. Platforms get most facts about NITA right: in 105 of the 115 signed-out answers about NITA, the facts asked about match the official facts, and `nita.illinois.gov` is the source they cite most. The website is open to AI crawlers, and its page structure is not what limits accuracy. The issues fall into three themes:
 
-- **The transition from the RTA:** this is the main gap. 26 answers about NITA present the RTA as the current agency, mostly for Reduced Fare, Ride Free, and ADA Paratransit, and 32 send riders to RTA-named portals or offices. Most of these answers cite NITA's own documents that name only the RTA: rider PDFs offered as “still accurate”, RTA-era posts, and stored PDF titles. Others rely on city, ward, and other third-party pages that still describe the RTA programs.
+- **The transition from the RTA:** this is the main gap. 26 answers about NITA present the RTA as the current agency (23 of them while giving the facts asked about correctly), mostly for Reduced Fare, Ride Free, and ADA Paratransit, and 32 send riders to RTA-named portals or offices. Most of these answers cite NITA's own documents that name only the RTA: rider PDFs offered as “still accurate”, RTA-era posts, and stored PDF titles. Others rely on city, ward, and other third-party pages that still describe the RTA programs.
 - **Machine access:** two NITA services on other hosts, the fare portal and the data hub, refuse crawlers.
 - **Identity:** the organization markup and the blog feed do not clearly identify NITA, the RTA's Wikidata item still describes the RTA as current, and 10 answers mention another organization called NITA.
 
@@ -112,7 +112,7 @@ Findings are listed in report order: by priority, then technical access issues f
   - the [2019 Senior Permit application](https://nita.illinois.gov/uploads/files/general/Drupal-Old/2019-02/RTA%20Senior%20Permit%20Application%20012119%20V5.pdf);
   - the [May 2026 RTA system map](https://nita.illinois.gov/uploads/files/general/RTA-System-Map.pdf).
 - **Priority:** Medium
-- **Evidence:** The page and PDFs were checked with curl and poppler on 2026-12-01 ([Step 3 part C](../../../evidence/geo/2026-12-01/step3c/README.md); [`digital-library-check.txt`](../../../evidence/geo/2026-12-01/step3c/digital-library-check.txt), [`doc-check.csv`](../../../evidence/geo/2026-12-01/step3c/doc-check.csv)). They were linked to the scored answers in [`answer-sources.csv`](../../../evidence/geo/2026-12-01/step3c/answer-sources.csv).
+- **Evidence:** The page and PDFs were checked with curl and poppler on 2026-12-01 ([Step 3 part C](../../../evidence/geo/2026-12-01/step3c/README.md); [`digital-library-check.txt`](../../../evidence/geo/2026-12-01/step3c/digital-library-check.txt), [`doc-check.csv`](../../../evidence/geo/2026-12-01/step3c/doc-check.csv)). They were linked to the scored answers ([`answer-sources.csv`](../../../evidence/geo/2026-12-01/step3c/answer-sources.csv)).
   - **RTA-only documents:** all 30 PDFs name the RTA and never name NITA. 28 give an `rtachicago.org` address, and 6 give the RTA mailing address, PO Box 301150.
   - **A page note that calls them accurate:** the page says “Please note that all documents below are still accurate and will be updated to reflect new NITA brand soon.” None of the documents carries that note.
   - **Not all still accurate:**

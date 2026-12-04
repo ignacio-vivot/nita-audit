@@ -267,9 +267,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-MTB-007
 - **Page or component:** [Homepage](https://www.mytransitbenefit.com/) hero caption (“Discover the Future of Commuting in Chicagoland!”), at widths of about 861–1023 px.
 - **Priority:** Low
-- **Evidence:** At 900 px on 2026-11-30, the background behind the white caption was captured with the text hidden and compared with the text color pixel by pixel ([`contrast-results.csv`](../../../evidence/accessibility/2026-11-30/step2c/contrast-results.csv), case 158). The caption sits partly outside its dark band: 31.6% of the background is below 4.5:1, and the worst 5% is 1.07:1 (white on white). The UX review identified the affected width range ([`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px)).
+- **Evidence:** At 900 px on 2026-11-30, the background behind the white caption was captured with the text hidden and compared with the text color pixel by pixel ([`contrast-results.csv`](../../../evidence/accessibility/2026-11-30/step2c/contrast-results.csv), case 158). The caption sits partly outside its dark band: 31.6% of the background is below 4.5:1, and the worst 5% is 1.07:1 (white on white). The UX review identified the affected width range ([`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px)).
 - **Impact:** On tablets in landscape and small laptop windows, part of the homepage's opening line is unreadable for everyone, and harder still for people with low vision.
-- **Recommendation:** Keep the dark band behind the caption at every width (the layout fix in [`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px)), or give the caption its own dark background.
+- **Recommendation:** Keep the dark band behind the caption at every width (the layout fix in [`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px)), or give the caption its own dark background.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
@@ -308,7 +308,7 @@ A recommendation can have more than one type. The third column names the platfor
 | [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Template or component; content | None | None. |
 | [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | Template or component | None | Transit benefit program team: the valid range for each field, for example the highest monthly amount the calculator should accept. Fix together with the tax-rate error in [`UX-MTB-003`](../05-ux/mytransitbenefit-com.md#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket). |
 | [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | Template or component | None | NITA communications: the slightly darker link color, shared with nita.illinois.gov ([`A11Y-NITA-002`](nita-illinois-gov.md#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections)). |
-| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | Template or component | None | None (same fix as [`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px)). |
+| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | Template or component | None | None (same fix as [`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px)). |
 | [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | Template or component | Freeform | None. |
 
 ### Platform and third-party dependencies
