@@ -4,7 +4,7 @@ This audit assessed [nita.illinois.gov](https://nita.illinois.gov/) and [mytrans
 
 ## Overall assessment
 
-Both websites have a sound technical base. nita.illinois.gov can be crawled and indexed, its navigation is consistent across pages, and AI platforms state most facts about NITA correctly: 105 of the 115 answers checked were correct. My Transit Benefit redirects correctly to HTTPS, its four pages are indexable, and its savings calculators update as values are entered.
+Both websites have a sound technical base. nita.illinois.gov can be crawled and indexed, its navigation is consistent across pages, and AI platforms state most facts about NITA correctly: in 105 of the 115 answers checked, the facts asked about match NITA's official information. My Transit Benefit redirects correctly to HTTPS, its four pages are indexable, and its savings calculators update as values are entered.
 
 The audit found 144 issues: 111 on nita.illinois.gov and 33 on mytransitbenefit.com. Three risks stand out:
 - **Accessibility barriers on the pages and documents that riders with disabilities use most.** The ADA Title II compliance date that may apply to NITA is less than five months after this review.
@@ -34,7 +34,7 @@ Most fixes are changes to shared templates and components, so one change usually
   - rider application forms and brochures still carry the RTA name and mailing address ([`AEO-NITA-002`](03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address));
   - the FOIA page misnames NITA and sends requests to former RTA contact details ([`AEO-NITA-007`](03-aeo/nita-illinois-gov.md#the-foia-page-misnames-nita-and-sends-requests-to-former-rta-contact-details));
   - some redirects from former RTA addresses end in a general section page or a “not found” page ([`SEO-NITA-024`](02-seo/nita-illinois-gov.md#former-rta-urls-redirect-to-section-overview-pages-instead-of-the-matching-current-page), [`SEO-NITA-006`](02-seo/nita-illinois-gov.md#coalition-page-redirects-pass-through-six-hops-and-end-in-a-404)).
-- **AI answers:** 26 of the 115 answers about NITA present the RTA as the current agency, and 32 send riders to RTA-named portals or offices.
+- **AI answers:** 26 of the 115 answers about NITA present the RTA as the current agency, 23 of them while giving the facts asked about correctly, and 32 send riders to RTA-named portals or offices.
   - Most of these answers cite NITA's own documents that name only the RTA, including an expired Access pilot offered as current guidance ([`GEO-NITA-007`](04-geo/nita-illinois-gov.md#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance)).
   - Others cite city, ward, and other third-party pages that still describe the RTA programs ([`GEO-NITA-009`](04-geo/nita-illinois-gov.md#city-ward-and-other-third-party-pages-that-answers-cite-still-present-the-rta-rider-programs-as-current)).
 - **My Transit Benefit:**
@@ -48,7 +48,7 @@ The UX review found eleven High-priority issues on nita.illinois.gov, most of th
 - **Translated versions:** the homepage carousel overlaps itself once translated ([`UX-NITA-001`](05-ux/nita-illinois-gov.md#hero-carousel-text-overlaps-itself-and-on-page-controls-in-translated-languages)), and Arabic and Urdu are not mirrored right to left ([`UX-NITA-006`](05-ux/nita-illinois-gov.md#right-to-left-languages-arabic-urdu-are-translated-but-the-layout-is-not-mirrored)).
 - **Shared layout components:**
   - the logo shrinks to a very small size between about 1024 and 1250 px ([`UX-NITA-011`](05-ux/nita-illinois-gov.md#logo-renders-at-a-tiny-size-across-a-wide-range-of-intermediate-viewport-widths));
-  - the footer overflows at tablet widths ([`UX-NITA-017`](05-ux/nita-illinois-gov.md#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-950px-causing-page-wide-horizontal-scroll));
+  - the footer overflows at tablet widths ([`UX-NITA-017`](05-ux/nita-illinois-gov.md#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-to-950-px-causing-page-wide-horizontal-scroll));
   - the intro banner hides page text ([`UX-NITA-018`](05-ux/nita-illinois-gov.md#intro-banner-component-silently-hides-page-text-when-it-is-longer-than-the-adjacent-photo-is-tall));
   - the fare and project tables are cut off on phones ([`UX-NITA-019`](05-ux/nita-illinois-gov.md#fare-comparison-tables-overflow-the-viewport-at-mobile-width-hiding-columns-with-no-scroll-affordance), [`UX-NITA-021`](05-ux/nita-illinois-gov.md#projects-table-is-silently-clipped-at-mobile-width-with-no-scroll-or-indicator-that-content-is-missing)).
 - **Controls that do not look or act as expected:**
@@ -78,7 +78,7 @@ The gaps are specific:
   - the monthly limit is stated differently from page to page ([`AEO-MTB-001`](03-aeo/mytransitbenefit-com.md#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages));
   - the CTA and Ventra pages that AI answers cite give limits of $325 and $270 and a different program name ([`GEO-MTB-002`](04-geo/mytransitbenefit-com.md#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program)).
 - **Enrollment path:** new employers and employees can register only through buttons labeled “Login” ([`UX-MTB-006`](05-ux/mytransitbenefit-com.md#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login)).
-- **No translated version:** the website has no translated version ([`UX-MTB-005`](05-ux/mytransitbenefit-com.md#site-has-no-language-switcher-at-all-unlike-nitaillinoisgov), High). Adding one depends on a decision by NITA.
+- **No translated version:** the website has no translated version ([`UX-MTB-005`](05-ux/mytransitbenefit-com.md#website-has-no-language-switcher-at-all-unlike-nitaillinoisgov), High). Adding one depends on a decision by NITA.
 
 ### 6. Publishing processes recreate issues (both websites)
 
