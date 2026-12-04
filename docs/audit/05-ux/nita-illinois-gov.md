@@ -177,7 +177,7 @@ Findings are listed in report order: by priority, then by user or business impac
 ### Mega-menu sub-pages are styled as plain description text, with no visible link affordance
 
 - **Finding ID:** UX-NITA-022
-- **Page or component:** Global primary navigation, mega-menu dropdown panels under every top-level item (observed on Region, Communities, Riders, and About NITA; the component is shared, so Public Safety, Funding, and News are presumed to share the same pattern)
+- **Page or component:** Global primary navigation, mega-menu dropdown panels: 4 of the 7 top-level menus (Region, Communities, Riders, and About NITA); Public Safety, Funding, and News do not show the pattern
 - **Priority:** High
 - **Evidence:** Observed on 2026-11-29: when reading the menus, some of this text could not be recognized as links. Each mega-menu card has a bold heading and a line of blue text under it. Usually that line is a plain description (for example, “The Northern Illinois Transit Authority (NITA) coordinates the Chicago region's transit system.”). But on several cards — for example “About NITA” → “Boards and Committees,” which lists “Meeting Materials,” “Board of Directors,” etc. — that same line is actually a stack of separate clickable sub-page links, styled almost identically to a plain description (same position, no underline; DOM computed styles show only a faint color/weight difference, `rgb(239,249,254)`/400 vs `rgb(109,207,246)`/500, too subtle to register as “clickable”). This same pattern recurs across Region, Communities, and Riders menus too (full list: [`mega-menu-link-inventory.md`](../../../evidence/ux/nita-illinois-gov/2026-11-29/mega-menu-link-inventory.md)).
 
