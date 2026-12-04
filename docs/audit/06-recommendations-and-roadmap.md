@@ -9,14 +9,14 @@ Every finding is placed in one period, the one in which work on it should start.
 The three periods are proposed groupings for planning, not delivery commitments:
 
 - **Immediate:**
-  - Critical and High findings;
+  - Critical and High findings, except the High finding described under Long-term;
   - Medium findings with low complexity and nothing to decide first;
   - corrections to information that riders and the public act on, such as fares, meeting details, contact details, and benefit limits, once the owner confirms the correct value;
   - any finding that is the same change as an Immediate finding in another section.
 - **Short-term:**
   - the other Medium findings, including those that need a confirmation or decision from NITA first, or a component rebuild;
   - Low findings with low complexity.
-- **Long-term:** findings that need a decision followed by a redesign, or work across every existing image, page, or historical post.
+- **Long-term:** findings that need a decision followed by a redesign, or work across every existing image, page, or historical post. This includes one High finding, the missing translated version of My Transit Benefit ([`UX-MTB-005`](05-ux/mytransitbenefit-com.md#website-has-no-language-switcher-at-all-unlike-nitaillinoisgov)): it depends on a decision by NITA about scope, and the work follows that decision.
 
 The periods also take into account the following:
 - **Accessibility:** the ADA Title II compliance dates, described in the accessibility report for nita.illinois.gov.
