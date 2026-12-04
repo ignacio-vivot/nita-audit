@@ -129,6 +129,7 @@ Team decision (2026-12-03). The Markdown keeps every evidence link; the PDF expo
 | --- | --- |
 | Screenshot or image in the repository (`.png`, `.jpg`) | Embedded as an image, captioned with its file name. |
 | Public URL (`https://…`): audited pages, partner websites, documentation | Kept as a clickable link. |
+| Finding ID linked to its finding, in the same report or in another deliverable, for example ``[`A11Y-NITA-015`](../01-accessibility-ada/nita-illinois-gov.md#…)`` | Kept as a clickable link to the finding inside the PDF (team decision, 2026-12-04). This is the only repository link the PDF keeps. |
 | Repository file in parentheses at the end of a sentence, for example `… on 2026-11-20 ([step2a-live-checks.txt](../../../evidence/…))` | The whole parenthesis is removed. |
 | Repository file inside the sentence | The link text is kept as plain text; the link is removed. |
 
