@@ -46,12 +46,12 @@ Findings are listed in report order: by priority, then technical access issues f
 
 | Area | Result |
 | --- | --- |
-| Content accessibility for AI-powered search systems | `GEO-NITA-001`, `002` |
+| Content accessibility for AI-powered search systems | [`GEO-NITA-001`](#the-fare-portal-is-closed-to-crawlers-and-the-website-never-gives-its-current-address), [`002`](#most-crawler-user-agents-are-refused-by-the-nita-data-hub-which-hosts-reports-linked-from-the-website) |
 | Semantic structure and content organization | No issue observed |
-| Structured data and machine-readable information | `GEO-NITA-004`–`006` |
-| Content clarity, authority, and contextual relevance | `GEO-NITA-007`, `008` |
-| Opportunities to improve content visibility in AI-generated answers | `GEO-NITA-007`, `009` |
-| Accurate retrieval, summary, and reference by generative platforms | `GEO-NITA-004`, `007`, `009` |
+| Structured data and machine-readable information | [`GEO-NITA-004`](#nitas-organization-markup-and-the-rtas-wikidata-item-do-not-make-clear-what-nita-is-or-that-it-replaced-the-rta)–[`006`](#the-blog-feed-is-titled-rta-and-no-page-links-to-it) |
+| Content clarity, authority, and contextual relevance | [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance), [`008`](#rta-era-posts-and-press-releases-do-not-say-on-the-page-that-the-rta-wrote-them-and-their-markup-credits-nita) |
+| Opportunities to improve content visibility in AI-generated answers | [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance), [`009`](#city-ward-and-other-third-party-pages-that-answers-cite-still-present-the-rta-rider-programs-as-current) |
+| Accurate retrieval, summary, and reference by generative platforms | [`GEO-NITA-004`](#nitas-organization-markup-and-the-rtas-wikidata-item-do-not-make-clear-what-nita-is-or-that-it-replaced-the-rta), [`007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance), [`009`](#city-ward-and-other-third-party-pages-that-answers-cite-still-present-the-rta-rider-programs-as-current) |
 
 **Not verifiable with public access.** Which AI crawlers actually visit the website, what they receive, and how often answers cite it over time require server logs and analytics, which are outside the agreed scope. The crawler tests and answers show what one connection received on the test dates.
 
@@ -118,7 +118,7 @@ Findings are listed in report order: by priority, then technical access issues f
   - **Not all still accurate:**
     - The Access brochure, the Access application, and *Your Guide to Travel Independence* describe Access as a Metra-only pilot. The brochure says: “This is a pilot program that runs through July 31, 2025. All permits expire on that date regardless of when you applied.”
     - The current [Access](https://nita.illinois.gov/riders/access) page offers reduced fares on CTA, Metra, and Pace to SNAP and IDHS FRESH households.
-  - **Several copies in circulation:** the Reduced Fare and Ride Free applications and English brochures each exist at two URLs with the same content: the Digital Library copy and the one linked from Discounted Fare and Ride Free Programs (`AEO-NITA-002`). The three earlier versions listed above are still served and cited: the 2025 flow chart in 4 ChatGPT answers, and the 2019 application and the May 2026 map in one answer each.
+  - **Several copies in circulation:** the Reduced Fare and Ride Free applications and English brochures each exist at two URLs with the same content: the Digital Library copy and the one linked from Discounted Fare and Ride Free Programs ([`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address)). The three earlier versions listed above are still served and cited: the 2025 flow chart in 4 ChatGPT answers, and the 2019 application and the May 2026 map in one answer each.
   - **What the answers do:**
     - 21 of the 157 scored answers cite a Digital Library document, most often the Reduced Fare brochure (10 answers) and the ADA Paratransit brochure (8). All 21 are correct on the facts, but 14 present the RTA as the agency that runs the program. No answer repeated the expired Access pilot dates.
     - Across the sample, 20 of the 29 answers that present the RTA as current cite an RTA-only official document, all of them on Reduced Fare, Ride Free, ADA Paratransit, or travel information.
@@ -133,7 +133,7 @@ Findings are listed in report order: by priority, then technical access issues f
   - **One URL per document:**
     - Keep a single file for each Reduced Fare and Ride Free application and brochure, and redirect (301) the other URL to it.
     - Do the same for the earlier versions: the 2025 flow chart to the current flow chart, the 2019 application to Discounted Fare and Ride Free Programs, and `RTA-System-Map.pdf` to the current NITA map.
-  - **Reissue with the NITA name:** follow the plan in `AEO-NITA-002`, starting with the most cited files: the Reduced Fare brochure, the ADA Paratransit brochure, and *Your Guide to Travel Independence*. Keep their URLs, or redirect them, so existing citations still resolve.
+  - **Reissue with the NITA name:** follow the plan in [`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address), starting with the most cited files: the Reduced Fare brochure, the ADA Paratransit brochure, and *Your Guide to Travel Independence*. Keep their URLs, or redirect them, so existing citations still resolve.
   - **Until then, rewrite the page note:** say that NITA replaced the RTA on 2026-09-01 and that RTA names in these documents now refer to NITA, and give the current portal and phone number. Do not describe expired documents as accurate.
 - **Implementation complexity:** Medium overall, because the documents need redesign in two languages. Removing the expired Access documents and redirecting duplicate and earlier files is Low.
 
@@ -152,7 +152,7 @@ Findings are listed in report order: by priority, then technical access issues f
   - **CHI 311:** the article is dated 2018-12-12 and names only the RTA. It links the RTA website and describes an earlier process, with a separate “Senior Application” and permits in “3-4 weeks”. It does not mention the online portal. Its phone number, 312-913-3110, is still correct.
   - **Other pages:** the 44th Ward, MOPD, Kane County, SWCCCASE, and St. Charles pages name the RTA from 4 to 14 times and never name NITA. The PDF guide sends readers to `rtachicago.org` and `fares.rtachicago.org`.
 - **Impact:**
-  - **The RTA stays current in answers:** platforms treat City and ward pages as trusted local sources. While these pages describe the permit programs as RTA programs, answers will keep presenting the RTA as current, even after NITA's own documents are fixed (`GEO-NITA-007`).
+  - **The RTA stays current in answers:** platforms treat City and ward pages as trusted local sources. While these pages describe the permit programs as RTA programs, answers will keep presenting the RTA as current, even after NITA's own documents are fixed ([`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance)).
   - **Outdated process:** the CHI 311 article also describes an older application process.
   - **Who is affected:** older adults and people with disabilities, who are likely to use City and ward resources.
 - **Recommendation:** NITA cannot edit these pages, so the changes depend on their owners.
@@ -160,7 +160,7 @@ Findings are listed in report order: by priority, then technical access issues f
     - Ask the City of Chicago (MOPD, which owns the CHI 311 article and the MOPD page), the 44th Ward, Kane County, SWCCCASE, and St. Charles to update their pages.
     - Give them a short, ready-to-use text: the NITA program names, the NITA Fare Programs portal, `nita.illinois.gov` links, and a line that NITA replaced the RTA on 2026-09-01.
     - Start with CHI 311, the most cited page.
-  - **Repeat the check:** once the NITA documents in `GEO-NITA-007` are fixed, check again which third-party pages answers cite.
+  - **Repeat the check:** once the NITA documents in [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance) are fixed, check again which third-party pages answers cite.
 - **Implementation complexity:** Medium. Each change is small, but there are several page owners and each change depends on them.
 
 ### NITA's organization markup and the RTA's Wikidata item do not make clear what NITA is or that it replaced the RTA
@@ -199,7 +199,7 @@ Findings are listed in report order: by priority, then technical access issues f
   - **RTA names:** 20 of the 91 PDFs have a stored title or author that names the RTA.
   - **Wrong meeting:** 10 slide decks linked as “Slides” are titled “Meeting of the RTA Board of Directors April 21, 2022”. Seven of them are NITA board or committee decks from 2026-09-10 to 2026-11-12, including the 2026-11-12 board deck. Six more decks carry another meeting's date.
   - **Platforms show these titles:** Google AI Mode cites a rider brochure, for questions on renewing and on applying for a Reduced Fare Permit (the second asked in Polish), as “RTA Reduced Fare Brochure”, which is the title stored in the file (author “Regional Transportation Authority (RTA)”).
-  - **Missing:** 63 of the 91 PDFs have no stored title. How PDF viewers display the title is covered in the accessibility section (`A11Y-NITA-027`).
+  - **Missing:** 63 of the 91 PDFs have no stored title. How PDF viewers display the title is covered in the accessibility section ([`A11Y-NITA-027`](../01-accessibility-ada/nita-illinois-gov.md#the-checked-documents-show-a-file-name-instead-of-a-title)).
 - **Impact:** Search engines and AI systems often show a PDF's stored title as its name in results and citations.
   - **Wrong labels:** missing titles leave them to guess a label, and RTA titles label current NITA documents as RTA documents.
   - **Who is affected:** users who follow these citations, and anyone looking for a specific board meeting.
@@ -207,7 +207,7 @@ Findings are listed in report order: by priority, then technical access issues f
 - **Recommendation:**
   - **Set titles at export:** set a descriptive title in the document properties before exporting each PDF, such as “NITA Board of Directors meeting, November 12, 2026 — slides”, and set the author to NITA.
   - **Make it routine:** add this to the board-materials publishing checklist, starting with the 2026 decks.
-  - **Fix rider PDFs:** correct the title and author of current rider PDFs when they are next revised (the branding inside them is `AEO-NITA-002`).
+  - **Fix rider PDFs:** correct the title and author of current rider PDFs when they are next revised (the branding inside them is [`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address)).
 - **Implementation complexity:** Low for new files. Correcting existing files is Medium because it involves many documents.
 
 ### RTA-era posts and press releases do not say on the page that the RTA wrote them, and their markup credits NITA
@@ -228,16 +228,16 @@ Findings are listed in report order: by priority, then technical access issues f
   - **Markup credits NITA:** the JSON-LD `author` of all 18 pages, RTA-era ones included, is NITA's organization node.
   - **In the answers:**
     - 15 answers cite one of the 7 RTA-only posts.
-    - 5 of them present the RTA as current, and all 5 also cite an RTA-only document (`GEO-NITA-007`).
+    - 5 of them present the RTA as current, and all 5 also cite an RTA-only document ([`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance)).
     - RTA-era posts on the transit benefit program from 2019, 2023, and 2024 are cited for My Transit Benefit prompts; the 2023 post on the employer law is cited in 5 answers.
 - **Impact:**
   - **What a reader sees:** someone who reaches a post directly, from search or a citation, sees a date but no statement that another agency wrote it.
   - **What machines read:** the markup tells machines that NITA wrote it.
   - **Program posts:** posts that present RTA portals and program names as current can be read as current NITA guidance.
-  - **Scale:** the effect in the sample is smaller than that of the documents in `GEO-NITA-007`.
+  - **Scale:** the effect in the sample is smaller than that of the documents in [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance).
 - **Recommendation:**
   - **Add the note in the template:** show a note automatically on every post and press release dated before 2026-09-01, for example: “Published by the Regional Transportation Authority (RTA). NITA replaced the RTA on September 1, 2026.” This keeps the archive as a record without rewriting it.
-  - **Fix the markup:** for those pages, name the RTA as author, or leave the author out, and keep `datePublished`. Article markup is covered in `SEO-NITA-016`.
+  - **Fix the markup:** for those pages, name the RTA as author, or leave the author out, and keep `datePublished`. Article markup is covered in [`SEO-NITA-016`](../02-seo/nita-illinois-gov.md#structured-data-labels-every-page-as-a-website-and-omits-article-markup).
   - **Link current information from the most cited posts:** on the most cited rider and program posts, add a short dated line that links the current page: Discounted Fare and Ride Free Programs, Access, or My Transit Benefit.
 - **Implementation complexity:** Low (a template change, and a line on a few posts).
 
@@ -264,14 +264,14 @@ Each recommendation is classified as **technical** (CMS, template, server, or do
 
 | Finding | Type | Owner | Confirm before acting |
 | --- | --- | --- | --- |
-| `GEO-NITA-001` | Technical and editorial | NITA CMS team; portal and security owners for the optional rule change | Fare programs team: that `fares.nita.illinois.gov` is the address to publish, and one link text for every page. Portal and security owners: whether the public welcome page and `robots.txt` may be opened to search engines and user-requested AI fetchers (optional). |
-| `GEO-NITA-002` | Technical and editorial | Data hub hosting or security team, which may be an outside vendor; NITA communications for a summary page | Data hub owners: whether the reports are meant to be public, and which crawlers the CloudFront rule is meant to refuse. NITA communications: whether to publish a summary of the key figures on `nita.illinois.gov`. |
-| `GEO-NITA-007` | Technical and editorial | NITA communications and CMS team | Fare programs team: the current Access text for the replacement documents, which file stays as the single version of each form, and the current mailing address (`AEO-NITA-002`). NITA communications: the page note and the reissued documents in English and Spanish. CMS team: the redirects for the duplicate and earlier files. |
-| `GEO-NITA-009` | Third-party outreach | City of Chicago (MOPD, which owns the CHI 311 article), 44th Ward, Kane County, SWCCCASE, City of St. Charles | NITA communications: the ready-to-use text, and who contacts each owner. Each change depends on the page owner. |
-| `GEO-NITA-004` | Technical, and an edit to a third-party record | NITA CMS team (SEO plugin); NITA communications or an independent Wikidata editor | NITA communications: the wording of the organization description. NITA: the Wikidata and Wikipedia URLs to list, 2026-09-01 as the date to state in `foundingDate`, and how to handle Wikidata's conflict-of-interest guidance (disclose the affiliation or ask an independent editor). |
-| `GEO-NITA-005` | Technical and editorial | Board office and document authors | Board office: a title format for meeting materials, and adding it to the publishing checklist. Fare programs team: the titles of rider PDFs when they are next revised. |
-| `GEO-NITA-008` | Technical and editorial | NITA CMS team and communications | NITA communications: the wording of the archive note, and which posts get a line linking current information. CMS team: the template and markup change for posts dated before 2026-09-01. |
-| `GEO-NITA-006` | Technical | NITA CMS team | NITA communications: whether to keep the feed, and its title and description. |
+| [`GEO-NITA-001`](#the-fare-portal-is-closed-to-crawlers-and-the-website-never-gives-its-current-address) | Technical and editorial | NITA CMS team; portal and security owners for the optional rule change | Fare programs team: that `fares.nita.illinois.gov` is the address to publish, and one link text for every page. Portal and security owners: whether the public welcome page and `robots.txt` may be opened to search engines and user-requested AI fetchers (optional). |
+| [`GEO-NITA-002`](#most-crawler-user-agents-are-refused-by-the-nita-data-hub-which-hosts-reports-linked-from-the-website) | Technical and editorial | Data hub hosting or security team, which may be an outside vendor; NITA communications for a summary page | Data hub owners: whether the reports are meant to be public, and which crawlers the CloudFront rule is meant to refuse. NITA communications: whether to publish a summary of the key figures on `nita.illinois.gov`. |
+| [`GEO-NITA-007`](#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance) | Technical and editorial | NITA communications and CMS team | Fare programs team: the current Access text for the replacement documents, which file stays as the single version of each form, and the current mailing address ([`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address)). NITA communications: the page note and the reissued documents in English and Spanish. CMS team: the redirects for the duplicate and earlier files. |
+| [`GEO-NITA-009`](#city-ward-and-other-third-party-pages-that-answers-cite-still-present-the-rta-rider-programs-as-current) | Third-party outreach | City of Chicago (MOPD, which owns the CHI 311 article), 44th Ward, Kane County, SWCCCASE, City of St. Charles | NITA communications: the ready-to-use text, and who contacts each owner. Each change depends on the page owner. |
+| [`GEO-NITA-004`](#nitas-organization-markup-and-the-rtas-wikidata-item-do-not-make-clear-what-nita-is-or-that-it-replaced-the-rta) | Technical, and an edit to a third-party record | NITA CMS team (SEO plugin); NITA communications or an independent Wikidata editor | NITA communications: the wording of the organization description. NITA: the Wikidata and Wikipedia URLs to list, 2026-09-01 as the date to state in `foundingDate`, and how to handle Wikidata's conflict-of-interest guidance (disclose the affiliation or ask an independent editor). |
+| [`GEO-NITA-005`](#pdf-titles-stored-in-the-files-are-missing-or-name-the-rta-including-nita-board-decks-titled-as-a-2022-rta-meeting) | Technical and editorial | Board office and document authors | Board office: a title format for meeting materials, and adding it to the publishing checklist. Fare programs team: the titles of rider PDFs when they are next revised. |
+| [`GEO-NITA-008`](#rta-era-posts-and-press-releases-do-not-say-on-the-page-that-the-rta-wrote-them-and-their-markup-credits-nita) | Technical and editorial | NITA CMS team and communications | NITA communications: the wording of the archive note, and which posts get a line linking current information. CMS team: the template and markup change for posts dated before 2026-09-01. |
+| [`GEO-NITA-006`](#the-blog-feed-is-titled-rta-and-no-page-links-to-it) | Technical | NITA CMS team | NITA communications: whether to keep the feed, and its title and description. |
 
 ## Positive Observations
 

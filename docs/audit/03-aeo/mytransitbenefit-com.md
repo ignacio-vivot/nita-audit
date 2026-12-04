@@ -9,11 +9,11 @@
 
 ## Summary
 
-The review produced three findings: two Medium and one Low, none High. The website has a direct answer passage for three of the six priority questions: the 2026 limits, parking, and whether employers must offer the benefit (the last one outdated, see `SEO-MTB-008`). The gaps are:
+The review produced three findings: two Medium and one Low, none High. The website has a direct answer passage for three of the six priority questions: the 2026 limits, parking, and whether employers must offer the benefit (the last one outdated, see [`SEO-MTB-008`](../02-seo/mytransitbenefit-com.md#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming)). The gaps are:
 
-- the monthly limit and the savings figures are stated differently from page to page (`AEO-MTB-001`);
-- practical questions about enrolling, the card and Ventra loads, unused funds, and fees are answered only in an employer PDF or not at all, and the three product sections are empty (`AEO-MTB-003`);
-- no page opens with a short statement of what the program is and who runs it (`AEO-MTB-002`).
+- the monthly limit and the savings figures are stated differently from page to page ([`AEO-MTB-001`](#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages));
+- practical questions about enrolling, the card and Ventra loads, unused funds, and fees are answered only in an employer PDF or not at all, and the three product sections are empty ([`AEO-MTB-003`](#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all));
+- no page opens with a short statement of what the program is and who runs it ([`AEO-MTB-002`](#no-page-opens-by-saying-what-the-program-is-and-who-runs-it)).
 
 In Google on 2026-11-26, My Transit Benefit appeared for enrollment, the employer law, and the “rta transit benefit card” search, and was a listed source in three of the nine AI Overviews checked; national benefit providers and federal sources answered the general benefit questions.
 
@@ -36,12 +36,12 @@ All three recommendations are editorial.
 
 | Area | Result |
 | --- | --- |
-| Content structure and information hierarchy | `AEO-MTB-002`, `003` |
-| Featured snippet and direct-answer opportunities | `AEO-MTB-002` |
-| Question-based content and FAQ opportunities | `AEO-MTB-003` |
-| Semantic content organization | `AEO-MTB-002` |
+| Content structure and information hierarchy | [`AEO-MTB-002`](#no-page-opens-by-saying-what-the-program-is-and-who-runs-it), [`003`](#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all) |
+| Featured snippet and direct-answer opportunities | [`AEO-MTB-002`](#no-page-opens-by-saying-what-the-program-is-and-who-runs-it) |
+| Question-based content and FAQ opportunities | [`AEO-MTB-003`](#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all) |
+| Semantic content organization | [`AEO-MTB-002`](#no-page-opens-by-saying-what-the-program-is-and-who-runs-it) |
 | Structured data opportunities | No issue observed |
-| Content clarity and relevance for answer-oriented queries | `AEO-MTB-001` |
+| Content clarity and relevance for answer-oriented queries | [`AEO-MTB-001`](#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages) |
 
 **Not verifiable with public access.** Actual queries, impressions, clicks, and how often My Transit Benefit appears in featured snippets or AI Overviews over time require Search Console and analytics, which are outside the agreed scope. The Google captures show what one signed-out session saw on the capture dates.
 
@@ -112,7 +112,7 @@ All three recommendations are editorial.
 
   Only Employers opens with a description, written for employers. No page says in one passage that the program is run by the Northern Illinois Transit Authority for employers and employees in the six-county region. The pages also name the program four different ways (“NITA Transit Benefit Fare Program”, “Transit Benefit Program”, “Transit Fare Benefit”, and “RTA/NITA Transit Benefit”), none of which matches the domain name, My Transit Benefit ([term counts](../../../evidence/aeo/2026-11-25/structure/term-usage.csv)). On 2026-11-26 Google showed no My Transit Benefit page for the general questions “how does pre tax transit benefit work”, “transit benefit limit 2026”, and “can you use transit benefits for parking”. For “how to enroll in transit benefits chicago”, CTA's “Transit Benefit Fare Program” page ranked first and the homepage fifth, and the AI Overview named both a “CTA Transit Benefit Fare Program” and a “NITA Transit Benefit Program” ([answer-feature capture](../../../evidence/aeo/2026-11-26/answer-features/answer-features-summary.csv)).
 - **Impact:** Employees who arrive from search, and answer systems that summarize the website, find slogans and a general description of federal tax law instead of a short identification of the program. With a similarly named CTA program in the same results, it is harder to tell which program this is and whether it applies to a given employer.
-- **Recommendation:** Add a two- or three-sentence opening under the H1 of the homepage and Employees page that says what the program is, who runs it (NITA, formerly the RTA), and who can use it, using one program name consistently. Confirm the wording with the program team and align it with the entity description reviewed in GEO and the organization markup in `SEO-MTB-004`.
+- **Recommendation:** Add a two- or three-sentence opening under the H1 of the homepage and Employees page that says what the program is, who runs it (NITA, formerly the RTA), and who can use it, using one program name consistently. Confirm the wording with the program team and align it with the entity description reviewed in GEO and the organization markup in [`SEO-MTB-004`](../02-seo/mytransitbenefit-com.md#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email).
 - **Implementation complexity:** Low (content edits)
 - **Related standard:** [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 
@@ -122,9 +122,9 @@ Each recommendation is classified as **technical** (CMS configuration or templat
 
 | Finding | Type | Confirm before acting |
 | --- | --- | --- |
-| `AEO-MTB-001` | Editorial | Program team: the limit wording, and what the 7.65%, 8.45%, and “up to 40%” figures represent. |
-| `AEO-MTB-003` | Editorial | Program team: each answer on enrollment, card and Ventra use, when funds arrive, unused funds, and fees, and the single support phone number. NITA communications: the archive note on the 2013 press release. |
-| `AEO-MTB-002` | Editorial | Program team and NITA communications: the program name and the opening wording, aligned with the entity description in GEO and the organization markup in `SEO-MTB-004`. |
+| [`AEO-MTB-001`](#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages) | Editorial | Program team: the limit wording, and what the 7.65%, 8.45%, and “up to 40%” figures represent. |
+| [`AEO-MTB-003`](#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all) | Editorial | Program team: each answer on enrollment, card and Ventra use, when funds arrive, unused funds, and fees, and the single support phone number. NITA communications: the archive note on the 2013 press release. |
+| [`AEO-MTB-002`](#no-page-opens-by-saying-what-the-program-is-and-who-runs-it) | Editorial | Program team and NITA communications: the program name and the opening wording, aligned with the entity description in GEO and the organization markup in [`SEO-MTB-004`](../02-seo/mytransitbenefit-com.md#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email). |
 
 ## Positive Observations
 

@@ -24,163 +24,163 @@ The periods also take into account the following:
 
 ## Immediate
 
-- **HTTPS (nita.illinois.gov):** redirect every HTTP URL to HTTPS with a server-level 301, and add HSTS after verification (`SEO-NITA-003`).
+- **HTTPS (nita.illinois.gov):** redirect every HTTP URL to HTTPS with a server-level 301, and add HSTS after verification ([`SEO-NITA-003`](02-seo/nita-illinois-gov.md#http-pages-load-without-redirecting-to-https)).
 - **Links and information on current pages (nita.illinois.gov):**
-  - fix the broken links on Regional transit system and Paying for your ride (`SEO-NITA-008`);
-  - replace the Outlook Safe Links URLs, starting with the seven core pages (`SEO-NITA-026`);
-  - correct past dates, the expired registration-site alert, and the conflicting ADA Paratransit call hours (`SEO-NITA-027`).
-- **Homepage stability (nita.illinois.gov):** reserve the slider height so that the page does not shift while loading (`SEO-NITA-019`).
+  - fix the broken links on Regional transit system and Paying for your ride ([`SEO-NITA-008`](02-seo/nita-illinois-gov.md#links-on-two-current-pages-lead-to-not-found-pages));
+  - replace the Outlook Safe Links URLs, starting with the seven core pages ([`SEO-NITA-026`](02-seo/nita-illinois-gov.md#links-copied-from-outlook-emails-route-through-microsoft-safe-links-and-include-staff-email-addresses));
+  - correct past dates, the expired registration-site alert, and the conflicting ADA Paratransit call hours ([`SEO-NITA-027`](02-seo/nita-illinois-gov.md#past-events-an-expired-alert-and-conflicting-phone-hours-appear-as-current-information)).
+- **Homepage stability (nita.illinois.gov):** reserve the slider height so that the page does not shift while loading ([`SEO-NITA-019`](02-seo/nita-illinois-gov.md#homepage-content-jumps-during-loading-and-fails-the-desktop-core-web-vitals-check)).
 - **Shared CMS settings (both websites):**
-  - remove `/404` from both sitemaps and mark it `noindex` (`SEO-MTB-001`, `SEO-NITA-007`);
-  - turn off the ellipsis truncation of titles and descriptions, and rewrite the four My Transit Benefit titles (`SEO-MTB-002`, `SEO-NITA-012`).
-- **My Transit Benefit identity:** correct the organization structured data: name, type, and email (`SEO-MTB-004`).
+  - remove `/404` from both sitemaps and mark it `noindex` ([`SEO-MTB-001`](02-seo/mytransitbenefit-com.md#sitemap-lists-a-404-url-that-returns-200-and-is-indexable), [`SEO-NITA-007`](02-seo/nita-illinois-gov.md#sitemap-lists-a-404-page-that-returns-200-and-is-indexable));
+  - turn off the ellipsis truncation of titles and descriptions, and rewrite the four My Transit Benefit titles ([`SEO-MTB-002`](02-seo/mytransitbenefit-com.md#page-titles-and-the-homepage-description-are-truncated-with-a-literal-ellipsis), [`SEO-NITA-012`](02-seo/nita-illinois-gov.md#the-cms-cuts-titles-and-descriptions-off-with-a-literal-ellipsis)).
+- **My Transit Benefit identity:** correct the organization structured data: name, type, and email ([`SEO-MTB-004`](02-seo/mytransitbenefit-com.md#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email)).
 - **Board meetings, before the meeting of 2026-12-10 (nita.illinois.gov):**
-  - give the Meeting Materials photo labeled “Oak Park Meeting” an empty alternative text, and label the date and location in the card (`AEO-NITA-009`);
-  - correct the meeting-day pattern, the start times, the public-comment email link, and the calendar title (`AEO-NITA-003`).
+  - give the Meeting Materials photo labeled “Oak Park Meeting” an empty alternative text, and label the date and location in the card ([`AEO-NITA-009`](03-aeo/nita-illinois-gov.md#googles-ai-overview-places-the-next-board-meeting-in-oak-park-taken-from-an-image-label-on-meeting-materials));
+  - correct the meeting-day pattern, the start times, the public-comment email link, and the calendar title ([`AEO-NITA-003`](03-aeo/nita-illinois-gov.md#board-meeting-day-time-and-comment-details-differ-between-pages)).
 - **FOIA (nita.illinois.gov):**
-  - correct the agency name and point the email link to the NITA address once the FOIA officer confirms it (`AEO-NITA-007`);
-  - with the same confirmation, reissue the request form without its floating text box and legacy checkboxes, and with heading styles (`A11Y-NITA-028`).
+  - correct the agency name and point the email link to the NITA address once the FOIA officer confirms it ([`AEO-NITA-007`](03-aeo/nita-illinois-gov.md#the-foia-page-misnames-nita-and-sends-requests-to-former-rta-contact-details));
+  - with the same confirmation, reissue the request form without its floating text box and legacy checkboxes, and with heading styles ([`A11Y-NITA-028`](01-accessibility-ada/nita-illinois-gov.md#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes)).
 - **My Transit Benefit limits:**
-  - state the 2026 limits the same way on every page, explain the savings figures, and update the limits each January (`AEO-MTB-001`);
-  - once the program team confirms the wording, ask CTA and Ventra to correct the $325 and $270 limits and the program name on their transit benefit pages (`GEO-MTB-002`).
+  - state the 2026 limits the same way on every page, explain the savings figures, and update the limits each January ([`AEO-MTB-001`](03-aeo/mytransitbenefit-com.md#the-monthly-limit-and-the-savings-figures-are-stated-differently-across-pages));
+  - once the program team confirms the wording, ask CTA and Ventra to correct the $325 and $270 limits and the program name on their transit benefit pages ([`GEO-MTB-002`](04-geo/mytransitbenefit-com.md#partner-pages-that-program-answers-cite-give-outdated-limits-and-other-names-for-the-program)).
 - **Rider documents and the fare portal (nita.illinois.gov):**
-  - on the Travel Assistance Digital Library, replace or remove the Access documents that describe a pilot that ended on 2025-07-31, and rewrite the page note that calls every document “still accurate” (`GEO-NITA-007`; the reissue of the other documents is Short-term);
-  - link the NITA Fare Programs portal by its own address on the three rider pages and name it in the text (`GEO-NITA-001`), together with the Safe Links replacement (`SEO-NITA-026`).
+  - on the Travel Assistance Digital Library, replace or remove the Access documents that describe a pilot that ended on 2025-07-31, and rewrite the page note that calls every document “still accurate” ([`GEO-NITA-007`](04-geo/nita-illinois-gov.md#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance); the reissue of the other documents is Short-term);
+  - link the NITA Fare Programs portal by its own address on the three rider pages and name it in the text ([`GEO-NITA-001`](04-geo/nita-illinois-gov.md#the-fare-portal-is-closed-to-crawlers-and-the-website-never-gives-its-current-address)), together with the Safe Links replacement ([`SEO-NITA-026`](02-seo/nita-illinois-gov.md#links-copied-from-outlook-emails-route-through-microsoft-safe-links-and-include-staff-email-addresses)).
 - **Essential rider and public information (nita.illinois.gov):**
-  - rebuild the tabbed-section component as accessible tabs, or show the sections openly or as accordions, and keep the tab labels in view at tablet and mobile widths (`A11Y-NITA-019`, `UX-NITA-010`);
-  - re-export the 2027 budget book with tags, language, title, and bookmarks, and say on the budget page how to request an accessible format (`A11Y-NITA-024`);
-  - re-export the Spanish rider brochures with tags and Spanish as the document language (`A11Y-NITA-023`);
-  - make the video lightbox an accessible dialog, or replace it or embed the video (`A11Y-NITA-031`).
+  - rebuild the tabbed-section component as accessible tabs, or show the sections openly or as accordions, and keep the tab labels in view at tablet and mobile widths ([`A11Y-NITA-019`](01-accessibility-ada/nita-illinois-gov.md#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable), [`UX-NITA-010`](05-ux/nita-illinois-gov.md#tabbed-sections-are-hard-to-use-at-tablet-and-mobile-widths-because-switching-tabs-requires-repeated-scrolling));
+  - re-export the 2027 budget book with tags, language, title, and bookmarks, and say on the budget page how to request an accessible format ([`A11Y-NITA-024`](01-accessibility-ada/nita-illinois-gov.md#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks));
+  - re-export the Spanish rider brochures with tags and Spanish as the document language ([`A11Y-NITA-023`](01-accessibility-ada/nita-illinois-gov.md#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language));
+  - make the video lightbox an accessible dialog, or replace it or embed the video ([`A11Y-NITA-031`](01-accessibility-ada/nita-illinois-gov.md#the-video-lightbox-is-not-a-keyboard-accessible-dialog)).
 - **Translated versions (nita.illinois.gov):**
-  - rebuild the carousel slide layout so that translated text does not overlap itself or its controls (`UX-NITA-001`);
-  - set `dir="rtl"` for Arabic and Urdu so that the layout is mirrored (`UX-NITA-006`);
-  - add a manual Weglot translation for “Riders” in Polish, and spot-check other labels (`UX-NITA-003`).
+  - rebuild the carousel slide layout so that translated text does not overlap itself or its controls ([`UX-NITA-001`](05-ux/nita-illinois-gov.md#hero-carousel-text-overlaps-itself-and-on-page-controls-in-translated-languages));
+  - set `dir="rtl"` for Arabic and Urdu so that the layout is mirrored ([`UX-NITA-006`](05-ux/nita-illinois-gov.md#right-to-left-languages-arabic-urdu-are-translated-but-the-layout-is-not-mirrored));
+  - add a manual Weglot translation for “Riders” in Polish, and spot-check other labels ([`UX-NITA-003`](05-ux/nita-illinois-gov.md#automated-translation-mistranslates-riders-in-polish-navigation)).
 - **Shared layout components (nita.illinois.gov):**
-  - align the logo's breakpoint with the navigation's desktop breakpoint (`UX-NITA-011`);
-  - fix the footer's three-column overflow at tablet widths, and let its social links wrap at narrow widths (`UX-NITA-017`, `A11Y-NITA-016`);
-  - give the footer contact icons a fixed size (`UX-NITA-014`), and the “Email” and “Home Phone” labels a shared height (`UX-NITA-016`);
-  - let the intro banner grow with its text, including with increased text spacing (`UX-NITA-018`, `A11Y-NITA-017`);
-  - align the columns and remove the gap in the transit-mode component (`UX-NITA-020`);
-  - add a hover state to buttons (`UX-NITA-013`);
-  - make the mobile menu panel cover the full screen height (`UX-NITA-007`);
-  - wrap the fare and project tables in their own scrollable containers, with a visible scroll cue (`UX-NITA-019`, `UX-NITA-021`);
-  - give the mega-menu sub-page links a clearly visible link style (`UX-NITA-022`);
-  - replace the fixed heading size on the Ride Safe App hero with responsive sizes (`UX-NITA-023`).
+  - align the logo's breakpoint with the navigation's desktop breakpoint ([`UX-NITA-011`](05-ux/nita-illinois-gov.md#logo-renders-at-a-tiny-size-across-a-wide-range-of-intermediate-viewport-widths));
+  - fix the footer's three-column overflow at tablet widths, and let its social links wrap at narrow widths ([`UX-NITA-017`](05-ux/nita-illinois-gov.md#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-950px-causing-page-wide-horizontal-scroll), [`A11Y-NITA-016`](01-accessibility-ada/nita-illinois-gov.md#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens));
+  - give the footer contact icons a fixed size ([`UX-NITA-014`](05-ux/nita-illinois-gov.md#footer-contact-icons-shrink-when-their-adjacent-text-wraps-to-more-lines)), and the “Email” and “Home Phone” labels a shared height ([`UX-NITA-016`](05-ux/nita-illinois-gov.md#footer-contact-forms-email-and-home-phone-fields-misalign-when-one-label-wraps-to-more-lines-than-the-other));
+  - let the intro banner grow with its text, including with increased text spacing ([`UX-NITA-018`](05-ux/nita-illinois-gov.md#intro-banner-component-silently-hides-page-text-when-it-is-longer-than-the-adjacent-photo-is-tall), [`A11Y-NITA-017`](01-accessibility-ada/nita-illinois-gov.md#the-intro-banner-hides-more-text-when-users-increase-text-spacing));
+  - align the columns and remove the gap in the transit-mode component ([`UX-NITA-020`](05-ux/nita-illinois-gov.md#transit-mode-sections-have-an-oversized-gap-and-misaligned-columns-between-the-photo-row-and-the-text-row-below-it));
+  - add a hover state to buttons ([`UX-NITA-013`](05-ux/nita-illinois-gov.md#buttons-give-no-visible-hover-feedback-on-desktop-unlike-navigation-links));
+  - make the mobile menu panel cover the full screen height ([`UX-NITA-007`](05-ux/nita-illinois-gov.md#mobile-navigation-menu-does-not-cover-the-full-screen));
+  - wrap the fare and project tables in their own scrollable containers, with a visible scroll cue ([`UX-NITA-019`](05-ux/nita-illinois-gov.md#fare-comparison-tables-overflow-the-viewport-at-mobile-width-hiding-columns-with-no-scroll-affordance), [`UX-NITA-021`](05-ux/nita-illinois-gov.md#projects-table-is-silently-clipped-at-mobile-width-with-no-scroll-or-indicator-that-content-is-missing));
+  - give the mega-menu sub-page links a clearly visible link style ([`UX-NITA-022`](05-ux/nita-illinois-gov.md#mega-menu-sub-pages-are-styled-as-plain-description-text-with-no-visible-link-affordance));
+  - replace the fixed heading size on the Ride Safe App hero with responsive sizes ([`UX-NITA-023`](05-ux/nita-illinois-gov.md#ride-safe-app-hero-heading-is-clipped-off-screen-at-mobile-and-tablet-widths)).
 - **Shared templates: forms, menus, and text (nita.illinois.gov):**
-  - connect the visible labels of the trip planner, map selectors, and year filters to their fields, and announce the trip planner's error (`A11Y-NITA-001`, `A11Y-NITA-034`);
-  - restore visible text on the blog tag archives, and name the tag shown (`A11Y-NITA-013`, `UX-NITA-027`);
-  - close the open desktop menu panel on Escape and when focus leaves it (`A11Y-NITA-029`);
-  - point the contact forms' newsletter checkbox at its visible label, and close and connect the field labels (`A11Y-NITA-007`);
-  - mark the header rows of the Metra fare and project tables as header cells (`A11Y-NITA-008`), and use one heading per meeting on Meeting Materials (`A11Y-NITA-009`);
-  - add a Go button to the menus that open a page as soon as an option is chosen (`A11Y-NITA-021`);
-  - make text typed into the newsletter fields visible, name its button “Subscribe”, and remove the empty block beside long articles (`A11Y-NITA-014`, `A11Y-NITA-005`, `UX-NITA-028`).
+  - connect the visible labels of the trip planner, map selectors, and year filters to their fields, and announce the trip planner's error ([`A11Y-NITA-001`](01-accessibility-ada/nita-illinois-gov.md#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields), [`A11Y-NITA-034`](01-accessibility-ada/nita-illinois-gov.md#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields));
+  - restore visible text on the blog tag archives, and name the tag shown ([`A11Y-NITA-013`](01-accessibility-ada/nita-illinois-gov.md#text-on-all-blog-tag-archives-is-white-on-a-white-background), [`UX-NITA-027`](05-ux/nita-illinois-gov.md#blog-tag-archive-pages-give-no-visible-indication-of-which-tag-is-being-viewed));
+  - close the open desktop menu panel on Escape and when focus leaves it ([`A11Y-NITA-029`](01-accessibility-ada/nita-illinois-gov.md#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element));
+  - point the contact forms' newsletter checkbox at its visible label, and close and connect the field labels ([`A11Y-NITA-007`](01-accessibility-ada/nita-illinois-gov.md#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox));
+  - mark the header rows of the Metra fare and project tables as header cells ([`A11Y-NITA-008`](01-accessibility-ada/nita-illinois-gov.md#fare-and-project-tables-mark-their-header-row-as-ordinary-cells)), and use one heading per meeting on Meeting Materials ([`A11Y-NITA-009`](01-accessibility-ada/nita-illinois-gov.md#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings));
+  - add a Go button to the menus that open a page as soon as an option is chosen ([`A11Y-NITA-021`](01-accessibility-ada/nita-illinois-gov.md#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning));
+  - make text typed into the newsletter fields visible, name its button “Subscribe”, and remove the empty block beside long articles ([`A11Y-NITA-014`](01-accessibility-ada/nita-illinois-gov.md#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field), [`A11Y-NITA-005`](01-accessibility-ada/nita-illinois-gov.md#the-newsletter-button-reads-subscribe-but-is-named-submit), [`UX-NITA-028`](05-ux/nita-illinois-gov.md#blog-article-newsletter-sidebar-leaves-a-large-empty-colored-block-on-long-articles-at-desktop)).
 - **Page-specific fixes (nita.illinois.gov):**
-  - open the Trip Planner's Google Maps result in a new tab, with a warning that it leaves the website (`UX-NITA-008`);
-  - sort the Neighborhood Maps and Bus Connection Maps lists (`UX-NITA-009`);
-  - change the Ride Safe App's “Text” button from a phone-call link to a text-message link (`UX-NITA-029`);
-  - remove the blank gap in “We're Here to Help” on Contact (`UX-NITA-025`).
+  - open the Trip Planner's Google Maps result in a new tab, with a warning that it leaves the website ([`UX-NITA-008`](05-ux/nita-illinois-gov.md#trip-planner-silently-redirects-to-google-maps-with-no-warning));
+  - sort the Neighborhood Maps and Bus Connection Maps lists ([`UX-NITA-009`](05-ux/nita-illinois-gov.md#neighborhood-maps-and-bus-connection-maps-dropdowns-list-20-options-in-no-discernible-order));
+  - change the Ride Safe App's “Text” button from a phone-call link to a text-message link ([`UX-NITA-029`](05-ux/nita-illinois-gov.md#ride-safe-apps-text-button-is-a-phone-call-link-not-a-text-message-link));
+  - remove the blank gap in “We're Here to Help” on Contact ([`UX-NITA-025`](05-ux/nita-illinois-gov.md#were-here-to-help-section-on-contact-has-an-unexplained-280-330px-blank-gap-before-its-content)).
 - **My Transit Benefit calculator and hero:**
-  - correct the Employee Savings Calculator's tax rates (`UX-MTB-003`);
-  - in the same change, label the calculator fields, announce the results, and accept only positive amounts, with an explanation of invalid entries (`A11Y-MTB-001`, `A11Y-MTB-010`, `A11Y-MTB-013`);
-  - keep the dark band behind the hero caption at every width (`UX-MTB-002`, `A11Y-MTB-007`).
+  - correct the Employee Savings Calculator's tax rates ([`UX-MTB-003`](05-ux/mytransitbenefit-com.md#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket));
+  - in the same change, label the calculator fields, announce the results, and accept only positive amounts, with an explanation of invalid entries ([`A11Y-MTB-001`](01-accessibility-ada/mytransitbenefit-com.md#savings-calculator-fields-have-no-programmatic-labels), [`A11Y-MTB-010`](01-accessibility-ada/mytransitbenefit-com.md#the-savings-calculators-results-are-not-announced), [`A11Y-MTB-013`](01-accessibility-ada/mytransitbenefit-com.md#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings));
+  - keep the dark band behind the hero caption at every width ([`UX-MTB-002`](05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px), [`A11Y-MTB-007`](01-accessibility-ada/mytransitbenefit-com.md#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths)).
 - **My Transit Benefit set-up guide and contact form:**
-  - re-export the employer set-up guide with tags, headings, and a title (`A11Y-MTB-008`);
-  - write “required” in the contact form labels, raise the asterisk contrast, add `required`, and add `autocomplete` (`A11Y-MTB-012`, `A11Y-MTB-004`).
+  - re-export the employer set-up guide with tags, headings, and a title ([`A11Y-MTB-008`](01-accessibility-ada/mytransitbenefit-com.md#the-transit-benefit-set-up-guide-is-an-untagged-pdf));
+  - write “required” in the contact form labels, raise the asterisk contrast, add `required`, and add `autocomplete` ([`A11Y-MTB-012`](01-accessibility-ada/mytransitbenefit-com.md#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology), [`A11Y-MTB-004`](01-accessibility-ada/mytransitbenefit-com.md#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill)).
 
 ## Short-term
 
-- **Redirect map review with NITA (nita.illinois.gov):** confirm the successor pages, then send former RTA paths, the coalition URLs, and removed pages to the matching current page in one step, with HTTPS targets (`SEO-NITA-024`, `SEO-NITA-006`, `SEO-NITA-009`, `SEO-NITA-004`).
+- **Redirect map review with NITA (nita.illinois.gov):** confirm the successor pages, then send former RTA paths, the coalition URLs, and removed pages to the matching current page in one step, with HTTPS targets ([`SEO-NITA-024`](02-seo/nita-illinois-gov.md#former-rta-urls-redirect-to-section-overview-pages-instead-of-the-matching-current-page), [`SEO-NITA-006`](02-seo/nita-illinois-gov.md#coalition-page-redirects-pass-through-six-hops-and-end-in-a-404), [`SEO-NITA-009`](02-seo/nita-illinois-gov.md#older-blog-posts-and-press-releases-contain-broken-internal-links), [`SEO-NITA-004`](02-seo/nita-illinois-gov.md#legacy-document-redirects-point-to-http-destinations)).
 - **Titles, headings, and descriptions (both websites):**
-  - give the homepage a descriptive title and one stable H1 (`SEO-NITA-010`);
-  - lead core page titles with the page topic, and use permit and service names in rider program titles, noting the change from the RTA to NITA (`SEO-NITA-011`, `SEO-NITA-028`);
-  - write descriptions for the homepage and the core pages that have placeholder text (`SEO-NITA-002`);
-  - name the topic in tag archive titles and H1s, and replace “Connections Blog” (`SEO-NITA-001`);
-  - make the My Transit Benefit inner-page H1s name the topic and audience (`SEO-MTB-003`).
+  - give the homepage a descriptive title and one stable H1 ([`SEO-NITA-010`](02-seo/nita-illinois-gov.md#homepage-title-says-only-home-and-its-h1s-come-from-rotating-announcements));
+  - lead core page titles with the page topic, and use permit and service names in rider program titles, noting the change from the RTA to NITA ([`SEO-NITA-011`](02-seo/nita-illinois-gov.md#core-page-titles-use-slogans-instead-of-the-page-topic), [`SEO-NITA-028`](02-seo/nita-illinois-gov.md#rider-program-pages-do-not-use-the-permit-names-and-former-rta-name-that-people-search-with));
+  - write descriptions for the homepage and the core pages that have placeholder text ([`SEO-NITA-002`](02-seo/nita-illinois-gov.md#the-homepage-archives-and-some-core-pages-have-generic-or-placeholder-descriptions));
+  - name the topic in tag archive titles and H1s, and replace “Connections Blog” ([`SEO-NITA-001`](02-seo/nita-illinois-gov.md#blog-tag-archive-titles-and-headings-do-not-identify-their-topics));
+  - make the My Transit Benefit inner-page H1s name the topic and audience ([`SEO-MTB-003`](02-seo/mytransitbenefit-com.md#h1-headings-are-slogans-that-do-not-name-the-page-topic)).
 - **Sitemap, canonical, and structured data settings (nita.illinois.gov):**
-  - exclude shortcut and placeholder entries from the sitemap (`SEO-NITA-015`);
-  - give paginated listings self-referencing canonicals, after confirming that they should be indexed (`SEO-NITA-005`);
-  - correct the structured data types, logo, `sameAs`, and press-release breadcrumbs (`SEO-NITA-016`).
+  - exclude shortcut and placeholder entries from the sitemap ([`SEO-NITA-015`](02-seo/nita-illinois-gov.md#sitemap-lists-redirecting-shortcuts-and-placeholder-entries));
+  - give paginated listings self-referencing canonicals, after confirming that they should be indexed ([`SEO-NITA-005`](02-seo/nita-illinois-gov.md#paginated-listings-declare-the-first-page-as-canonical));
+  - correct the structured data types, logo, `sameAs`, and press-release breadcrumbs ([`SEO-NITA-016`](02-seo/nita-illinois-gov.md#structured-data-labels-every-page-as-a-website-and-omits-article-markup)).
 - **Performance (both websites):**
-  - compress and resize the My Transit Benefit masthead images, add caching headers, and load the Employers map on demand (`SEO-MTB-006`);
-  - defer the Weglot script, limit reCAPTCHA to the form, and optimize the slider images on nita.illinois.gov (`SEO-NITA-020`).
+  - compress and resize the My Transit Benefit masthead images, and add caching headers ([`SEO-MTB-006`](02-seo/mytransitbenefit-com.md#pages-load-slowly-on-mobile-because-images-are-oversized-and-not-cached); the Employers map is listed with [`UX-MTB-001`](05-ux/mytransitbenefit-com.md#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width));
+  - defer the Weglot script, limit reCAPTCHA to the form, and optimize the slider images on nita.illinois.gov ([`SEO-NITA-020`](02-seo/nita-illinois-gov.md#mobile-lab-tests-show-slow-loading-caused-by-scripts-and-oversized-images)).
 - **Answer passages on rider pages (nita.illinois.gov):**
-  - add visible fare and ADA Paratransit answer passages, and move the paratransit accordions into the ADA Paratransit section (`AEO-NITA-001`);
-  - add passages for older riders, paratransit eligibility and trip purpose, and the Travel Information Center (`AEO-NITA-004`).
+  - add visible fare and ADA Paratransit answer passages, and move the paratransit accordions into the ADA Paratransit section ([`AEO-NITA-001`](03-aeo/nita-illinois-gov.md#fare-and-ada-paratransit-answers-have-no-visible-answer-passage));
+  - add passages for older riders, paratransit eligibility and trip purpose, and the Travel Information Center ([`AEO-NITA-004`](03-aeo/nita-illinois-gov.md#common-rider-questions-about-seniors-paratransit-and-trip-planning-have-no-answer-passage)).
 - **Rider forms, applications, and program names (nita.illinois.gov):**
-  - confirm the mailing address and add it to the program page, then reissue the seven rider PDFs with the NITA name and addresses (`AEO-NITA-002`);
-  - in the same reissue, add headings and alternative text to the rider applications and English brochures, and make the applications fillable or point to the online application (`A11Y-NITA-025`);
-  - reissue the most cited Digital Library documents with the NITA name, starting with the Reduced Fare brochure, the ADA Paratransit brochure, and *Your Guide to Travel Independence* (later part of `GEO-NITA-007`);
+  - confirm the mailing address and add it to the program page, then reissue the seven rider PDFs with the NITA name and addresses ([`AEO-NITA-002`](03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address));
+  - in the same reissue, add headings and alternative text to the rider applications and English brochures, and make the applications fillable or point to the online application ([`A11Y-NITA-025`](01-accessibility-ada/nita-illinois-gov.md#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen));
+  - reissue the most cited Digital Library documents with the NITA name, starting with the Reduced Fare brochure, the ADA Paratransit brochure, and *Your Guide to Travel Independence* (later part of [`GEO-NITA-007`](04-geo/nita-illinois-gov.md#the-travel-assistance-digital-library-offers-rta-only-rider-documents-including-an-expired-access-pilot-that-platforms-cite-for-current-guidance));
   - keep one URL for each Reduced Fare and Ride Free form, and redirect the duplicate and earlier files: the 2025 flow chart, the 2019 Senior Permit application, and the May 2026 RTA system map;
-  - use one name for each permit, the fare portal, and the Access Program, and fix the Ride Free replacement text (`AEO-NITA-008`).
+  - use one name for each permit, the fare portal, and the Access Program, and fix the Ride Free replacement text ([`AEO-NITA-008`](03-aeo/nita-illinois-gov.md#permit-program-and-fare-portal-names-vary-between-rider-pages)).
 - **Public and community information (nita.illinois.gov):**
-  - add a dated NITA Act section with the current sales tax rates, and rewrite pre-2026 funding text (`AEO-NITA-005`);
-  - add “Who can apply and when” to Access to Transit, Community Planning, and Section 5310 (`AEO-NITA-006`).
+  - add a dated NITA Act section with the current sales tax rates, and rewrite pre-2026 funding text ([`AEO-NITA-005`](03-aeo/nita-illinois-gov.md#the-nita-act-and-the-new-transit-sales-tax-are-explained-only-in-scattered-partly-outdated-passages));
+  - add “Who can apply and when” to Access to Transit, Community Planning, and Section 5310 ([`AEO-NITA-006`](03-aeo/nita-illinois-gov.md#community-program-pages-do-not-say-who-can-apply-or-when)).
 - **My Transit Benefit content:**
-  - open the homepage and Employees with a short statement of what the program is and who runs it (`AEO-MTB-002`);
-  - fill the three product sections, and add common questions on enrollment, the card, unused funds, and fees (`AEO-MTB-003`);
-  - add registration links for new employers and employees next to the login buttons (`UX-MTB-006`).
+  - open the homepage and Employees with a short statement of what the program is and who runs it ([`AEO-MTB-002`](03-aeo/mytransitbenefit-com.md#no-page-opens-by-saying-what-the-program-is-and-who-runs-it));
+  - fill the three product sections, and add common questions on enrollment, the card, unused funds, and fees ([`AEO-MTB-003`](03-aeo/mytransitbenefit-com.md#enrollment-card-unused-fund-and-fee-questions-are-answered-only-in-an-employer-pdf-or-not-at-all));
+  - add registration links for new employers and employees next to the login buttons ([`UX-MTB-006`](05-ux/mytransitbenefit-com.md#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login)).
 - **Navigation and links (both websites):**
-  - link menu-only and single-link pages from their parent pages, including the advisory councils (`SEO-NITA-023`);
-  - add a direct link from My Transit Benefit to NITA, and replace RTA labels and links (`SEO-MTB-007`);
-  - correct the law name and tense on Employers after legal review (`SEO-MTB-008`).
-- **Third-party pages (nita.illinois.gov):** send ready-to-use text to the City of Chicago (CHI 311 first), the 44th Ward, Kane County, SWCCCASE, and St. Charles, whose pages present the RTA programs as current (`GEO-NITA-009`).
+  - link menu-only and single-link pages from their parent pages, including the advisory councils ([`SEO-NITA-023`](02-seo/nita-illinois-gov.md#some-current-pages-are-linked-only-from-the-desktop-menu-or-from-a-single-news-post));
+  - add a direct link from My Transit Benefit to NITA, and replace RTA labels and links ([`SEO-MTB-007`](02-seo/mytransitbenefit-com.md#the-program-website-does-not-link-to-nita-directly-and-its-news-links-use-former-rta-urls));
+  - correct the law name and tense on Employers after legal review ([`SEO-MTB-008`](02-seo/mytransitbenefit-com.md#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming)).
+- **Third-party pages (nita.illinois.gov):** send ready-to-use text to the City of Chicago (CHI 311 first), the 44th Ward, Kane County, SWCCCASE, and St. Charles, whose pages present the RTA programs as current ([`GEO-NITA-009`](04-geo/nita-illinois-gov.md#city-ward-and-other-third-party-pages-that-answers-cite-still-present-the-rta-rider-programs-as-current)).
 - **Machine-readable signals (nita.illinois.gov):**
-  - rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate`, and update the RTA Wikidata item under Wikidata's conflict-of-interest guidance (`GEO-NITA-004`);
-  - show an RTA archive note on posts and press releases dated before 2026-09-01, and fix their author markup (`GEO-NITA-008`);
-  - rename the blog feed and declare it with an autodiscovery tag, or remove it (`GEO-NITA-006`).
-- **Data hub (nita.illinois.gov):** review the CloudFront rule with the data hub's owners, and decide whether its reports should be readable by crawlers (`GEO-NITA-002`).
-- **My Transit Benefit employer guide:** redirect the earlier RTA employer guide to the current guide (`GEO-MTB-001`).
+  - rewrite the organization description and add `sameAs`, `areaServed`, and `foundingDate`, and update the RTA Wikidata item under Wikidata's conflict-of-interest guidance ([`GEO-NITA-004`](04-geo/nita-illinois-gov.md#nitas-organization-markup-and-the-rtas-wikidata-item-do-not-make-clear-what-nita-is-or-that-it-replaced-the-rta));
+  - show an RTA archive note on posts and press releases dated before 2026-09-01, and fix their author markup ([`GEO-NITA-008`](04-geo/nita-illinois-gov.md#rta-era-posts-and-press-releases-do-not-say-on-the-page-that-the-rta-wrote-them-and-their-markup-credits-nita));
+  - rename the blog feed and declare it with an autodiscovery tag, or remove it ([`GEO-NITA-006`](04-geo/nita-illinois-gov.md#the-blog-feed-is-titled-rta-and-no-page-links-to-it)).
+- **Data hub (nita.illinois.gov):** review the CloudFront rule with the data hub's owners, and decide whether its reports should be readable by crawlers ([`GEO-NITA-002`](04-geo/nita-illinois-gov.md#most-crawler-user-agents-are-refused-by-the-nita-data-hub-which-hosts-reports-linked-from-the-website)).
+- **My Transit Benefit employer guide:** redirect the earlier RTA employer guide to the current guide ([`GEO-MTB-001`](04-geo/mytransitbenefit-com.md#an-earlier-rta-employer-guide-with-the-2025-limit-is-still-served-and-cited)).
 - **Homepage and translation (nita.illinois.gov):**
-  - confirm why the first homepage slide is not translated, and fix it (`UX-NITA-002`);
-  - add a homepage section with task-oriented entry points, reusing the Riders tabbed pattern once it is rebuilt (`UX-NITA-004`; the guided eligibility tool is Long-term);
-  - show a dismissible notice when the website translates itself based on the browser language (`UX-NITA-012`);
-  - remove the line break that causes a duplicate comma in the Spanish footer text (`UX-NITA-015`).
+  - confirm why the first homepage slide is not translated, and fix it ([`UX-NITA-002`](05-ux/nita-illinois-gov.md#first-hero-slide-is-not-translated-by-the-sites-translation-tool));
+  - add a homepage section with task-oriented entry points, reusing the Riders tabbed pattern once it is rebuilt ([`UX-NITA-004`](05-ux/nita-illinois-gov.md#homepage-body-offers-no-visible-path-to-key-tasks-below-the-hero); the guided eligibility tool is Long-term);
+  - show a dismissible notice when the website translates itself based on the browser language ([`UX-NITA-012`](05-ux/nita-illinois-gov.md#site-auto-translates-based-on-browser-language-without-the-visitor-choosing-it));
+  - remove the line break that causes a duplicate comma in the Spanish footer text ([`UX-NITA-015`](05-ux/nita-illinois-gov.md#footer-nearest-customer-service-location-sentence-renders-a-stray-duplicate-comma-in-spanish)).
 - **Meeting Materials and Contact (nita.illinois.gov):**
-  - update the Meeting Materials filters in place instead of reloading the page (`UX-NITA-026`);
-  - add introductory copy before the Contact page form (`UX-NITA-024`).
+  - update the Meeting Materials filters in place instead of reloading the page ([`UX-NITA-026`](05-ux/nita-illinois-gov.md#selecting-a-meeting-materials-filter-reloads-the-page-and-scrolls-to-top-losing-context-on-mobile));
+  - add introductory copy before the Contact page form ([`UX-NITA-024`](05-ux/nita-illinois-gov.md#contact-page-goes-directly-from-heading-to-form-with-no-introductory-copy)).
 - **My Transit Benefit map and card:**
-  - confirm with the ArcGIS provider why the Employers map fails on mobile, then fix it (`UX-MTB-001`);
-  - correct the mixed RTA and NITA names on the prepaid card page as part of the planned card redesign (`UX-MTB-004`).
+  - replace the Employers map embed with a static preview that opens the interactive map, or make the embed taller on phones, and ask the map's owner to update its RTA description ([`UX-MTB-001`](05-ux/mytransitbenefit-com.md#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width), [`SEO-MTB-006`](02-seo/mytransitbenefit-com.md#pages-load-slowly-on-mobile-because-images-are-oversized-and-not-cached));
+  - correct the mixed RTA and NITA names on the prepaid card page as part of the planned card redesign ([`UX-MTB-004`](05-ux/mytransitbenefit-com.md#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence)).
 - **Accessibility decisions for NITA (nita.illinois.gov):**
-  - name the channel for accommodation requests instead of “the form to the right” (`A11Y-NITA-037`);
-  - mark required fields, use email and phone field types, and check entries before sending on the Freeform forms, then add `autocomplete` to the personal-information fields (`A11Y-NITA-033`, `A11Y-NITA-012`);
-  - correct the rider videos' captions, publish corrected captions or transcripts for meetings, and plan live captions (`A11Y-NITA-036`);
-  - darken the link color on light-blue sections on both websites, and remove the pasted press-release color (`A11Y-NITA-002`, `A11Y-MTB-003`);
-  - make the carousel indicators named buttons with a visible active state, or replace the carousel with a static list (`A11Y-NITA-020`);
-  - give the Ride Safe App hero text a solid dark backing (`A11Y-NITA-018`).
+  - name the channel for accommodation requests instead of “the form to the right” ([`A11Y-NITA-037`](01-accessibility-ada/nita-illinois-gov.md#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there));
+  - mark required fields, use email and phone field types, and check entries before sending on the Freeform forms, then add `autocomplete` to the personal-information fields ([`A11Y-NITA-033`](01-accessibility-ada/nita-illinois-gov.md#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending), [`A11Y-NITA-012`](01-accessibility-ada/nita-illinois-gov.md#personal-information-fields-do-not-identify-their-purpose-for-autofill));
+  - correct the rider videos' captions, publish corrected captions or transcripts for meetings, and plan live captions ([`A11Y-NITA-036`](01-accessibility-ada/nita-illinois-gov.md#videos-have-only-auto-generated-captions));
+  - darken the link color on light-blue sections on both websites, and remove the pasted press-release color ([`A11Y-NITA-002`](01-accessibility-ada/nita-illinois-gov.md#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections), [`A11Y-MTB-003`](01-accessibility-ada/mytransitbenefit-com.md#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum));
+  - make the carousel indicators named buttons with a visible active state, or replace the carousel with a static list ([`A11Y-NITA-020`](01-accessibility-ada/nita-illinois-gov.md#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard));
+  - give the Ride Safe App hero text a solid dark backing ([`A11Y-NITA-018`](01-accessibility-ada/nita-illinois-gov.md#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient)).
 - **Accessibility components (nita.illinois.gov):**
-  - make the mobile menu's Back control and section items buttons, and keep focus inside the open menu (`A11Y-NITA-030`);
-  - let data tables scroll in their own container, and remove the clipping section wrapper (`A11Y-NITA-015`);
-  - fix the language switcher's roles and keys through Weglot, or build a custom switcher (`A11Y-NITA-032`);
-  - give the search and back-to-top buttons a focus style and clear names (`A11Y-NITA-022`);
-  - mark up the breadcrumb as a navigation list that includes the current page, and remove empty links (`A11Y-NITA-004`, `A11Y-NITA-003`);
-  - reserve H1 for the page title, remove empty headings, and use paragraph styles for introductory sentences (`A11Y-NITA-010`);
-  - give each Vimeo embed a title (`A11Y-NITA-006`).
+  - make the mobile menu's Back control and section items buttons, and keep focus inside the open menu ([`A11Y-NITA-030`](01-accessibility-ada/nita-illinois-gov.md#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu));
+  - let data tables scroll in their own container, and remove the clipping section wrapper ([`A11Y-NITA-015`](01-accessibility-ada/nita-illinois-gov.md#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom));
+  - fix the language switcher's roles and keys through Weglot, or build a custom switcher ([`A11Y-NITA-032`](01-accessibility-ada/nita-illinois-gov.md#the-language-switchers-aria-does-not-match-how-it-works));
+  - give the search and back-to-top buttons a focus style and clear names ([`A11Y-NITA-022`](01-accessibility-ada/nita-illinois-gov.md#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names));
+  - mark up the breadcrumb as a navigation list that includes the current page, and remove empty links ([`A11Y-NITA-004`](01-accessibility-ada/nita-illinois-gov.md#breadcrumb-lists-contain-the-current-page-name-as-loose-text), [`A11Y-NITA-003`](01-accessibility-ada/nita-illinois-gov.md#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages));
+  - reserve H1 for the page title, remove empty headings, and use paragraph styles for introductory sentences ([`A11Y-NITA-010`](01-accessibility-ada/nita-illinois-gov.md#heading-levels-on-several-pages-do-not-match-the-page-structure));
+  - give each Vimeo embed a title ([`A11Y-NITA-006`](01-accessibility-ada/nita-illinois-gov.md#embedded-vimeo-videos-have-no-title)).
 - **Accessibility documents (nita.illinois.gov):**
-  - set a title in each PDF and DOCX when it is exported, and add the title and the other document checks to a publication checklist (`A11Y-NITA-027`, `GEO-NITA-005`; correcting existing files is Long-term);
-  - mark the executive summaries' decorative images as artifacts, and tag the Spanish headings (`A11Y-NITA-026`);
-  - replace the scanned by-laws and Title VI complaint form with tagged text versions or web pages, and name another way to file a complaint until then (`A11Y-NITA-038`).
+  - set a title in each PDF and DOCX when it is exported, and add the title and the other document checks to a publication checklist ([`A11Y-NITA-027`](01-accessibility-ada/nita-illinois-gov.md#the-checked-documents-show-a-file-name-instead-of-a-title), [`GEO-NITA-005`](04-geo/nita-illinois-gov.md#pdf-titles-stored-in-the-files-are-missing-or-name-the-rta-including-nita-board-decks-titled-as-a-2022-rta-meeting); correcting existing files is Long-term);
+  - mark the executive summaries' decorative images as artifacts, and tag the Spanish headings ([`A11Y-NITA-026`](01-accessibility-ada/nita-illinois-gov.md#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags));
+  - replace the scanned by-laws and Title VI complaint form with tagged text versions or web pages, and name another way to file a complaint until then ([`A11Y-NITA-038`](01-accessibility-ada/nita-illinois-gov.md#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text)).
 - **Accessibility on My Transit Benefit:**
-  - remove the empty buttons around the header links, unless submenus are planned (`A11Y-MTB-002`);
-  - close the mobile menu on Escape, and keep focus inside it while it is open (`A11Y-MTB-009`);
-  - mark decorative icons and images, describe the photos, and name both logos “NITA home” (`A11Y-MTB-014`, `SEO-MTB-005`);
-  - add a main landmark and a skip link, and show slogans and “Login” as text rather than headings (`A11Y-MTB-006`);
-  - treat the Login drop-down as a disclosure, and say that the portals open in a new tab (`A11Y-MTB-011`);
-  - make each “Learn More” link name its destination (`A11Y-MTB-005`).
+  - remove the empty buttons around the header links, unless submenus are planned ([`A11Y-MTB-002`](01-accessibility-ada/mytransitbenefit-com.md#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing));
+  - close the mobile menu on Escape, and keep focus inside it while it is open ([`A11Y-MTB-009`](01-accessibility-ada/mytransitbenefit-com.md#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu));
+  - mark decorative icons and images, describe the photos, and name both logos “NITA home” ([`A11Y-MTB-014`](01-accessibility-ada/mytransitbenefit-com.md#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency), [`SEO-MTB-005`](02-seo/mytransitbenefit-com.md#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta));
+  - add a main landmark and a skip link, and show slogans and “Login” as text rather than headings ([`A11Y-MTB-006`](01-accessibility-ada/mytransitbenefit-com.md#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings));
+  - treat the Login drop-down as a disclosure, and say that the portals open in a new tab ([`A11Y-MTB-011`](01-accessibility-ada/mytransitbenefit-com.md#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links));
+  - make each “Learn More” link name its destination ([`A11Y-MTB-005`](01-accessibility-ada/mytransitbenefit-com.md#four-learn-more-links-on-the-homepage-lead-to-different-pages)).
 
 ## Long-term
 
-- **Multilingual search (nita.illinois.gov):** decide which translations should be discoverable, then serve them on their own URLs with `hreflang` (`SEO-NITA-021`).
+- **Multilingual search (nita.illinois.gov):** decide which translations should be discoverable, then serve them on their own URLs with `hreflang` ([`SEO-NITA-021`](02-seo/nita-illinois-gov.md#translations-into-seven-languages-are-visible-to-users-but-not-to-search-engines)).
 - **News archive (nita.illinois.gov):**
-  - base Related Articles on shared topics, tag press releases, and shorten the path to older content (`SEO-NITA-025`);
-  - make recurring post and budget page titles unique (`SEO-NITA-013`), and replace copied meta descriptions with page-specific ones (`SEO-NITA-014`);
-  - fix outbound links on current pages, add Data Hub redirects for former RTA addresses, and update former RTA links in bulk (`SEO-NITA-018`).
-- **Image alternative text (nita.illinois.gov):** separate the CMS alternative-text field from the asset title, make it required, and add a decorative option; then describe images, shared components first (`SEO-NITA-017`, `A11Y-NITA-035`). The logo's “RTA” name and the menu icons can be fixed at once.
-- **Page layout (nita.illinois.gov):** use one main landmark per page, outside the header, and add a skip link (`A11Y-NITA-011`). The skip link alone is a small change that can come earlier.
-- **Content governance (nita.illinois.gov):** owners and review dates for time-sensitive content, and a publishing check for links copied from email (the process parts of `SEO-NITA-027` and `SEO-NITA-026`).
-- **Existing PDF titles (nita.illinois.gov):** correct the stored titles and authors of existing PDFs as they are revised, once titles are set at export (`GEO-NITA-005`).
-- **Meeting pages (nita.illinois.gov, optional):** if NITA decides to give each board meeting and public hearing its own page, add `Event` markup that matches the page (part of `AEO-NITA-009`).
+  - base Related Articles on shared topics, tag press releases, and shorten the path to older content ([`SEO-NITA-025`](02-seo/nita-illinois-gov.md#related-articles-and-pagination-do-not-connect-the-archive-of-posts-and-press-releases));
+  - make recurring post and budget page titles unique ([`SEO-NITA-013`](02-seo/nita-illinois-gov.md#recurring-posts-and-press-releases-share-identical-titles)), and replace copied meta descriptions with page-specific ones ([`SEO-NITA-014`](02-seo/nita-illinois-gov.md#copied-meta-descriptions-describe-a-different-or-outdated-topic));
+  - fix outbound links on current pages, add Data Hub redirects for former RTA addresses, and update former RTA links in bulk ([`SEO-NITA-018`](02-seo/nita-illinois-gov.md#external-links-lead-to-removed-pages-and-closed-domains)).
+- **Image alternative text (nita.illinois.gov):** separate the CMS alternative-text field from the asset title, make it required, and add a decorative option; then describe images, shared components first ([`SEO-NITA-017`](02-seo/nita-illinois-gov.md#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta), [`A11Y-NITA-035`](01-accessibility-ada/nita-illinois-gov.md#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative)). The logo's “RTA” name and the menu icons can be fixed at once.
+- **Page layout (nita.illinois.gov):** use one main landmark per page, outside the header, and add a skip link ([`A11Y-NITA-011`](01-accessibility-ada/nita-illinois-gov.md#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link)). The skip link alone is a small change that can come earlier.
+- **Content governance (nita.illinois.gov):** owners and review dates for time-sensitive content, and a publishing check for links copied from email (the process parts of [`SEO-NITA-027`](02-seo/nita-illinois-gov.md#past-events-an-expired-alert-and-conflicting-phone-hours-appear-as-current-information) and [`SEO-NITA-026`](02-seo/nita-illinois-gov.md#links-copied-from-outlook-emails-route-through-microsoft-safe-links-and-include-staff-email-addresses)).
+- **Existing PDF titles (nita.illinois.gov):** correct the stored titles and authors of existing PDFs as they are revised, once titles are set at export ([`GEO-NITA-005`](04-geo/nita-illinois-gov.md#pdf-titles-stored-in-the-files-are-missing-or-name-the-rta-including-nita-board-decks-titled-as-a-2022-rta-meeting)).
+- **Meeting pages (nita.illinois.gov, optional):** if NITA decides to give each board meeting and public hearing its own page, add `Event` markup that matches the page (part of [`AEO-NITA-009`](03-aeo/nita-illinois-gov.md#googles-ai-overview-places-the-next-board-meeting-in-oak-park-taken-from-an-image-label-on-meeting-materials)).
 - **Homepage audience (nita.illinois.gov):**
-  - confirm which audience the website should put first, then give Riders more visual weight if confirmed (`UX-NITA-005`);
-  - if NITA pursues it, build a guided, step-by-step eligibility tool for the complex rider programs, a larger and separate effort (`UX-NITA-004`).
-- **My Transit Benefit translation:** confirm whether a translated version is in scope, then evaluate a sitewide translation layer like the one on nita.illinois.gov (`UX-MTB-005`).
+  - confirm which audience the website should put first, then give Riders more visual weight if confirmed ([`UX-NITA-005`](05-ux/nita-illinois-gov.md#riders-the-largest-and-most-frequent-audience-has-no-more-visual-weight-than-smaller-institutional-audiences));
+  - if NITA pursues it, build a guided, step-by-step eligibility tool for the complex rider programs, a larger and separate effort ([`UX-NITA-004`](05-ux/nita-illinois-gov.md#homepage-body-offers-no-visible-path-to-key-tasks-below-the-hero)).
+- **My Transit Benefit translation:** confirm whether a translated version is in scope, then evaluate a sitewide translation layer like the one on nita.illinois.gov ([`UX-MTB-005`](05-ux/mytransitbenefit-com.md#site-has-no-language-switcher-at-all-unlike-nitaillinoisgov)).

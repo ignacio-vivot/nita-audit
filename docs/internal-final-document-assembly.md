@@ -1,0 +1,111 @@
+# Final document assembly (internal)
+
+Team decision (2026-12-04): the final report is assembled in a Google Doc, written part by part from the reviewed Markdown. The team reviews the Google Doc, makes any final adjustments there, and exports it to PDF for delivery. No PDF generator script is used.
+
+This file describes the process. It has not been run yet.
+
+## Roles
+
+- **The team:** creates the Google Doc, gives the URL and edit access, confirms the open points below, reviews the document, and exports the PDF.
+- **Assembly (AI-assisted):** cleans each part and writes it into the Google Doc in the order below, then runs the checks.
+
+## Before assembly: open points to confirm
+
+| Point | Proposal |
+| --- | --- |
+| Google Docs access | The Google Docs and Google Drive connectors are connected (2026-12-04). Reading and writing both work (tested 2026-12-04; the test text was removed and the document is empty again). The document is titled “NITA Website Audit and Digital Optimization Assessment”, US Letter with 1-inch margins. Drive reports the file as not editable through its own connector; the Google Docs connector writes to it. |
+| Screenshots | Tested 2026-12-04: the Google Docs connector inserts an image only from a public URL, so a private Drive file fails. A Drive file shared as “anyone with the link” for a few minutes works, and the image stays in the document after the Drive file is moved to the trash: Google Docs keeps its own copy. The connector can share a file but not remove the link sharing, so each file is moved to the trash right after it is inserted. Proposal: the team uploads the screenshot folder to Drive (112 images, 8.2 MB); passing them through the session one by one is too slow. |
+| Finding links | Tested 2026-12-04: the connector links text to a heading in the document (`link.heading.id`). The heading's ID exists only after the heading is written, so finding links are added in the final pass. Check in the exported PDF that these links still work. |
+| Report cover | Decided 2026-12-04 (see [Covers](#covers)): the report is addressed to DHD Marketing; Si Comunicaciones and Zebra Studio are its co-authors; the delivery date is 2026-12-04. Text only, no logos. |
+| Section covers | One cover for each of the five audit sections, with no summary text (see [Covers](#covers)). |
+| Where adjustments are made | Wording and layout adjustments can be made only in the Google Doc. Any change to a fact, figure, finding, priority, or roadmap period is also made in the Markdown, so the repository stays the reference version. |
+
+## Before assembly: in the repository
+
+1. Apply the finding-link rule to the 12 deliverables: every finding ID links to its finding ([authoring guide, section 7](audit/authoring-guide.md#7-language-and-formatting)).
+2. Run the consistency checks: “Findings at a glance” tables, recommendation types, each finding in one roadmap period, all links and anchors resolve.
+3. Run the internal-reference scan on the text that will remain: no work-plan steps, matrices or plans, internal status, model names, or people's names.
+4. Commit and push. Record the commit used as the source in the [assembly log](#assembly-log).
+
+## Document structure
+
+| Order | Part | Source |
+| --- | --- | --- |
+| 1 | Report cover | Written for the document |
+| 2 | Table of contents | Inserted by Google Docs at the end of assembly |
+| 3 | Executive summary | `docs/audit/00-executive-summary.md` |
+| 4 | Section 1 cover, then the nita.illinois.gov and mytransitbenefit.com reports | `docs/audit/01-accessibility-ada/` |
+| 5 | Section 2 cover and reports | `docs/audit/02-seo/` |
+| 6 | Section 3 cover and reports | `docs/audit/03-aeo/` |
+| 7 | Section 4 cover and reports | `docs/audit/04-geo/` |
+| 8 | Section 5 cover and reports | `docs/audit/05-ux/` |
+| 9 | Recommendations and action roadmap | `docs/audit/06-recommendations-and-roadmap.md` |
+
+Each cover, the executive summary, each report, and the roadmap start on a new page.
+
+### Covers
+
+- **Report cover:** a small “WEBSITE AUDIT REPORT” label; the title “NITA Website Audit and Digital Optimization Assessment” (Title style, 30 pt, bold, dark blue); the subtitle “nita.illinois.gov and mytransitbenefit.com” with a dark blue rule below; then, near the bottom, “Prepared for: DHD Marketing”, “Prepared by: Si Comunicaciones and Zebra Studio”, and “Date: 2026-12-04”, each as a small gray label above its value. The cover uses the Title and Subtitle styles, not headings, so it does not appear in the table of contents.
+- **Section covers:** the section number and title, and the two websites. Titles follow the reports:
+  1. Accessibility & ADA
+  2. Search Engine Optimization (SEO)
+  3. Answer Engine Optimization (AEO)
+  4. Generative Engine Optimization (GEO)
+  5. User Experience (UX)
+
+  Covers carry no summary or counts: the executive summary and each report's own summary already state them (see [One place for each piece of information](../README.md#one-place-for-each-piece-of-information)).
+
+### Heading levels
+
+| Markdown | Executive summary and roadmap | Section reports |
+| --- | --- | --- |
+| Section cover title | — | Heading 1 |
+| `#` | Heading 1 | Heading 2 |
+| `##` | Heading 2 | Heading 3 |
+| `###` (findings) | Heading 3 | Heading 4 |
+
+The table of contents shows Heading 1 and Heading 2: the executive summary and its sections, the five sections and their ten reports, and the roadmap and its periods.
+
+## Writing each part
+
+Work on one part at a time, in the order above. For each part:
+
+1. **Clean a working copy.** The Markdown in the repository is not changed. Apply the link rules in [Links in the final document](../README.md#links-in-the-final-document):
+   - public `https://` links stay as links;
+   - a parenthesis of evidence links at the end of a sentence is removed; a parenthesis that holds finding links, such as “(`029`, `030`, `031`)”, stays;
+   - a repository link inside a sentence becomes plain text;
+   - screenshots are embedded as images (below);
+   - finding links are written as plain text in this pass and linked in the [final pass](#after-all-parts-are-written).
+2. **Write the part** into the Google Doc with the heading levels above. Markdown tables become Google Docs tables with a bold header row; code spans use a monospace font; lists keep their nesting.
+3. **Insert the screenshots** linked in the part, each after the paragraph or list item that links it, with its file name as the caption: share the part's images in Drive by link, insert them, then move those Drive files to the trash (see the open points above).
+4. **Check the part** against its source: heading count, number of findings, tables, and images.
+5. **Log the part** in the [assembly log](#assembly-log).
+
+## After all parts are written
+
+1. **Link the findings.** Link every finding ID to its finding heading in the Google Doc, including IDs that point to another report. Google Docs creates the heading link targets only once the headings exist, so this is done in one pass at the end.
+2. **Insert the table of contents** after the report cover.
+3. **Check the whole document:**
+   - 144 findings (111 on nita.illinois.gov, 33 on mytransitbenefit.com) and every finding link reaches its heading;
+   - no text refers to repository paths (`evidence/`, `.md`), work-plan steps, matrices or plans, internal status, or model names;
+   - every screenshot is present and captioned;
+   - page breaks before each cover, the executive summary, each report, and the roadmap.
+4. **Hand over to the team** for review.
+
+## Review, adjustments, and export
+
+1. The team reviews the Google Doc and makes adjustments there. Changes to a fact, figure, finding, priority, or roadmap period are also made in the Markdown (see the open points above).
+2. Export with **File → Download → PDF document**. In the PDF, check that public links and finding links still work and that images and tables are not cut across pages in a way that hides content.
+3. Save the PDF as `report/nita-website-audit.pdf`, and record the export date and the Google Doc URL in the [assembly log](#assembly-log).
+
+## Assembly log
+
+| Date | Step | Source commit | Notes |
+| --- | --- | --- | --- |
+| 2026-12-04 | Process documented | — | Not run yet. |
+| 2026-12-04 | Connector test | — | Read and write work; a heading link works; test text removed. |
+| 2026-12-04 | Image test | — | One screenshot uploaded to Drive, shared by link, inserted, then moved to the trash; the image stayed in the document. Test image removed; the document is empty. |
+| 2026-12-04 | Screenshot folder | — | Drive folder “NITA Website Audit – Screenshots” created next to the Google Doc (https://drive.google.com/drive/folders/1NeUTXCMBFuI1raNn-3CtkdTc3EhmoyMA). The 112 screenshots linked in the reports have unique file names, so they are uploaded flat, without subfolders. |
+| 2026-12-04 | Screenshots uploaded | — | The team uploaded the 112 screenshots; all 112 are in the Drive folder, with the same file names and sizes as the repository files. |
+| 2026-12-04 | Report cover | — | Written in the Google Doc and checked in an exported PDF, followed by a page break. |
+| 2026-12-04 | Finding links in the Markdown | — | Every finding ID in the 12 deliverables now links to its finding: 616 full IDs and 169 short forms; 9 three-digit values that are not IDs (HTTP status codes and a typed amount) stay as they are. All links resolve to the right heading. |

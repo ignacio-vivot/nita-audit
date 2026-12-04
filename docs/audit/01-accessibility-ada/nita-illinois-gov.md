@@ -38,27 +38,27 @@ This summary describes which barriers are most likely to matter under the Depart
 
 The rule covers the web content and mobile apps a public entity provides or makes available “directly or through contractual, licensing, or other arrangements”. On that basis, the barriers most likely to matter are these:
 
-1. **Rider program and civil-rights information in tabs (`A11Y-NITA-019`, Level A):** on 9 core pages, keyboard users cannot open the tabs that explain how to apply for Access, how to renew or replace a Ride Free permit, and how to file a Title VI complaint.
+1. **Rider program and civil-rights information in tabs ([`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable), Level A):** on 9 core pages, keyboard users cannot open the tabs that explain how to apply for Access, how to renew or replace a Ride Free permit, and how to file a Title VI complaint.
 2. **Documents used to apply for programs or take part in public processes:**
    - The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a service, program, or activity (28 CFR 35.201(b)).
-   - The rider applications and brochures are linked as the way to apply (`A11Y-NITA-023`, `025`), the FOIA form is the request form (`028`), and the Title VI complaint form is the way to file a civil-rights complaint (`038`).
-   - The 2027 budget book is posted for public comment (`A11Y-NITA-024`).
+   - The rider applications and brochures are linked as the way to apply ([`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language), [`025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen)), the FOIA form is the request form ([`028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes)), and the Title VI complaint form is the way to file a civil-rights complaint ([`038`](#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text)).
+   - The 2027 budget book is posted for public comment ([`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks)).
 3. **Keyboard and form barriers in shared templates:**
-   - unlabeled trip planner, map, and filter fields (`A11Y-NITA-001`);
-   - menus and the video lightbox that hide focus or cannot be closed or left with the keyboard (`029`, `030`, `031`); with VoiceOver, the video in the lightbox could not be started or closed;
-   - forms that do not identify required fields (`033`), and a checkbox announced only as “checkbox” (`007`).
+   - unlabeled trip planner, map, and filter fields ([`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields));
+   - menus and the video lightbox that hide focus or cannot be closed or left with the keyboard ([`029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element), [`030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu), [`031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog)); with VoiceOver, the video in the lightbox could not be started or closed;
+   - forms that do not identify required fields ([`033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending)), and a checkbox announced only as “checkbox” ([`007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox)).
 4. **Content processes that keep producing barriers:**
-   - The CMS fills alternative text from file names (`A11Y-NITA-035`), and videos have only automatic captions (`036`).
+   - The CMS fills alternative text from file names ([`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative)), and videos have only automatic captions ([`036`](#videos-have-only-auto-generated-captions)).
    - Every new image and video repeats these issues, so content published after the compliance date will carry them unless the CMS and the publishing checklist change.
    - Future live-streamed meetings fall under 1.2.4 Captions (Live).
-5. **Text that sighted users cannot see:** the 78 tag archives (`A11Y-NITA-013`) and the newsletter fields (`014`).
+5. **Text that sighted users cannot see:** the 78 tag archives ([`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background)) and the newsletter fields ([`014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field)).
 
 The review also recorded, for NITA's counsel, the facts that bear on the rule's exceptions:
 - the blog archive and press releases from before NITA;
 - the third-party services used for NITA's own content (Weglot, YouTube, Vimeo, Mailchimp, reCAPTCHA, and Google services);
 - the password-protected portals that were not audited.
 
-The Low-priority findings are refinements, most of them small template changes. The positive observations below show that much of the website already works with a keyboard and assistive technology. The VoiceOver session on 2026-12-02 tested a selection of these barriers; its results are in each finding, and it raised the video lightbox (`A11Y-NITA-031`) to High.
+The Low-priority findings are refinements, most of them small template changes. The positive observations below show that much of the website already works with a keyboard and assistive technology. The VoiceOver session on 2026-12-02 tested a selection of these barriers; its results are in each finding, and it raised the video lightbox ([`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog)) to High.
 
 ### Findings at a glance
 
@@ -118,16 +118,16 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | Area | Result |
 | --- | --- |
 | Evaluation against WCAG 2.1 Level AA | Every Level A and AA criterion has a result: findings under 24 criteria, no issue under 20, 3 not applicable, 1 not verifiable, and 2 not assessed (see below) |
-| Navigation and keyboard accessibility | `A11Y-NITA-019`, `020`, `021`, `022`, `029`, `030`, `031`, `032`, `003` |
-| Screen reader compatibility | VoiceOver on macOS Safari and an iPhone on 2026-12-02, for a selection of steps (`A11Y-NITA-001`, `019`, `020`, `023`, `030`, `031`, `038`); other names, roles, and states checked in the browser's accessibility tree (`005`, `007`, `032`) |
-| Color contrast, typography, and visual accessibility | `A11Y-NITA-002`, `013`, `014`, `015`, `016`, `017`, `018` |
-| Images, video, and text alternatives | `A11Y-NITA-035`, `036`, `030`, `025`, `026`, `006` |
-| Links | `A11Y-NITA-003`, `022`, `031`, `035` |
-| Forms and instructions | `A11Y-NITA-001`, `005`, `007`, `012`, `033`, `034`, `037` |
-| Interactive elements | `A11Y-NITA-019`, `020`, `021`, `029`, `030`, `031`, `032` |
-| Semantic HTML and accessibility attributes | `A11Y-NITA-004`, `005`, `006`, `007`, `008`, `009`, `010`, `011`, `012` |
-| Desktop and mobile experiences | `A11Y-NITA-015`, `016`, `030` |
-| Documents (PDF and DOCX) | `A11Y-NITA-023`, `024`, `025`, `026`, `027`, `028`, `038` |
+| Navigation and keyboard accessibility | [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable), [`020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard), [`021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning), [`022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names), [`029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element), [`030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu), [`031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog), [`032`](#the-language-switchers-aria-does-not-match-how-it-works), [`003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) |
+| Screen reader compatibility | VoiceOver on macOS Safari and an iPhone on 2026-12-02, for a selection of steps ([`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields), [`019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable), [`020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard), [`023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language), [`030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu), [`031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog), [`038`](#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text)); other names, roles, and states checked in the browser's accessibility tree ([`005`](#the-newsletter-button-reads-subscribe-but-is-named-submit), [`007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox), [`032`](#the-language-switchers-aria-does-not-match-how-it-works)) |
+| Color contrast, typography, and visual accessibility | [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections), [`013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background), [`014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field), [`015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom), [`016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens), [`017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing), [`018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) |
+| Images, video, and text alternatives | [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative), [`036`](#videos-have-only-auto-generated-captions), [`030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu), [`025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen), [`026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags), [`006`](#embedded-vimeo-videos-have-no-title) |
+| Links | [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages), [`022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names), [`031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog), [`035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) |
+| Forms and instructions | [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields), [`005`](#the-newsletter-button-reads-subscribe-but-is-named-submit), [`007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox), [`012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill), [`033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending), [`034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields), [`037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) |
+| Interactive elements | [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable), [`020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard), [`021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning), [`029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element), [`030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu), [`031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog), [`032`](#the-language-switchers-aria-does-not-match-how-it-works) |
+| Semantic HTML and accessibility attributes | [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text), [`005`](#the-newsletter-button-reads-subscribe-but-is-named-submit), [`006`](#embedded-vimeo-videos-have-no-title), [`007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox), [`008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells), [`009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings), [`010`](#heading-levels-on-several-pages-do-not-match-the-page-structure), [`011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link), [`012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) |
+| Desktop and mobile experiences | [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom), [`016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens), [`030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) |
+| Documents (PDF and DOCX) | [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language), [`024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks), [`025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen), [`026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags), [`027`](#the-checked-documents-show-a-file-name-instead-of-a-title), [`028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes), [`038`](#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text) |
 | Potential ADA Title II compliance risks | See the ADA Title II risk summary above |
 
 **Not assessed.**
@@ -193,7 +193,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - The text is real text, except on three pages that are images only: the cover, the “Appendix E: Debt Management” divider on page 250 ([render](../../../evidence/accessibility/2026-11-30/step2e/pages/budget-book-250.png)), and the back cover.
   - The book contains many tables, for example the bodies and roles in the safety framework on page 30; none is marked as a table.
   - Page 20 states that the budget is open for public comment from November 3 through December 4 ([render](../../../evidence/accessibility/2026-11-30/step2e/pages/budget-book-020.png)).
-- **Impact:** A screen reader user can only read the book as one continuous stream of 300 pages. There are no headings or bookmarks to jump to a chapter or appendix, table cells are read without their column headers, and the reader has no language to apply. This makes it hard for blind and low-vision residents to review the budget, including during the public comment period. The two executive summaries are tagged but cover only the highlights, and they have gaps of their own (`A11Y-NITA-026`).
+- **Impact:** A screen reader user can only read the book as one continuous stream of 300 pages. There are no headings or bookmarks to jump to a chapter or appendix, table cells are read without their column headers, and the reader has no language to apply. This makes it hard for blind and low-vision residents to review the budget, including during the public comment period. The two executive summaries are tagged but cover only the highlights, and they have gaps of their own ([`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags)).
 - **Recommendation:**
   - Export the book from its source files with tags turned on. If sections are combined, combine them in Acrobat, which keeps tags, instead of through macOS Print or Preview.
   - Set the language and the title, and add a bookmark for each chapter and appendix.
@@ -230,8 +230,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - “Next Page”.
 
   At desktop and mobile widths the CTA archive shows only the breadcrumb links “News” and “Connections Blog” and the post photos; everything else is invisible ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/tag-archive-cta--desktop.jpg), [Step 2 part C evidence](../../../evidence/accessibility/2026-11-30/step2c/README.md)). The template gives these elements the class `text-white` while the background behind them is white. The “News” breadcrumb that does show is light blue (`#6dcff6`) on white, 1.76:1 ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-tag-archive-news-link.png)); these colors are made for a dark banner that the template no longer shows.
-- **Impact:** Sighted users cannot read anything on these pages except the photos; they cannot see which tag they are viewing, what the posts are, or how to reach the next page. Screen reader users get the text, so the barrier falls on everyone who reads the screen, including people with low vision. The UX review recorded that these pages do not say which tag is shown (`UX-NITA-027`); the tag name is in fact in the breadcrumb, but invisible.
-- **Recommendation:** Restore the dark banner behind the archive header, or change the template's text and breadcrumb colors to the standard dark text and link color on white, so that the breadcrumb, H1, post titles, excerpts, dates, and pagination are visible. Then apply the H1 and title changes in `UX-NITA-027` and `SEO-NITA-001`.
+- **Impact:** Sighted users cannot read anything on these pages except the photos; they cannot see which tag they are viewing, what the posts are, or how to reach the next page. Screen reader users get the text, so the barrier falls on everyone who reads the screen, including people with low vision. The UX review recorded that these pages do not say which tag is shown ([`UX-NITA-027`](../05-ux/nita-illinois-gov.md#blog-tag-archive-pages-give-no-visible-indication-of-which-tag-is-being-viewed)); the tag name is in fact in the breadcrumb, but invisible.
+- **Recommendation:** Restore the dark banner behind the archive header, or change the template's text and breadcrumb colors to the standard dark text and link color on white, so that the breadcrumb, H1, post titles, excerpts, dates, and pagination are visible. Then apply the H1 and title changes in [`UX-NITA-027`](../05-ux/nita-illinois-gov.md#blog-tag-archive-pages-give-no-visible-indication-of-which-tag-is-being-viewed) and [`SEO-NITA-001`](../02-seo/nita-illinois-gov.md#blog-tag-archive-titles-and-headings-do-not-identify-their-topics).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
@@ -246,7 +246,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - The English versions of the same brochures are tagged and declare `en-US`. The Spanish files were made with Adobe InDesign 19.1 for Windows, and the English ones with InDesign 19.2 for Mac.
   - **VoiceOver on macOS Safari, 2026-12-02, Spanish Ride Free brochure ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** with Spanish and Arabic voices installed and VoiceOver's “Detect languages” option on, the text was read with a Spanish voice, and numbers and URLs with the default English voice. With the option off, the whole file was read with the English voice. The Arabic voice was never used, so VoiceOver on macOS did not apply the declared language. On page 1, VoiceOver read only a first sentence and could not reach the rest of the page; on page 2 it read more of the text.
 - **Impact:** The Reduced Fare and Ride Free programs serve seniors and people with disabilities, and these files are the programs' information in Spanish. In the VoiceOver session, most of page 1 of the Ride Free brochure could not be read at all, and the files offer no headings or lists to move through; both follow from the missing tags. VoiceOver on macOS ignored the declared Arabic and chose the voice from the text itself, and only when its automatic language detection was on. Screen readers that follow the declared language, which were not tested, may read the Spanish text with Arabic pronunciation rules or voice. The users who depend on these files are Spanish-speaking blind and low-vision riders.
-- **Recommendation:** Re-export both brochures from InDesign with tags turned on and the document language set to Spanish (`es-US` or `es`). Set a document title, describe meaningful images, and mark decorative images as artifacts. Check the result with veraPDF or the Adobe Acrobat accessibility checker. The AEO review already recommends reissuing these brochures with the NITA name (`AEO-NITA-002`), so both changes can go into the same reissue, together with the English brochures and applications (`A11Y-NITA-025`).
+- **Recommendation:** Re-export both brochures from InDesign with tags turned on and the document language set to Spanish (`es-US` or `es`). Set a document title, describe meaningful images, and mark decorative images as artifacts. Check the result with veraPDF or the Adobe Acrobat accessibility checker. The AEO review already recommends reissuing these brochures with the NITA name ([`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address)), so both changes can go into the same reissue, together with the English brochures and applications ([`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 3.1.1 Language of Page (Level A) and 1.3.1 Info and Relationships (Level A); WCAG techniques PDF16 (document language) and PDF9 (heading tags).
 
@@ -261,7 +261,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - **Focus:** focus stays on the trigger behind the overlay. The next Tab presses move through the page's links, all covered by the overlay. Focus reached the player only after 55 Tab presses (or 19 Shift+Tab presses).
   - **Escape:** Escape closes the lightbox. If it is pressed immediately, focus is still on the trigger.
   - **VoiceOver on macOS Safari, 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** activating the video opened the lightbox, but VoiceOver announced only “You are currently on a link”, with no dialog or video. Neither Tab nor the VoiceOver cursor reached the player or its controls; both kept moving through the page behind the overlay. The video could not be started or closed.
-- **Impact:** A keyboard user who opens the video sees it but cannot reach the play button without dozens of presses on hidden links. For screen reader users the video cannot be used: in the VoiceOver session it could not be started or closed, and no dialog was announced. The video, “How to Use Accessibility Features”, is aimed at riders with disabilities, which is why the finding is rated High. It can also be watched on YouTube; its captions are automatic only (`A11Y-NITA-036`).
+- **Impact:** A keyboard user who opens the video sees it but cannot reach the play button without dozens of presses on hidden links. For screen reader users the video cannot be used: in the VoiceOver session it could not be started or closed, and no dialog was announced. The video, “How to Use Accessibility Features”, is aimed at riders with disabilities, which is why the finding is rated High. It can also be watched on YouTube; its captions are automatic only ([`A11Y-NITA-036`](#videos-have-only-auto-generated-captions)).
 - **Recommendation:**
   - When the lightbox opens, move focus into it and keep it there until it closes.
   - Give the container `role="dialog"`, `aria-modal="true"`, and a name (the video title). Make Close a `<button>` named “Close video”, and give the player a `title`.
@@ -291,7 +291,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Give `alt=""` to icons and photos that only decorate, describe the images that carry information, and name the logo “NITA home”.
   - On blog cards, mark the photo decorative or merge it with the title into one link.
   - Fix the shared components first (the logo, menu icons, news cards, and blog cards), then the content images page by page.
-  - The SEO review recorded the same root cause for search (`SEO-NITA-017`).
+  - The SEO review recorded the same root cause for search ([`SEO-NITA-017`](../02-seo/nita-illinois-gov.md#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta)).
 - **Implementation complexity:** Medium. The template and CMS change is small, but every existing image needs an editorial decision.
 - **Related standard:** WCAG 2.1 success criteria 1.1.1 Non-text Content (Level A) and 2.4.4 Link Purpose (In Context) (Level A, for the image-only links).
 
@@ -302,7 +302,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Priority:** Medium
 - **Evidence:** Operated with the keyboard at 375×812 in a desktop browser on 2026-11-30 ([`nita-mobile-menu.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-menu.txt), [`nita-mobile-menu-2.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-menu-2.txt), [`nita-mobile-back.txt`](../../../evidence/accessibility/2026-11-30/step3a/nita-mobile-back.txt)).
   - The “Open menu” button is named and exposes `aria-expanded`. Enter opens the menu, and Tab then moves through the menu in a logical order.
-  - **Section items:** the seven section items (Region to About NITA) are `<a href="#">` links that open a sub-panel. They have no expanded state. Their names start with the icon's file-name alternative text, for example “Icon region rv Region” and “Icon Bus Rapid Transit rv Riders”; that naming comes from the CMS pattern in `A11Y-NITA-035`.
+  - **Section items:** the seven section items (Region to About NITA) are `<a href="#">` links that open a sub-panel. They have no expanded state. Their names start with the icon's file-name alternative text, for example “Icon region rv Region” and “Icon Bus Rapid Transit rv Riders”; that naming comes from the CMS pattern in [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative).
   - **Back:** the sub-panel's visible “Back” control is a `<div>` with only a click listener (`tabindex=-1`). Tab and Shift+Tab skip it, so a keyboard user cannot return to the section list ([screenshot](../../../evidence/accessibility/2026-11-30/step3a/mobile-menu-region-enter.png)).
   - **Covered focus:** after the last link of a sub-panel, Tab moves to the next section items (Communities, Riders, …), which are hidden under the sub-panel. After the menu's last link (“Contact”), Tab moves into the page, starting with the carousel “Learn more” link, which is covered by the open menu ([screenshot](../../../evidence/accessibility/2026-11-30/step3a/mobile-menu-covers-focus.png)).
   - **Close and Escape:** “Close menu” closes the menu but leaves focus on the page body, at the top of the document. Escape does nothing.
@@ -310,12 +310,12 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Impact:** On a phone or a zoomed-in desktop browser, the mobile menu is the only way to use the main navigation. A keyboard user can open one section, but cannot go back to choose another one without closing and reopening the whole menu. Meanwhile, Tab takes them to links they cannot see. After closing the menu they start again from the top of the page. Screen reader users hear section names prefixed with file-name text and are not told that the items open a sub-panel. On an iPhone, VoiceOver users cannot reach Back by swiping, and their swipes move to the page under the menu; they can reach it only by finding it on the screen by touch.
 - **Recommendation:**
   - Make “Back” a `<button>`.
-  - Make the section items buttons with `aria-expanded`. Give their icons empty alternative text (`alt=""`) as part of `A11Y-NITA-035`.
+  - Make the section items buttons with `aria-expanded`. Give their icons empty alternative text (`alt=""`) as part of [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative).
   - Move focus to the sub-panel's first item when it opens and back to its section item when it closes.
   - Keep Tab inside the open menu, or close the menu when focus leaves it.
   - Close the menu on Escape, and return focus to “Open menu” when it closes.
 - **Implementation complexity:** Medium
-- **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A), 2.4.3 Focus Order (Level A), 2.4.7 Focus Visible (Level AA), and 4.1.2 Name, Role, Value (Level A). The icon names fall under 1.1.1 Non-text Content and are counted in `A11Y-NITA-035`.
+- **Related standard:** WCAG 2.1 success criteria 2.1.1 Keyboard (Level A), 2.4.3 Focus Order (Level A), 2.4.7 Focus Visible (Level AA), and 4.1.2 Name, Role, Value (Level A). The icon names fall under 1.1.1 Non-text Content and are counted in [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative).
 
 ### An open main-menu panel stays open over the page and hides the focused element
 
@@ -349,7 +349,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Use `type="email"` and `type="tel"` on the footer and Contact forms.
   - Validate before sending. Show each error as text next to its field, linked with `aria-describedby` and marked with `aria-invalid="true"`, and move focus to the first field with an error, or to an error summary.
   - On a test environment, check that Freeform's server-side error and success banners are announced (`role="alert"` or a live region) and name the fields in error.
-  - Make these changes in the shared form template together with the label and checkbox fixes (`A11Y-NITA-007`) and the autofill attributes (`A11Y-NITA-012`).
+  - Make these changes in the shared form template together with the label and checkbox fixes ([`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox)) and the autofill attributes ([`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 3.3.2 Labels or Instructions (Level A), 1.3.1 Info and Relationships (Level A), and 3.3.1 Error Identification (Level A; server-side behavior not verifiable in public scope).
 
@@ -383,7 +383,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Give meaningful images alternative text and mark decorative ones as artifacts.
   - Rebuild the permit replacement application in InDesign, or tag it in Acrobat, with the language set.
   - Either make the applications fillable, with labeled form fields in a logical tab order, or point clearly to the online application from the page and the PDFs and confirm that the portal is accessible.
-  - Combine this with the NITA-name reissue (`AEO-NITA-002`) and the Spanish brochures (`A11Y-NITA-023`).
+  - Combine this with the NITA-name reissue ([`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address)) and the Spanish brochures ([`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language)).
 - **Implementation complexity:** Medium
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A), 1.1.1 Non-text Content (Level A), and 3.1.1 Language of Page (Level A, permit replacement application); WCAG techniques PDF9 (heading tags), PDF1 and PDF4 (images), PDF16 (language), and PDF10 and PDF12 (form fields, if added).
 
@@ -403,7 +403,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - **Replace the complaint form** with a tagged, text-based PDF exported from its source, with the NITA name, a document title, and labeled form fields, or with a web form. Reissue the Spanish version at the same time.
   - **Replace the by-laws** with a tagged, text-based PDF or a web page. The file is named for the RTA: if NITA has adopted its own by-laws, publish those instead.
   - **Until then,** state on Contact another way to file a complaint, such as a phone number or email address, and how to request either document in another format.
-  - **Prevent new scans:** add “no scanned documents” to the publication checklist (`A11Y-NITA-027`).
+  - **Prevent new scans:** add “no scanned documents” to the publication checklist ([`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.1.1 Non-text Content (Level A) and 1.4.5 Images of Text (Level AA); WCAG technique PDF7 (performing OCR on a scanned PDF document).
 
@@ -416,7 +416,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - At 1280 px the text sits in the right-hand column, about 2,700 px below the only form on the page, which is the general contact form at the top. At 375 px the form is also far above it.
   - Nothing to the right of the text is a form, and the sentence names no form or heading.
   - Other position words on the sample pages also name the item they point to (for example “the comment box below”, “the table below”), and “the form above” elsewhere on Contact matches the reading order.
-- **Impact:** People who need a disability accommodation are sent to a form that is not where the text says. Screen reader users cannot use “to the right” at all. The text also does not say whether the general contact form at the top is the right channel for accommodation requests. The priority is Medium rather than Low: the WCAG issue is narrow, but the task is how people with disabilities ask NITA for an accommodation, and the text leaves the channel unclear. Keyboard users also cannot open this tab (`A11Y-NITA-019`).
+- **Impact:** People who need a disability accommodation are sent to a form that is not where the text says. Screen reader users cannot use “to the right” at all. The text also does not say whether the general contact form at the top is the right channel for accommodation requests. The priority is Medium rather than Low: the WCAG issue is narrow, but the task is how people with disabilities ask NITA for an accommodation, and the text leaves the channel unclear. Keyboard users also cannot open this tab ([`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable)).
 - **Recommendation:** Name the channel instead of its position, for example “use the contact form at the top of this page” linked to it, or a dedicated accommodation request form or email address. Confirm with NITA which channel handles accommodation requests.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.3 Sensory Characteristics (Level A).
@@ -452,9 +452,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Maintaining and improving the system: the capital program tables lose the 2030, 2031, and Total columns at 200% zoom (383 px hidden) and more at 320 px (703 px) ([screenshot at 200%](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-improving-table--zoom200.png)).
   - Access to Transit: the Project Description column at 320 px (226 px hidden; [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-access-to-transit-table--reflow320.png)).
   - Community Planning (99 px), Contact (190 px), the 2027 budget highlights and steps (14–28 px), and Accessible transit (18 px), all at 320 px.
-  - On Ride Safe App, the 72 px H1 is cut off at 320 px, showing “somethin” and “discreetl” ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-ride-safe-hero--reflow320.png); recorded in `UX-NITA-023`), and the report-type lists in a layout table widen the page to 391 px.
+  - On Ride Safe App, the 72 px H1 is cut off at 320 px, showing “somethin” and “discreetl” ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-ride-safe-hero--reflow320.png); recorded in [`UX-NITA-023`](../05-ux/nita-illinois-gov.md#ride-safe-app-hero-heading-is-clipped-off-screen-at-mobile-and-tablet-widths)), and the report-type lists in a layout table widen the page to 391 px.
 
-  The UX review recorded the Community Planning table on mobile (`UX-NITA-021`) and the Ride Safe heading (`UX-NITA-023`).
+  The UX review recorded the Community Planning table on mobile ([`UX-NITA-021`](../05-ux/nita-illinois-gov.md#projects-table-is-silently-clipped-at-mobile-width-with-no-scroll-or-indicator-that-content-is-missing)) and the Ride Safe heading ([`UX-NITA-023`](../05-ux/nita-illinois-gov.md#ride-safe-app-hero-heading-is-clipped-off-screen-at-mobile-and-tablet-widths)).
 - **Impact:** People who zoom in or use large text cannot reach the hidden columns at all: the capital program totals and project descriptions disappear without any sign that something is missing. On Ride Safe App they must scroll sideways to read each line.
 - **Recommendation:** Wrap each data table in a container that scrolls horizontally (`overflow-x: auto`, with `tabindex="0"` and an accessible name so keyboard users can scroll it), or let narrow tables stack their cells. Remove `overflow: hidden` from the content section wrappers, give the Ride Safe heading responsive font sizes, and lay out the budget highlights and Ride Safe report types with flexible columns instead of tables.
 - **Implementation complexity:** Medium (shared section wrapper plus several tables; assumes the wrapper is one template component).
@@ -485,8 +485,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
   | `#3397ff` (inline style), 16 px bold | `#fbfcfe` | 2.91:1 | Links in the press release [“With new funding from the Northern Illinois Transit Authority Act…”](https://nita.illinois.gov/about-rta/press-releases/with-new-funding-from-the-northern-illinois-transit-authority-act-transit-agencies-team-up-to-make-student-fare-policies-more-coordinated-and-affordable) |
 
   The minimum for this text size is 4.5:1 (none of it reaches the large-text sizes of 24 px, or 18.66 px bold). The same `#0a7fae` reaches 4.51:1 on white, so it fails only on the light-blue background.
-- **Impact:** People with low vision or reduced contrast sensitivity, and anyone reading on a phone in bright light, find these links and highlighted terms harder to read. The main case is a small shortfall, but it appears on most pages, including the breadcrumb on every inner page with a light-blue header. The light-blue “News” breadcrumb on the tag archives (1.76:1) has the same cause as the white text there and is part of `A11Y-NITA-013`.
-- **Recommendation:** Darken the link color used on light-blue sections slightly, for example to `#0979a7` (4.57:1 on `#eff9fe`, 4.88:1 on white), or define a separate link color for light-blue sections. On dark-blue bands, use the light brand blue `#6dcff6` (8.64:1 on `#00293a`). Remove the pasted inline color from the press release. The same color pair is used on My Transit Benefit (`A11Y-MTB-003`), so one corrected value can serve both websites.
+- **Impact:** People with low vision or reduced contrast sensitivity, and anyone reading on a phone in bright light, find these links and highlighted terms harder to read. The main case is a small shortfall, but it appears on most pages, including the breadcrumb on every inner page with a light-blue header. The light-blue “News” breadcrumb on the tag archives (1.76:1) has the same cause as the white text there and is part of [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background).
+- **Recommendation:** Darken the link color used on light-blue sections slightly, for example to `#0979a7` (4.57:1 on `#eff9fe`, 4.88:1 on white), or define a separate link color for light-blue sections. On dark-blue bands, use the light brand blue `#6dcff6` (8.64:1 on `#00293a`). Remove the pasted inline color from the press release. The same color pair is used on My Transit Benefit ([`A11Y-MTB-003`](mytransitbenefit-com.md#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum)), so one corrected value can serve both websites.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
@@ -542,7 +542,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Priority:** Medium
 - **Evidence:** On 2026-11-30 sample text was typed into the email, first-name, and last-name fields without submitting. Each field's computed text color is `rgb(255, 255, 255)` on a `rgb(255, 255, 255)` field (1:1), and the typed text does not appear ([`input-text-check.txt`](../../../evidence/accessibility/2026-11-30/step2c/input-text-check.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/newsletter-typed.png)). Axe-core flagged the same fields for review.
 - **Impact:** Anyone signing up cannot see or check what they type, so typing mistakes in the email address go unnoticed and the sign-up may fail silently. People with cognitive or motor disabilities, who are more likely to need to review their input, are most affected.
-- **Recommendation:** Set the field text color to the site's dark text color (for example `#00293a`, 15.24:1 on white) in the newsletter form's styles, and check the placeholder and focus styles at the same time. Fix the button name in the same embed (`A11Y-NITA-005`).
+- **Recommendation:** Set the field text color to the site's dark text color (for example `#00293a`, 15.24:1 on white) in the newsletter form's styles, and check the placeholder and focus styles at the same time. Fix the button name in the same embed ([`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
@@ -555,9 +555,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - On 3 pages nothing is hidden at default spacing: [How to ride](https://nita.illinois.gov/riders/how-to-ride) (70 px), the 2027 budget (48 px), and Maintaining and improving the system (124 px).
   - On 7 pages text is already hidden at default spacing and more is hidden with spacing, for example [Pension Committee](https://nita.illinois.gov/about-nita/boards-and-committees/pension-committee) (152 px, then 316 px; [screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-pension-banner--spacing.png)) and Meeting Materials (21 px, then 228 px).
 
-  The UX review recorded the default-spacing problem (`UX-NITA-018`).
+  The UX review recorded the default-spacing problem ([`UX-NITA-018`](../05-ux/nita-illinois-gov.md#intro-banner-component-silently-hides-page-text-when-it-is-longer-than-the-adjacent-photo-is-tall)).
 - **Impact:** People who use custom style sheets or browser extensions to space text more widely, often because of dyslexia or low vision, lose the end of the page introduction, which on several pages states what the program is or who to contact.
-- **Recommendation:** Remove the fixed height and `overflow: hidden` from the banner's text column so it grows with its content (the fix for `UX-NITA-018`), then re-test with the text-spacing values.
+- **Recommendation:** Remove the fixed height and `overflow: hidden` from the banner's text column so it grows with its content (the fix for [`UX-NITA-018`](../05-ux/nita-illinois-gov.md#intro-banner-component-silently-hides-page-text-when-it-is-longer-than-the-adjacent-photo-is-tall)), then re-test with the text-spacing values.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.12 Text Spacing (Level AA).
 
@@ -572,8 +572,8 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - the “Public Safety” breadcrumb link (`#0a7fae`) is 2.77–3.05:1.
 
   The minimum for this text size is 4.5:1.
-- **Impact:** The page's main actions and the line that explains the service are harder to read for people with low vision, on the page riders use to report safety concerns. The same “Text” button also starts a phone call instead of a text message (`UX-NITA-029`).
-- **Recommendation:** Keep the hero text on the dark part of the gradient or add a solid dark backing behind the text column; give the “Text” button a solid dark fill with white text (it reaches 15.24:1 on `#00293a`); and use the light link color `#6dcff6` for the breadcrumb on dark backgrounds (`A11Y-NITA-002`).
+- **Impact:** The page's main actions and the line that explains the service are harder to read for people with low vision, on the page riders use to report safety concerns. The same “Text” button also starts a phone call instead of a text message ([`UX-NITA-029`](../05-ux/nita-illinois-gov.md#ride-safe-apps-text-button-is-a-phone-call-link-not-a-text-message-link)).
+- **Recommendation:** Keep the hero text on the dark part of the gradient or add a solid dark backing behind the text column; give the “Text” button a solid dark fill with white text (it reaches 15.24:1 on `#00293a`); and use the light link color `#6dcff6` for the breadcrumb on dark backgrounds ([`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
@@ -607,9 +607,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-NITA-016
 - **Page or component:** Footer social-link row on every page.
 - **Priority:** Low
-- **Evidence:** On 2026-11-30, every one of the 24 sample pages was 336 px wide at a 320 px viewport, and 867 px wide at 812 px landscape (where the fixed language switcher also extends past the edge). In both cases the element past the edge is the footer's row of social-media links (`div.flex.mt-12.space-x-6`); at 320 px the TikTok icon is cut off ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-footer-social--reflow320.png), [`visual-summary.csv`](../../../evidence/accessibility/2026-11-30/step2c/visual-summary.csv)). The UX review recorded footer overflow at 768–950 px (`UX-NITA-017`).
+- **Evidence:** On 2026-11-30, every one of the 24 sample pages was 336 px wide at a 320 px viewport, and 867 px wide at 812 px landscape (where the fixed language switcher also extends past the edge). In both cases the element past the edge is the footer's row of social-media links (`div.flex.mt-12.space-x-6`); at 320 px the TikTok icon is cut off ([screenshot](../../../evidence/accessibility/2026-11-30/step2c/screenshots/crop-footer-social--reflow320.png), [`visual-summary.csv`](../../../evidence/accessibility/2026-11-30/step2c/visual-summary.csv)). The UX review recorded footer overflow at 768–950 px ([`UX-NITA-017`](../05-ux/nita-illinois-gov.md#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-950px-causing-page-wide-horizontal-scroll)).
 - **Impact:** People who zoom in or use a small phone get a page that moves sideways as they scroll, which makes reading harder, and the last social link is partly hidden.
-- **Recommendation:** Let the social-link row wrap (`flex-wrap`) or reduce the spacing between icons at narrow widths; fix it together with `UX-NITA-017`.
+- **Recommendation:** Let the social-link row wrap (`flex-wrap`) or reduce the spacing between icons at narrow widths; fix it together with [`UX-NITA-017`](../05-ux/nita-illinois-gov.md#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-950px-causing-page-wide-horizontal-scroll).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.10 Reflow (Level AA).
 
@@ -620,7 +620,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Priority:** Low
 - **Evidence:** Axe-core `list` violation on 2026-11-30, confirmed on the live page: `<ul class="text-lg lg:text-xl p-6 pt-10"> <li class="inline text-nitalinkblue-500"><a href="https://nita.illinois.gov/riders">Riders</a></li> / Access Program </ul>`. The separator and the current page name sit directly inside the `<ul>` instead of a list item ([screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/nita-breadcrumb.png)).
 - **Impact:** Screen readers announce the breadcrumb as a list of one item and may read or skip the loose text inconsistently, so the current page's position in the website is less clear. The breadcrumb is also not inside a `<nav>` element, so it is not identified as breadcrumb navigation (raw HTML checked with curl on 2026-11-30).
-- **Recommendation:** Put each breadcrumb entry, including the current page, in its own `<li>`, wrap the list in `<nav aria-label="Breadcrumb">`, mark the current page with `aria-current="page"`, and draw the separators with CSS so they are not read. Remove the empty link at the end of the How to ride breadcrumb in the same change (`A11Y-NITA-003`).
+- **Recommendation:** Put each breadcrumb entry, including the current page, in its own `<li>`, wrap the list in `<nav aria-label="Breadcrumb">`, mark the current page with `aria-current="page"`, and draw the separators with CSS so they are not read. Remove the empty link at the end of the How to ride breadcrumb in the same change ([`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.1 Info and Relationships (Level A).
 
@@ -643,7 +643,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Evidence:** Chrome's accessibility tree on 2026-11-30 ([`headings.csv`](../../../evidence/accessibility/2026-11-30/step2b/headings.csv)):
   - Secondary blocks are marked as a second or third H1 on 8 pages, for example “Recent Blog Posts” ([Accessible transit](https://nita.illinois.gov/riders/accessible-transit)), “Related Articles” ([Community Planning](https://nita.illinois.gov/communities/community-planning)), “Three ways to get involved today” ([2027 budget](https://nita.illinois.gov/transit-funding/2027-regional-transit-budget)), and “Newsletter” and “Disclaimer” ([About NITA](https://nita.illinois.gov/about-nita)). The SEO review recorded the same H1s as an observation.
   - Full sentences are marked as H3 headings on About NITA (“Stakeholders and news media can learn about recent work…”) and [Communities](https://nita.illinois.gov/communities) (“NITA has developed several toolkits and educational resources…”), and a 100-character list of topics is an H2 on [Contact](https://nita.illinois.gov/contact).
-  - Empty H2s on Community Planning (after the project table) and [How to ride](https://nita.illinois.gov/riders/how-to-ride) (the trip planner's error placeholder, `A11Y-NITA-034`).
+  - Empty H2s on Community Planning (after the project table) and [How to ride](https://nita.illinois.gov/riders/how-to-ride) (the trip planner's error placeholder, [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields)).
   - Contact jumps from H2 to H5 (“NITA Administrative Offices”).
 - **Impact:** Screen reader users who list or jump between headings get a misleading outline: several top-level headings that are not the page topic, sentences in the heading list, and empty headings that are announced as “heading level 2” with nothing after them.
 - **Recommendation:** Reserve H1 for the page title in the templates; make the related-posts, newsletter, and call-to-action block titles H2; use paragraph styles for intro sentences instead of heading levels; remove the empty headings (render the trip planner's error heading only when there is an error); and change the Contact H5 to H3.
@@ -670,9 +670,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - The message is an `<h2 id="error">`, hidden until submission. It is not in a live region and is not referenced by the fields (`aria-describedby`). Neither field gets `aria-invalid`.
   - Focus stays on Submit.
   - The text is readable (14.26:1).
-  - The fields' visible labels are not connected to them (`A11Y-NITA-001`).
+  - The fields' visible labels are not connected to them ([`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields)).
 - **Impact:** Sighted users see the message, but screen reader users hear nothing after pressing Submit. They have to read on to find the message, and the fields do not say which one is missing. Marking the message as a heading also adds an error to the page's heading outline.
-- **Recommendation:** Put the message in a live region (`role="alert"`) or move focus to it. Name the missing field (“Enter a destination”), and link the message to that field with `aria-describedby` and `aria-invalid="true"`. Use a paragraph instead of a heading. Fix the labels as recommended in `A11Y-NITA-001`.
+- **Recommendation:** Put the message in a live region (`role="alert"`) or move focus to it. Name the missing field (“Enter a destination”), and link the message to that field with `aria-describedby` and `aria-invalid="true"`. Use a paragraph instead of a heading. Fix the labels as recommended in [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 4.1.3 Status Messages (Level AA) and 3.3.1 Error Identification (Level A).
 
@@ -714,7 +714,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - The requester details are in a six-row table of labels and blank cells, which works as a form layout.
   - The language is set (`en-US`).
 - **Impact:** Screen reader users may not find the floating text box where the request is typed, because floating objects sit outside the reading order. The checkboxes are announced without a reliable label. The form states that a letter or email with the request is also accepted, which gives users an alternative.
-- **Recommendation:** Replace the floating text box with an in-line table cell or a content control that has a title. Replace the legacy checkboxes with checkbox content controls titled with their option text. Apply the Title and heading styles, and remove the empty spacing paragraphs. Offer an accessible PDF or a web form as well, and update the agency name and contacts (`AEO-NITA-007`).
+- **Recommendation:** Replace the floating text box with an in-line table cell or a content control that has a title. Replace the legacy checkboxes with checkbox content controls titled with their option text. Apply the Title and heading styles, and remove the empty spacing paragraphs. Offer an accessible PDF or a web form as well, and update the agency name and contacts ([`AEO-NITA-007`](../03-aeo/nita-illinois-gov.md#the-foia-page-misnames-nita-and-sends-requests-to-former-rta-contact-details)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
 
@@ -767,60 +767,60 @@ A recommendation can have more than one type. The third column names the platfor
 
 | Finding | Type | Platform or third-party dependency | Decide or confirm before acting |
 | --- | --- | --- | --- |
-| `A11Y-NITA-019` | Template or component; NITA decision | None | NITA and DHD: rebuild the tabs as an accessible tab pattern, or show the sections openly or as accordions. |
-| `A11Y-NITA-024` | Document; content | None | Finance team: whether the book's source files can be exported again with tags. NITA communications: the note on the budget page about requesting an accessible format. |
-| `A11Y-NITA-001` | Template or component | None | None. |
-| `A11Y-NITA-013` | Template or component | None | None. |
-| `A11Y-NITA-023` | Document | None | Fare programs team and NITA communications: the reissue with the NITA name (`AEO-NITA-002`). |
-| `A11Y-NITA-031` | Template or component | fslightbox (lightbox library); YouTube player | DHD: whether fslightbox can be configured as an accessible dialog or must be replaced. |
-| `A11Y-NITA-035` | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
-| `A11Y-NITA-030` | Template or component | None | None. |
-| `A11Y-NITA-029` | Template or component | None | None. |
-| `A11Y-NITA-033` | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | NITA: which fields are required on each form. DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
-| `A11Y-NITA-007` | Template or component | Freeform | None. |
-| `A11Y-NITA-025` | Document; NITA decision | Online permit application (fares.rtachicago.org), linked but not audited | NITA: make the applications fillable, or point to the online application and confirm that it is accessible. Fare programs team: the reissue (`AEO-NITA-002`). |
-| `A11Y-NITA-038` | Document; NITA decision | None | Title VI program staff: the current complaint form, its mailing address, another way to file, and whether to offer a web form. Board office or general counsel: which by-laws document applies. |
-| `A11Y-NITA-037` | Content; NITA decision | None | NITA: which channel handles accommodation requests (the contact form, a dedicated form, or an email address). |
-| `A11Y-NITA-036` | Content; NITA decision | YouTube and Vimeo (caption tracks); a live-captioning provider for future meetings | NITA: who corrects captions, and whether to caption meetings live (CART or reviewed automatic captions). |
-| `A11Y-NITA-015` | Template or component; content | None | None. |
-| `A11Y-NITA-008` | Content; template or component if the table field cannot output header cells | Craft CMS (table field) | None. |
-| `A11Y-NITA-002` | Template or component; content | None | NITA communications: the slightly darker link color, shared with My Transit Benefit (`A11Y-MTB-003`). |
-| `A11Y-NITA-020` | Template or component; NITA decision | None | NITA communications: keep the carousel with accessible controls, or replace it with a static list; the active indicator's color. |
-| `A11Y-NITA-009` | Template or component | None | None. |
-| `A11Y-NITA-021` | Template or component; NITA decision | None | None for a Go button. NITA: whether the Quick Links and map menus become lists of links. |
-| `A11Y-NITA-014` | Template or component | Mailchimp (embedded sign-up form; its styles are on the NITA page) | None. |
-| `A11Y-NITA-017` | Template or component | None | None (same fix as `UX-NITA-018`). |
-| `A11Y-NITA-018` | Template or component; NITA decision | None | NITA communications: the change to the hero design. |
-| `A11Y-NITA-022` | Template or component | None | None. |
-| `A11Y-NITA-011` | Template or component | None | None. |
-| `A11Y-NITA-016` | Template or component | None | None (with `UX-NITA-017`). |
-| `A11Y-NITA-004` | Template or component | None | None. |
-| `A11Y-NITA-012` | Template or component | Freeform; Mailchimp | None. |
-| `A11Y-NITA-010` | Template or component; content | None | None. |
-| `A11Y-NITA-003` | Template or component; content | None | None. |
-| `A11Y-NITA-034` | Template or component | None | None. |
-| `A11Y-NITA-027` | Document; NITA decision | None | NITA communications: add the title and the other document checks to the publication checklist. |
-| `A11Y-NITA-026` | Document | None | None. |
-| `A11Y-NITA-028` | Document; NITA decision | None | FOIA officer: the contact details (`AEO-NITA-007`), and whether to offer a web form as well. |
-| `A11Y-NITA-032` | Template or component | Weglot (language switcher) | DHD: whether a Weglot setting or version fixes it; if not, report it to Weglot or build a custom switcher with Weglot's API. |
-| `A11Y-NITA-005` | Template or component | Mailchimp | None. |
-| `A11Y-NITA-006` | Template or component; content | Vimeo (the `title` is set in the embed code on the NITA page) | None. |
+| [`A11Y-NITA-019`](#tabbed-sections-cannot-be-operated-with-a-keyboard-so-their-hidden-content-is-unreachable) | Template or component; NITA decision | None | NITA and DHD: rebuild the tabs as an accessible tab pattern, or show the sections openly or as accordions. |
+| [`A11Y-NITA-024`](#the-proposed-2027-budget-book-is-a-300-page-pdf-without-usable-tags-language-or-bookmarks) | Document; content | None | Finance team: whether the book's source files can be exported again with tags. NITA communications: the note on the budget page about requesting an accessible format. |
+| [`A11Y-NITA-001`](#trip-planner-map-selectors-and-year-filters-have-visible-labels-that-are-not-connected-to-the-fields) | Template or component | None | None. |
+| [`A11Y-NITA-013`](#text-on-all-blog-tag-archives-is-white-on-a-white-background) | Template or component | None | None. |
+| [`A11Y-NITA-023`](#the-spanish-rider-brochures-are-untagged-and-declare-arabic-as-their-language) | Document | None | Fare programs team and NITA communications: the reissue with the NITA name ([`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address)). |
+| [`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog) | Template or component | fslightbox (lightbox library); YouTube player | DHD: whether fslightbox can be configured as an accessible dialog or must be replaced. |
+| [`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative) | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
+| [`A11Y-NITA-030`](#the-mobile-menus-back-control-cannot-be-used-with-a-keyboard-and-focus-moves-under-the-open-menu) | Template or component | None | None. |
+| [`A11Y-NITA-029`](#an-open-main-menu-panel-stays-open-over-the-page-and-hides-the-focused-element) | Template or component | None | None. |
+| [`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending) | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | NITA: which fields are required on each form. DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
+| [`A11Y-NITA-007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox) | Template or component | Freeform | None. |
+| [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen) | Document; NITA decision | Online permit application (fares.rtachicago.org), linked but not audited | NITA: make the applications fillable, or point to the online application and confirm that it is accessible. Fare programs team: the reissue ([`AEO-NITA-002`](../03-aeo/nita-illinois-gov.md#rider-application-forms-and-brochures-still-carry-the-rta-name-and-mailing-address)). |
+| [`A11Y-NITA-038`](#the-board-by-laws-and-the-english-title-vi-complaint-form-are-scanned-images-with-no-text) | Document; NITA decision | None | Title VI program staff: the current complaint form, its mailing address, another way to file, and whether to offer a web form. Board office or general counsel: which by-laws document applies. |
+| [`A11Y-NITA-037`](#the-accommodation-request-instructions-point-to-the-form-to-the-right-which-is-not-there) | Content; NITA decision | None | NITA: which channel handles accommodation requests (the contact form, a dedicated form, or an email address). |
+| [`A11Y-NITA-036`](#videos-have-only-auto-generated-captions) | Content; NITA decision | YouTube and Vimeo (caption tracks); a live-captioning provider for future meetings | NITA: who corrects captions, and whether to caption meetings live (CART or reviewed automatic captions). |
+| [`A11Y-NITA-015`](#tables-and-layout-blocks-are-cut-off-or-push-the-page-sideways-at-320-px-and-200-zoom) | Template or component; content | None | None. |
+| [`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells) | Content; template or component if the table field cannot output header cells | Craft CMS (table field) | None. |
+| [`A11Y-NITA-002`](#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections) | Template or component; content | None | NITA communications: the slightly darker link color, shared with My Transit Benefit ([`A11Y-MTB-003`](mytransitbenefit-com.md#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum)). |
+| [`A11Y-NITA-020`](#homepage-carousel-slides-2-to-4-cannot-be-reached-with-a-keyboard) | Template or component; NITA decision | None | NITA communications: keep the carousel with accessible controls, or replace it with a static list; the active indicator's color. |
+| [`A11Y-NITA-009`](#meeting-materials-marks-dates-meeting-types-and-link-labels-all-as-level-2-headings) | Template or component | None | None. |
+| [`A11Y-NITA-021`](#choosing-an-option-in-several-drop-down-menus-opens-a-page-immediately-without-a-go-button-or-warning) | Template or component; NITA decision | None | None for a Go button. NITA: whether the Quick Links and map menus become lists of links. |
+| [`A11Y-NITA-014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field) | Template or component | Mailchimp (embedded sign-up form; its styles are on the NITA page) | None. |
+| [`A11Y-NITA-017`](#the-intro-banner-hides-more-text-when-users-increase-text-spacing) | Template or component | None | None (same fix as [`UX-NITA-018`](../05-ux/nita-illinois-gov.md#intro-banner-component-silently-hides-page-text-when-it-is-longer-than-the-adjacent-photo-is-tall)). |
+| [`A11Y-NITA-018`](#ride-safe-app-hero-text-is-hard-to-read-over-the-lighter-part-of-its-gradient) | Template or component; NITA decision | None | NITA communications: the change to the hero design. |
+| [`A11Y-NITA-022`](#the-search-button-and-the-back-to-top-button-show-no-focus-indicator-and-have-unclear-names) | Template or component | None | None. |
+| [`A11Y-NITA-011`](#the-main-landmark-sits-inside-the-header-and-wraps-only-the-introduction-and-there-is-no-skip-link) | Template or component | None | None. |
+| [`A11Y-NITA-016`](#the-footers-social-media-icons-make-every-page-scroll-sideways-on-narrow-screens) | Template or component | None | None (with [`UX-NITA-017`](../05-ux/nita-illinois-gov.md#footers-three-column-layout-overflows-the-viewport-at-tablet-widths-768-950px-causing-page-wide-horizontal-scroll)). |
+| [`A11Y-NITA-004`](#breadcrumb-lists-contain-the-current-page-name-as-loose-text) | Template or component | None | None. |
+| [`A11Y-NITA-012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill) | Template or component | Freeform; Mailchimp | None. |
+| [`A11Y-NITA-010`](#heading-levels-on-several-pages-do-not-match-the-page-structure) | Template or component; content | None | None. |
+| [`A11Y-NITA-003`](#empty-links-receive-keyboard-focus-on-how-to-ride-section-5310-and-two-other-pages) | Template or component; content | None | None. |
+| [`A11Y-NITA-034`](#the-trip-planners-error-message-is-not-announced-or-linked-to-the-fields) | Template or component | None | None. |
+| [`A11Y-NITA-027`](#the-checked-documents-show-a-file-name-instead-of-a-title) | Document; NITA decision | None | NITA communications: add the title and the other document checks to the publication checklist. |
+| [`A11Y-NITA-026`](#the-budget-executive-summaries-have-images-without-alternative-text-and-the-spanish-version-has-no-heading-tags) | Document | None | None. |
+| [`A11Y-NITA-028`](#the-foia-request-form-has-no-headings-an-unnamed-text-box-for-the-request-and-unlabeled-checkboxes) | Document; NITA decision | None | FOIA officer: the contact details ([`AEO-NITA-007`](../03-aeo/nita-illinois-gov.md#the-foia-page-misnames-nita-and-sends-requests-to-former-rta-contact-details)), and whether to offer a web form as well. |
+| [`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works) | Template or component | Weglot (language switcher) | DHD: whether a Weglot setting or version fixes it; if not, report it to Weglot or build a custom switcher with Weglot's API. |
+| [`A11Y-NITA-005`](#the-newsletter-button-reads-subscribe-but-is-named-submit) | Template or component | Mailchimp | None. |
+| [`A11Y-NITA-006`](#embedded-vimeo-videos-have-no-title) | Template or component; content | Vimeo (the `title` is set in the embed code on the NITA page) | None. |
 
 ### Platform and third-party dependencies
 
 The fixes depend on code that DHD configures rather than writes in these cases:
-- **Craft CMS:** the asset fields that fill alternative text from the file name (`A11Y-NITA-035`), and the table field (`A11Y-NITA-008`).
-- **Freeform (Craft CMS forms plugin):** the footer, Contact, and budget comment forms (`A11Y-NITA-033`, `007`, `012`).
+- **Craft CMS:** the asset fields that fill alternative text from the file name ([`A11Y-NITA-035`](#images-use-file-names-photo-codes-or-the-wrong-brand-as-their-text-alternative-and-none-is-marked-decorative)), and the table field ([`A11Y-NITA-008`](#fare-and-project-tables-mark-their-header-row-as-ordinary-cells)).
+- **Freeform (Craft CMS forms plugin):** the footer, Contact, and budget comment forms ([`A11Y-NITA-033`](#the-contact-and-budget-comment-forms-do-not-identify-required-fields-or-check-entries-before-sending), [`007`](#the-newsletter-checkbox-in-the-contact-forms-is-announced-only-as-checkbox), [`012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill)).
 - **reCAPTCHA:**
   - No finding. Its key listeners were checked under 2.1.4, and none of the 13 keys tested changed anything ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
   - In the form tests, the Freeform forms did not try to send until reCAPTCHA issued its token ([Step 3 part B](../../../evidence/accessibility/2026-11-30/step3b/README.md)). New checks before sending must keep that step working.
-- **Mailchimp:** the newsletter sign-up embedded on blog and news pages (`A11Y-NITA-014`, `005`, `012`).
-- **Weglot:** the language switcher (`A11Y-NITA-032`). The page language after a change is set correctly.
-- **fslightbox:** the video lightbox (`A11Y-NITA-031`).
-- **YouTube and Vimeo:** the players, their titles, and caption tracks (`A11Y-NITA-031`, `006`, `036`). The players' own controls were not examined.
+- **Mailchimp:** the newsletter sign-up embedded on blog and news pages ([`A11Y-NITA-014`](#text-typed-into-the-newsletter-sign-up-is-white-on-a-white-field), [`005`](#the-newsletter-button-reads-subscribe-but-is-named-submit), [`012`](#personal-information-fields-do-not-identify-their-purpose-for-autofill)).
+- **Weglot:** the language switcher ([`A11Y-NITA-032`](#the-language-switchers-aria-does-not-match-how-it-works)). The page language after a change is set correctly.
+- **fslightbox:** the video lightbox ([`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog)).
+- **YouTube and Vimeo:** the players, their titles, and caption tracks ([`A11Y-NITA-031`](#the-video-lightbox-is-not-a-keyboard-accessible-dialog), [`006`](#embedded-vimeo-videos-have-no-title), [`036`](#videos-have-only-auto-generated-captions)). The players' own controls were not examined.
 - **Google Programmable Search:** no finding. The results page shows a result count and a named search field.
 
-Linked services that NITA does not host were not audited: Google Maps, which receives the trip planner's request; the online permit application (fares.rtachicago.org), named in `A11Y-NITA-025`; and Ventra. Where a recommendation points riders to one of them, NITA should confirm with the provider that it is accessible.
+Linked services that NITA does not host were not audited: Google Maps, which receives the trip planner's request; the online permit application (fares.rtachicago.org), named in [`A11Y-NITA-025`](#rider-application-pdfs-have-flat-or-missing-tags-and-cannot-be-filled-in-on-screen); and Ventra. Where a recommendation points riders to one of them, NITA should confirm with the provider that it is accessible.
 
 ## Positive Observations
 

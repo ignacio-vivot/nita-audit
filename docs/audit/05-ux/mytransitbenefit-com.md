@@ -11,10 +11,10 @@
 
 The review found six issues: one High, three Medium, and two Low; none is Critical. Both savings calculators update as values are entered, and the navigation, forms, and footer are consistent across the four pages. The issues:
 
-- **No translated version (`UX-MTB-005`):** the website has no language switcher, unlike nita.illinois.gov, which offers seven languages.
-- **Layout at mobile and mid widths:** the Employers map never loads at mobile width (`UX-MTB-001`), and the hero caption becomes unreadable at some widths on three pages (`UX-MTB-002`).
-- **Content accuracy:** the Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket (`UX-MTB-003`), and the prepaid card mixes the RTA and NITA names (`UX-MTB-004`).
-- **Path to enroll (`UX-MTB-006`):** the homepage says “Enroll Now and Save”, but new employers and employees can register only through buttons labeled “Login”.
+- **No translated version ([`UX-MTB-005`](#website-has-no-language-switcher-at-all-unlike-nitaillinoisgov)):** the website has no language switcher, unlike nita.illinois.gov, which offers seven languages.
+- **Layout at mobile and mid widths:** the Employers map is hidden behind its description panel at mobile width ([`UX-MTB-001`](#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width)), and the hero caption becomes unreadable at some widths on three pages ([`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px)).
+- **Content accuracy:** the Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket ([`UX-MTB-003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket)), and the prepaid card mixes the RTA and NITA names ([`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence)).
+- **Path to enroll ([`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login)):** the homepage says “Enroll Now and Save”, but new employers and employees can register only through buttons labeled “Login”.
 
 The layout fixes are technical; the calculator rates, the card wording, and the registration links need confirmation from the program team, and adding translation needs a decision by NITA. Recommendations are classified in “Recommendation types and confirmations” below and sequenced in the [roadmap](../06-recommendations-and-roadmap.md).
 
@@ -25,7 +25,7 @@ Findings are listed in report order: by priority, then by user or business impac
 | ID | Finding | Priority | Complexity |
 | --- | --- | --- | --- |
 | [`UX-MTB-005`](#website-has-no-language-switcher-at-all-unlike-nitaillinoisgov) | Website has no language switcher at all, unlike nita.illinois.gov | High | High |
-| [`UX-MTB-001`](#embedded-arcgis-map-never-loads-at-mobile-width-leaving-a-text-filled-empty-box) | Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box | Medium | Medium |
+| [`UX-MTB-001`](#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width) | The Employers map is hidden behind its description panel at mobile width | Medium | Low |
 | [`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px) | Homepage hero caption becomes unreadable at a mid-width range (861 to 1023 px) | Medium | Low |
 | [`UX-MTB-003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket) | Employee Savings Calculator shows a lower tax rate and smaller savings for a higher income bracket | Medium | Low |
 | [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) | New employers and employees can reach registration only through buttons labeled “Login” | Low | Low |
@@ -40,12 +40,12 @@ Findings are listed in report order: by priority, then by user or business impac
 | Area | Result |
 | --- | --- |
 | Navigation structure and information architecture | No issue observed |
-| Visual hierarchy and content presentation | `UX-MTB-002` |
-| User journeys and clarity of key actions | `UX-MTB-001`, `003`, `006` |
-| Mobile responsiveness and usability | `UX-MTB-001`, `002` |
-| Consistency across pages and interface elements | `UX-MTB-004` |
-| Calls to action and user engagement opportunities | `UX-MTB-006` |
-| Content readability and accessibility, including translated versions | `UX-MTB-004`, `005` |
+| Visual hierarchy and content presentation | [`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px) |
+| User journeys and clarity of key actions | [`UX-MTB-001`](#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width), [`003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket), [`006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) |
+| Mobile responsiveness and usability | [`UX-MTB-001`](#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width), [`002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px) |
+| Consistency across pages and interface elements | [`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence) |
+| Calls to action and user engagement opportunities | [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) |
+| Content readability and accessibility, including translated versions | [`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence), [`005`](#website-has-no-language-switcher-at-all-unlike-nitaillinoisgov) |
 | Friction points and usability improvements | Every finding names the friction observed and a practical improvement |
 
 **Not verifiable with public access.** Task completion and user sentiment require analytics or research with users, which are outside the agreed scope. Beyond their public landing pages, the employer and employee account portals require sign-in and were not reviewed.
@@ -60,19 +60,24 @@ Ordered by priority, then by user or business impact.
 - **Page or component:** Website-wide (shared header component, all 4 known pages)
 - **Priority:** High
 - **Evidence:** Observed on 2026-11-29. Checked the DOM for any translation mechanism: no Weglot script (the tool nita.illinois.gov uses), no `[hreflang]` links, no visible language-selector element anywhere in the header, footer, or page content, and `<html lang="en">` with no alternate-language version at any URL. This is the same NITA agency's own benefits program, aimed at employers and employees across the same six-county region that nita.illinois.gov explicitly serves in 7 languages (Spanish, Polish, Arabic, Chinese Simplified, Tagalog, Urdu, Gujarati) — noted as a strength in the nita.illinois.gov UX report.
-- **Impact:** An employee whose employer offers this pre-tax transit benefit, but who does not read English comfortably, has no way to learn what the program is, how much they could save, or how to ask their employer to enroll — the entire informational and sign-up website is a single-language barrier to a benefit that could meaningfully reduce their commuting costs. This is a larger gap than a translation-quality issue found elsewhere in this audit (for example `UX-NITA-001`-`006`): there, the content exists in multiple languages with defects; here, there is no non-English version at all.
+- **Impact:** An employee whose employer offers this pre-tax transit benefit, but who does not read English comfortably, has no way to learn what the program is, how much they could save, or how to ask their employer to enroll — the entire informational and sign-up website is a single-language barrier to a benefit that could meaningfully reduce their commuting costs. This is a larger gap than a translation-quality issue found elsewhere in this audit (for example [`UX-NITA-001`](nita-illinois-gov.md#hero-carousel-text-overlaps-itself-and-on-page-controls-in-translated-languages)-`006`): there, the content exists in multiple languages with defects; here, there is no non-English version at all.
 - **Recommendation:** Evaluate adding the same translation mechanism nita.illinois.gov uses (or an equivalent) to mytransitbenefit.com, prioritized by the languages most common among the region's workforce. At minimum, confirm with NITA whether this is an intentional scope decision (for example, employer-facing content assumed English-fluent) or an oversight, since the employee-facing pages (`/employees`, the homepage) serve the same multilingual population as nita.illinois.gov.
 - **Implementation complexity:** High (adding a sitewide translation layer, or integrating an existing one, to a second website)
 
-### Embedded ArcGIS map never loads at mobile width, leaving a text-filled empty box
+### The Employers map is hidden behind its description panel at mobile width
 
 - **Finding ID:** UX-MTB-001
-- **Page or component:** `https://www.mytransitbenefit.com/employers`, “Transit Benefit Fare Program” map embed (below “New law requires employers to offer transit benefits”)
+- **Page or component:** [I'm an Employer](https://www.mytransitbenefit.com/employers), “Transit Benefit Fare Program” map embed, an ArcGIS Instant App below “New law requires employers to offer transit benefits”
 - **Priority:** Medium
-- **Evidence:** Observed at 375×812 on 2026-11-29. The embed is an `<iframe>` pointing to an ArcGIS Instant App (`https://rtagis.maps.arcgis.com/apps/instant/basic/index.html?appid=...`) with a valid, correctly-sized bounding box (327×262px). However, a full network request log of the page load shows the iframe's request is never made at all — no request to `arcgis.com` appears, on first load or after scrolling the embed into view and waiting. With the map never rendering, the surrounding paragraph text (“...or part-time employees located within a mile of fixed-route transit service inside the six-county RTA region will be required to offer employees this program. See if your employer qualifies using this map...”) visually shows through inside the empty widget box, overlapping the “Find address or place” search field — reproduced consistently across page reloads, not a one-time timing artifact. It works correctly at desktop width (~800px), as checked on 2026-11-26, so the failure is width- or breakpoint-specific, not a broken embed outright. A second capture on 2026-11-29 shows the same text-bleed pattern. Screenshots: [`employers-map-widget-text-bleed-mobile-reviewer.png`](../../../evidence/ux/mytransitbenefit-com/2026-11-29/employers-map-widget-text-bleed-mobile-reviewer.png) (second capture), [`employers-map-widget-text-bleed-mobile.jpg`](../../../evidence/ux/mytransitbenefit-com/2026-11-29/employers-map-widget-text-bleed-mobile.jpg) (reproduced).
-- **Impact:** A mobile visitor — an employer checking “whether their company qualifies” under the new law — cannot see the eligibility map at all, only an unreadable overlap of search-box placeholder and body text. The page's own call to action (“See if your employer qualifies using this map”) is unusable on mobile, for the one interactive tool the page offers.
-- **Recommendation:** Confirm with the ArcGIS Instant App provider whether the embed has a minimum-width requirement or a lazy-load condition that fails to trigger inside this page's layout at mobile breakpoints; if so, either load the iframe unconditionally (remove the lazy-load gate) or switch to a static map image with a link to the full interactive version at narrow widths.
-- **Implementation complexity:** Medium
+- **Evidence:** First observed on 2026-11-29 at 375×812 ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-11-29/employers-map-widget-text-bleed-mobile.jpg)), and rechecked on 2026-12-04 at 375×812 and 1280×800 ([recheck notes](../../../evidence/ux/mytransitbenefit-com/2026-12-04/README.md)):
+  - The embed's height is set to 80% of its width, so at 375 px it measures 327×262 px.
+  - At that size the map app loads, with its header and its “Find address or place” search box, but its description panel fills the whole embed and the map is not visible. The search box sits on top of the panel's text, and no close control is visible ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-04/employers-map-embed-375px-description-panel.jpg)).
+  - The text in the panel is the app's own description, not the page's paragraph. It reads “inside the six-county RTA region will be required to offer employees this program. See if your employer qualifies using this map.”, while the page says “six-county NITA region”.
+  - Opened on its own at 375×812, the same app shows the map, with the description in a panel at the bottom that has a close button ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-04/arcgis-app-standalone-375x812.jpg)).
+  - At 1280×800 the embed measures 1217×974 px and the map is visible, with the description in a small box in a corner ([screenshot](../../../evidence/ux/mytransitbenefit-com/2026-12-04/employers-map-embed-1280px.jpg)).
+- **Impact:** An employer who opens the page on a phone to check whether their business is covered by the law cannot see the map the page offers for that purpose (“See if your employer qualifies using this map”). They see only overlapping text and a search box, and the text still names the RTA.
+- **Recommendation:** Give the map a taller embed at mobile widths, for example a minimum height of 480 px instead of a height set to 80% of the width, or show a static map image on small screens with an “Open the interactive map” link to the full-screen app. Test the result at 360 and 375 px. Ask the map's owner to update the app description, which still says “six-county RTA region”. A click-to-load preview also removes the map's weight from the initial page load ([`SEO-MTB-006`](../02-seo/mytransitbenefit-com.md#pages-load-slowly-on-mobile-because-images-are-oversized-and-not-cached)).
+- **Implementation complexity:** Low
 
 ### Homepage hero caption becomes unreadable at a mid-width range (861 to 1023 px)
 
@@ -127,17 +132,17 @@ Each recommendation is classified as **technical** (template, component, style, 
 
 | Finding | Type | Confirm before acting |
 | --- | --- | --- |
-| `UX-MTB-005` | Technical | NITA and the program team: whether English only is intentional; if not, which languages and which translation service to use. |
-| `UX-MTB-001` | Technical | Web developer, with the owner of the ArcGIS map: why the embed does not load at mobile width, or whether to use a static map with a link. |
-| `UX-MTB-002` | Technical | None. |
-| `UX-MTB-003` | Technical | Program team: the correct tax rate for the bracket, and a check of the Employer calculator's rates. |
-| `UX-MTB-006` | Technical and editorial | Program team, with the portal operator (Edenred): the button wording and whether the new-account pages can be linked directly. |
-| `UX-MTB-004` | Editorial | Program team: the NITA name on the card heading, artwork, and copy in the planned redesign, and whether to keep “Coming Soon” without a date. |
+| [`UX-MTB-005`](#website-has-no-language-switcher-at-all-unlike-nitaillinoisgov) | Technical | NITA and the program team: whether English only is intentional; if not, which languages and which translation service to use. |
+| [`UX-MTB-001`](#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width) | Technical and editorial | Web developer: a taller embed or a static preview on phones, decided together with [`SEO-MTB-006`](../02-seo/mytransitbenefit-com.md#pages-load-slowly-on-mobile-because-images-are-oversized-and-not-cached). Owner of the ArcGIS map: the RTA wording in the map's description. |
+| [`UX-MTB-002`](#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-to-1023-px) | Technical | None. |
+| [`UX-MTB-003`](#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket) | Technical | Program team: the correct tax rate for the bracket, and a check of the Employer calculator's rates. |
+| [`UX-MTB-006`](#new-employers-and-employees-can-reach-registration-only-through-buttons-labeled-login) | Technical and editorial | Program team, with the portal operator (Edenred): the button wording and whether the new-account pages can be linked directly. |
+| [`UX-MTB-004`](#prepaid-card-product-mixes-rta-and-nita-branding-including-within-the-same-sentence) | Editorial | Program team: the NITA name on the card heading, artwork, and copy in the planned redesign, and whether to keep “Coming Soon” without a date. |
 
 ## Positive Observations
 
 - Both savings calculators (Employer and Employee) update their output live as values are entered, with no page reload — a responsive, low-friction interaction pattern.
-- The mobile navigation menu covers the full viewport height with no gap, unlike the equivalent component on nita.illinois.gov (`UX-NITA-007`).
+- The mobile navigation menu covers the full viewport height with no gap, unlike the equivalent component on nita.illinois.gov ([`UX-NITA-007`](nita-illinois-gov.md#mobile-navigation-menu-does-not-cover-the-full-screen)).
 - The “Recent News” links to rtachicago.org correctly redirect to the current nita.illinois.gov URLs; an extra redirect hop, but not a broken or dead link for the visitor.
 - Navigation is simple and the same on every page: the header menu, the “Contact” link to the form, and the footer all lead to the three content pages, and each audience page is one click from anywhere on the website.
 - Forms, footer, and partner-agency logos (NITA, CTA, Metra, Pace, Chicago Water Taxi, Amtrak) are consistent across all 4 pages.
@@ -145,5 +150,5 @@ Each recommendation is classified as **technical** (template, component, style, 
 ## Limitations
 
 - All four public pages were reviewed with the same heuristic method as nita.illinois.gov; this is not an exhaustive review of every element.
-- Two outdated accessible names are not visible to sighted users and are covered in the accessibility section (`A11Y-MTB-014`): the logo is named “Regional Transportation Authority”, and the footer social icons “RTA on Facebook” and similar.
+- Two outdated accessible names are not visible to sighted users and are covered in the accessibility section ([`A11Y-MTB-014`](../01-accessibility-ada/mytransitbenefit-com.md#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency)): the logo is named “Regional Transportation Authority”, and the footer social icons “RTA on Facebook” and similar.
 - Beyond their public landing pages, the employer and employee account portals require sign-in and are outside the public-access scope.

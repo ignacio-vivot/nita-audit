@@ -47,18 +47,18 @@ Findings are listed in report order: by priority, then technical issues first. I
 | Crawl configuration and coverage | No issue observed |
 | HTTPS and protocol consistency | No issue observed |
 | Technical SEO and crawlability | No issue observed |
-| Indexability | `SEO-MTB-001` |
+| Indexability | [`SEO-MTB-001`](#sitemap-lists-a-404-url-that-returns-200-and-is-indexable) |
 | `robots.txt` | No issue observed |
-| Sitemap | `SEO-MTB-001` |
-| Page titles | `SEO-MTB-002` |
-| Meta descriptions | `SEO-MTB-002` |
-| Heading structure | `SEO-MTB-003` |
-| URL structure and internal linking | `SEO-MTB-007` |
-| Structured data | `SEO-MTB-004` |
-| Performance and Core Web Vitals | `SEO-MTB-006` |
+| Sitemap | [`SEO-MTB-001`](#sitemap-lists-a-404-url-that-returns-200-and-is-indexable) |
+| Page titles | [`SEO-MTB-002`](#page-titles-and-the-homepage-description-are-truncated-with-a-literal-ellipsis) |
+| Meta descriptions | [`SEO-MTB-002`](#page-titles-and-the-homepage-description-are-truncated-with-a-literal-ellipsis) |
+| Heading structure | [`SEO-MTB-003`](#h1-headings-are-slogans-that-do-not-name-the-page-topic) |
+| URL structure and internal linking | [`SEO-MTB-007`](#the-program-website-does-not-link-to-nita-directly-and-its-news-links-use-former-rta-urls) |
+| Structured data | [`SEO-MTB-004`](#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email) |
+| Performance and Core Web Vitals | [`SEO-MTB-006`](#pages-load-slowly-on-mobile-because-images-are-oversized-and-not-cached) |
 | Mobile | No issue observed (mobile loading speed is covered under performance) |
-| Content and keyword opportunities | `SEO-MTB-007`, `008` |
-| Image alternative text | `SEO-MTB-005` |
+| Content and keyword opportunities | [`SEO-MTB-007`](#the-program-website-does-not-link-to-nita-directly-and-its-news-links-use-former-rta-urls), [`008`](#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming) |
+| Image alternative text | [`SEO-MTB-005`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) |
 
 **Not verifiable with public access.** Rankings, search queries, traffic, click-through rate, and Google index coverage require Search Console and analytics, which are outside the agreed scope. Google has no field performance data for the website.
 
@@ -95,7 +95,7 @@ Findings are listed in report order: by priority, then technical issues first. I
   - **Heavy embeds on Employers:** an ArcGIS map iframe from `rtagis.maps.arcgis.com` (about 1.3 MB of map code and images, loaded with the page) and Google reCAPTCHA listed three times (352 KiB each), plus two Google tag scripts (330 KiB).
   - Images without `width` and `height`; the masthead is not marked `fetchpriority="high"`.
 - **Impact:** These pages are the program's enrollment entry points for employees and employers. On a mid-range phone with a slow connection, the lab test shows the main image appearing after 14–18 seconds, which risks visitors leaving before reading the offer. Without field data, the real-user experience cannot be confirmed; desktop results are acceptable except on Employers.
-- **Recommendation:** Convert masthead and logo images to WebP or AVIF and serve sizes matched to the display (`srcset`), add `fetchpriority="high"` to the masthead and `width`/`height` to images, configure the web server to send long `Cache-Control` lifetimes for static files (as NITA's server does), and load the Employers map only on demand (for example `loading="lazy"` on the iframe or a click-to-load preview) with reCAPTCHA loaded once. Re-test with PageSpeed Insights.
+- **Recommendation:** Convert masthead and logo images to WebP or AVIF and serve sizes matched to the display (`srcset`), add `fetchpriority="high"` to the masthead and `width`/`height` to images, configure the web server to send long `Cache-Control` lifetimes for static files (as NITA's server does), load the Employers map only on demand, with a click-to-load preview (a static map image that opens the interactive map), and load reCAPTCHA once. The preview also solves the map's display problem on phones ([`UX-MTB-001`](../05-ux/mytransitbenefit-com.md#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width)). Re-test with PageSpeed Insights.
 - **Implementation complexity:** Low to Medium (server configuration and image export are low; changing the map embed needs a design decision)
 - **Related standard:** [web.dev: Largest Contentful Paint](https://web.dev/articles/lcp) and [web.dev: HTTP cache](https://web.dev/articles/http-cache)
 
@@ -114,7 +114,7 @@ Findings are listed in report order: by priority, then technical issues first. I
   | `priceRange` | `$` | — |
   | `geo` | 41.877930, -87.628420 | — |
 
-  The `#creator` node on My Transit Benefit is also a `LocalBusiness` with `priceRange: "$"` and the RTA email, but with the correct name. As on NITA's website, the page-level node is `@type: "WebSite"` on every page (`SEO-NITA-016`); its `headline` values hold the complete titles that the HTML `<title>` truncates (`SEO-MTB-002`).
+  The `#creator` node on My Transit Benefit is also a `LocalBusiness` with `priceRange: "$"` and the RTA email, but with the correct name. As on NITA's website, the page-level node is `@type: "WebSite"` on every page ([`SEO-NITA-016`](nita-illinois-gov.md#structured-data-labels-every-page-as-a-website-and-omits-article-markup)); its `headline` values hold the complete titles that the HTML `<title>` truncates ([`SEO-MTB-002`](#page-titles-and-the-homepage-description-are-truncated-with-a-literal-ellipsis)).
 - **Impact:** Search engines and AI systems that read this markup receive a misspelled agency name, a former RTA email address, and a commercial business type with a price range for a public program, and the same identifier is described two different ways across NITA's two websites. This reduces the clarity and consistency of the machine-readable information about who runs the program.
 - **Recommendation:** Change the organization type to `GovernmentOrganization` (or reference NITA's entity without redefining it), correct the name to “Northern Illinois Transit Authority”, replace `webadmin@rtachicago.org` with a current NITA address, and remove `priceRange` and `geo` unless intended. Align these settings with NITA's website and validate with the Rich Results Test.
 - **Implementation complexity:** Low (plugin configuration)
@@ -125,7 +125,7 @@ Findings are listed in report order: by priority, then technical issues first. I
 - **Finding ID:** SEO-MTB-002
 - **Page or component:** `<title>` of all four pages and the homepage meta description (CMS SEO settings).
 - **Priority:** Medium
-- **Evidence:** On 2026-11-19 the HTML source titles were “Everybody Wins with Money-Saving NITA… | NITA Transit Benefit Program” (homepage), “How Much Can You Save with NITA… | NITA Transit Benefit Program,” “Want to Cut Your Monthly Commute Bill… | NITA Transit Benefit Program,” and “A Smart Move: NITA Transit Benefits… | NITA Transit Benefit Program.” The ellipsis character is in the source, not added by a tool. Screaming Frog measured the titles at 606–653 px, above the roughly 580 px that commonly displays on desktop results. The homepage meta description is also cut off: “The Chicago NITA Transit Benefit Fare Program can cut employees' monthly commute bills by up to 40%. Employers can save over 7% on payroll taxes. Here's…” (153 characters, confirmed on 2026-11-20). NITA's website shows the same truncation on 1,279 descriptions and 63 titles (`SEO-NITA-012`), which points to a shared CMS SEO setting. See [`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt), [`step2c-live-checks.txt`](../../../evidence/public-technical/2026-11-20/step2c-live-checks.txt), and [`page_titles_all.csv`](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/page_titles_all.csv).
+- **Evidence:** On 2026-11-19 the HTML source titles were “Everybody Wins with Money-Saving NITA… | NITA Transit Benefit Program” (homepage), “How Much Can You Save with NITA… | NITA Transit Benefit Program,” “Want to Cut Your Monthly Commute Bill… | NITA Transit Benefit Program,” and “A Smart Move: NITA Transit Benefits… | NITA Transit Benefit Program.” The ellipsis character is in the source, not added by a tool. Screaming Frog measured the titles at 606–653 px, above the roughly 580 px that commonly displays on desktop results. The homepage meta description is also cut off: “The Chicago NITA Transit Benefit Fare Program can cut employees' monthly commute bills by up to 40%. Employers can save over 7% on payroll taxes. Here's…” (153 characters, confirmed on 2026-11-20). NITA's website shows the same truncation on 1,279 descriptions and 63 titles ([`SEO-NITA-012`](nita-illinois-gov.md#the-cms-cuts-titles-and-descriptions-off-with-a-literal-ellipsis)), which points to a shared CMS SEO setting. See [`live-http-checks.txt`](../../../evidence/public-technical/2026-11-19/live-http-checks.txt), [`step2c-live-checks.txt`](../../../evidence/public-technical/2026-11-20/step2c-live-checks.txt), and [`page_titles_all.csv`](../../../evidence/crawls/screaming-frog/mytransitbenefit-com/2026-11-19/page_titles_all.csv).
 - **Impact:** The titles stop mid-phrase, before stating the page topic (for example, “pre-tax transit benefits for employees”). A search result or browser tab shows an incomplete sentence, and the most descriptive words are missing. Google may rewrite title links that it considers unhelpful.
 - **Recommendation:** Write complete, concise titles that state each page's topic and audience first and the brand second (for example, a title for the Employees page that names pre-tax transit and parking benefits for employees). Complete the homepage description. Change the CMS SEO setting that truncates titles and descriptions with an ellipsis, together with NITA's website.
 - **Implementation complexity:** Low
@@ -146,7 +146,7 @@ Findings are listed in report order: by priority, then technical issues first. I
 
   The header logo links to the homepage with the label “Regional Transportation Authority”, the footer agency strip labels the program's own homepage “RTA”, and the six social links read “RTA on Facebook” and so on, although they point to NITA's accounts (`facebook.com/NITAchicago`, `instagram.com/nita_chicago`, `x.com/NITA_Chicago`, `youtube.com/@NITAChicagoland`, `threads.com/@nita_chicago`, `tiktok.com/@nita_chicago`). In the other direction, NITA's menu links to the program through the shortcut `/riders/transit-benefit-fare-program`, which redirects (302) to `https://www.mytransitbenefit.com/`, and the [Riders](https://nita.illinois.gov/riders) page links to it directly (“Learn More”).
 - **Impact:** The program website names NITA in its titles and structured data, but gives users and search engines no direct link to the agency that runs it, and its only NITA links pass through the former RTA domain. Clear links between the two websites help users confirm the program is official and help search engines connect the program to NITA; the labels that still say RTA undercut that connection after the September 1, 2026 name change.
-- **Recommendation:** Add a direct link to NITA's website in the header or footer (for example “A program of the Northern Illinois Transit Authority”), update the two news cards and the Employers links to the `nita.illinois.gov` URLs, and change the logo, footer, and social link labels from RTA to NITA. Coordinate with `SEO-MTB-004` (structured data) and `SEO-MTB-005` (image text).
+- **Recommendation:** Add a direct link to NITA's website in the header or footer (for example “A program of the Northern Illinois Transit Authority”), update the two news cards and the Employers links to the `nita.illinois.gov` URLs, and change the logo, footer, and social link labels from RTA to NITA. Coordinate with [`SEO-MTB-004`](#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email) (structured data) and [`SEO-MTB-005`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) (image text).
 - **Implementation complexity:** Low (template and content edits)
 - **Related standard:** [Google Search Central: SEO starter guide, links](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 
@@ -189,7 +189,7 @@ Findings are listed in report order: by priority, then technical issues first. I
 
   Two news images on the homepage (`221107-RTA-1554.jpg` and `tbfp-blog-1110x545-1.jpg`) use the generic “News Image”. The home link in the header and footer has the screen-reader text “Regional Transportation Authority”.
 - **Impact:** On a four-page website, image `alt` text is one of the few on-page signals about the program's photos and illustrations. File codes and suffixes add no meaning, and the logo and home-link labels name the former agency. The same text is read aloud by screen readers; that impact is assessed in the accessibility section.
-- **Recommendation:** Change the footer logo `alt` and the home-link label to “NITA” or “Northern Illinois Transit Authority”, write short descriptions for the content photos (for example, coworkers commuting by train), give icons an empty `alt=""` where a visible label already names the item, and apply the same asset alternative-text field recommended for NITA's website (`SEO-NITA-017`).
+- **Recommendation:** Change the footer logo `alt` and the home-link label to “NITA” or “Northern Illinois Transit Authority”, write short descriptions for the content photos (for example, coworkers commuting by train), give icons an empty `alt=""` where a visible label already names the item, and apply the same asset alternative-text field recommended for NITA's website ([`SEO-NITA-017`](nita-illinois-gov.md#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta)).
 - **Implementation complexity:** Low
 - **Related standard:** [Google Search Central: image SEO best practices](https://developers.google.com/search/docs/appearance/google-images#use-descriptive-alt-text); accessibility criteria are assessed in the accessibility section.
 
@@ -198,7 +198,7 @@ Findings are listed in report order: by priority, then technical issues first. I
 - **Finding ID:** SEO-MTB-008
 - **Page or component:** [Employers](https://www.mytransitbenefit.com/employers) page text about the Illinois law that requires covered employers to offer a pre-tax commuter benefit.
 - **Priority:** Low
-- **Evidence:** On 2026-11-24 the Employers page said ([page text](../../../evidence/public-technical/2026-11-24/content-review/page-text/www-mytransitbenefit-com-employers.md)): “…comply with the new Transit Benefits Program Act, which goes into effect on January 1, 2024.” and, further down, “…comply with the Transit Benefits Program Act, which went into effect on January 1, 2024.” Both link to a 2023 RTA blog post through `rtachicago.org` (see `SEO-MTB-007`). The statute and the employer articles found in a Google search the same day call the law the “Transportation Benefits Program Act”, and the suggestions for “transit benefits program act” offered “transportation benefits program act illinois” ([search sample](../../../evidence/public-technical/2026-11-24/content-review/search-sample-2026-11-24.md), query 6; [`autocomplete-2026-11-24.txt`](../../../evidence/public-technical/2026-11-24/content-review/autocomplete-2026-11-24.txt)). The page describes covered employers as those “with more than 50 full-time or part-time employees”; the legal summaries in the same results describe the threshold as 50 or more covered employees. In that search the Employers page was shown with its meta description.
+- **Evidence:** On 2026-11-24 the Employers page said ([page text](../../../evidence/public-technical/2026-11-24/content-review/page-text/www-mytransitbenefit-com-employers.md)): “…comply with the new Transit Benefits Program Act, which goes into effect on January 1, 2024.” and, further down, “…comply with the Transit Benefits Program Act, which went into effect on January 1, 2024.” Both link to a 2023 RTA blog post through `rtachicago.org` (see [`SEO-MTB-007`](#the-program-website-does-not-link-to-nita-directly-and-its-news-links-use-former-rta-urls)). The statute and the employer articles found in a Google search the same day call the law the “Transportation Benefits Program Act”, and the suggestions for “transit benefits program act” offered “transportation benefits program act illinois” ([search sample](../../../evidence/public-technical/2026-11-24/content-review/search-sample-2026-11-24.md), query 6; [`autocomplete-2026-11-24.txt`](../../../evidence/public-technical/2026-11-24/content-review/autocomplete-2026-11-24.txt)). The page describes covered employers as those “with more than 50 full-time or part-time employees”; the legal summaries in the same results describe the threshold as 50 or more covered employees. In that search the Employers page was shown with its meta description.
 - **Impact:** Employers researching their obligations search by the law's name and look for current, accurate requirements. An incorrect name, a 2024 effective date written in the future tense, and a threshold worded differently from the law weaken the page as the official program's answer to those searches and could confuse employers checking whether they are covered.
 - **Recommendation:** Use the law's official name (Transportation Benefits Program Act) with a link to the statute on ilga.gov, rewrite both sentences in the past tense, confirm the employer threshold and coverage area wording with NITA's legal team, and consider a short employer section that summarizes who is covered and how the program helps them comply.
 - **Implementation complexity:** Low (content edit after legal review)
@@ -210,18 +210,18 @@ Each recommendation is classified as **technical** (server, CMS configuration, o
 
 | Finding | Type | Confirm before acting |
 | --- | --- | --- |
-| `SEO-MTB-001` | Technical | CMS team: whether the error template depends on the `/404` entry. |
-| `SEO-MTB-006` | Technical | NITA: whether the Employers map must load with the page; hosting team: caching headers. |
-| `SEO-MTB-004` | Technical | NITA: the contact email and how the program should be described as part of NITA. |
-| `SEO-MTB-002` | Technical and editorial | NITA communications: title wording. |
-| `SEO-MTB-007` | Editorial | NITA communications: how the program is attributed to NITA in the header or footer. |
-| `SEO-MTB-003` | Editorial | NITA communications: H1 wording. |
-| `SEO-MTB-005` | Technical and editorial | None. |
-| `SEO-MTB-008` | Editorial | NITA legal team: the law name, employer threshold, and coverage wording. |
+| [`SEO-MTB-001`](#sitemap-lists-a-404-url-that-returns-200-and-is-indexable) | Technical | CMS team: whether the error template depends on the `/404` entry. |
+| [`SEO-MTB-006`](#pages-load-slowly-on-mobile-because-images-are-oversized-and-not-cached) | Technical | NITA: whether the Employers map must load with the page; hosting team: caching headers. |
+| [`SEO-MTB-004`](#structured-data-describes-nita-as-a-business-with-the-wrong-name-and-an-rta-email) | Technical | NITA: the contact email and how the program should be described as part of NITA. |
+| [`SEO-MTB-002`](#page-titles-and-the-homepage-description-are-truncated-with-a-literal-ellipsis) | Technical and editorial | NITA communications: title wording. |
+| [`SEO-MTB-007`](#the-program-website-does-not-link-to-nita-directly-and-its-news-links-use-former-rta-urls) | Editorial | NITA communications: how the program is attributed to NITA in the header or footer. |
+| [`SEO-MTB-003`](#h1-headings-are-slogans-that-do-not-name-the-page-topic) | Editorial | NITA communications: H1 wording. |
+| [`SEO-MTB-005`](#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta) | Technical and editorial | None. |
+| [`SEO-MTB-008`](#the-employers-page-names-the-illinois-commuter-benefit-law-incorrectly-and-describes-it-as-upcoming) | Editorial | NITA legal team: the law name, employer threshold, and coverage wording. |
 
 ## Other observations
 
-- **External links and third-party scripts:** no external link is confirmed broken. The links to `rtachicago.org` blog posts redirect to the matching NITA posts; see `SEO-MTB-007`. A script is loaded from `unpkg.com` with the floating `@latest` version, which 302-redirects to a pinned version on every page; pinning the version in the page code avoids the extra redirect and unexpected library updates.
+- **External links and third-party scripts:** no external link is confirmed broken. The links to `rtachicago.org` blog posts redirect to the matching NITA posts; see [`SEO-MTB-007`](#the-program-website-does-not-link-to-nita-directly-and-its-news-links-use-former-rta-urls). A script is loaded from `unpkg.com` with the floating `@latest` version, which 302-redirects to a pinned version on every page; pinning the version in the page code avoids the extra redirect and unexpected library updates.
 
 ## Positive Observations
 

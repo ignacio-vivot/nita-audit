@@ -31,11 +31,11 @@ This summary describes which barriers are most likely to matter under the Depart
 
 No barrier on this website blocks a task, but four Medium-priority areas are the most likely to matter:
 1. **Savings calculator, the website's main interactive feature:**
-   - its fields have no programmatic labels (`A11Y-MTB-001`, Level A);
-   - its results are not announced (`010`).
-2. **Header menu on every page:** each link is wrapped in a button that does nothing (`A11Y-MTB-002`, Level A). In Safari, keyboard users cannot open the linked pages from the menu; the same pages are linked from the homepage and the footer.
-3. **The employer set-up guide (`A11Y-MTB-008`):** it is linked as how employers set up the program. The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a program (28 CFR 35.201(b)).
-4. **The contact form's required fields (`A11Y-MTB-012`, Level A).**
+   - its fields have no programmatic labels ([`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels), Level A);
+   - its results are not announced ([`010`](#the-savings-calculators-results-are-not-announced)).
+2. **Header menu on every page:** each link is wrapped in a button that does nothing ([`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing), Level A). In Safari, keyboard users cannot open the linked pages from the menu; the same pages are linked from the homepage and the footer.
+3. **The employer set-up guide ([`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf)):** it is linked as how employers set up the program. The rule's exception for documents posted before the compliance date does not extend to documents “currently used to apply for, gain access to, or participate in” a program (28 CFR 35.201(b)).
+4. **The contact form's required fields ([`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology), Level A).**
 
 The transit benefit account portals reached through Login are password-protected services that were not audited. The ArcGIS map on Employers is a third-party embed with no accessibility finding.
 
@@ -69,16 +69,16 @@ Findings are listed in report order, by priority. IDs are stable references assi
 | Area | Result |
 | --- | --- |
 | Evaluation against WCAG 2.1 Level AA | Every Level A and AA criterion has a result: findings under 13 criteria, no issue under 30, and 7 not applicable |
-| Navigation and keyboard accessibility | `A11Y-MTB-002`, `009` |
-| Screen reader compatibility | VoiceOver on macOS Safari and an iPhone on 2026-12-02, for the calculator, the header menu, and the contact form (`A11Y-MTB-001`, `002`, `010`, `012`); other names, roles, and states checked in the browser's accessibility tree (`011`) |
-| Color contrast, typography, and visual accessibility | `A11Y-MTB-003`, `007` |
-| Images and text alternatives | `A11Y-MTB-014` |
-| Links | `A11Y-MTB-005` |
-| Forms and instructions | `A11Y-MTB-001`, `004`, `012`, `013` |
-| Interactive elements | `A11Y-MTB-002`, `009`, `010`, `011` |
-| Semantic HTML and accessibility attributes | `A11Y-MTB-001`, `002`, `004`, `006` |
-| Desktop and mobile experiences | `A11Y-MTB-007`, `009` |
-| Documents (PDF) | `A11Y-MTB-008` |
+| Navigation and keyboard accessibility | [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing), [`009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) |
+| Screen reader compatibility | VoiceOver on macOS Safari and an iPhone on 2026-12-02, for the calculator, the header menu, and the contact form ([`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels), [`002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing), [`010`](#the-savings-calculators-results-are-not-announced), [`012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology)); other names, roles, and states checked in the browser's accessibility tree ([`011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links)) |
+| Color contrast, typography, and visual accessibility | [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum), [`007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) |
+| Images and text alternatives | [`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency) |
+| Links | [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) |
+| Forms and instructions | [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels), [`004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill), [`012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology), [`013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) |
+| Interactive elements | [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing), [`009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu), [`010`](#the-savings-calculators-results-are-not-announced), [`011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) |
+| Semantic HTML and accessibility attributes | [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels), [`002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing), [`004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill), [`006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) |
+| Desktop and mobile experiences | [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths), [`009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) |
+| Documents (PDF) | [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) |
 | Potential ADA Title II compliance risks | See the ADA Title II risk summary above |
 
 **Not assessed.** The VoiceOver session covered the calculator, the header menu, and the contact form only. The mobile menu, the Login drop-down, landmarks, headings, and the set-up guide were not checked with a screen reader; their findings rest on the browser's accessibility tree and the keyboard checks. No other screen reader (JAWS, NVDA, or TalkBack) was tested. The reading order, alternative-text quality, and tag accuracy of the set-up guide were not judged.
@@ -96,7 +96,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 
   In the VoiceOver session on 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)), the Employers fields were announced only as “text field” in macOS Safari, the second one with “$”. On Employees, in Safari on an iPhone, the visible title was read as separate text before each field, and the field itself only as “text field”.
 - **Impact:** Screen reader users reach fields announced with no name (VoiceOver said only “text field”), so they must leave the field to find out what to enter; voice-control users cannot name the fields. The calculator is the main interactive feature for both audiences. Marking the labels as headings also puts field labels into the page outline that screen reader users navigate by (noted by the AEO review).
-- **Recommendation:** Replace each `<h3>` with a `<label for="…">` styled the same way (or keep the visual style and add `aria-labelledby` pointing at it), and give the salary-range select a label that names it. Fix the calculator's announcements (`A11Y-MTB-010`) and input checks (`A11Y-MTB-013`) in the same change; all three are in the same script and markup.
+- **Recommendation:** Replace each `<h3>` with a `<label for="…">` styled the same way (or keep the visual style and add `aria-labelledby` pointing at it), and give the salary-range select a label that names it. Fix the calculator's announcements ([`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced)) and input checks ([`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings)) in the same change; all three are in the same script and markup.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 1.3.1 Info and Relationships (Level A) and 4.1.2 Name, Role, Value (Level A).
 
@@ -111,7 +111,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - Focus moves on to the next element on the page, not to the results.
   - The fields are plain text inputs with no numeric input mode.
   - **VoiceOver, 2026-12-02 ([results](../../../evidence/accessibility/2026-12-02/step3d/README.md)):** on Employers, in macOS Safari, after `25` and `120` were typed and Tab was pressed, focus moved to a link further down and nothing was said about the estimate. On Employees, in Safari on an iPhone, the estimate was not announced either. After a salary range was chosen, VoiceOver moved to the top of the page, and the calculator had to be found again by swiping through the page. The page's script does not move focus, so the cause of the jump was not confirmed.
-- **Impact:** Screen reader users get no signal that the estimate appeared or changed. They have to look for it in the content after the fields each time they change a value. On an iPhone, choosing a salary range also sent VoiceOver to the top of the page in the session, so the user had to find the calculator again before reading the result. The calculator is the main interactive feature for both audiences, and its fields are also unlabeled (`A11Y-MTB-001`).
+- **Impact:** Screen reader users get no signal that the estimate appeared or changed. They have to look for it in the content after the fields each time they change a value. On an iPhone, choosing a salary range also sent VoiceOver to the top of the page in the session, so the user had to find the calculator again before reading the result. The calculator is the main interactive feature for both audiences, and its fields are also unlabeled ([`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels)).
 - **Recommendation:** Wrap the estimate in a polite live region (`role="status"`) so changes are announced once the values are complete. Use `inputmode="decimal"` (or `numeric` for the number of employees) to bring up a number keypad on phones. After the change, check with VoiceOver on an iPhone that choosing a salary range leaves focus on the selector.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 4.1.3 Status Messages (Level AA).
@@ -193,7 +193,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   - **Header logo link:** combines the image's “Northern Illinois Transit Authority Logo” with hidden text “Regional Transportation Authority”, so it is announced with both names.
   - **Partner logos:** the transit-agency logos in the footer are named correctly (“CTA”, “Metra”, “Pace”, “Amtrak”, “Chicago Water Taxi”).
 - **Impact:** Screen reader users hear file names, and on the feature list a word that contradicts the item that follows (“Transit Funding, Flexibility”). The logos give two different agency names for the same link.
-- **Recommendation:** Give `alt=""` to the feature icons and other decorative images, describe the photos that carry information, and name both logo links “NITA home” (removing the hidden “Regional Transportation Authority” text). The SEO review recorded the same pattern (`SEO-MTB-005`).
+- **Recommendation:** Give `alt=""` to the feature icons and other decorative images, describe the photos that carry information, and name both logo links “NITA home” (removing the hidden “Regional Transportation Authority” text). The SEO review recorded the same pattern ([`SEO-MTB-005`](../02-seo/mytransitbenefit-com.md#image-alternative-text-repeats-file-names-and-the-footer-logo-is-labeled-rta)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.1.1 Non-text Content (Level A).
 
@@ -202,9 +202,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-MTB-006
 - **Page or component:** Page template on all four pages.
 - **Priority:** Low
-- **Evidence:** Chrome's accessibility tree and DOM on 2026-11-30 ([`landmarks.csv`](../../../evidence/accessibility/2026-11-30/step2b/landmarks.csv), [`headings.csv`](../../../evidence/accessibility/2026-11-30/step2b/headings.csv)): no page has a `<main>` element or skip link; the H1 and the content that follows it are inside `<header>` or outside any landmark. On the homepage, Employees, and Employers, a slogan subtitle is an H3 directly under the H1 (for example “Simplify Your Commute and Save Big!”), skipping H2. On Employees, “Login” is a second H1. The calculator field labels marked as H3 are covered by `A11Y-MTB-001`.
+- **Evidence:** Chrome's accessibility tree and DOM on 2026-11-30 ([`landmarks.csv`](../../../evidence/accessibility/2026-11-30/step2b/landmarks.csv), [`headings.csv`](../../../evidence/accessibility/2026-11-30/step2b/headings.csv)): no page has a `<main>` element or skip link; the H1 and the content that follows it are inside `<header>` or outside any landmark. On the homepage, Employees, and Employers, a slogan subtitle is an H3 directly under the H1 (for example “Simplify Your Commute and Save Big!”), skipping H2. On Employees, “Login” is a second H1. The calculator field labels marked as H3 are covered by [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels).
 - **Impact:** Screen reader users cannot jump to the main content by landmark, and the heading outline starts with slogans and a “Login” heading rather than the page sections. Headings still let users reach the content, so this is not a blocking barrier.
-- **Recommendation:** Wrap the page content after the header in a single `<main>`, add a “Skip to main content” link, show the slogan subtitles as styled paragraphs, and present “Login” as a link or button rather than a heading (see also `SEO-MTB-003`).
+- **Recommendation:** Wrap the page content after the header in a single `<main>`, add a “Skip to main content” link, show the slogan subtitles as styled paragraphs, and present “Login” as a link or button rather than a heading (see also [`SEO-MTB-003`](../02-seo/mytransitbenefit-com.md#h1-headings-are-slogans-that-do-not-name-the-page-topic)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.1 Info and Relationships (Level A); the skip link supports 2.4.1 Bypass Blocks (Level A).
 
@@ -247,7 +247,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
   
   In every case the field is a plain text input with no format hint and no message.
 - **Impact:** Users who make a typing error, including users with cognitive disabilities and screen reader users who cannot easily check what they typed, get a meaningless or negative estimate instead of being told what to enter.
-- **Recommendation:** Accept digits and a decimal point only (`inputmode="decimal"` with validation). When the value is not a positive amount, show a short message next to the field, such as “Enter a monthly amount in dollars, for example 120”, linked with `aria-describedby`, and do not show an estimate. Make this change with the calculator's labels (`A11Y-MTB-001`) and announcements (`A11Y-MTB-010`).
+- **Recommendation:** Accept digits and a decimal point only (`inputmode="decimal"` with validation). When the value is not a positive amount, show a short message next to the field, such as “Enter a monthly amount in dollars, for example 120”, linked with `aria-describedby`, and do not show an estimate. Make this change with the calculator's labels ([`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels)) and announcements ([`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criteria 3.3.1 Error Identification (Level A) and 3.3.3 Error Suggestion (Level AA) apply once a website detects an input error. The calculator detects none, so this is recorded as a usability barrier closely related to them, not as a failure.
 
@@ -256,7 +256,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-MTB-003
 - **Page or component:** Header link for the current page (for example “I'm an Employee” on [Employees](https://www.mytransitbenefit.com/employees)), on Behind the Benefits, Employees, and Employers.
 - **Priority:** Low
-- **Evidence:** Axe-core `color-contrast` violation on 2026-11-30, confirmed by computed styles: `#0a7fae` text at 20 px on the header background `#eff9fe` gives 4.22:1, below the 4.5:1 minimum ([`confirmation.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/confirmation.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/mtb-nav-link.png)). The color and background are the same pair as on nita.illinois.gov (`A11Y-NITA-002`).
+- **Evidence:** Axe-core `color-contrast` violation on 2026-11-30, confirmed by computed styles: `#0a7fae` text at 20 px on the header background `#eff9fe` gives 4.22:1, below the 4.5:1 minimum ([`confirmation.txt`](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/confirmation.txt), [screenshot](../../../evidence/accessibility/2026-11-30/step2a/live-confirmation/mtb-nav-link.png)). The color and background are the same pair as on nita.illinois.gov ([`A11Y-NITA-002`](nita-illinois-gov.md#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections)).
 - **Impact:** The link that tells users which page they are on is slightly harder to read for people with low vision.
 - **Recommendation:** Use the darker link color recommended for nita.illinois.gov (for example `#0979a7`, 4.57:1 on `#eff9fe`) so both websites share one corrected value.
 - **Implementation complexity:** Low
@@ -267,9 +267,9 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Finding ID:** A11Y-MTB-007
 - **Page or component:** [Homepage](https://www.mytransitbenefit.com/) hero caption (“Discover the Future of Commuting in Chicagoland!”), at widths of about 861–1023 px.
 - **Priority:** Low
-- **Evidence:** At 900 px on 2026-11-30, the background behind the white caption was captured with the text hidden and compared with the text color pixel by pixel ([`contrast-results.csv`](../../../evidence/accessibility/2026-11-30/step2c/contrast-results.csv), case 158). The caption sits partly outside its dark band: 31.6% of the background is below 4.5:1, and the worst 5% is 1.07:1 (white on white). The UX review identified the affected width range (`UX-MTB-002`).
+- **Evidence:** At 900 px on 2026-11-30, the background behind the white caption was captured with the text hidden and compared with the text color pixel by pixel ([`contrast-results.csv`](../../../evidence/accessibility/2026-11-30/step2c/contrast-results.csv), case 158). The caption sits partly outside its dark band: 31.6% of the background is below 4.5:1, and the worst 5% is 1.07:1 (white on white). The UX review identified the affected width range ([`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px)).
 - **Impact:** On tablets in landscape and small laptop windows, part of the homepage's opening line is unreadable for everyone, and harder still for people with low vision.
-- **Recommendation:** Keep the dark band behind the caption at every width (the layout fix in `UX-MTB-002`), or give the caption its own dark background.
+- **Recommendation:** Keep the dark band behind the caption at every width (the layout fix in [`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px)), or give the caption its own dark background.
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.4.3 Contrast (Minimum) (Level AA).
 
@@ -280,7 +280,7 @@ Findings are listed in report order, by priority. IDs are stable references assi
 - **Priority:** Low
 - **Evidence:** None of the fields has an `autocomplete` attribute ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv), DOM read on 2026-11-30). The fields are otherwise correctly labeled.
 - **Impact:** People with cognitive or motor disabilities, and anyone on a phone, rely on the browser to fill in their details reliably; without `autocomplete`, browsers must guess, and assistive tools cannot identify the fields.
-- **Recommendation:** Add `autocomplete="given-name"`, `"family-name"`, `"email"`, `"tel"`, and `"organization"` to the matching fields, as recommended for nita.illinois.gov (`A11Y-NITA-012`).
+- **Recommendation:** Add `autocomplete="given-name"`, `"family-name"`, `"email"`, `"tel"`, and `"organization"` to the matching fields, as recommended for nita.illinois.gov ([`A11Y-NITA-012`](nita-illinois-gov.md#personal-information-fields-do-not-identify-their-purpose-for-autofill)).
 - **Implementation complexity:** Low
 - **Related standard:** WCAG 2.1 success criterion 1.3.5 Identify Input Purpose (Level AA).
 
@@ -296,32 +296,32 @@ A recommendation can have more than one type. The third column names the platfor
 
 | Finding | Type | Platform or third-party dependency | Decide or confirm before acting |
 | --- | --- | --- | --- |
-| `A11Y-MTB-001` | Template or component | None | None (with `A11Y-MTB-010` and `013`). |
-| `A11Y-MTB-010` | Template or component | None | None. |
-| `A11Y-MTB-002` | Template or component; NITA decision | None | NITA: whether the header will have submenus. If not, the buttons are removed. |
-| `A11Y-MTB-008` | Document | None | None. |
-| `A11Y-MTB-012` | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
-| `A11Y-MTB-009` | Template or component | None | None. |
-| `A11Y-MTB-014` | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
-| `A11Y-MTB-006` | Template or component | None | None (with `SEO-MTB-003`). |
-| `A11Y-MTB-011` | Template or component; NITA decision | Transit benefit account portals, linked but not audited | NITA: whether the portals open in the same tab. |
-| `A11Y-MTB-005` | Template or component; content | None | None. |
-| `A11Y-MTB-013` | Template or component | None | Transit benefit program team: the valid range for each field, for example the highest monthly amount the calculator should accept. Fix together with the tax-rate error in `UX-MTB-003`. |
-| `A11Y-MTB-003` | Template or component | None | NITA communications: the slightly darker link color, shared with nita.illinois.gov (`A11Y-NITA-002`). |
-| `A11Y-MTB-007` | Template or component | None | None (same fix as `UX-MTB-002`). |
-| `A11Y-MTB-004` | Template or component | Freeform | None. |
+| [`A11Y-MTB-001`](#savings-calculator-fields-have-no-programmatic-labels) | Template or component | None | None (with [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) and [`013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings)). |
+| [`A11Y-MTB-010`](#the-savings-calculators-results-are-not-announced) | Template or component | None | None. |
+| [`A11Y-MTB-002`](#each-header-menu-link-is-wrapped-in-a-button-that-does-nothing) | Template or component; NITA decision | None | NITA: whether the header will have submenus. If not, the buttons are removed. |
+| [`A11Y-MTB-008`](#the-transit-benefit-set-up-guide-is-an-untagged-pdf) | Document | None | None. |
+| [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology) | Template or component | Freeform (Craft CMS forms plugin); reCAPTCHA | DHD: checks before sending must keep the reCAPTCHA step working, and one test submission on a test environment should confirm the server's messages. |
+| [`A11Y-MTB-009`](#the-mobile-menu-does-not-close-with-escape-and-focus-moves-under-the-open-menu) | Template or component | None | None. |
+| [`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency) | Template or component; content | Craft CMS (asset title and alternative-text fields) | Content owners: a description for each meaningful image, or the decision that it is decorative. |
+| [`A11Y-MTB-006`](#pages-have-no-main-landmark-and-slogans-and-the-login-label-are-marked-as-headings) | Template or component | None | None (with [`SEO-MTB-003`](../02-seo/mytransitbenefit-com.md#h1-headings-are-slogans-that-do-not-name-the-page-topic)). |
+| [`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links) | Template or component; NITA decision | Transit benefit account portals, linked but not audited | NITA: whether the portals open in the same tab. |
+| [`A11Y-MTB-005`](#four-learn-more-links-on-the-homepage-lead-to-different-pages) | Template or component; content | None | None. |
+| [`A11Y-MTB-013`](#the-savings-calculator-accepts-letters-and-negative-amounts-and-shows-nan-or-negative-savings) | Template or component | None | Transit benefit program team: the valid range for each field, for example the highest monthly amount the calculator should accept. Fix together with the tax-rate error in [`UX-MTB-003`](../05-ux/mytransitbenefit-com.md#employee-savings-calculator-shows-a-lower-tax-rate-and-smaller-savings-for-a-higher-income-bracket). |
+| [`A11Y-MTB-003`](#the-current-page-link-in-the-header-falls-just-below-the-contrast-minimum) | Template or component | None | NITA communications: the slightly darker link color, shared with nita.illinois.gov ([`A11Y-NITA-002`](nita-illinois-gov.md#link-and-emphasis-text-falls-below-the-contrast-minimum-on-light-blue-and-dark-blue-sections)). |
+| [`A11Y-MTB-007`](#the-homepage-hero-caption-loses-its-dark-background-at-medium-widths) | Template or component | None | None (same fix as [`UX-MTB-002`](../05-ux/mytransitbenefit-com.md#homepage-hero-caption-becomes-unreadable-at-a-mid-width-range-861-1023px)). |
+| [`A11Y-MTB-004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill) | Template or component | Freeform | None. |
 
 ### Platform and third-party dependencies
 
-- **Craft CMS:** the asset fields that fill alternative text from the file name (`A11Y-MTB-014`), the same pattern as on nita.illinois.gov.
-- **Freeform (Craft CMS forms plugin) and reCAPTCHA:** the contact form (`A11Y-MTB-012`, `004`). reCAPTCHA itself caused no finding ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
-- **ArcGIS:** the map on Employers. No accessibility finding; it has zoom buttons as well as dragging, and the text before it states the rule it illustrates. Its loading problem on phones is `UX-MTB-001`.
+- **Craft CMS:** the asset fields that fill alternative text from the file name ([`A11Y-MTB-014`](#images-and-icons-use-file-names-as-their-text-alternative-and-the-logos-name-the-former-agency)), the same pattern as on nita.illinois.gov.
+- **Freeform (Craft CMS forms plugin) and reCAPTCHA:** the contact form ([`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology), [`004`](#the-contact-forms-personal-information-fields-do-not-identify-their-purpose-for-autofill)). reCAPTCHA itself caused no finding ([Step 4 part A](../../../evidence/accessibility/2026-12-01/step4a/README.md)).
+- **ArcGIS:** the map on Employers. No accessibility finding; it has zoom buttons as well as dragging, and the text before it states the rule it illustrates. Its display problem on phones, where the description panel covers the map, is [`UX-MTB-001`](../05-ux/mytransitbenefit-com.md#the-employers-map-is-hidden-behind-its-description-panel-at-mobile-width).
 
-The transit benefit account portals reached through Login are separate services and were not audited (`A11Y-MTB-011`).
+The transit benefit account portals reached through Login are separate services and were not audited ([`A11Y-MTB-011`](#the-login-menu-on-employees-and-employers-is-marked-up-as-an-application-menu-but-works-like-a-list-of-links)).
 
 ## Positive Observations
 
-- The contact form labels every field with a connected `<label>` (how required fields are marked is covered in `A11Y-MTB-012`) ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
+- The contact form labels every field with a connected `<label>` (how required fields are marked is covered in [`A11Y-MTB-012`](#required-fields-in-the-contact-form-are-marked-only-with-a-low-contrast-asterisk-that-is-not-exposed-to-assistive-technology)) ([`fields.csv`](../../../evidence/accessibility/2026-11-30/step2b/fields.csv)).
 - The navigation and footer are identical on all four pages, and every page declares `lang="en"` ([`nav-consistency.txt`](../../../evidence/accessibility/2026-11-30/step2b/nav-consistency.txt)).
 - The four pages keep all their content at 320 px, at 200% zoom, and with increased text spacing, and form fields (including the calculator's black ring) have strong boundary contrast ([Step 2 part C](../../../evidence/accessibility/2026-11-30/step2c/README.md)).
 - The employer set-up guide declares its language and is real text throughout, so its content can be read even before it is tagged ([Step 2 part E](../../../evidence/accessibility/2026-11-30/step2e/README.md)).
