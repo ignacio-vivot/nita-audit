@@ -32,20 +32,21 @@ This file describes the process. It has not been run yet.
 | Order | Part | Source |
 | --- | --- | --- |
 | 1 | Report cover | Written for the document |
-| 2 | Table of contents | Inserted by Google Docs at the end of assembly |
-| 3 | Executive summary | `docs/audit/00-executive-summary.md` |
-| 4 | Section 1 cover, then the nita.illinois.gov and mytransitbenefit.com reports | `docs/audit/01-accessibility-ada/` |
-| 5 | Section 2 cover and reports | `docs/audit/02-seo/` |
-| 6 | Section 3 cover and reports | `docs/audit/03-aeo/` |
-| 7 | Section 4 cover and reports | `docs/audit/04-geo/` |
-| 8 | Section 5 cover and reports | `docs/audit/05-ux/` |
-| 9 | Recommendations and action roadmap | `docs/audit/06-recommendations-and-roadmap.md` |
+| 2 | Executive summary | `docs/audit/00-executive-summary.md` |
+| 3 | Section 1 cover, then the nita.illinois.gov and mytransitbenefit.com reports | `docs/audit/01-accessibility-ada/` |
+| 4 | Section 2 cover and reports | `docs/audit/02-seo/` |
+| 5 | Section 3 cover and reports | `docs/audit/03-aeo/` |
+| 6 | Section 4 cover and reports | `docs/audit/04-geo/` |
+| 7 | Section 5 cover and reports | `docs/audit/05-ux/` |
+| 8 | Recommendations and action roadmap | `docs/audit/06-recommendations-and-roadmap.md` |
+
+The report has no table of contents (team decision).
 
 Each cover, the executive summary, each report, and the roadmap start on a new page.
 
 ### Covers
 
-- **Report cover:** a small “WEBSITE AUDIT REPORT” label; the title “NITA Website Audit and Digital Optimization Assessment” (Title style, 30 pt, bold, dark blue); the subtitle “nita.illinois.gov and mytransitbenefit.com” with a dark blue rule below; then, near the bottom, “Prepared for: DHD Marketing”, “Prepared by: Si Comunicaciones and Zebra Studio”, and “Date: 2026-12-04”, each as a small gray label above its value. The cover uses the Title and Subtitle styles, not headings, so it does not appear in the table of contents.
+- **Report cover:** a small “WEBSITE AUDIT REPORT” label; the title “NITA Website Audit and Digital Optimization Assessment” (Title style, 30 pt, bold, dark blue); the subtitle “nita.illinois.gov and mytransitbenefit.com” with a dark blue rule below; then, near the bottom, “Prepared for: DHD Marketing”, “Prepared by: Si Comunicaciones and Zebra Studio”, and “Date: 2026-12-04”, each as a small gray label above its value. The cover uses the Title and Subtitle styles, not headings.
 - **Section covers:** the section number and title, and the two websites. Titles follow the reports:
   1. Accessibility & ADA
   2. Search Engine Optimization (SEO)
@@ -63,8 +64,6 @@ Each cover, the executive summary, each report, and the roadmap start on a new p
 | `#` | Heading 1 | Heading 2 |
 | `##` | Heading 2 | Heading 3 |
 | `###` (findings) | Heading 3 | Heading 4 |
-
-The table of contents shows Heading 1 and Heading 2: the executive summary and its sections, the five sections and their ten reports, and the roadmap and its periods.
 
 ## Writing each part
 
@@ -84,13 +83,12 @@ Work on one part at a time, in the order above. For each part:
 ## After all parts are written
 
 1. **Link the findings.** Link every finding ID to its finding heading in the Google Doc, including IDs that point to another report. Google Docs creates the heading link targets only once the headings exist, so this is done in one pass at the end.
-2. **Insert the table of contents** after the report cover.
-3. **Check the whole document:**
+2. **Check the whole document:**
    - 144 findings (111 on nita.illinois.gov, 33 on mytransitbenefit.com) and every finding link reaches its heading;
    - no text refers to repository paths (`evidence/`, `.md`), work-plan steps, matrices or plans, internal status, or model names;
    - every screenshot is present and captioned;
    - page breaks before each cover, the executive summary, each report, and the roadmap.
-4. **Hand over to the team** for review.
+3. **Hand over to the team** for review.
 
 ## Review, adjustments, and export
 
@@ -118,3 +116,7 @@ Work on one part at a time, in the order above. For each part:
 | 2026-12-04 | Whole-document check | `894accd` | 144 finding headings (111 nita.illinois.gov, 33 mytransitbenefit.com); 926 finding links, all reaching one of the 144 findings; 595 public links; 119 images (118 screenshots, one used twice), all captioned; no text with `evidence/` or `.md`. Page breaks set before the table of contents, the executive summary, each section cover, each report, and the roadmap. A PDF layout check could not run, because Drive does not export a file this large; the team checks the layout when it exports. |
 | 2026-12-04 | Table of contents | — | Not inserted: the editing API cannot add one. The text “[Table of contents]” marks its place on page 2. The team uses Insert → Table of contents there, then deletes the marker text. |
 | 2026-12-04 | Handed over | `894accd` | Handed to the team for review. The PDF is not exported yet. |
+| 2026-12-04 | Table of contents dropped | — | The team decided the report has no table of contents. The “[Table of contents]” marker and the page break left after it were removed, so the executive summary starts on page 2, right after the cover. |
+| 2026-12-04 | Finding links relinked | `894accd` | The bookmark links created by the import did not work: imported headings carry no heading ID, so the links had no target. Each of the 144 finding headings was given a heading ID (its style reapplied, with no visible change), and the 926 finding links were relinked to their finding headings. |
+| 2026-12-04 | Whole-document check (rerun) | `894accd` | 144 finding headings, each with a heading ID; 926 finding links, all heading links, each reaching the finding its text names (the 169 short forms such as “025” included); no bookmark links left; 595 public links; 119 images; 17 page breaks, before the executive summary, each section cover, each report, and the roadmap; no blank page after the cover. Finding heading text and styles are unchanged. |
+| 2026-12-04 | Handed over again | `894accd` | Handed back to the team for review. The PDF is not exported yet. |
